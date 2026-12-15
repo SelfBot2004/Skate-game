@@ -1,3 +1,6 @@
+# Required full-project specification
+Read [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md) before beginning. It governs the complete sandbox, map roster, manual/assisted/automatic tricks, accessible touch UI, character/board customisation, shader performance and release gates. This existing handoff describes the first physics milestone; do not treat that milestone as the entire game. Use the user's selected Astra 6.3 Extreme configuration if available; do not claim to change model or spawn agents unless actually supported. Additional optional features are pending user selection.
+
 # Coda development handoff
 Target Galaxy A15 5G, Godot 4 Compatibility, landscape, 30 FPS baseline and 60 FPS stretch. Keep private, offline and dependency-light. Work on development; do not touch unrelated repositories.
 
