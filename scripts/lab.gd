@@ -41,6 +41,8 @@ var records_timer := 0.0
 const RECORDS_PATH := "user://skatelab_records.cfg"
 var control_opacity := 1.0
 var graphics_mode := 1
+var touch_targets: Dictionary = {}
+var active_fingers: Dictionary = {}
 
 func _ready() -> void:
 	qa = OS.get_cmdline_user_args().has("--qa")
@@ -254,6 +256,7 @@ func _make_ui() -> void:
 			rider.jump_requested = true
 	)
 	action_group.add_child(jump)
+	touch_targets["OLLIE"] = jump
 	_apply_control_layout()
 
 func _hold_button(parent: Control, title: String, callback: Callable) -> void:
@@ -263,6 +266,7 @@ func _hold_button(parent: Control, title: String, callback: Callable) -> void:
 	b.button_down.connect(callback.bind(true))
 	b.button_up.connect(callback.bind(false))
 	parent.add_child(b)
+	touch_targets[title] = b
 
 func _apply_control_layout() -> void:
 	if not is_instance_valid(control_bar):
@@ -395,7 +399,42 @@ func _set_paused(value: bool) -> void:
 	if is_instance_valid(hint_label):
 		hint_label.text = "Paused • Resume when ready" if paused else "Choose a ramp • Push to skate • Ollie to jump"
 
+func _touch_action_at(pos: Vector2) -> String:
+	if paused or not is_instance_valid(control_bar) or not control_bar.is_visible_in_tree():
+		return ""
+	for action in touch_targets:
+		var target: Button = touch_targets[action]
+		if target.is_visible_in_tree() and target.get_global_rect().has_point(pos):
+			return str(action)
+	return ""
+
+func _input(event: InputEvent) -> void:
+	if qa or not is_instance_valid(rider):
+		return
+	if event is InputEventScreenTouch:
+		if event.pressed and not event.canceled:
+			var action := _touch_action_at(event.position)
+			if not action.is_empty():
+				active_fingers[event.index] = action
+				if action == "OLLIE":
+					rider.jump_requested = true
+				get_viewport().set_input_as_handled()
+		elif active_fingers.has(event.index):
+			active_fingers.erase(event.index)
+			get_viewport().set_input_as_handled()
+	elif event is InputEventScreenDrag and active_fingers.has(event.index):
+		var old: String = active_fingers[event.index]
+		var action := _touch_action_at(event.position)
+		active_fingers[event.index] = action
+		if action == "OLLIE" and old != "OLLIE":
+			rider.jump_requested = true
+		get_viewport().set_input_as_handled()
+
+func _finger_holds(action: String) -> bool:
+	return active_fingers.values().has(action)
+
 func _clear_touch() -> void:
+	active_fingers.clear()
 	touch_left = false
 	touch_right = false
 	touch_push = false
@@ -486,10 +525,10 @@ func _physics_process(delta: float) -> void:
 	if qa:
 		_run_qa(delta)
 	elif not paused:
-		var braking := touch_brake or Input.is_physical_key_pressed(KEY_S)
-		var pushing := auto_push or touch_push or Input.is_physical_key_pressed(KEY_W)
+		var braking := touch_brake or _finger_holds("BRAKE") or Input.is_physical_key_pressed(KEY_S)
+		var pushing := auto_push or touch_push or _finger_holds("PUSH") or Input.is_physical_key_pressed(KEY_W)
 		rider.throttle = -1.0 if braking else (1.0 if pushing else 0.0)
-		rider.steer = float(touch_right or Input.is_physical_key_pressed(KEY_D)) - float(touch_left or Input.is_physical_key_pressed(KEY_A))
+		rider.steer = float(touch_right or _finger_holds("RIGHT") or Input.is_physical_key_pressed(KEY_D)) - float(touch_left or _finger_holds("LEFT") or Input.is_physical_key_pressed(KEY_A))
 		if _outside_lab(rider.global_position) or not rider.velocity.is_finite():
 			_spawn(selected)
 		_capture_records()
