@@ -1,3 +1,6 @@
+# Required execution order and usage reserve
+Read [EXTREME_HANDOFF.md](EXTREME_HANDOFF.md) FIRST. It supersedes older sequencing where they conflict. Protect 30% of the starting session budget for QA, commits, asset/APK uploads and handover. Commit/push incrementally. Do not redo committed QoL work except for actual defects. Inspect the current development HEAD, and verify rather than assume existing features work.
+
 # Required full-project specification
 Read [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md) before beginning. It governs the complete sandbox, map roster, manual/assisted/automatic tricks, accessible touch UI, character/board customisation, shader performance and release gates. This existing handoff describes the first physics milestone; do not treat that milestone as the entire game. Use the user's selected Astra 6.3 Extreme configuration if available; do not claim to change model or spawn agents unless actually supported. Additional optional features are pending user selection.
 
