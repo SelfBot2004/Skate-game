@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "status": "design_catalog_not_runtime_assets",
+  "maps": [
+    {
+      "id": "ramp_lab",
+      "label": "Ramp Laboratory",
+      "status": "prototype",
+      "spawns": [
+        "ramp_3m",
+        "ramp_15m",
+        "ramp_35m",
+        "ramp_80m",
+        "ramp_150m"
+      ],
+      "environment": "enclosed laboratory arena",
+      "features": [
+        "five descending lanes",
+        "long runouts"
+      ]
+    },
+    {
+      "id": "warehouse",
+      "label": "The Warehouse",
+      "status": "planned",
+      "spawns": [
+        "beginner_flat",
+        "halfpipe_deck"
+      ],
+      "environment": "indoor warehouse",
+      "features": [
+        "quarterpipes",
+        "halfpipe",
+        "rails",
+        "boxes"
+      ]
+    },
+    {
+      "id": "street_plaza",
+      "label": "Street Plaza",
+      "status": "planned",
+      "spawns": [
+        "plaza_flat",
+        "stair_deck"
+      ],
+      "environment": "surrounded urban courtyard",
+      "features": [
+        "stairs",
+        "ledges",
+        "banks",
+        "manual pads"
+      ]
+    },
+    {
+      "id": "mega_arena",
+      "label": "Mega Arena",
+      "status": "planned",
+      "spawns": [
+        "starter_deck",
+        "mega_deck"
+      ],
+      "environment": "enclosed stadium",
+      "features": [
+        "giant kickers",
+        "long gaps",
+        "landing zones"
+      ]
+    },
+    {
+      "id": "flow_park",
+      "label": "Concrete Flow",
+      "status": "planned",
+      "spawns": [
+        "flat_entry",
+        "bowl_deck"
+      ],
+      "environment": "fenced outdoor park",
+      "features": [
+        "bowls",
+        "mini ramp",
+        "spine",
+        "pump lines"
+      ]
+    }
+  ],
+  "graphics_profiles": [
+    {
+      "id": "performance",
+      "label": "Performance",
+      "internal_scale": 0.75,
+      "fps_cap": 60,
+      "real_shadows": false,
+      "normal_maps": false,
+      "particle_budget": 32
+    },
+    {
+      "id": "balanced",
+      "label": "Balanced",
+      "internal_scale": 1,
+      "fps_cap": 30,
+      "real_shadows": false,
+      "normal_maps": true,
+      "particle_budget": 64
+    },
+    {
+      "id": "quality",
+      "label": "Quality",
+      "internal_scale": 1,
+      "fps_cap": 30,
+      "real_shadows": true,
+      "normal_maps": true,
+      "particle_budget": 96
+    }
+  ],
+  "skater": {
+    "skin": [
+      {
+        "id": "skin_01",
+        "label": "Fair",
+        "color": "#F2C7A8"
+      },
+      {
+        "id": "skin_02",
+        "label": "Light",
+        "color": "#D9A27C"
+      },
+      {
+        "id": "skin_03",
+        "label": "Medium",
+        "color": "#AC7450"
+      },
+      {
+        "id": "skin_04",
+        "label": "Deep",
+        "color": "#784A32"
+      },
+      {
+        "id": "skin_05",
+        "label": "Dark",
+        "color": "#4B2D22"
+      }
+    ],
+    "hair": [
+      {
+        "id": "buzz",
+        "label": "Buzz cut"
+      },
+      {
+        "id": "short",
+        "label": "Short"
+      },
+      {
+        "id": "curly",
+        "label": "Curly"
+      },
+      {
+        "id": "long",
+        "label": "Long"
+      },
+      {
+        "id": "shaved",
+        "label": "Shaved"
+      }
+    ],
+    "hair_color": [
+      {
+        "id": "black",
+        "label": "Black",
+        "color": "#252127"
+      },
+      {
+        "id": "brown",
+        "label": "Brown",
+        "color": "#61432D"
+      },
+      {
+        "id": "blonde",
+        "label": "Blonde",
+        "color": "#DCB56D"
+      },
+      {
+        "id": "red",
+        "label": "Auburn",
+        "color": "#954A38"
+      }
+    ],
+    "top": [
+      {
+        "id": "tee",
+        "label": "T-shirt"
+      },
+      {
+        "id": "hoodie",
+        "label": "Hoodie"
+      },
+      {
+        "id": "jacket",
+        "label": "Jacket"
+      },
+      {
+        "id": "longsleeve",
+        "label": "Long sleeve"
+      }
+    ],
+    "bottom": [
+      {
+        "id": "jeans",
+        "label": "Jeans"
+      },
+      {
+        "id": "cargo",
+        "label": "Cargo trousers"
+      },
+      {
+        "id": "shorts",
+        "label": "Shorts"
+      },
+      {
+        "id": "joggers",
+        "label": "Joggers"
+      }
+    ],
+    "shoes": [
+      {
+        "id": "low",
+        "label": "Low tops"
+      },
+      {
+        "id": "high",
+        "label": "High tops"
+      },
+      {
+        "id": "classic",
+        "label": "Classic skate shoes"
+      }
+    ],
+    "hat": [
+      {
+        "id": "none",
+        "label": "None"
+      },
+      {
+        "id": "beanie",
+        "label": "Beanie"
+      },
+      {
+        "id": "cap",
+        "label": "Cap"
+      }
+    ],
+    "clothing_color": [
+      {
+        "id": "charcoal",
+        "label": "Charcoal",
+        "color": "#343840"
+      },
+      {
+        "id": "cream",
+        "label": "Cream",
+        "color": "#E4DCC9"
+      },
+      {
+        "id": "forest",
+        "label": "Forest",
+        "color": "#426A55"
+      },
+      {
+        "id": "rust",
+        "label": "Rust",
+        "color": "#C66449"
+      },
+      {
+        "id": "navy",
+        "label": "Navy",
+        "color": "#364C71"
+      }
+    ]
+  },
+  "board": {
+    "deck": [
+      {
+        "id": "popsicle",
+        "label": "Classic popsicle"
+      },
+      {
+        "id": "wide",
+        "label": "Wide deck"
+      },
+      {
+        "id": "cruiser",
+        "label": "Cruiser silhouette"
+      }
+    ],
+    "graphic": [
+      {
+        "id": "plain",
+        "label": "Solid"
+      },
+      {
+        "id": "stripes",
+        "label": "Retro stripes"
+      },
+      {
+        "id": "geometric",
+        "label": "Geometric"
+      },
+      {
+        "id": "abstract",
+        "label": "Abstract"
+      },
+      {
+        "id": "graffiti",
+        "label": "Original graffiti-inspired"
+      }
+    ],
+    "grip": [
+      {
+        "id": "black",
+        "label": "Black",
+        "color": "#25262A"
+      },
+      {
+        "id": "grey",
+        "label": "Grey",
+        "color": "#64676B"
+      },
+      {
+        "id": "sand",
+        "label": "Sand",
+        "color": "#B6A487"
+      }
+    ],
+    "truck": [
+      {
+        "id": "silver",
+        "label": "Silver",
+        "color": "#ADB4BB"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "color": "#34383D"
+      },
+      {
+        "id": "bronze",
+        "label": "Bronze",
+        "color": "#A97A50"
+      }
+    ],
+    "wheel": [
+      {
+        "id": "white",
+        "label": "Off-white",
+        "color": "#E8E2D6"
+      },
+      {
+        "id": "black",
+        "label": "Black",
+        "color": "#33363A"
+      },
+      {
+        "id": "orange",
+        "label": "Orange",
+        "color": "#E78945"
+      },
+      {
+        "id": "blue",
+        "label": "Blue",
+        "color": "#527FB8"
+      }
+    ]
+  },
+  "defaults": {
+    "map": "ramp_lab",
+    "graphics": "balanced",
+    "skater": {
+      "skin": "skin_03",
+      "hair": "short",
+      "hair_color": "brown",
+      "top": "tee",
+      "bottom": "jeans",
+      "shoes": "classic",
+      "hat": "none",
+      "clothing_color": "charcoal"
+    },
+    "board": {
+      "deck": "popsicle",
+      "graphic": "plain",
+      "grip": "black",
+      "truck": "silver",
+      "wheel": "white"
+    }
+  }
+}
