@@ -17,6 +17,10 @@ var qa_elapsed := 0.0
 var qa_reports: Array[Dictionary] = []
 var qa_finished := false
 var camera_ready := false
+const SETTINGS_PATH := "user://skatelab_settings.cfg"
+var auto_push := false
+var show_stats := true
+var saved_spawn := 0
 
 func _ready() -> void:
 	qa = OS.get_cmdline_user_args().has("--qa")
@@ -48,8 +52,9 @@ func _ready() -> void:
 	camera.current = true
 	add_child(camera)
 	if not qa:
+		_load_settings()
 		_make_ui()
-	_spawn(0)
+	_spawn(0 if qa else saved_spawn)
 
 func _make_ground() -> void:
 	var ground := StaticBody3D.new()
@@ -70,7 +75,12 @@ func _make_ground() -> void:
 	add_child(ground)
 
 func _spawn(index: int) -> void:
-	selected = index
+	selected = clampi(index, 0, HEIGHTS.size() - 1)
+	index = selected
+	_clear_touch()
+	if not qa and saved_spawn != selected:
+		saved_spawn = selected
+		_save_settings()
 	qa_elapsed = 0.0
 	rider.reset_at(Vector3(index * 55.0, HEIGHTS[index] + 0.37, -7.0))
 	camera_ready = false
@@ -89,6 +99,7 @@ func _make_ui() -> void:
 	stats = Label.new()
 	stats.add_theme_font_size_override("font_size", 24)
 	top.add_child(stats)
+	stats.visible = show_stats
 	var selectors := HBoxContainer.new()
 	top.add_child(selectors)
 	for i in range(HEIGHTS.size()):
@@ -102,6 +113,20 @@ func _make_ui() -> void:
 	reset.custom_minimum_size = Vector2(110, 52)
 	reset.pressed.connect(func(): _spawn(selected))
 	selectors.add_child(reset)
+	var options := HBoxContainer.new()
+	top.add_child(options)
+	var auto_button := CheckButton.new()
+	auto_button.text = "Auto push"
+	auto_button.custom_minimum_size = Vector2(150, 52)
+	auto_button.set_pressed_no_signal(auto_push)
+	auto_button.toggled.connect(_set_auto_push)
+	options.add_child(auto_button)
+	var hud_button := CheckButton.new()
+	hud_button.text = "Stats"
+	hud_button.custom_minimum_size = Vector2(120, 52)
+	hud_button.set_pressed_no_signal(show_stats)
+	hud_button.toggled.connect(_set_show_stats)
+	options.add_child(hud_button)
 	var bottom := HBoxContainer.new()
 	root.add_child(bottom)
 	bottom.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
@@ -130,17 +155,69 @@ func _hold_button(parent: Control, title: String, callback: Callable) -> void:
 	b.button_up.connect(callback.bind(false))
 	parent.add_child(b)
 
+func _clear_touch() -> void:
+	touch_left = false
+	touch_right = false
+	touch_push = false
+	touch_brake = false
+	if is_instance_valid(rider):
+		rider.throttle = 0.0
+		rider.steer = 0.0
+		rider.jump_requested = false
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_APPLICATION_FOCUS_OUT or what == NOTIFICATION_APPLICATION_PAUSED:
+		_clear_touch()
+
+func _load_settings() -> void:
+	var cfg := ConfigFile.new()
+	if cfg.load(SETTINGS_PATH) != OK:
+		return
+	var push_value: Variant = cfg.get_value("game", "auto_push", false)
+	var stats_value: Variant = cfg.get_value("game", "show_stats", true)
+	var spawn_value: Variant = cfg.get_value("game", "last_spawn", 0)
+	if push_value is bool:
+		auto_push = push_value
+	if stats_value is bool:
+		show_stats = stats_value
+	if spawn_value is int:
+		saved_spawn = clampi(spawn_value, 0, HEIGHTS.size() - 1)
+
+func _save_settings() -> void:
+	var cfg := ConfigFile.new()
+	cfg.set_value("game", "auto_push", auto_push)
+	cfg.set_value("game", "show_stats", show_stats)
+	cfg.set_value("game", "last_spawn", saved_spawn)
+	if cfg.save(SETTINGS_PATH) != OK:
+		push_warning("SkateLab settings could not be saved")
+
+func _set_auto_push(value: bool) -> void:
+	auto_push = value
+	_save_settings()
+
+func _set_show_stats(value: bool) -> void:
+	show_stats = value
+	stats.visible = value
+	_save_settings()
+
+func _outside_lab(p: Vector3) -> bool:
+	# Stay within the ground's footprint; recover from invalid coordinates.
+	return not p.is_finite() or p.y < -10.0 or p.x < -100.0 or p.x > 320.0 or p.z < -140.0 or p.z > 530.0
+
 func _physics_process(delta: float) -> void:
 	if not is_instance_valid(rider):
 		return
 	if qa:
 		_run_qa(delta)
 	else:
-		rider.throttle = float(touch_push or Input.is_physical_key_pressed(KEY_W)) - float(touch_brake or Input.is_physical_key_pressed(KEY_S))
+		var braking := touch_brake or Input.is_physical_key_pressed(KEY_S)
+		var pushing := auto_push or touch_push or Input.is_physical_key_pressed(KEY_W)
+		rider.throttle = -1.0 if braking else (1.0 if pushing else 0.0)
 		rider.steer = float(touch_right or Input.is_physical_key_pressed(KEY_D)) - float(touch_left or Input.is_physical_key_pressed(KEY_A))
-		if rider.global_position.y < -10 or rider.global_position.z > 530:
+		if _outside_lab(rider.global_position) or not rider.velocity.is_finite():
 			_spawn(selected)
-		stats.text = "SKATELAB   |   %d m ramp\n%.1f km/h   •   Peak %.1f km/h   •   Air %.2f s" % [int(HEIGHTS[selected]), rider.velocity.length() * 3.6, rider.peak_speed * 3.6, rider.max_airtime]
+		if show_stats:
+			stats.text = "SKATELAB   |   %d m ramp\n%.1f km/h   •   Peak %.1f km/h   •   Air %.2f s" % [int(HEIGHTS[selected]), rider.velocity.length() * 3.6, rider.peak_speed * 3.6, rider.max_airtime]
 
 func _unhandled_key_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and not event.echo:
