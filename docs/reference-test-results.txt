@@ -1,0 +1,7 @@
+Previous local prototype reference checks: 6/6 passed. These checks cover only ramp mathematics, not the Godot runtime.
+3 m drop | 12 m run | max slope 21.4 deg | ideal speed 27.6 km/h
+15 m drop | 40 m run | max slope 30.5 deg | ideal speed 61.8 km/h
+35 m drop | 85 m run | max slope 32.9 deg | ideal speed 94.3 km/h
+80 m drop | 180 m run | max slope 34.9 deg | ideal speed 142.6 km/h
+150 m drop | 330 m run | max slope 35.5 deg | ideal speed 195.3 km/h
+Re-run against this commit before claiming any result for this revision.
