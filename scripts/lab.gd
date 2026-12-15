@@ -33,6 +33,14 @@ var steer_group: HBoxContainer
 var action_group: HBoxContainer
 var hud_elapsed := 0.0
 var hint_label: Label
+var settings_panel: VBoxContainer
+var records_label: Label
+var records: Dictionary = {}
+var records_dirty := false
+var records_timer := 0.0
+const RECORDS_PATH := "user://skatelab_records.cfg"
+var control_opacity := 1.0
+var graphics_mode := 1
 
 func _ready() -> void:
 	qa = OS.get_cmdline_user_args().has("--qa")
@@ -65,6 +73,8 @@ func _ready() -> void:
 	add_child(camera)
 	if not qa:
 		_load_settings()
+		_load_records()
+		_apply_graphics()
 		Engine.max_fps = fps_cap
 		_make_ui()
 	_spawn(0 if qa else saved_spawn)
@@ -88,6 +98,9 @@ func _make_ground() -> void:
 	add_child(ground)
 
 func _spawn(index: int) -> void:
+	if not qa:
+		_capture_records()
+		_flush_records()
 	selected = clampi(index, 0, HEIGHTS.size() - 1)
 	index = selected
 	_clear_touch()
@@ -96,6 +109,8 @@ func _spawn(index: int) -> void:
 		_save_settings()
 	qa_elapsed = 0.0
 	rider.reset_at(Vector3(index * 55.0, HEIGHTS[index] + 0.37, -7.0))
+	if not qa:
+		_update_records_label()
 	camera_ready = false
 
 func _make_ui() -> void:
@@ -122,12 +137,35 @@ func _make_ui() -> void:
 		b.pressed.connect(_spawn.bind(i))
 		selectors.add_child(b)
 	var reset := Button.new()
-	reset.text = "RESET"
+	reset.text = "RETRY"
 	reset.custom_minimum_size = Vector2(110, 52)
 	reset.pressed.connect(func(): _spawn(selected))
 	selectors.add_child(reset)
+	var quick := HBoxContainer.new()
+	top.add_child(quick)
+	var settings_toggle := Button.new()
+	settings_toggle.text = "Settings"
+	settings_toggle.custom_minimum_size = Vector2(140, 52)
+	settings_toggle.pressed.connect(_toggle_settings)
+	quick.add_child(settings_toggle)
+	pause_button = Button.new()
+	pause_button.text = "Pause"
+	pause_button.custom_minimum_size = Vector2(110, 52)
+	pause_button.pressed.connect(func(): _set_paused(not paused))
+	quick.add_child(pause_button)
+	var record_toggle := Button.new()
+	record_toggle.text = "Records"
+	record_toggle.custom_minimum_size = Vector2(120, 52)
+	record_toggle.pressed.connect(_toggle_records)
+	quick.add_child(record_toggle)
+	records_label = Label.new()
+	records_label.add_theme_font_size_override("font_size", 20)
+	records_label.hide()
+	top.add_child(records_label)
+	settings_panel = VBoxContainer.new()
+	top.add_child(settings_panel)
 	var options := HBoxContainer.new()
-	top.add_child(options)
+	settings_panel.add_child(options)
 	var auto_button := CheckButton.new()
 	auto_button.text = "Auto push"
 	auto_button.custom_minimum_size = Vector2(150, 52)
@@ -140,11 +178,6 @@ func _make_ui() -> void:
 	hud_button.set_pressed_no_signal(show_stats)
 	hud_button.toggled.connect(_set_show_stats)
 	options.add_child(hud_button)
-	pause_button = Button.new()
-	pause_button.text = "Pause"
-	pause_button.custom_minimum_size = Vector2(110, 52)
-	pause_button.pressed.connect(func(): _set_paused(not paused))
-	options.add_child(pause_button)
 	var camera_button := OptionButton.new()
 	camera_button.custom_minimum_size = Vector2(150, 52)
 	for title in ["Chase", "Close", "Wide"]:
@@ -153,7 +186,7 @@ func _make_ui() -> void:
 	camera_button.item_selected.connect(_set_camera_mode)
 	options.add_child(camera_button)
 	var prefs := HBoxContainer.new()
-	top.add_child(prefs)
+	settings_panel.add_child(prefs)
 	var units := CheckButton.new()
 	units.text = "mph"
 	units.set_pressed_no_signal(use_mph)
@@ -175,6 +208,21 @@ func _make_ui() -> void:
 	mirror.set_pressed_no_signal(mirrored)
 	mirror.toggled.connect(_set_mirrored)
 	prefs.add_child(mirror)
+	var visual := HBoxContainer.new()
+	settings_panel.add_child(visual)
+	var graphics := OptionButton.new()
+	for label in ["Low resolution", "Balanced resolution"]:
+		graphics.add_item(label)
+	graphics.select(graphics_mode)
+	graphics.item_selected.connect(_set_graphics)
+	visual.add_child(graphics)
+	var opacity := OptionButton.new()
+	opacity.add_item("Solid buttons")
+	opacity.add_item("Soft buttons")
+	opacity.select(0 if control_opacity > 0.9 else 1)
+	opacity.item_selected.connect(_set_opacity)
+	visual.add_child(opacity)
+	settings_panel.hide()
 	hint_label = Label.new()
 	hint_label.text = "Choose a ramp • Push to skate • Ollie to jump"
 	hint_label.add_theme_font_size_override("font_size", 18)
@@ -225,8 +273,82 @@ func _apply_control_layout() -> void:
 			if child is Button:
 				child.custom_minimum_size = size
 	control_bar.offset_top = -116 if controls_large else -100
+	control_bar.modulate.a = control_opacity
 	control_bar.move_child(action_group if mirrored else steer_group, 0)
 	control_bar.move_child(steer_group if mirrored else action_group, 2)
+
+func _toggle_settings() -> void:
+	settings_panel.visible = not settings_panel.visible
+	if settings_panel.visible:
+		_set_paused(true)
+
+func _toggle_records() -> void:
+	_capture_records()
+	_update_records_label()
+	records_label.visible = not records_label.visible
+
+func _set_opacity(index: int) -> void:
+	control_opacity = 0.6 if index == 1 else 1.0
+	_apply_control_layout()
+	_save_settings()
+
+func _apply_graphics() -> void:
+	get_viewport().scaling_3d_scale = 0.75 if graphics_mode == 0 else 1.0
+
+func _set_graphics(index: int) -> void:
+	graphics_mode = clampi(index, 0, 1)
+	_apply_graphics()
+	_save_settings()
+
+func _load_records() -> void:
+	var cfg := ConfigFile.new()
+	if cfg.load(RECORDS_PATH) != OK:
+		return
+	for h in HEIGHTS:
+		var key := str(int(h))
+		var speed: Variant = cfg.get_value(key, "speed_mps", 0.0)
+		var air: Variant = cfg.get_value(key, "air_s", 0.0)
+		records[key] = {
+			"speed_mps": clampf(float(speed), 0.0, 75.0) if (speed is float or speed is int) and is_finite(float(speed)) else 0.0,
+			"air_s": clampf(float(air), 0.0, 120.0) if (air is float or air is int) and is_finite(float(air)) else 0.0
+		}
+
+func _capture_records() -> void:
+	if qa or not is_instance_valid(rider):
+		return
+	var key := str(int(HEIGHTS[selected]))
+	var best: Dictionary = records.get(key, {"speed_mps": 0.0, "air_s": 0.0})
+	var speed := rider.peak_speed
+	var air := rider.max_airtime
+	if not is_finite(speed) or not is_finite(air):
+		return
+	speed = clampf(speed, 0.0, 75.0)
+	air = clampf(air, 0.0, 120.0)
+	if speed > float(best["speed_mps"]) or air > float(best["air_s"]):
+		best["speed_mps"] = maxf(float(best["speed_mps"]), speed)
+		best["air_s"] = maxf(float(best["air_s"]), air)
+		records[key] = best
+		records_dirty = true
+
+func _flush_records() -> void:
+	if qa or not records_dirty:
+		return
+	var cfg := ConfigFile.new()
+	for key in records:
+		cfg.set_value(key, "speed_mps", records[key]["speed_mps"])
+		cfg.set_value(key, "air_s", records[key]["air_s"])
+	if cfg.save(RECORDS_PATH) == OK:
+		records_dirty = false
+	else:
+		push_warning("SkateLab records could not be saved")
+
+func _update_records_label() -> void:
+	if not is_instance_valid(records_label):
+		return
+	var best: Dictionary = records.get(str(int(HEIGHTS[selected])), {"speed_mps": 0.0, "air_s": 0.0})
+	var factor := 2.236936 if use_mph else 3.6
+	var unit := "mph" if use_mph else "km/h"
+	records_label.text = "%d m personal best • %.1f %s • %.2f s air" % [int(HEIGHTS[selected]), float(best["speed_mps"]) * factor, unit, float(best["air_s"])]
 
 func _set_large_controls(value: bool) -> void:
 	controls_large = value
@@ -247,6 +369,7 @@ func _set_camera_mode(index: int) -> void:
 
 func _set_units(value: bool) -> void:
 	use_mph = value
+	_update_records_label()
 	_save_settings()
 
 func _set_fps(value: int) -> void:
@@ -258,6 +381,11 @@ func _set_paused(value: bool) -> void:
 	if qa or not is_instance_valid(rider):
 		return
 	paused = value
+	if paused:
+		_capture_records()
+		_flush_records()
+	elif is_instance_valid(settings_panel):
+		settings_panel.hide()
 	_clear_touch()
 	rider.set_physics_process(not paused)
 	if is_instance_valid(pause_button):
@@ -278,6 +406,11 @@ func _clear_touch() -> void:
 		rider.jump_requested = false
 
 func _notification(what: int) -> void:
+	if what == NOTIFICATION_WM_GO_BACK_REQUEST and not qa and is_instance_valid(rider):
+		if is_instance_valid(settings_panel) and settings_panel.visible:
+			settings_panel.hide()
+		else:
+			_set_paused(not paused)
 	if what == NOTIFICATION_APPLICATION_FOCUS_OUT or what == NOTIFICATION_APPLICATION_PAUSED:
 		_clear_touch()
 		if not qa and is_instance_valid(rider):
@@ -311,6 +444,13 @@ func _load_settings() -> void:
 		controls_large = big
 	if mirror is bool:
 		mirrored = mirror
+	var opacity: Variant = cfg.get_value("game", "control_opacity", 1.0)
+	var graphics: Variant = cfg.get_value("game", "graphics_mode", 1)
+	if opacity is float or opacity is int:
+		if is_finite(float(opacity)):
+			control_opacity = 0.6 if float(opacity) < 0.9 else 1.0
+	if graphics is int:
+		graphics_mode = clampi(graphics, 0, 1)
 
 func _save_settings() -> void:
 	var cfg := ConfigFile.new()
@@ -322,6 +462,8 @@ func _save_settings() -> void:
 	cfg.set_value("game", "fps_cap", fps_cap)
 	cfg.set_value("game", "controls_large", controls_large)
 	cfg.set_value("game", "mirrored", mirrored)
+	cfg.set_value("game", "control_opacity", control_opacity)
+	cfg.set_value("game", "graphics_mode", graphics_mode)
 	if cfg.save(SETTINGS_PATH) != OK:
 		push_warning("SkateLab settings could not be saved")
 
@@ -350,12 +492,21 @@ func _physics_process(delta: float) -> void:
 		rider.steer = float(touch_right or Input.is_physical_key_pressed(KEY_D)) - float(touch_left or Input.is_physical_key_pressed(KEY_A))
 		if _outside_lab(rider.global_position) or not rider.velocity.is_finite():
 			_spawn(selected)
+		_capture_records()
+		records_timer += delta
+		if records_timer >= 5.0:
+			records_timer = 0.0
+			_flush_records()
 		hud_elapsed += delta
-		if show_stats and hud_elapsed >= 0.1:
+		if hud_elapsed >= 0.1:
 			hud_elapsed = 0.0
 			var factor := 2.236936 if use_mph else 3.6
 			var unit := "mph" if use_mph else "km/h"
-			stats.text = "SKATELAB   |   %d m ramp\n%.1f %s   •   Peak %.1f %s   •   Air %.2f s" % [int(HEIGHTS[selected]), rider.velocity.length() * factor, unit, rider.peak_speed * factor, unit, rider.max_airtime]
+			if show_stats:
+				stats.text = "SKATELAB   |   %d m ramp\n%.1f %s   •   Peak %.1f %s   •   Air %.2f s" % [int(HEIGHTS[selected]), rider.velocity.length() * factor, unit, rider.peak_speed * factor, unit, rider.max_airtime]
+
+			if is_instance_valid(records_label) and records_label.visible:
+				_update_records_label()
 
 func _unhandled_key_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and not event.echo:
