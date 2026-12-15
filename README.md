@@ -6,7 +6,7 @@ Original Godot 4 landscape 3D prototype for Galaxy A15 5G. Development branch: d
 - Five independently selectable cosine-profile ramps: 3, 15, 35, 80, 150 metres, with flat starting platforms, continuous transitions, runout and curved kickers.
 - CharacterBody3D hybrid skateboard controller with slope gravity, inertia, rolling drag, lateral traction, steering, braking, ollie, floor snap, and airborne gravity.
 - Primitive visual skateboard and rider, generated geometry, chase camera and speed/airtime telemetry.
-- Keyboard: W push, S brake, A/D steer, Space ollie, R respawn. Prototype on-screen buttons use Godot GUI input; simultaneous multitouch is not verified.
+- Keyboard: W push, S brake, A/D steer, Space ollie, R respawn. Prototype supports independent per-finger input tracking and desktop GUI controls; simultaneous multitouch is not verified.
 - Five-lane automated descent test, JSON report, exit code on failure.
 
 ## Run tests
@@ -30,8 +30,14 @@ Previous prototype Python reference checks passed. GDScript parsing, gameplay, A
 1. Import Godot project, run reference tests and existing --qa; validate the generated report using the helper. Compare against pre-QoL commit; verify QA ignores saved settings.
 2. Launch interactively; toggle auto push while moving and verify brake overrides it. Respawn while a control is held, leave/re-enter app while pushing, verify no sticky input and explicit resume.
 3. Test pause while airborne, pause/resume without movement or jump, switch ramp while paused, and recover from out-of-bounds. Test all camera presets and both units.
-4. Switch all size/mirror combinations; check Android safe areas, readability, and simultaneous touch. Current GUI controls still require genuine multitouch implementation/verification.
+4. Switch all size/mirror combinations; check Android safe areas, readability, and simultaneous touch. Independent per-finger input is implemented in source; verify native multitouch, cancellation, drag and mouse-emulation interactions.
 5. Toggle both FPS caps, relaunch and verify every preference, test missing/corrupt settings file. Confirm 60 Hz physics and measure actual performance on device.
-6. Pending QoL priorities: true multitouch, adjustable control placement/opacity, Android back handling, settings reset, safe area padding, persistent personal records, confirmation-free retry, first-run tutorial, optional vibration/audio, camera collision, slow motion, replay, and in-game graphics profiles. Do not present these as already implemented.
+6. Pending QoL priorities: runtime touch verification, adjustable control placement, settings reset, safe area padding, first-run tutorial, optional vibration/audio, camera collision, slow motion, replay, and full shader/material graphics profiles. Do not present these as already implemented.
 
 Godot runtime and Android builds have not been run for these QoL commits. Continue with actual engine validation before expanding scope. See DEVELOPMENT_PLAN.md and AGENTS.md.
+
+## Latest easy/medium batch — source only
+- Compact settings panel pauses play; per-ramp speed and airtime bests persisted separately and saved periodically, on pause and before retry. Records UI and mph conversion.
+- Solid/soft control opacity, 75% or 100% internal rendering scale requested, Android back handling, explicit retry, and per-finger screen touch/drag tracking. Check actual Compatibility support, safe areas, UI touch coordinate mapping, event cancellation and duplicate mouse events on Android.
+- No engine run or APK verification was performed for these changes. Current source is not a verified build.
+- Next session: follow EXTREME_HANDOFF.md first, then DEVELOPMENT_PLAN.md. Protect 30% of starting usage for QA, commits, private artifact uploads and handover. Do not redo source-only QoL features without a reproducible problem.
