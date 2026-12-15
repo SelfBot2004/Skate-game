@@ -21,6 +21,18 @@ const SETTINGS_PATH := "user://skatelab_settings.cfg"
 var auto_push := false
 var show_stats := true
 var saved_spawn := 0
+var paused := false
+var pause_button: Button
+var camera_mode := 0
+var use_mph := false
+var fps_cap := 30
+var controls_large := true
+var mirrored := false
+var control_bar: HBoxContainer
+var steer_group: HBoxContainer
+var action_group: HBoxContainer
+var hud_elapsed := 0.0
+var hint_label: Label
 
 func _ready() -> void:
 	qa = OS.get_cmdline_user_args().has("--qa")
@@ -53,6 +65,7 @@ func _ready() -> void:
 	add_child(camera)
 	if not qa:
 		_load_settings()
+		Engine.max_fps = fps_cap
 		_make_ui()
 	_spawn(0 if qa else saved_spawn)
 
@@ -127,25 +140,73 @@ func _make_ui() -> void:
 	hud_button.set_pressed_no_signal(show_stats)
 	hud_button.toggled.connect(_set_show_stats)
 	options.add_child(hud_button)
+	pause_button = Button.new()
+	pause_button.text = "Pause"
+	pause_button.custom_minimum_size = Vector2(110, 52)
+	pause_button.pressed.connect(func(): _set_paused(not paused))
+	options.add_child(pause_button)
+	var camera_button := OptionButton.new()
+	camera_button.custom_minimum_size = Vector2(150, 52)
+	for title in ["Chase", "Close", "Wide"]:
+		camera_button.add_item(title)
+	camera_button.select(camera_mode)
+	camera_button.item_selected.connect(_set_camera_mode)
+	options.add_child(camera_button)
+	var prefs := HBoxContainer.new()
+	top.add_child(prefs)
+	var units := CheckButton.new()
+	units.text = "mph"
+	units.set_pressed_no_signal(use_mph)
+	units.toggled.connect(_set_units)
+	prefs.add_child(units)
+	var fps := OptionButton.new()
+	fps.add_item("30 FPS")
+	fps.add_item("60 FPS")
+	fps.select(0 if fps_cap == 30 else 1)
+	fps.item_selected.connect(func(index): _set_fps(30 if index == 0 else 60))
+	prefs.add_child(fps)
+	var large := CheckButton.new()
+	large.text = "Large controls"
+	large.set_pressed_no_signal(controls_large)
+	large.toggled.connect(_set_large_controls)
+	prefs.add_child(large)
+	var mirror := CheckButton.new()
+	mirror.text = "Mirror"
+	mirror.set_pressed_no_signal(mirrored)
+	mirror.toggled.connect(_set_mirrored)
+	prefs.add_child(mirror)
+	hint_label = Label.new()
+	hint_label.text = "Choose a ramp • Push to skate • Ollie to jump"
+	hint_label.add_theme_font_size_override("font_size", 18)
+	top.add_child(hint_label)
 	var bottom := HBoxContainer.new()
+	control_bar = bottom
 	root.add_child(bottom)
 	bottom.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
 	bottom.offset_left = 25
 	bottom.offset_right = -25
 	bottom.offset_top = -100
 	bottom.offset_bottom = -25
-	_hold_button(bottom, "LEFT", func(v): touch_left = v)
-	_hold_button(bottom, "RIGHT", func(v): touch_right = v)
+	steer_group = HBoxContainer.new()
+	bottom.add_child(steer_group)
+	_hold_button(steer_group, "LEFT", func(v): touch_left = v)
+	_hold_button(steer_group, "RIGHT", func(v): touch_right = v)
 	var spacer := Control.new()
 	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	bottom.add_child(spacer)
-	_hold_button(bottom, "BRAKE", func(v): touch_brake = v)
-	_hold_button(bottom, "PUSH", func(v): touch_push = v)
+	action_group = HBoxContainer.new()
+	bottom.add_child(action_group)
+	_hold_button(action_group, "BRAKE", func(v): touch_brake = v)
+	_hold_button(action_group, "PUSH", func(v): touch_push = v)
 	var jump := Button.new()
 	jump.text = "OLLIE"
 	jump.custom_minimum_size = Vector2(112, 72)
-	jump.button_down.connect(func(): rider.jump_requested = true)
-	bottom.add_child(jump)
+	jump.button_down.connect(func():
+		if not paused:
+			rider.jump_requested = true
+	)
+	action_group.add_child(jump)
+	_apply_control_layout()
 
 func _hold_button(parent: Control, title: String, callback: Callable) -> void:
 	var b := Button.new()
@@ -154,6 +215,57 @@ func _hold_button(parent: Control, title: String, callback: Callable) -> void:
 	b.button_down.connect(callback.bind(true))
 	b.button_up.connect(callback.bind(false))
 	parent.add_child(b)
+
+func _apply_control_layout() -> void:
+	if not is_instance_valid(control_bar):
+		return
+	var size := Vector2(138, 88) if controls_large else Vector2(112, 72)
+	for group in [steer_group, action_group]:
+		for child in group.get_children():
+			if child is Button:
+				child.custom_minimum_size = size
+	control_bar.offset_top = -116 if controls_large else -100
+	control_bar.move_child(action_group if mirrored else steer_group, 0)
+	control_bar.move_child(steer_group if mirrored else action_group, 2)
+
+func _set_large_controls(value: bool) -> void:
+	controls_large = value
+	_clear_touch()
+	_apply_control_layout()
+	_save_settings()
+
+func _set_mirrored(value: bool) -> void:
+	mirrored = value
+	_clear_touch()
+	_apply_control_layout()
+	_save_settings()
+
+func _set_camera_mode(index: int) -> void:
+	camera_mode = clampi(index, 0, 2)
+	camera_ready = false
+	_save_settings()
+
+func _set_units(value: bool) -> void:
+	use_mph = value
+	_save_settings()
+
+func _set_fps(value: int) -> void:
+	fps_cap = 60 if value == 60 else 30
+	Engine.max_fps = fps_cap
+	_save_settings()
+
+func _set_paused(value: bool) -> void:
+	if qa or not is_instance_valid(rider):
+		return
+	paused = value
+	_clear_touch()
+	rider.set_physics_process(not paused)
+	if is_instance_valid(pause_button):
+		pause_button.text = "Resume" if paused else "Pause"
+	if is_instance_valid(control_bar):
+		control_bar.visible = not paused
+	if is_instance_valid(hint_label):
+		hint_label.text = "Paused • Resume when ready" if paused else "Choose a ramp • Push to skate • Ollie to jump"
 
 func _clear_touch() -> void:
 	touch_left = false
@@ -168,6 +280,8 @@ func _clear_touch() -> void:
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_APPLICATION_FOCUS_OUT or what == NOTIFICATION_APPLICATION_PAUSED:
 		_clear_touch()
+		if not qa and is_instance_valid(rider):
+			_set_paused(true)
 
 func _load_settings() -> void:
 	var cfg := ConfigFile.new()
@@ -182,12 +296,32 @@ func _load_settings() -> void:
 		show_stats = stats_value
 	if spawn_value is int:
 		saved_spawn = clampi(spawn_value, 0, HEIGHTS.size() - 1)
+	var cam: Variant = cfg.get_value("game", "camera_mode", 0)
+	var mph: Variant = cfg.get_value("game", "use_mph", false)
+	var cap: Variant = cfg.get_value("game", "fps_cap", 30)
+	var big: Variant = cfg.get_value("game", "controls_large", true)
+	var mirror: Variant = cfg.get_value("game", "mirrored", false)
+	if cam is int:
+		camera_mode = clampi(cam, 0, 2)
+	if mph is bool:
+		use_mph = mph
+	if cap is int:
+		fps_cap = 60 if cap == 60 else 30
+	if big is bool:
+		controls_large = big
+	if mirror is bool:
+		mirrored = mirror
 
 func _save_settings() -> void:
 	var cfg := ConfigFile.new()
 	cfg.set_value("game", "auto_push", auto_push)
 	cfg.set_value("game", "show_stats", show_stats)
 	cfg.set_value("game", "last_spawn", saved_spawn)
+	cfg.set_value("game", "camera_mode", camera_mode)
+	cfg.set_value("game", "use_mph", use_mph)
+	cfg.set_value("game", "fps_cap", fps_cap)
+	cfg.set_value("game", "controls_large", controls_large)
+	cfg.set_value("game", "mirrored", mirrored)
 	if cfg.save(SETTINGS_PATH) != OK:
 		push_warning("SkateLab settings could not be saved")
 
@@ -209,19 +343,25 @@ func _physics_process(delta: float) -> void:
 		return
 	if qa:
 		_run_qa(delta)
-	else:
+	elif not paused:
 		var braking := touch_brake or Input.is_physical_key_pressed(KEY_S)
 		var pushing := auto_push or touch_push or Input.is_physical_key_pressed(KEY_W)
 		rider.throttle = -1.0 if braking else (1.0 if pushing else 0.0)
 		rider.steer = float(touch_right or Input.is_physical_key_pressed(KEY_D)) - float(touch_left or Input.is_physical_key_pressed(KEY_A))
 		if _outside_lab(rider.global_position) or not rider.velocity.is_finite():
 			_spawn(selected)
-		if show_stats:
-			stats.text = "SKATELAB   |   %d m ramp\n%.1f km/h   •   Peak %.1f km/h   •   Air %.2f s" % [int(HEIGHTS[selected]), rider.velocity.length() * 3.6, rider.peak_speed * 3.6, rider.max_airtime]
+		hud_elapsed += delta
+		if show_stats and hud_elapsed >= 0.1:
+			hud_elapsed = 0.0
+			var factor := 2.236936 if use_mph else 3.6
+			var unit := "mph" if use_mph else "km/h"
+			stats.text = "SKATELAB   |   %d m ramp\n%.1f %s   •   Peak %.1f %s   •   Air %.2f s" % [int(HEIGHTS[selected]), rider.velocity.length() * factor, unit, rider.peak_speed * factor, unit, rider.max_airtime]
 
 func _unhandled_key_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and not event.echo:
-		if event.physical_keycode == KEY_SPACE:
+		if event.physical_keycode == KEY_ESCAPE and not qa:
+			_set_paused(not paused)
+		elif event.physical_keycode == KEY_SPACE and not paused:
 			rider.jump_requested = true
 		elif event.physical_keycode == KEY_R:
 			_spawn(selected)
@@ -230,7 +370,16 @@ func _process(delta: float) -> void:
 	if not is_instance_valid(rider) or not is_instance_valid(camera):
 		return
 	var target := rider.global_position
-	var desired := target - rider.heading * 5.8 + Vector3.UP * 3.2
+	var distance := 5.8
+	var height := 3.2
+	if not qa:
+		if camera_mode == 1:
+			distance = 3.8
+			height = 2.1
+		elif camera_mode == 2:
+			distance = 9.0
+			height = 5.0
+	var desired := target - rider.heading * distance + Vector3.UP * height
 	if not camera_ready:
 		camera.global_position = desired
 		camera_ready = true
