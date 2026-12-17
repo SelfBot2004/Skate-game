@@ -13,4 +13,4 @@ The older `--qa` sweep still does not complete its five ramp lines in this publi
 
 The [optional asset shelf](../assets/library/CREDITS.md) adds four credited dock props and a brick texture. There is also a [neutral athletic display mesh](../models/skaters/CREDITS.md). These are importable art files, not new selectable characters or rebuilt maps in the public prototype.
 
-The [TRELLIS skater](../models/skaters/TRELLIS.md) is also available as a standalone skinned GLB; verify its import with `godot --headless --script tests/public_trellis_asset_gate.gd`.
+The two [TRELLIS skaters](../models/skaters/TRELLIS.md) are also available as standalone skinned GLBs; verify both imports with `godot --headless --script tests/public_trellis_asset_gate.gd`.

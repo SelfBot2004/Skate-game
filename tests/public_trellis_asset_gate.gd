@@ -4,19 +4,22 @@ func _initialize() -> void:
 	call_deferred("_run")
 
 func _run() -> void:
-	var scene := load("res://models/skaters/trellis-skater.glb") as PackedScene
+	var blue_ok := _check("res://models/skaters/trellis-skater.glb", 7831, 33108)
+	var goth_ok := _check("res://models/skaters/trellis-goth.glb", 8972, 36894)
+	quit(0 if blue_ok and goth_ok else 1)
+
+func _check(path: String, source_vertices: int, source_indices: int) -> bool:
+	var scene := load(path) as PackedScene
 	if scene == null:
 		push_error("TRELLIS GLB did not import")
-		quit(1)
-		return
+		return false
 	var asset := scene.instantiate()
 	root.add_child(asset)
 	var skeletons := asset.find_children("*", "Skeleton3D", true, false)
 	var meshes := asset.find_children("*", "MeshInstance3D", true, false)
 	if skeletons.size() != 1 or meshes.size() != 1:
 		push_error("Expected one skeleton and one skinned mesh")
-		quit(1)
-		return
+		return false
 	var rig := skeletons[0] as Skeleton3D
 	var visual := meshes[0] as MeshInstance3D
 	var mesh := visual.mesh as ArrayMesh
@@ -25,7 +28,7 @@ func _run() -> void:
 	var vertex_count: int = surface[Mesh.ARRAY_VERTEX].size()
 	var passed := rig.get_bone_count() == 17 and rig.find_bone("pelvis") >= 0 and rig.find_bone("ankle_l") >= 0
 	passed = passed and visual.skin != null and visual.skin.get_bind_count() == 17
-	passed = passed and vertex_count >= 7831 and vertex_count <= 7900 and surface[Mesh.ARRAY_INDEX].size() == 33108
+	passed = passed and absi(vertex_count - source_vertices) <= 100 and surface[Mesh.ARRAY_INDEX].size() == source_indices
 	passed = passed and surface[Mesh.ARRAY_BONES].size() == vertex_count * 4 and surface[Mesh.ARRAY_WEIGHTS].size() == vertex_count * 4
 	passed = passed and material != null and material.albedo_texture != null
 	var upper_arm := rig.find_bone("shoulder_l")
@@ -37,5 +40,6 @@ func _run() -> void:
 		passed = passed and before.distance_to(rig.get_bone_global_pose(wrist).origin) > 0.05
 	else:
 		passed = false
-	print("TRELLIS_ASSET_IMPORT pass=", passed)
-	quit(0 if passed else 1)
+	print("TRELLIS_ASSET_IMPORT ", path.get_file(), " pass=", passed)
+	asset.free()
+	return passed
