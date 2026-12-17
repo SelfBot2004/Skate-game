@@ -41,3 +41,5 @@ Godot runtime and Android builds have not been run for these QoL commits. Contin
 - Solid/soft control opacity, 75% or 100% internal rendering scale requested, Android back handling, explicit retry, and per-finger screen touch/drag tracking. Check actual Compatibility support, safe areas, UI touch coordinate mapping, event cancellation and duplicate mouse events on Android.
 - No engine run or APK verification was performed for these changes. Current source is not a verified build.
 - Next session: follow EXTREME_HANDOFF.md first, then DEVELOPMENT_PLAN.md. Protect 30% of starting usage for QA, commits, private artifact uploads and handover. Do not redo source-only QoL features without a reproducible problem.
+
+See [Public development snapshot](docs/PUBLIC-DEVELOPMENT.md) for the development branch's board, steering, camera and test updates.

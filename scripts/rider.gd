@@ -5,6 +5,12 @@ const G := 9.81
 const PUSH_ACCEL := 4.0
 const ROLL_DRAG := 0.12
 const MAX_SPEED := 75.0
+const StreetBoard = preload("res://scripts/street_board_visual.gd")
+const BoardLoad = preload("res://scripts/board_load_pose.gd")
+var _board_render: Node3D
+var _steer_at_speed := 0.0
+var _load := BoardLoad.new()
+var _board_frame := Basis.IDENTITY
 var throttle: float = 0.0
 var steer: float = 0.0
 var jump_requested := false
@@ -33,10 +39,17 @@ func _ready() -> void:
 	add_child(hitbox)
 	board_visual = Node3D.new()
 	add_child(board_visual)
-	_mesh_box(Vector3(0.28, 0.075, 0.85), Vector3(0, -0.20, 0), Color("2d4e69"))
-	for x in [-0.13, 0.13]:
-		for z in [-0.29, 0.29]:
-			_mesh_box(Vector3(0.08, 0.12, 0.12), Vector3(x, -0.26, z), Color("292e31"))
+	var detail := StreetBoard.new()
+	detail.position.y=-0.20
+	board_visual.add_child(detail)
+	if detail.configure():
+		_board_render=detail
+	else:
+		detail.queue_free()
+		_mesh_box(Vector3(0.28, 0.075, 0.85), Vector3(0,-0.20,0), Color("2d4e69"))
+		for x in [-0.13,0.13]:
+			for z in [-0.29,0.29]:
+				_mesh_box(Vector3(.08,.12,.12),Vector3(x,-.26,z),Color("292e31"))
 	# Temporary block-model rider; replace with rigged, animated mesh in phase 2.
 	_mesh_box(Vector3(0.32, 0.55, 0.22), Vector3(0, 0.72, 0), Color("e28941"))
 	_mesh_box(Vector3(0.22, 0.24, 0.22), Vector3(0, 1.12, 0), Color("ddba92"))
@@ -68,13 +81,35 @@ func reset_at(pos: Vector3) -> void:
 	landings = 0
 	spawn_grace = 0.3
 	jump_requested = false
+	_steer_at_speed = 0.0
+	_load.reset()
+	_board_frame = Basis.IDENTITY
+	board_visual.transform = Transform3D.IDENTITY
+	if is_instance_valid(_board_render):
+		_board_render.reset_wheels()
+
+# Ease small high-speed corrections while leaving the full steady turn
+# and the old low-speed response available to the player.
+func _rolling_steer(input: float, speed: float, delta: float) -> float:
+	var mix := smoothstep(15.0,26.0,speed)
+	if mix==0.0:
+		_steer_at_speed=input
+		return input
+	var target := lerpf(input,input*(.52+.48*absf(input)),mix)
+	var releasing := is_zero_approx(input) or signf(target)!=signf(_steer_at_speed)
+	var rate := lerpf(88.0,27.0 if releasing else 19.0,mix)
+	_steer_at_speed=lerpf(_steer_at_speed,target,1.0-exp(-rate*delta))
+	return _steer_at_speed
 
 func _physics_process(delta: float) -> void:
 	spawn_grace = maxf(0.0, spawn_grace - delta)
 	var grounded := is_on_floor() and spawn_grace <= 0.0
+	var prior_normal := get_floor_normal() if grounded else Vector3.UP
+	var p_before := global_position
+	var popped := false
 	if grounded:
-		var normal := get_floor_normal()
-		var turn := steer * lerpf(1.9, 0.55, clampf(velocity.length() / 40.0, 0.0, 1.0))
+		var normal := prior_normal
+		var turn := _rolling_steer(steer,velocity.length(),delta) * lerpf(1.9, 0.55, clampf(velocity.length() / 40.0, 0.0, 1.0))
 		heading = heading.rotated(Vector3.UP, turn * delta).normalized()
 		var tangent := heading.slide(normal).normalized()
 		var v := velocity.slide(normal)
@@ -88,13 +123,20 @@ func _physics_process(delta: float) -> void:
 		velocity = v
 		if jump_requested:
 			velocity += normal * 4.8
-			grounded = false
+			popped = true
 	else:
+		_steer_at_speed=0.0
 		velocity += Vector3.DOWN * G * delta
 	jump_requested = false
 	velocity = velocity.limit_length(MAX_SPEED)
 	var incoming := velocity
+	var snap := floor_snap_length
+	# A downhill ollie can separate from the bank while still moving down
+	# in world space. Don't let the ordinary floor snap cancel the jump.
+	if popped and incoming.dot(up_direction)<=0.0 and incoming.dot(prior_normal)>.001:
+		floor_snap_length=0.0
 	move_and_slide()
+	floor_snap_length=snap
 	var now_grounded := is_on_floor()
 	if not now_grounded:
 		airtime += delta
@@ -114,4 +156,9 @@ func _physics_process(delta: float) -> void:
 	if forward.length_squared() > 0.1:
 		var right := up.cross(forward).normalized()
 		var desired := Basis(right, up, forward).orthonormalized()
-		board_visual.basis = board_visual.basis.slerp(desired, clampf(10.0 * delta, 0.0, 1.0))
+		_board_frame = _board_frame.slerp(desired,clampf(10.0*delta,0.0,1.0))
+	var rolling := now_grounded and spawn_grace<=0.0
+	_load.ground_cue(-_steer_at_speed, velocity.length(), rolling and throttle>=-.05,delta)
+	board_visual.transform = Transform3D(_board_frame,Vector3.ZERO) * _load.correction(rolling)
+	if is_instance_valid(_board_render):
+		_board_render.advance_wheels(15 if rolling else 0,global_position-p_before,.12+MAX_SPEED*delta)

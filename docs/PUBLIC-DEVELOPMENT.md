@@ -1,0 +1,14 @@
+# Public development snapshot
+
+The public development branch is the original playable ramp prototype. This update ports independently reviewable work from later experiments without replacing the public game with a different private build:
+
+- Fitted [Tevy Street Skateboard, CC0](https://tevy.dev/models/street-skateboard), 15 mm visible deck, independently rolling wheels, and a visual lean. The existing prototype rider remains.
+- More gradual small steering inputs at high speed and a narrow fix for floor snap swallowing downhill ollies.
+- Chase grade/aim smoothing, and wall/corner clearance with a bounded close view. Legacy QA keeps its existing view and does not depend on camera clearance.
+- Source and deterministic smoke tests, not signed or unsigned APKs. Private operational files and assets not cleared for redistribution are not part of this update. This is not the complete private preview: the newer character rig, rail/bail implementations and course expansion are not included.
+
+The prototype requires Godot 4.8 for the tested import path. To verify offline, run `godot --headless --editor --import --quit` followed by `godot --headless --fixed-fps 60 --script tests/public_runtime_gate.gd`. The CC0 asset source, terms and conversion are recorded in `models/board/TEVY-CC0.md`.
+
+The older `--qa` sweep still does not complete its five ramp lines in this public prototype. After fixing its Godot 4.8 parse error, all five QA rows were identical before and after this update. The new board/steering/bank-pop smoke test, standalone camera clearance test, and six ramp reference checks pass separately.
+
+The [optional asset shelf](../assets/library/CREDITS.md) adds four credited dock props and a brick texture. There is also a [neutral athletic display mesh](../models/skaters/CREDITS.md). These are importable art files, not new selectable characters or rebuilt maps in the public prototype.

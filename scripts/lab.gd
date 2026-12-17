@@ -2,6 +2,10 @@ extends Node3D
 
 const RampScript = preload("res://scripts/ramp.gd")
 const RiderScript = preload("res://scripts/rider.gd")
+const ChasePose = preload("res://scripts/skate_camera_orbit.gd")
+const ChaseClearance = preload("res://scripts/chase_camera_clearance.gd")
+var _chase_pose := ChasePose.new()
+var _chase_clearance := ChaseClearance.new()
 const HEIGHTS := [3.0, 15.0, 35.0, 80.0, 150.0]
 const RUNS := [12.0, 40.0, 85.0, 180.0, 330.0]
 var rider: SkateRider
@@ -569,13 +573,30 @@ func _process(delta: float) -> void:
 		elif camera_mode == 2:
 			distance = 9.0
 			height = 5.0
-	var desired := target - rider.heading * distance + Vector3.UP * height
+	# Keep the original diagnostic framing independent of player view.
+	if qa:
+		var desired := target - rider.heading * distance + Vector3.UP * height
+		camera.global_position = camera.global_position.lerp(desired,1.0-exp(-8.0*delta)) if camera_ready else desired
+		camera_ready=true
+		camera.look_at(target+Vector3.UP*.7+rider.heading*2.0)
+		return
+	var heading := rider.heading
+	if rider.is_on_floor():
+		var tangent := heading.slide(rider.get_floor_normal())
+		if tangent.length_squared()>.01: heading=tangent.normalized()
 	if not camera_ready:
-		camera.global_position = desired
-		camera_ready = true
-	else:
-		camera.global_position = camera.global_position.lerp(desired, 1.0 - exp(-8.0 * delta))
-	camera.look_at(target + Vector3.UP * 0.7 + rider.heading * 2.0)
+		_chase_pose.prime(target,rider.heading,heading.y)
+		_chase_clearance.reset()
+	var boom := _chase_pose.step(target,heading,delta,false)
+	var ideal := _chase_pose.focus-boom*distance+Vector3.UP*height
+	var anchor := target+Vector3.UP*1.25
+	var eye := _chase_clearance.resolve(rider.get_world_3d().direct_space_state,anchor,ideal,rider.get_rid(),rider.collision_mask,delta,camera.near)
+	var lead := smoothstep(.68,2.25,eye.distance_to(anchor))
+	camera.global_position=eye
+	var aim := target+Vector3.UP*lerpf(.95,.7,lead)+_chase_pose.chase_aim_heading()*1.25*lead
+	if (aim-eye).cross(Vector3.UP).length_squared()>.00001:
+		camera.look_at(aim)
+	camera_ready=true
 
 func _run_qa(delta: float) -> void:
 	if qa_finished:
@@ -585,7 +606,7 @@ func _run_qa(delta: float) -> void:
 	rider.steer = 0.0
 	var p := rider.global_position
 	var invalid := not p.is_finite() or not rider.velocity.is_finite() or p.y < -2.0
-	var complete := p.z > RUNS[selected] + 85.0
+	var complete: bool = p.z > RUNS[selected] + 85.0
 	if invalid or complete or qa_elapsed >= 45.0:
 		var result := {"height_m": HEIGHTS[selected], "elapsed_s": qa_elapsed, "peak_kmh": rider.peak_speed * 3.6, "max_airtime_s": rider.max_airtime, "max_impact_mps": rider.max_impact_speed, "landings": rider.landings, "end_z_m": p.z, "passed": not invalid and complete and rider.peak_speed > 2.0 and rider.landings > 0}
 		qa_reports.append(result)
