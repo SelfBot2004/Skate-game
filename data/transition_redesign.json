@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "status": "isolated_geometry_blockout_not_playtested",
+  "maps": {
+    "metro_park": {
+      "width": 180,
+      "depth": 200,
+      "features": [
+        {
+          "id": "metro_halfpipe",
+          "kind": "halfpipe",
+          "x": -44,
+          "z": 45,
+          "radius": 2.6,
+          "vert": 0.4,
+          "width": 12,
+          "flat": 6,
+          "deck": 2
+        },
+        {
+          "id": "metro_transfer_quarter",
+          "kind": "quarterpipe",
+          "x": 44,
+          "z": -48,
+          "radius": 3,
+          "vert": 0.5,
+          "width": 12,
+          "deck": 2
+        },
+        {
+          "id": "metro_low_quarter",
+          "kind": "quarterpipe",
+          "x": 24,
+          "z": -48,
+          "radius": 2.5,
+          "vert": 0,
+          "width": 8,
+          "deck": 2
+        },
+        {
+          "id": "metro_bowl",
+          "kind": "bowl",
+          "x": 44,
+          "z": 44,
+          "radius": 4,
+          "vert": 0.5,
+          "deck": 2
+        }
+      ]
+    },
+    "summit_park": {
+      "width": 220,
+      "depth": 240,
+      "features": [
+        {
+          "id": "summit_warmup",
+          "kind": "halfpipe",
+          "x": -68,
+          "z": -65,
+          "radius": 1.7,
+          "vert": 0.3,
+          "width": 8,
+          "flat": 4,
+          "deck": 1.5
+        },
+        {
+          "id": "summit_mega_halfpipe",
+          "kind": "halfpipe",
+          "x": -67,
+          "z": 22,
+          "radius": 7,
+          "vert": 1,
+          "width": 15,
+          "flat": 10,
+          "deck": 2.5
+        },
+        {
+          "id": "summit_mega_quarter",
+          "kind": "quarterpipe",
+          "x": -36,
+          "z": 20,
+          "radius": 10.5,
+          "vert": 1.5,
+          "width": 14,
+          "deck": 2.5
+        },
+        {
+          "id": "summit_sphere",
+          "kind": "bowl",
+          "x": -55,
+          "z": 90,
+          "radius": 5.2,
+          "vert": 0.8,
+          "deck": 2
+        },
+        {
+          "id": "summit_loop",
+          "kind": "loop",
+          "x": 55,
+          "z": 65,
+          "radius": 4,
+          "width": 2.8,
+          "offset": 4,
+          "approach": 17,
+          "exit": 17
+        }
+      ]
+    }
+  }
+}
