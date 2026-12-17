@@ -45,6 +45,7 @@ var records_timer := 0.0
 const RECORDS_PATH := "user://skatelab_records.cfg"
 var control_opacity := 1.0
 var graphics_mode := 1
+var skater_preset := 0
 var touch_targets: Dictionary = {}
 var active_fingers: Dictionary = {}
 
@@ -79,6 +80,8 @@ func _ready() -> void:
 	add_child(camera)
 	if not qa:
 		_load_settings()
+		rider.set_skater_preset(skater_preset)
+		skater_preset = rider.skater_preset
 		_load_records()
 		_apply_graphics()
 		Engine.max_fps = fps_cap
@@ -228,6 +231,20 @@ func _make_ui() -> void:
 	opacity.select(0 if control_opacity > 0.9 else 1)
 	opacity.item_selected.connect(_set_opacity)
 	visual.add_child(opacity)
+	var skater_choice := OptionButton.new()
+	skater_choice.name = "SkaterVisual"
+	skater_choice.custom_minimum_size = Vector2(166, 52)
+	for name: String in ["Prototype skater", "Blue skater", "Goth skater"]:
+		skater_choice.add_item(name)
+	if ResourceLoader.exists(RiderScript.TrellisVisual.ASSETS[3]):
+		skater_choice.add_item("Draft skater")
+	skater_choice.select(skater_preset)
+	skater_choice.item_selected.connect(func(index: int):
+		rider.set_skater_preset(index)
+		skater_preset = rider.skater_preset
+		skater_choice.select(skater_preset)
+		_save_settings())
+	visual.add_child(skater_choice)
 	settings_panel.hide()
 	hint_label = Label.new()
 	hint_label.text = "Choose a ramp • Push to skate • Ollie to jump"
@@ -494,6 +511,9 @@ func _load_settings() -> void:
 			control_opacity = 0.6 if float(opacity) < 0.9 else 1.0
 	if graphics is int:
 		graphics_mode = clampi(graphics, 0, 1)
+	var skater_value: Variant = cfg.get_value("game", "skater_preset", 0)
+	if skater_value is int:
+		skater_preset = clampi(skater_value, 0, RiderScript.TrellisVisual.ASSETS.size() - 1)
 
 func _save_settings() -> void:
 	var cfg := ConfigFile.new()
@@ -507,6 +527,7 @@ func _save_settings() -> void:
 	cfg.set_value("game", "mirrored", mirrored)
 	cfg.set_value("game", "control_opacity", control_opacity)
 	cfg.set_value("game", "graphics_mode", graphics_mode)
+	cfg.set_value("game", "skater_preset", skater_preset)
 	if cfg.save(SETTINGS_PATH) != OK:
 		push_warning("SkateLab settings could not be saved")
 

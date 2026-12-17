@@ -7,7 +7,11 @@ const ROLL_DRAG := 0.12
 const MAX_SPEED := 75.0
 const StreetBoard = preload("res://scripts/street_board_visual.gd")
 const BoardLoad = preload("res://scripts/board_load_pose.gd")
+const TrellisVisual = preload("res://scripts/trellis_rider_visual.gd")
 var _board_render: Node3D
+var _prototype_visual: Node3D
+var _trellis_visual: Node3D
+var skater_preset := 0
 var _steer_at_speed := 0.0
 var _load := BoardLoad.new()
 var _board_frame := Basis.IDENTITY
@@ -51,13 +55,35 @@ func _ready() -> void:
 		for x in [-0.13,0.13]:
 			for z in [-0.29,0.29]:
 				_mesh_box(Vector3(.08,.12,.12),Vector3(x,-.26,z),Color("292e31"))
-	# Temporary block-model rider; replace with rigged, animated mesh in phase 2.
-	_mesh_box(Vector3(0.32, 0.55, 0.22), Vector3(0, 0.72, 0), Color("e28941"))
-	_mesh_box(Vector3(0.22, 0.24, 0.22), Vector3(0, 1.12, 0), Color("ddba92"))
+	_prototype_visual = Node3D.new()
+	board_visual.add_child(_prototype_visual)
+	_mesh_box(Vector3(0.32, 0.55, 0.22), Vector3(0, 0.72, 0), Color("e28941"), _prototype_visual)
+	_mesh_box(Vector3(0.22, 0.24, 0.22), Vector3(0, 1.12, 0), Color("ddba92"), _prototype_visual)
 	for x in [-0.10, 0.10]:
-		_mesh_box(Vector3(0.13, 0.65, 0.14), Vector3(x, 0.16, 0), Color("394c65"))
+		_mesh_box(Vector3(0.13, 0.65, 0.14), Vector3(x, 0.16, 0), Color("394c65"), _prototype_visual)
 
-func _mesh_box(size: Vector3, pos: Vector3, color: Color) -> void:
+func set_skater_preset(preset: int) -> void:
+	preset = clampi(preset, 0, TrellisVisual.ASSETS.size() - 1)
+	if preset == skater_preset:
+		return
+	if is_instance_valid(_trellis_visual):
+		board_visual.remove_child(_trellis_visual)
+		_trellis_visual.queue_free()
+		_trellis_visual = null
+	skater_preset = 0
+	_prototype_visual.show()
+	if preset > 0:
+		var visual := TrellisVisual.new()
+		if visual.configure(preset):
+			board_visual.add_child(visual)
+			visual.reset_pose()
+			_trellis_visual = visual
+			skater_preset = preset
+			_prototype_visual.hide()
+		else:
+			visual.free()
+
+func _mesh_box(size: Vector3, pos: Vector3, color: Color, parent: Node3D = null) -> void:
 	var instance := MeshInstance3D.new()
 	var box := BoxMesh.new()
 	box.size = size
@@ -66,7 +92,7 @@ func _mesh_box(size: Vector3, pos: Vector3, color: Color) -> void:
 	var mat := StandardMaterial3D.new()
 	mat.albedo_color = color
 	instance.material_override = mat
-	board_visual.add_child(instance)
+	(board_visual if parent == null else parent).add_child(instance)
 
 func reset_at(pos: Vector3) -> void:
 	global_position = pos
@@ -87,6 +113,8 @@ func reset_at(pos: Vector3) -> void:
 	_load.reset()
 	_board_frame = Basis.IDENTITY
 	board_visual.transform = Transform3D.IDENTITY
+	if is_instance_valid(_trellis_visual):
+		_trellis_visual.reset_pose()
 	if is_instance_valid(_board_render):
 		_board_render.reset_wheels()
 
@@ -184,3 +212,6 @@ func _physics_process(delta: float) -> void:
 	board_visual.transform = Transform3D(_board_frame,Vector3.ZERO) * _load.correction(rolling)
 	if is_instance_valid(_board_render):
 		_board_render.advance_wheels(15 if rolling else 0,global_position-p_before,.12+MAX_SPEED*delta)
+
+	if is_instance_valid(_trellis_visual):
+		_trellis_visual.follow(delta, _steer_at_speed, throttle, rolling, airtime)
