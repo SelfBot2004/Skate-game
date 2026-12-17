@@ -25,3 +25,6 @@ Use [traffic and detail specification](R7_2_Traffic_and_Detail_Spec.md) and [coo
 
 ## R7.3 whole-map correction overlay
 Apply [coordinate corrections](R7_3_Whole_Map_Corrections.json) and [whole-map audit](R7_3_Whole_Map_Audit.md) after R7.2. Base R7.1 and HTML are unchanged; update derived data after overlay application. Outstanding engineering gates remain.
+
+## R7.4 regression and architectural stunt preservation
+Apply [R7.4 integration register](R7_4_Integration_and_Stunt_Register.json) and [whole-map regression](R7_4_Whole_Map_Regression.md) after R7.3. This is the current per-feature construction and changed-level authority; keep prior geometry except stated overlays. All eight major attraction groups and 87 ground reservations retained. Do not instantiate SH09 or open held features. No runtime scene changed.
