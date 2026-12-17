@@ -14,3 +14,5 @@ The older `--qa` sweep still does not complete its five ramp lines in this publi
 The [optional asset shelf](../assets/library/CREDITS.md) adds four credited dock props and a brick texture. There is also a [neutral athletic display mesh](../models/skaters/CREDITS.md). These are importable art files, not new selectable characters or rebuilt maps in the public prototype.
 
 The two [TRELLIS skaters](../models/skaters/TRELLIS.md) are also available as standalone skinned GLBs; verify both imports with `godot --headless --script tests/public_trellis_asset_gate.gd`.
+
+Landing grades now show clean, sketchy or hard contact in the HUD without changing physics. The [ramp collision QA](PUBLIC-RAMP-COLLISION-QA.md) checks all five public ramps; it does not replace the older gameplay sweep. The [procedural dock crane](../assets/library/dock/procedural/README.md) is a standalone art asset and is not placed in the public ramps.

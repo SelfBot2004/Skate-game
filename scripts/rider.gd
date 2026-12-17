@@ -22,6 +22,7 @@ var airtime := 0.0
 var last_airtime := 0.0
 var max_airtime := 0.0
 var last_impact_speed := 0.0
+var last_landing_quality: StringName = &""
 var max_impact_speed := 0.0
 var landings := 0
 var spawn_grace := 0.0
@@ -77,6 +78,7 @@ func reset_at(pos: Vector3) -> void:
 	last_airtime = 0.0
 	max_airtime = 0.0
 	last_impact_speed = 0.0
+	last_landing_quality = &""
 	max_impact_speed = 0.0
 	landings = 0
 	spawn_grace = 0.3
@@ -100,6 +102,24 @@ func _rolling_steer(input: float, speed: float, delta: float) -> float:
 	var rate := lerpf(88.0,27.0 if releasing else 19.0,mix)
 	_steer_at_speed=lerpf(_steer_at_speed,target,1.0-exp(-rate*delta))
 	return _steer_at_speed
+
+# Measure yaw across the actual landing plane. The board can land fakie
+# (either end forward); near-stationary drops have no meaningful yaw.
+static func landing_drift_degrees(incoming: Vector3, board_heading: Vector3, normal: Vector3) -> float:
+	var travel := incoming.slide(normal)
+	var board_axis := board_heading.slide(normal)
+	if travel.length_squared() < 0.25 or board_axis.is_zero_approx():
+		return 0.0
+	var aligned := absf(travel.normalized().dot(board_axis.normalized()))
+	return rad_to_deg(acos(clampf(aligned, 0.0, 1.0)))
+
+# Feedback only: big stunts can land hard without an automatic bail.
+static func landing_quality(impact_speed: float, drift_degrees: float) -> StringName:
+	if impact_speed >= 16.0 or drift_degrees >= 60.0:
+		return &"hard"
+	if impact_speed >= 9.0 or drift_degrees >= 30.0:
+		return &"sketchy"
+	return &"clean"
 
 func _physics_process(delta: float) -> void:
 	spawn_grace = maxf(0.0, spawn_grace - delta)
@@ -144,7 +164,9 @@ func _physics_process(delta: float) -> void:
 		landings += 1
 		last_airtime = airtime
 		max_airtime = maxf(max_airtime, airtime)
-		last_impact_speed = maxf(0.0, -incoming.dot(get_floor_normal()))
+		var landing_normal := get_floor_normal()
+		last_impact_speed = maxf(0.0, -incoming.dot(landing_normal))
+		last_landing_quality = landing_quality(last_impact_speed, landing_drift_degrees(incoming, heading, landing_normal))
 		max_impact_speed = maxf(max_impact_speed, last_impact_speed)
 		airtime = 0.0
 	elif now_grounded:

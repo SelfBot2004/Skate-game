@@ -547,6 +547,8 @@ func _physics_process(delta: float) -> void:
 			var unit := "mph" if use_mph else "km/h"
 			if show_stats:
 				stats.text = "SKATELAB   |   %d m ramp\n%.1f %s   •   Peak %.1f %s   •   Air %.2f s" % [int(HEIGHTS[selected]), rider.velocity.length() * factor, unit, rider.peak_speed * factor, unit, rider.max_airtime]
+				var grade := String(rider.last_landing_quality)
+				stats.text += "\nLast landing: %s" % ("—" if grade.is_empty() else grade.capitalize())
 
 			if is_instance_valid(records_label) and records_label.visible:
 				_update_records_label()
