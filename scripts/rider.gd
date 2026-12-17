@@ -186,6 +186,10 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	floor_snap_length=snap
 	var now_grounded := is_on_floor()
+	# Carry rolling momentum along the changing ramp tangent. Do not
+	# override wall/ceiling response, takeoff, or first landing contact.
+	if grounded and now_grounded and not popped and not is_on_wall() and not is_on_ceiling():
+		velocity = Quaternion(prior_normal, get_floor_normal()) * incoming
 	if not now_grounded:
 		airtime += delta
 	elif not grounded_last and airtime > 0.15 and spawn_grace <= 0.0:

@@ -2,7 +2,7 @@
 
 Open these scenes directly in Godot 4.8. They are reusable map geometry with local art and collision. They do not install the maps into the public ramp prototype’s menu.
 
-- [Breakwater Docks](breakwater.tscn): waterfront, terrain, mega-ramp, warehouse, road and footway network, working quay and cargo dressing. [Adapted Sketchfab props and credits](../../art/bd04/sketchfab/CREDITS.md).
+- [Breakwater Docks, BD-04 Rev D](breakwater.tscn): the larger dockyard, with waterfront, terrain, mega-ramp, warehouse, road and footway network, working quay and cargo dressing. [Adapted Sketchfab props and credits](../../art/bd04/sketchfab/CREDITS.md).
 - [Weir Park](weir.tscn): original dish, bypass, quarterpipe, technical rail, feeder and floodwall dressing.
 - [Pumpworks](pumpworks.tscn): original spillway, crossover, plant and landing deck.
 - Additional original map generators: [Practice Plaza](../../scripts/practice_plaza.gd), [Metro and Summit sandbox parks](../../scripts/sandbox_park.gd), and [Street District](../../scripts/street_district.gd). Instantiate each script and call its `build()` method; for the sandbox parks, pass `metro_park` or `summit_park`.

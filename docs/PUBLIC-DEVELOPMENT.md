@@ -9,7 +9,7 @@ The public development branch is the original playable ramp prototype. This upda
 
 The prototype requires Godot 4.8 for the tested import path. To verify offline, run `godot --headless --editor --import --quit` followed by `godot --headless --fixed-fps 60 --script tests/public_runtime_gate.gd`. The CC0 asset source, terms and conversion are recorded in `models/board/TEVY-CC0.md`.
 
-The older `--qa` sweep still does not complete its five ramp lines in this public prototype. After fixing its Godot 4.8 parse error, all five QA rows were identical before and after this update. The new board/steering/bank-pop smoke test, standalone camera clearance test, and six ramp reference checks pass separately.
+The public `--qa` sweep now verifies one post-kicker landing on each of the 3, 15, 35, 80 and 150 m ramps. Rolling velocity follows changes in the floor normal without overriding wall, ceiling, jump or landing reactions. The test drives normal push, ollie and (on the 150 m approach) brake inputs so it can use the existing runout. No course collision or finish line was changed. Run `godot --headless --fixed-fps 60 -- --qa` after import. The board/steering/bank-pop, landing grades, skater selection, and ramp collision checks pass separately.
 
 The [optional asset shelf](../assets/library/CREDITS.md) adds four credited dock props and a brick texture. There is also a [neutral athletic display mesh](../models/skaters/CREDITS.md). These are importable art files, not new selectable characters or rebuilt maps in the public prototype.
 

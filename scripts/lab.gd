@@ -18,6 +18,8 @@ var touch_left := false
 var touch_right := false
 var qa := false
 var qa_elapsed := 0.0
+var qa_kicker_pop := false
+var qa_landings_at_pop := 0
 var qa_reports: Array[Dictionary] = []
 var qa_finished := false
 var camera_ready := false
@@ -117,6 +119,8 @@ func _spawn(index: int) -> void:
 		saved_spawn = selected
 		_save_settings()
 	qa_elapsed = 0.0
+	qa_kicker_pop = false
+	qa_landings_at_pop = 0
 	rider.reset_at(Vector3(index * 55.0, HEIGHTS[index] + 0.37, -7.0))
 	if not qa:
 		_update_records_label()
@@ -625,11 +629,20 @@ func _run_qa(delta: float) -> void:
 	if qa_finished:
 		return
 	qa_elapsed += delta
-	rider.throttle = 1.0 if qa_elapsed < 1.0 else 0.0
+	var run: float = RUNS[selected]
+	var height: float = HEIGHTS[selected]
+	var lip := run + 22.0 + clampf(height * 0.8, 7.0, 24.0)
+	var braking_zone := height >= 150.0 and rider.global_position.z > run - 135.0
+	# Normal controls only. The highest kicker needs braking to leave enough runout.
+	rider.throttle = 0.0 if qa_kicker_pop else (-1.0 if braking_zone and rider.velocity.length() > 30.0 else 1.0)
 	rider.steer = 0.0
 	var p := rider.global_position
+	if not qa_kicker_pop and p.z >= lip - 2.0 and p.z < lip and rider.is_on_floor():
+		qa_landings_at_pop = rider.landings
+		rider.jump_requested = true
+		qa_kicker_pop = true
 	var invalid := not p.is_finite() or not rider.velocity.is_finite() or p.y < -2.0
-	var complete: bool = p.z > RUNS[selected] + 85.0
+	var complete: bool = p.z > RUNS[selected] + 85.0 and qa_kicker_pop and rider.landings > qa_landings_at_pop and rider.is_on_floor()
 	if invalid or complete or qa_elapsed >= 45.0:
 		var result := {"height_m": HEIGHTS[selected], "elapsed_s": qa_elapsed, "peak_kmh": rider.peak_speed * 3.6, "max_airtime_s": rider.max_airtime, "max_impact_mps": rider.max_impact_speed, "landings": rider.landings, "end_z_m": p.z, "passed": not invalid and complete and rider.peak_speed > 2.0 and rider.landings > 0}
 		qa_reports.append(result)
