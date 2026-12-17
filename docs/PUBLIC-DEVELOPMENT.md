@@ -12,3 +12,5 @@ The prototype requires Godot 4.8 for the tested import path. To verify offline, 
 The older `--qa` sweep still does not complete its five ramp lines in this public prototype. After fixing its Godot 4.8 parse error, all five QA rows were identical before and after this update. The new board/steering/bank-pop smoke test, standalone camera clearance test, and six ramp reference checks pass separately.
 
 The [optional asset shelf](../assets/library/CREDITS.md) adds four credited dock props and a brick texture. There is also a [neutral athletic display mesh](../models/skaters/CREDITS.md). These are importable art files, not new selectable characters or rebuilt maps in the public prototype.
+
+The [TRELLIS skater](../models/skaters/TRELLIS.md) is also available as a standalone skinned GLB; verify its import with `godot --headless --script tests/public_trellis_asset_gate.gd`.
