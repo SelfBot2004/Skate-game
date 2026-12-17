@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "status": "design_inventory_not_runtime_placement",
+  "existing_map": "BD-04 Rev D",
+  "proposed_land_envelope_m": [
+    400,
+    400
+  ],
+  "preserve_existing_footprint_m": [
+    194,
+    190
+  ],
+  "ship": {
+    "length_m_range": [
+      100,
+      120
+    ],
+    "beam_m_range": [
+      18,
+      20
+    ],
+    "deck_above_quay_m_range": [
+      3,
+      4
+    ],
+    "static_moored": true,
+    "physical_access_required": true
+  },
+  "feature_count": 69,
+  "zones": [
+    {
+      "id": "admin",
+      "name": "Administration campus",
+      "features": [
+        {
+          "id": "admin_1",
+          "name": "curved entrance banks",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "admin_2",
+          "name": "three-tier plaza ledges",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "admin_3",
+          "name": "stair handrail line",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "admin_4",
+          "name": "planter manual pads",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "admin_5",
+          "name": "covered reception colonnade grind",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "admin_6",
+          "name": "accessible plaza approach and skate bypass",
+          "status": "proposed",
+          "placement": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "staff",
+      "name": "Employee welfare campus",
+      "features": [
+        {
+          "id": "staff_1",
+          "name": "courtyard mini halfpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "staff_2",
+          "name": "low quarterpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "staff_3",
+          "name": "seating ledge circuit",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "staff_4",
+          "name": "wide terraced steps with separate ramp",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "staff_5",
+          "name": "sheltered break-area banks",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "staff_6",
+          "name": "curved garden path rollers",
+          "status": "proposed",
+          "placement": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse and transit sheds",
+      "features": [
+        {
+          "id": "warehouse_1",
+          "name": "loading dock bank",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "warehouse_2",
+          "name": "dock-to-dock ledge transfer",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "warehouse_3",
+          "name": "roof access switchback",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "warehouse_4",
+          "name": "roof parapet-safe quarterpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "warehouse_5",
+          "name": "retired shed indoor halfpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "warehouse_6",
+          "name": "skylight-side roof manual pad",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "warehouse_7",
+          "name": "covered loading apron hip",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "warehouse_8",
+          "name": "wide roof-to-yard return bank",
+          "status": "proposed",
+          "placement": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "freight",
+      "name": "Freight and container district",
+      "features": [
+        {
+          "id": "freight_1",
+          "name": "container-top manual line",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "freight_2",
+          "name": "low container access bank",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "freight_3",
+          "name": "container terrace step-up",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "freight_4",
+          "name": "container-top optional gap",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "freight_5",
+          "name": "retired loading-platform quarterpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "freight_6",
+          "name": "freight sorting terrace rails",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "freight_7",
+          "name": "banked concrete apron corner",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "freight_8",
+          "name": "container alley roller line",
+          "status": "proposed",
+          "placement": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "Workshop and engineering yard",
+      "features": [
+        {
+          "id": "engineering_1",
+          "name": "maintenance access bank",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "engineering_2",
+          "name": "service-platform ledge",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "engineering_3",
+          "name": "retired pipe grind",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "engineering_4",
+          "name": "steel deck hip",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "engineering_5",
+          "name": "workshop side quarterpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "engineering_6",
+          "name": "raised platform return ramp",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "engineering_7",
+          "name": "covered workshop manual pad",
+          "status": "proposed",
+          "placement": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "waterfront",
+      "name": "Quay and waterfront",
+      "features": [
+        {
+          "id": "waterfront_1",
+          "name": "quayside promenade rollers",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "waterfront_2",
+          "name": "retaining-wall bank",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "waterfront_3",
+          "name": "protected inland quay ledge",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "waterfront_4",
+          "name": "banked corner around bollard zone",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "waterfront_5",
+          "name": "ship approach transition",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "waterfront_6",
+          "name": "raised viewing terrace quarterpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "waterfront_7",
+          "name": "quay-side transfer hip",
+          "status": "proposed",
+          "placement": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "extreme",
+      "name": "Extreme transition district",
+      "features": [
+        {
+          "id": "extreme_1",
+          "name": "existing 15m mega-ramp",
+          "status": "preserve_existing",
+          "placement": "survey_required"
+        },
+        {
+          "id": "extreme_2",
+          "name": "8m halfpipe with true vert",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "extreme_3",
+          "name": "12m mega quarterpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "extreme_4",
+          "name": "4m linking quarterpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "extreme_5",
+          "name": "deep bowl with 6m spherical end pocket",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "extreme_6",
+          "name": "experimental 8m loop",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "extreme_7",
+          "name": "spine transfer",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "extreme_8",
+          "name": "low-speed bypass and recovery apron",
+          "status": "proposed",
+          "placement": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "ship",
+      "name": "Moored general cargo freighter",
+      "features": [
+        {
+          "id": "ship_1",
+          "name": "skate access bridge",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_2",
+          "name": "foredeck mini quarterpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_3",
+          "name": "hatch-cover manual pads",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_4",
+          "name": "hatch coaming ledges",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_5",
+          "name": "retired cargo-deck halfpipe",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_6",
+          "name": "container-step-up banks",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_7",
+          "name": "container transfer gap",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_8",
+          "name": "protected midship rail line",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_9",
+          "name": "aft-deck bank",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_10",
+          "name": "raised lookout access ramp",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "ship_11",
+          "name": "stern return route",
+          "status": "proposed",
+          "placement": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "connectors",
+      "name": "Exploration links",
+      "features": [
+        {
+          "id": "connectors_1",
+          "name": "banked path bends",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "connectors_2",
+          "name": "pedestrian underpass banks",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "connectors_3",
+          "name": "raised walkway access ramps",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "connectors_4",
+          "name": "street manual strips",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "connectors_5",
+          "name": "terraced landscape ledges",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "connectors_6",
+          "name": "covered alley hip",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "connectors_7",
+          "name": "wide return-path rollers",
+          "status": "proposed",
+          "placement": "survey_required"
+        },
+        {
+          "id": "connectors_8",
+          "name": "optional elevated crossing",
+          "status": "proposed",
+          "placement": "survey_required"
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "arrival",
+      "name": "Admin arrival to staff courtyard",
+      "zones": [
+        "admin",
+        "staff",
+        "connectors",
+        "admin"
+      ],
+      "mandatory_gap": false,
+      "physical_continuous_bypass_required": true,
+      "status": "proposed"
+    },
+    {
+      "id": "freight_circuit",
+      "name": "Warehouse and freight loop",
+      "zones": [
+        "warehouse",
+        "freight",
+        "engineering",
+        "warehouse"
+      ],
+      "mandatory_gap": false,
+      "physical_continuous_bypass_required": true,
+      "status": "proposed"
+    },
+    {
+      "id": "roof_run",
+      "name": "Elevated roof exploration",
+      "zones": [
+        "admin",
+        "connectors",
+        "warehouse",
+        "freight",
+        "connectors",
+        "admin"
+      ],
+      "mandatory_gap": false,
+      "physical_continuous_bypass_required": true,
+      "status": "proposed"
+    },
+    {
+      "id": "waterfront_run",
+      "name": "Quay and ship loop",
+      "zones": [
+        "waterfront",
+        "ship",
+        "waterfront"
+      ],
+      "mandatory_gap": false,
+      "physical_continuous_bypass_required": true,
+      "status": "proposed"
+    },
+    {
+      "id": "stunt_run",
+      "name": "Extreme park return circuit",
+      "zones": [
+        "extreme",
+        "connectors",
+        "waterfront",
+        "extreme"
+      ],
+      "mandatory_gap": false,
+      "physical_continuous_bypass_required": true,
+      "status": "proposed"
+    },
+    {
+      "id": "grand_tour",
+      "name": "Whole-port free skate",
+      "zones": [
+        "admin",
+        "staff",
+        "warehouse",
+        "freight",
+        "engineering",
+        "waterfront",
+        "ship",
+        "waterfront",
+        "extreme",
+        "connectors",
+        "admin"
+      ],
+      "mandatory_gap": false,
+      "physical_continuous_bypass_required": true,
+      "status": "proposed"
+    }
+  ]
+}
