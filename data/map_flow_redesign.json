@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "status": "proposed_redesign_not_runtime_geometry",
+  "units": "metres",
+  "coordinate_system": "existing sandbox park local X/Z, +Z south; rectangles [xmin,zmin,xmax,zmax]",
+  "maps": {
+    "metro_park": {
+      "width": 180,
+      "depth": 200,
+      "perimeter_margin": 8,
+      "zones": [
+        {
+          "id": "street",
+          "rect": [
+            -72,
+            -78,
+            -16,
+            -20
+          ],
+          "features": [
+            "stairs",
+            "rails",
+            "manual pads",
+            "ledges",
+            "banks"
+          ],
+          "entry": "east and south"
+        },
+        {
+          "id": "transfer",
+          "rect": [
+            16,
+            -78,
+            72,
+            -20
+          ],
+          "features": [
+            "2.5m quarter",
+            "3.5m quarter with vert",
+            "hip",
+            "bank-to-bank"
+          ],
+          "entry": "west and south"
+        },
+        {
+          "id": "plaza",
+          "rect": [
+            -72,
+            12,
+            -16,
+            78
+          ],
+          "features": [
+            "3m halfpipe with 0.4m vertical extension",
+            "low quarter",
+            "return bank"
+          ],
+          "entry": "north and east"
+        },
+        {
+          "id": "bowl",
+          "rect": [
+            16,
+            12,
+            72,
+            78
+          ],
+          "features": [
+            "2m shallow end",
+            "4.5m deep vert end",
+            "rounded pocket",
+            "walkout stairs and outside roll-in"
+          ],
+          "entry": "north and west"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Street to transfer",
+          "zones": [
+            "street",
+            "transfer",
+            "bowl",
+            "plaza",
+            "street"
+          ],
+          "kind": "continuous perimeter circulation, not compulsory jumps"
+        },
+        {
+          "name": "Central spine",
+          "zones": [
+            "street",
+            "plaza"
+          ],
+          "kind": "flat beginner bypass via central north-south promenade"
+        }
+      ],
+      "reserved_cross": {
+        "x": [
+          -16,
+          16
+        ],
+        "z": [
+          -20,
+          12
+        ]
+      }
+    },
+    "summit_park": {
+      "width": 220,
+      "depth": 240,
+      "perimeter_margin": 8,
+      "zones": [
+        {
+          "id": "warmup",
+          "rect": [
+            -94,
+            -100,
+            -42,
+            -35
+          ],
+          "features": [
+            "2m mini ramp",
+            "3m quarter",
+            "low technical rails"
+          ],
+          "entry": "east and south"
+        },
+        {
+          "id": "vert",
+          "rect": [
+            -94,
+            -12,
+            -20,
+            58
+          ],
+          "features": [
+            "8m halfpipe",
+            "12m quarter",
+            "shared recovery apron"
+          ],
+          "entry": "north and east"
+        },
+        {
+          "id": "air",
+          "rect": [
+            18,
+            -100,
+            94,
+            5
+          ],
+          "features": [
+            "existing-style 10m drop",
+            "controlled kicker",
+            "matched catch slope",
+            "continuous bypass"
+          ],
+          "entry": "west and south"
+        },
+        {
+          "id": "sphere",
+          "rect": [
+            -94,
+            76,
+            -18,
+            104
+          ],
+          "features": [
+            "6m deep spherical end pocket",
+            "open throat",
+            "side return and access"
+          ],
+          "entry": "east and north"
+        },
+        {
+          "id": "loop",
+          "rect": [
+            18,
+            25,
+            94,
+            104
+          ],
+          "features": [
+            "8m-high experimental loop, variable radius",
+            "speed-building roll-in",
+            "straight exit",
+            "low-speed bypass"
+          ],
+          "entry": "north and west"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Warm-up to vert",
+          "zones": [
+            "warmup",
+            "vert",
+            "sphere",
+            "warmup"
+          ],
+          "kind": "return via central spine, not forced drop-in"
+        },
+        {
+          "name": "Stunt circuit",
+          "zones": [
+            "air",
+            "loop",
+            "vert",
+            "air"
+          ],
+          "kind": "separate approach and recovery lanes; optional loop and transfer"
+        }
+      ],
+      "reserved_spine_x": [
+        -18,
+        18
+      ]
+    }
+  }
+}
