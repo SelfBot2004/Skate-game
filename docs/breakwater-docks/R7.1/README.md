@@ -19,3 +19,6 @@ R7.1 supersedes R7 as the planning baseline. Use the revised coordinate plan and
 
 ## Release gates
 No claim of UK statutory compliance, finished accessibility, or actual rideability is supported by the planning screen. Validate local gradients and drainage, swept paths, crossing details, structural assemblies, accessible parking, collision and stunt physics in Godot. Do not silently merge earlier alignment data over the current registers. Record every failed check and fix before declaring the port ready. Preserve the current playable scene until the new version passes regression tests.
+
+## R7.2 traffic supplement (read before road construction)
+Use [traffic and detail specification](R7_2_Traffic_and_Detail_Spec.md) and [coordinate register](R7_2_Traffic_and_Detail_Register.json) for current marking, crossing deduplication, gate and junction decisions. Geometry fixes marked hold remain outstanding; this is not a revised base map.
