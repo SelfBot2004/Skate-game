@@ -1,6 +1,6 @@
 # Public prototype skater visuals
 
-Open **Settings** in the ramp prototype and choose **Blue skater**, **Goth skater**, or **Draft skater** (if bundled). **Prototype skater** remains the default. The choice is saved locally. No gameplay inputs or physics parameters are changed.
+Open **Settings** in the ramp prototype and choose **Blue skater**, **Goth skater**, or **Laila** (if bundled). **Prototype skater** remains the default. The choice is saved locally. No gameplay inputs or physics parameters are changed.
 
 The imported skeletons use a small render-only procedural stance with board-relative feet, leaning during steering and a crouch during an ollie. This is not the private build's foot-plant, animation, trick, ragdoll, or outfit systems. Missing or incompatible assets leave the prototype visuals available.
 

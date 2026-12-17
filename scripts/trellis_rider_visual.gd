@@ -4,7 +4,7 @@ const ASSETS := [
 	"",
 	"res://models/skaters/trellis-skater.glb",
 	"res://models/skaters/trellis-goth.glb",
-	"res://models/skaters/trellis-draft.glb",
+	"res://models/skaters/trellis-laila.glb",
 ]
 const STANCE_YAW := deg_to_rad(78.0)
 const GRIP_Y := -0.164

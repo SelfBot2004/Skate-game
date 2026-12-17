@@ -237,7 +237,7 @@ func _make_ui() -> void:
 	for name: String in ["Prototype skater", "Blue skater", "Goth skater"]:
 		skater_choice.add_item(name)
 	if ResourceLoader.exists(RiderScript.TrellisVisual.ASSETS[3]):
-		skater_choice.add_item("Draft skater")
+		skater_choice.add_item("Laila")
 	skater_choice.select(skater_preset)
 	skater_choice.item_selected.connect(func(index: int):
 		rider.set_skater_preset(index)

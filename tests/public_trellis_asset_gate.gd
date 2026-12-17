@@ -6,8 +6,8 @@ func _initialize() -> void:
 func _run() -> void:
 	var blue_ok := _check("res://models/skaters/trellis-skater.glb", 7831, 33108)
 	var goth_ok := _check("res://models/skaters/trellis-goth.glb", 8972, 36894)
-	var draft_ok := _check("res://models/skaters/trellis-draft.glb", 7234, 31290)
-	quit(0 if blue_ok and goth_ok and draft_ok else 1)
+	var laila_ok := _check("res://models/skaters/trellis-laila.glb", 7234, 31290)
+	quit(0 if blue_ok and goth_ok and laila_ok else 1)
 
 func _check(path: String, source_vertices: int, source_indices: int) -> bool:
 	var scene := load(path) as PackedScene

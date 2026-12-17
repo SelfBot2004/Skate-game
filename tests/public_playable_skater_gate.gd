@@ -12,11 +12,13 @@ func _run() -> void:
 	if lab.rider.skater_preset != 0 or not lab.rider._prototype_visual.visible:
 		errors.append("clean profile should retain the prototype rider")
 	var option := lab.find_child("SkaterVisual", true, false) as OptionButton
-	var expected := 4 if ResourceLoader.exists("res://models/skaters/trellis-draft.glb") else 3
+	var expected := 4 if ResourceLoader.exists("res://models/skaters/trellis-laila.glb") else 3
 	if option == null or option.item_count != expected:
 		errors.append("settings did not expose all bundled visual choices")
 		_finish(lab, 0)
 		return
+	if expected == 4 and option.get_item_text(3) != "Laila":
+		errors.append("the third TRELLIS skater is not named Laila")
 	var traces: Array = []
 	var r: SkateRider
 	for preset in expected:
