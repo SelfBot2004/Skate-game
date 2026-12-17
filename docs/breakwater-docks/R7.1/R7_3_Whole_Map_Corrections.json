@@ -1,0 +1,867 @@
+{
+  "revision": "R7.3",
+  "base": "R7.1 + R7.2 traffic supplement",
+  "point_and_path_edits": [
+    {
+      "id": "LB02",
+      "point": [
+        -250.353,
+        32.415
+      ],
+      "radius_m": 0.45
+    },
+    {
+      "id": "LB05",
+      "point": [
+        -150.845,
+        113.813
+      ],
+      "radius_m": 0.45
+    },
+    {
+      "id": "LB16",
+      "point": [
+        -135.518,
+        255.068
+      ],
+      "radius_m": 0.45
+    },
+    {
+      "id": "LB17",
+      "point": [
+        -59.41,
+        164.513
+      ],
+      "radius_m": 0.45
+    },
+    {
+      "id": "LB18",
+      "point": [
+        -42.826,
+        152.008
+      ],
+      "radius_m": 0.45
+    },
+    {
+      "id": "FL09",
+      "point": [
+        -31.57,
+        283.789
+      ],
+      "radius_m": 0.75
+    },
+    {
+      "id": "L-N02-13",
+      "point": [
+        67.401,
+        147.758
+      ],
+      "radius_m": 0.75
+    },
+    {
+      "id": "L-N03-14",
+      "point": [
+        -77.539,
+        317.457
+      ],
+      "radius_m": 0.75
+    },
+    {
+      "id": "L-N06-01",
+      "point": [
+        -324.864,
+        135.595
+      ],
+      "radius_m": 0.75
+    },
+    {
+      "id": "FL03",
+      "point": [
+        -222.77,
+        247.044
+      ],
+      "radius_m": 0.75
+    },
+    {
+      "id": "FL05",
+      "point": [
+        -42.523,
+        168.26
+      ],
+      "radius_m": 0.75
+    },
+    {
+      "id": "FL06",
+      "point": [
+        -42.523,
+        283.26
+      ],
+      "radius_m": 0.75
+    },
+    {
+      "id": "L4-11",
+      "point": [
+        -419.347,
+        79.03
+      ],
+      "radius_m": 0.75
+    },
+    {
+      "id": "PROP11",
+      "point": [
+        -200,
+        238.268
+      ],
+      "radius_m": 0.45
+    },
+    {
+      "id": "ACC-B03",
+      "points": [
+        [
+          -155,
+          -66
+        ],
+        [
+          -155,
+          -38
+        ]
+      ]
+    },
+    {
+      "id": "ACC-B25",
+      "points": [
+        [
+          -449,
+          0
+        ],
+        [
+          -449,
+          -1.2
+        ],
+        [
+          -430,
+          -3
+        ]
+      ]
+    }
+  ],
+  "hero_access_reservations": [
+    {
+      "id": "HA-H01-1",
+      "hero": "H01",
+      "route": "K5-16",
+      "points": [
+        [
+          -239,
+          225
+        ],
+        [
+          -235,
+          230
+        ]
+      ],
+      "width": 3,
+      "length_m": 6.4
+    },
+    {
+      "id": "HA-H01-2",
+      "hero": "H01",
+      "route": "K3-16",
+      "points": [
+        [
+          -239,
+          171
+        ],
+        [
+          -230,
+          171
+        ]
+      ],
+      "width": 3,
+      "length_m": 9
+    },
+    {
+      "id": "HA-H02-1",
+      "hero": "H02",
+      "route": "K3-14",
+      "points": [
+        [
+          -309,
+          226
+        ],
+        [
+          -312.5,
+          226
+        ]
+      ],
+      "width": 3,
+      "length_m": 3.5
+    },
+    {
+      "id": "HA-H02-2",
+      "hero": "H02",
+      "route": "K3-14",
+      "points": [
+        [
+          -309,
+          212
+        ],
+        [
+          -312.5,
+          212
+        ]
+      ],
+      "width": 3,
+      "length_m": 3.5
+    },
+    {
+      "id": "HA-H03-1",
+      "hero": "H03",
+      "route": "K3-16",
+      "points": [
+        [
+          -226,
+          166
+        ],
+        [
+          -228.6,
+          164.7
+        ]
+      ],
+      "width": 3,
+      "length_m": 2.91
+    },
+    {
+      "id": "HA-H03-2",
+      "hero": "H03",
+      "route": "K3-16",
+      "points": [
+        [
+          -226,
+          216
+        ],
+        [
+          -230,
+          216
+        ]
+      ],
+      "width": 3,
+      "length_m": 4
+    },
+    {
+      "id": "HA-H06-1",
+      "hero": "H06",
+      "route": "K5-09",
+      "points": [
+        [
+          -264,
+          30
+        ],
+        [
+          -260,
+          30
+        ]
+      ],
+      "width": 3,
+      "length_m": 4
+    },
+    {
+      "id": "HA-H07-1",
+      "hero": "H07",
+      "route": "K3-22",
+      "points": [
+        [
+          -160,
+          309
+        ],
+        [
+          -156.955,
+          311.361
+        ]
+      ],
+      "width": 3,
+      "length_m": 3.85
+    },
+    {
+      "id": "HA-H07-2",
+      "hero": "H07",
+      "route": "K5-12",
+      "points": [
+        [
+          -212,
+          277
+        ],
+        [
+          -217.5,
+          277
+        ]
+      ],
+      "width": 3,
+      "length_m": 5.5
+    },
+    {
+      "id": "HA-H08-1",
+      "hero": "H08",
+      "route": "K3-21",
+      "points": [
+        [
+          -306,
+          283
+        ],
+        [
+          -308.788,
+          283.558
+        ]
+      ],
+      "width": 3,
+      "length_m": 2.84
+    },
+    {
+      "id": "HA-H08-2",
+      "hero": "H08",
+      "route": "K3-23",
+      "points": [
+        [
+          -231,
+          252
+        ],
+        [
+          -227.5,
+          252
+        ]
+      ],
+      "width": 3,
+      "length_m": 3.5
+    },
+    {
+      "id": "HA-A15-1",
+      "hero": "A15",
+      "route": "K5-05",
+      "points": [
+        [
+          -405,
+          178
+        ],
+        [
+          -402.5,
+          178
+        ]
+      ],
+      "width": 3,
+      "length_m": 2.5
+    },
+    {
+      "id": "HA-A15-2",
+      "hero": "A15",
+      "route": "K5-05",
+      "points": [
+        [
+          -405,
+          192
+        ],
+        [
+          -402.5,
+          192
+        ]
+      ],
+      "width": 3,
+      "length_m": 2.5
+    },
+    {
+      "id": "HA-H03D-1",
+      "hero": "H03D",
+      "route": "K5-05",
+      "points": [
+        [
+          -447,
+          192
+        ],
+        [
+          -440,
+          192.5
+        ]
+      ],
+      "width": 3,
+      "length_m": 7.02
+    },
+    {
+      "id": "HA-H03D-2",
+      "hero": "H03D",
+      "route": "K5-06",
+      "points": [
+        [
+          -447,
+          206
+        ],
+        [
+          -436.31,
+          201.724
+        ]
+      ],
+      "width": 3,
+      "length_m": 11.51
+    }
+  ],
+  "vehicle_apron_connectors": [
+    {
+      "id": "VA-Y01",
+      "yard": "Y01",
+      "road": "N06",
+      "points": [
+        [
+          -302.198,
+          131.329
+        ],
+        [
+          -302,
+          123
+        ]
+      ],
+      "width": 6,
+      "route_conflicts": [
+        "K3-12"
+      ]
+    },
+    {
+      "id": "VA-Y02",
+      "yard": "Y02",
+      "road": "N07",
+      "points": [
+        [
+          -232,
+          120
+        ],
+        [
+          -221,
+          120
+        ]
+      ],
+      "width": 6,
+      "route_conflicts": []
+    },
+    {
+      "id": "VA-Y04",
+      "yard": "Y04",
+      "road": "N04",
+      "points": [
+        [
+          -74.629,
+          214.129
+        ],
+        [
+          -89,
+          215
+        ]
+      ],
+      "width": 6,
+      "route_conflicts": []
+    },
+    {
+      "id": "VA-Y06",
+      "yard": "Y06",
+      "road": "N03",
+      "points": [
+        [
+          65.712,
+          318.372
+        ],
+        [
+          65,
+          314
+        ]
+      ],
+      "width": 6,
+      "route_conflicts": []
+    }
+  ],
+  "ship_grade_updates": [
+    {
+      "id": "G03",
+      "ground_xz": [
+        -45.5,
+        157
+      ],
+      "macro_ground_y_m": 0,
+      "station_m_y_m": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          9,
+          0.5
+        ],
+        [
+          10.5,
+          0.5
+        ],
+        [
+          16.5,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          24,
+          1.5
+        ],
+        [
+          25.5,
+          1.5
+        ],
+        [
+          31.5,
+          2
+        ],
+        [
+          33,
+          2
+        ],
+        [
+          39,
+          2.5
+        ],
+        [
+          40.5,
+          2.5
+        ],
+        [
+          46.5,
+          3
+        ],
+        [
+          48,
+          3
+        ],
+        [
+          54,
+          3.5
+        ],
+        [
+          59.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "G04",
+      "ground_xz": [
+        -45.5,
+        294
+      ],
+      "macro_ground_y_m": 0,
+      "station_m_y_m": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          9,
+          0.5
+        ],
+        [
+          10.5,
+          0.5
+        ],
+        [
+          16.5,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          24,
+          1.5
+        ],
+        [
+          25.5,
+          1.5
+        ],
+        [
+          31.5,
+          2
+        ],
+        [
+          33,
+          2
+        ],
+        [
+          39,
+          2.5
+        ],
+        [
+          40.5,
+          2.5
+        ],
+        [
+          46.5,
+          3
+        ],
+        [
+          48,
+          3
+        ],
+        [
+          54,
+          3.5
+        ],
+        [
+          59.5,
+          3.5
+        ]
+      ]
+    }
+  ],
+  "hgv_yard_relayout": {
+    "yard": "P06",
+    "bays": [
+      {
+        "id": "P06-01",
+        "bounds": [
+          -480,
+          274,
+          -476.5,
+          292
+        ],
+        "heading": "south exit; reverse into bay only within controlled yard; swept path required"
+      },
+      {
+        "id": "P06-02",
+        "bounds": [
+          -474.5,
+          274,
+          -471,
+          292
+        ],
+        "heading": "south exit; reverse into bay only within controlled yard; swept path required"
+      },
+      {
+        "id": "P06-03",
+        "bounds": [
+          -469,
+          274,
+          -465.5,
+          292
+        ],
+        "heading": "south exit; reverse into bay only within controlled yard; swept path required"
+      },
+      {
+        "id": "P06-04",
+        "bounds": [
+          -463.5,
+          274,
+          -460,
+          292
+        ],
+        "heading": "south exit; reverse into bay only within controlled yard; swept path required"
+      }
+    ],
+    "pedestrian_reservations": [
+      {
+        "id": "P06-WREAR",
+        "bounds": [
+          -485,
+          272,
+          -449,
+          274
+        ]
+      },
+      {
+        "id": "P06-WENTRY",
+        "bounds": [
+          -459,
+          269,
+          -457,
+          274
+        ]
+      },
+      {
+        "id": "P06-WSIDE1",
+        "bounds": [
+          -482,
+          274,
+          -480,
+          292
+        ]
+      },
+      {
+        "id": "P06-WSIDE2",
+        "bounds": [
+          -476.5,
+          274,
+          -474.5,
+          292
+        ]
+      },
+      {
+        "id": "P06-WSIDE3",
+        "bounds": [
+          -471,
+          274,
+          -469,
+          292
+        ]
+      },
+      {
+        "id": "P06-WSIDE4",
+        "bounds": [
+          -465.5,
+          274,
+          -463.5,
+          292
+        ]
+      }
+    ],
+    "welfare_cabin": {
+      "id": "B28",
+      "name": "Western HGV welfare and check-in cabin",
+      "kind": "rect",
+      "layer": "buildings",
+      "bounds": [
+        -465,
+        261,
+        -451,
+        269
+      ],
+      "height": 3.8,
+      "status": "conditional reserve; swept-path and building/escape design required",
+      "door_xz": [
+        -458,
+        269
+      ],
+      "program": "driver WC, accessible WC, break space, water, dispatch/intercom; shared B04 operational management; no separate public car parking",
+      "structure": "insulated modular steel-framed single storey cabin, shallow pitched 5° roof, recessed glazed entry, masonry plinth, service hatch and gutter/downpipe; modest working facility",
+      "servicing": "light service van by booked yard access; WST18 bin-cart transfer subject to detailed design; no truck at doorway"
+    },
+    "note": "Replace original end-to-end bay reservations. New 18×3.5m bays and 2m side transfer strips; no fixed bollards until HGV swept paths verified. North rear strip connects to cabin. Retain B04 for north-side dispatch, B28 for P06 local welfare. Cabin remains conditional pending actual engineering and staffing."
+  },
+  "ship_layout_reservations": {
+    "bow_machinery_bounds": [
+      -24,
+      169,
+      -10,
+      181
+    ],
+    "aft_accommodation_bounds": [
+      -24,
+      262,
+      -10,
+      279
+    ],
+    "protected_longitudinal_passage": [
+      -29.5,
+      181,
+      -25.5,
+      262
+    ],
+    "defer_stunt": "SH09",
+    "reason": "aft accommodation and life-saving equipment require credible space. Preserve SH01–SH08 only after actual hull and clearance survey; passage between both gangways is uninterrupted. Do not make rectangular box hull or imply all bow/stern are traversable."
+  },
+  "other_corrections": {
+    "B03_door": {
+      "face": "south",
+      "point": [
+        -155,
+        -66
+      ]
+    },
+    "B25_door": {
+      "face": "north",
+      "point": [
+        -449,
+        0
+      ]
+    },
+    "Y06": "split paved apron around B11/B12 footprints; footprint overlap intentional parent zone, not solid yard mesh through occupied interiors",
+    "Y41": "restricted rail platform; no HGV road link needed; connect cargo flow through B25 to Y42",
+    "R401": "retain R7.2 J01 hold; do not equate buffered road connectivity with a finished junction throat",
+    "Y08": "weighbridge hold: provide 18m-class deck if design vehicle fits, separate entry/exit and bypass, no queue across N02",
+    "H05": "keep roof closed until structural deck and independent roll-down/lift actually fit; roof anchors not ordinary metal cladding",
+    "H08": "loop remains locked until inverted contact validated; public bypass always open"
+  },
+  "qa": {
+    "original_entries": 897,
+    "unique_ids": 897,
+    "invalid_geometries": 0,
+    "original_building_road_conflicts": 0,
+    "original_building_building_conflicts": 0,
+    "original_bay_road_conflicts": 0,
+    "original_bay_bay_conflicts": 0,
+    "original_ground_hero_road_conflicts": 0,
+    "point_relocations": 15,
+    "door_routes_corrected": 2,
+    "door_host_overlap_max_m2": 1.69,
+    "ground_network_components_after_door_changes": 1,
+    "hero_access_reservations": 15,
+    "apron_links": 4,
+    "new_apron_crossing_hold": "VA-Y01 / K3-12",
+    "stunt_reservations": 87,
+    "stunt_access_links_disconnected": 0,
+    "terrain_profiles_matching_before_patch": 131,
+    "new_hgv_bays": 4,
+    "additional_welfare_cabin": "conditional reservation",
+    "unresolved": [
+      "R7.2 held junctions and gate queue, vehicle swept paths and weighbridge",
+      "independent pedestrian-only network and legal crossing design",
+      "grade profiles for changed/new links, local drainage and protected waterfront",
+      "H05 roof structural access, A15 full speed runout, H08 inverted physics, actual ship hull/edges and stunt envelopes",
+      "B28 welfare and revised HGV yard detailed operational validation",
+      "Godot build/physics and device QA"
+    ]
+  },
+  "campus_stunt_access": {
+    "link": {
+      "id": "W73-CAMPUS",
+      "points": [
+        [
+          -193.6,
+          -64.52
+        ],
+        [
+          -202.5,
+          -64.52
+        ],
+        [
+          -204,
+          -40
+        ],
+        [
+          -212,
+          -40
+        ]
+      ],
+      "width": 2,
+      "serves": [
+        "T03",
+        "T04"
+      ],
+      "connects": "W6-P04"
+    },
+    "bench_relocation": {
+      "id": "PROP03",
+      "point": [
+        -205,
+        -60
+      ],
+      "bounds": [
+        -205.6,
+        -61.2,
+        -204.4,
+        -58.8
+      ]
+    },
+    "note": "Use 2m protected link instead of previous path through cycle shelter. T03/T04 retain access; bench/bin relocate outside it."
+  }
+}

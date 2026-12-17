@@ -22,3 +22,6 @@ No claim of UK statutory compliance, finished accessibility, or actual rideabili
 
 ## R7.2 traffic supplement (read before road construction)
 Use [traffic and detail specification](R7_2_Traffic_and_Detail_Spec.md) and [coordinate register](R7_2_Traffic_and_Detail_Register.json) for current marking, crossing deduplication, gate and junction decisions. Geometry fixes marked hold remain outstanding; this is not a revised base map.
+
+## R7.3 whole-map correction overlay
+Apply [coordinate corrections](R7_3_Whole_Map_Corrections.json) and [whole-map audit](R7_3_Whole_Map_Audit.md) after R7.2. Base R7.1 and HTML are unchanged; update derived data after overlay application. Outstanding engineering gates remain.
