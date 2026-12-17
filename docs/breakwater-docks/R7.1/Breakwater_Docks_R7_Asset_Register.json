@@ -1,0 +1,2841 @@
+{
+  "status": "type catalogue, not instantiated objects; supplements existing repository 213-type catalogue, overlaps intentional for cross-reference; deduplicate before sourcing",
+  "asset_type_count": 315,
+  "assets": [
+    {
+      "id": "A001",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "quay datum slab",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A002",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "compacted subgrade",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A003",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "road crown mesh",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A004",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "graded verge",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A005",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "retaining wall concrete",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A006",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "retaining wall brick",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A007",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "foundation plinth",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A008",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "embankment grass",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A009",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "erosion-control rock",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A010",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "swale section",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A011",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "rain garden",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A012",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "gully chamber",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A013",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "linear drain",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A014",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "catchpit",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A015",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "inspection chamber",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A016",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "oil separator enclosure",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A017",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "protected outfall",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A018",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "culvert headwall",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A019",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "drainage pipe connection",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A020",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "quay coping",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A021",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "tidal stain decal",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A022",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "basin excavation",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A023",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "dry dock steps",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A024",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "dock sump",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A025",
+      "family": "Terrain, geology and drainage",
+      "asset_type": "terrain seam transition",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A026",
+      "family": "Roads and markings",
+      "asset_type": "asphalt base",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A027",
+      "family": "Roads and markings",
+      "asset_type": "asphalt patch",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A028",
+      "family": "Roads and markings",
+      "asset_type": "concrete yard joint",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A029",
+      "family": "Roads and markings",
+      "asset_type": "HB2 straight kerb",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A030",
+      "family": "Roads and markings",
+      "asset_type": "kerb external radius",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A031",
+      "family": "Roads and markings",
+      "asset_type": "kerb internal radius",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A032",
+      "family": "Roads and markings",
+      "asset_type": "left transition kerb",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A033",
+      "family": "Roads and markings",
+      "asset_type": "right transition kerb",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A034",
+      "family": "Roads and markings",
+      "asset_type": "dropped kerb",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A035",
+      "family": "Roads and markings",
+      "asset_type": "flush edging",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A036",
+      "family": "Roads and markings",
+      "asset_type": "raised bus boarding kerb",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A037",
+      "family": "Roads and markings",
+      "asset_type": "450mm paving",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A038",
+      "family": "Roads and markings",
+      "asset_type": "600mm paving",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A039",
+      "family": "Roads and markings",
+      "asset_type": "tactile blister paving",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A040",
+      "family": "Roads and markings",
+      "asset_type": "centre marking",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A041",
+      "family": "Roads and markings",
+      "asset_type": "give-way triangle",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A042",
+      "family": "Roads and markings",
+      "asset_type": "give-way line",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A043",
+      "family": "Roads and markings",
+      "asset_type": "direction arrow",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A044",
+      "family": "Roads and markings",
+      "asset_type": "parking bay stripe",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A045",
+      "family": "Roads and markings",
+      "asset_type": "accessible bay marking",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A046",
+      "family": "Roads and markings",
+      "asset_type": "HGV bay stripe",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A047",
+      "family": "Roads and markings",
+      "asset_type": "no waiting marking where applicable",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A048",
+      "family": "Roads and markings",
+      "asset_type": "speed limit sign",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A049",
+      "family": "Roads and markings",
+      "asset_type": "junction sign",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A050",
+      "family": "Roads and markings",
+      "asset_type": "height restriction sign",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A051",
+      "family": "Roads and markings",
+      "asset_type": "staff wayfinding",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A052",
+      "family": "Roads and markings",
+      "asset_type": "berth sign",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A053",
+      "family": "Roads and markings",
+      "asset_type": "reflective marker",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A054",
+      "family": "Roads and markings",
+      "asset_type": "bollard",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A055",
+      "family": "Roads and markings",
+      "asset_type": "guardrail",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A056",
+      "family": "Roads and markings",
+      "asset_type": "wheel stop",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A057",
+      "family": "Roads and markings",
+      "asset_type": "speed hump where justified",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A058",
+      "family": "Parking and arrivals",
+      "asset_type": "car hatchback variants",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A059",
+      "family": "Parking and arrivals",
+      "asset_type": "estate car variants",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A060",
+      "family": "Parking and arrivals",
+      "asset_type": "compact van variants",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A061",
+      "family": "Parking and arrivals",
+      "asset_type": "service pickup",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A062",
+      "family": "Parking and arrivals",
+      "asset_type": "HGV tractor",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A063",
+      "family": "Parking and arrivals",
+      "asset_type": "box trailer",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A064",
+      "family": "Parking and arrivals",
+      "asset_type": "flatbed trailer",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A065",
+      "family": "Parking and arrivals",
+      "asset_type": "cycle shelter",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A066",
+      "family": "Parking and arrivals",
+      "asset_type": "cycle stand",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A067",
+      "family": "Parking and arrivals",
+      "asset_type": "motorcycle stand",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A068",
+      "family": "Parking and arrivals",
+      "asset_type": "EV charger",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A069",
+      "family": "Parking and arrivals",
+      "asset_type": "accessible bay sign",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A070",
+      "family": "Parking and arrivals",
+      "asset_type": "gate barrier",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A071",
+      "family": "Parking and arrivals",
+      "asset_type": "intercom",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A072",
+      "family": "Parking and arrivals",
+      "asset_type": "keypad",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A073",
+      "family": "Parking and arrivals",
+      "asset_type": "gate island",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A074",
+      "family": "Parking and arrivals",
+      "asset_type": "reception sign",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A075",
+      "family": "Parking and arrivals",
+      "asset_type": "security booth",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A076",
+      "family": "Parking and arrivals",
+      "asset_type": "weighbridge platform",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A077",
+      "family": "Parking and arrivals",
+      "asset_type": "weighbridge display",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A078",
+      "family": "Parking and arrivals",
+      "asset_type": "staff shuttle shelter if supported",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A079",
+      "family": "Parking and arrivals",
+      "asset_type": "raised stop waiting platform",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A080",
+      "family": "Parking and arrivals",
+      "asset_type": "bus stop flag",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A081",
+      "family": "Parking and arrivals",
+      "asset_type": "protective island",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A082",
+      "family": "Building architecture",
+      "asset_type": "steel portal frame",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A083",
+      "family": "Building architecture",
+      "asset_type": "rafter haunch",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A084",
+      "family": "Building architecture",
+      "asset_type": "purlins",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A085",
+      "family": "Building architecture",
+      "asset_type": "cross bracing",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A086",
+      "family": "Building architecture",
+      "asset_type": "brick pilaster",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A087",
+      "family": "Building architecture",
+      "asset_type": "brick arch",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A088",
+      "family": "Building architecture",
+      "asset_type": "masonry lintel",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A089",
+      "family": "Building architecture",
+      "asset_type": "concrete foundation",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A090",
+      "family": "Building architecture",
+      "asset_type": "steel base plate",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A091",
+      "family": "Building architecture",
+      "asset_type": "corrugated cladding",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A092",
+      "family": "Building architecture",
+      "asset_type": "standing seam roof",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A093",
+      "family": "Building architecture",
+      "asset_type": "slate roof",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A094",
+      "family": "Building architecture",
+      "asset_type": "ridge flashing",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A095",
+      "family": "Building architecture",
+      "asset_type": "eaves trim",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A096",
+      "family": "Building architecture",
+      "asset_type": "gutters",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A097",
+      "family": "Building architecture",
+      "asset_type": "gutter brackets",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A098",
+      "family": "Building architecture",
+      "asset_type": "downpipe",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A099",
+      "family": "Building architecture",
+      "asset_type": "hopper",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A100",
+      "family": "Building architecture",
+      "asset_type": "roof skylight",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A101",
+      "family": "Building architecture",
+      "asset_type": "smoke vent",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A102",
+      "family": "Building architecture",
+      "asset_type": "parapet cap",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A103",
+      "family": "Building architecture",
+      "asset_type": "roof plant screen",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A104",
+      "family": "Building architecture",
+      "asset_type": "recessed door",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A105",
+      "family": "Building architecture",
+      "asset_type": "roller shutter",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A106",
+      "family": "Building architecture",
+      "asset_type": "door jamb",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A107",
+      "family": "Building architecture",
+      "asset_type": "door closer",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A108",
+      "family": "Building architecture",
+      "asset_type": "glazing mullion",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A109",
+      "family": "Building architecture",
+      "asset_type": "window sill",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A110",
+      "family": "Building architecture",
+      "asset_type": "blinds",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A111",
+      "family": "Building architecture",
+      "asset_type": "interior partition",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A112",
+      "family": "Building architecture",
+      "asset_type": "staircase",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A113",
+      "family": "Building architecture",
+      "asset_type": "lift core",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A114",
+      "family": "Building architecture",
+      "asset_type": "handrail",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A115",
+      "family": "Building architecture",
+      "asset_type": "toe board",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A116",
+      "family": "Building architecture",
+      "asset_type": "access canopy",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A117",
+      "family": "Building architecture",
+      "asset_type": "wall light",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A118",
+      "family": "Building architecture",
+      "asset_type": "escape sign",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A119",
+      "family": "Building architecture",
+      "asset_type": "threshold ramp",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A120",
+      "family": "Building architecture",
+      "asset_type": "external service grille",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A121",
+      "family": "Occupied offices and welfare",
+      "asset_type": "desk",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A122",
+      "family": "Occupied offices and welfare",
+      "asset_type": "office chair",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A123",
+      "family": "Occupied offices and welfare",
+      "asset_type": "monitor",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A124",
+      "family": "Occupied offices and welfare",
+      "asset_type": "filing cabinet",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A125",
+      "family": "Occupied offices and welfare",
+      "asset_type": "noticeboard",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A126",
+      "family": "Occupied offices and welfare",
+      "asset_type": "printer",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A127",
+      "family": "Occupied offices and welfare",
+      "asset_type": "reception counter",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A128",
+      "family": "Occupied offices and welfare",
+      "asset_type": "meeting table",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A129",
+      "family": "Occupied offices and welfare",
+      "asset_type": "canteen counter",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A130",
+      "family": "Occupied offices and welfare",
+      "asset_type": "vending machine",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A131",
+      "family": "Occupied offices and welfare",
+      "asset_type": "picnic bench",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A132",
+      "family": "Occupied offices and welfare",
+      "asset_type": "locker",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A133",
+      "family": "Occupied offices and welfare",
+      "asset_type": "boot scraper",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A134",
+      "family": "Occupied offices and welfare",
+      "asset_type": "PPE rack",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A135",
+      "family": "Occupied offices and welfare",
+      "asset_type": "wash station",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A136",
+      "family": "Occupied offices and welfare",
+      "asset_type": "first aid cabinet",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A137",
+      "family": "Occupied offices and welfare",
+      "asset_type": "cleaning trolley",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A138",
+      "family": "Occupied offices and welfare",
+      "asset_type": "staff shelter",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A139",
+      "family": "Occupied offices and welfare",
+      "asset_type": "bicycle rack",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A140",
+      "family": "Occupied offices and welfare",
+      "asset_type": "small planter",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A141",
+      "family": "Occupied offices and welfare",
+      "asset_type": "litter bin",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A142",
+      "family": "Occupied offices and welfare",
+      "asset_type": "recycling bin",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A143",
+      "family": "Occupied offices and welfare",
+      "asset_type": "parcel drop",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A144",
+      "family": "Occupied offices and welfare",
+      "asset_type": "window interior silhouette",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A145",
+      "family": "Warehouse and freight",
+      "asset_type": "dock leveller",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A146",
+      "family": "Warehouse and freight",
+      "asset_type": "dock bumpers",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A147",
+      "family": "Warehouse and freight",
+      "asset_type": "dock seal",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A148",
+      "family": "Warehouse and freight",
+      "asset_type": "bay number",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A149",
+      "family": "Warehouse and freight",
+      "asset_type": "status light",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A150",
+      "family": "Warehouse and freight",
+      "asset_type": "pallet",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A151",
+      "family": "Warehouse and freight",
+      "asset_type": "wrapped pallet",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A152",
+      "family": "Warehouse and freight",
+      "asset_type": "pallet cage",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A153",
+      "family": "Warehouse and freight",
+      "asset_type": "forklift",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A154",
+      "family": "Warehouse and freight",
+      "asset_type": "pallet jack",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A155",
+      "family": "Warehouse and freight",
+      "asset_type": "reach stacker",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A156",
+      "family": "Warehouse and freight",
+      "asset_type": "terminal tractor",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A157",
+      "family": "Warehouse and freight",
+      "asset_type": "20ft container",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A158",
+      "family": "Warehouse and freight",
+      "asset_type": "40ft container",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A159",
+      "family": "Warehouse and freight",
+      "asset_type": "reefer container",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A160",
+      "family": "Warehouse and freight",
+      "asset_type": "reefer plug rack",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A161",
+      "family": "Warehouse and freight",
+      "asset_type": "flat rack",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A162",
+      "family": "Warehouse and freight",
+      "asset_type": "twistlock",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A163",
+      "family": "Warehouse and freight",
+      "asset_type": "cargo lashing",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A164",
+      "family": "Warehouse and freight",
+      "asset_type": "container chassis",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A165",
+      "family": "Warehouse and freight",
+      "asset_type": "cable drum",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A166",
+      "family": "Warehouse and freight",
+      "asset_type": "cargo cradle",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A167",
+      "family": "Warehouse and freight",
+      "asset_type": "tarpaulin",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A168",
+      "family": "Warehouse and freight",
+      "asset_type": "steel section bundle",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A169",
+      "family": "Warehouse and freight",
+      "asset_type": "cargo inspection bench",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A170",
+      "family": "Warehouse and freight",
+      "asset_type": "loading canopy",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A171",
+      "family": "Warehouse and freight",
+      "asset_type": "yard barrier",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A172",
+      "family": "Warehouse and freight",
+      "asset_type": "cargo office cabin",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A173",
+      "family": "Engineering and waste",
+      "asset_type": "workbench",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A174",
+      "family": "Engineering and waste",
+      "asset_type": "tool cabinet",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A175",
+      "family": "Engineering and waste",
+      "asset_type": "compressor",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A176",
+      "family": "Engineering and waste",
+      "asset_type": "hose reel",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A177",
+      "family": "Engineering and waste",
+      "asset_type": "pipe rack",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A178",
+      "family": "Engineering and waste",
+      "asset_type": "valve assembly",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A179",
+      "family": "Engineering and waste",
+      "asset_type": "bunded tank",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A180",
+      "family": "Engineering and waste",
+      "asset_type": "spill pallet",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A181",
+      "family": "Engineering and waste",
+      "asset_type": "substation fence",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A182",
+      "family": "Engineering and waste",
+      "asset_type": "transformer cabinet",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A183",
+      "family": "Engineering and waste",
+      "asset_type": "electrical feeder box",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A184",
+      "family": "Engineering and waste",
+      "asset_type": "gas meter cage",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A185",
+      "family": "Engineering and waste",
+      "asset_type": "waste skip",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A186",
+      "family": "Engineering and waste",
+      "asset_type": "covered industrial bin",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A187",
+      "family": "Engineering and waste",
+      "asset_type": "wheelie bin",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A188",
+      "family": "Engineering and waste",
+      "asset_type": "scrap bin",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A189",
+      "family": "Engineering and waste",
+      "asset_type": "recycling cage",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A190",
+      "family": "Engineering and waste",
+      "asset_type": "marine waste container",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A191",
+      "family": "Engineering and waste",
+      "asset_type": "waste compound gate",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A192",
+      "family": "Engineering and waste",
+      "asset_type": "screening panels",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A193",
+      "family": "Engineering and waste",
+      "asset_type": "spill kit",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A194",
+      "family": "Engineering and waste",
+      "asset_type": "spare tyre rack",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A195",
+      "family": "Engineering and waste",
+      "asset_type": "welding screen",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A196",
+      "family": "Engineering and waste",
+      "asset_type": "inspection pit cover",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A197",
+      "family": "Engineering and waste",
+      "asset_type": "service ladder",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A198",
+      "family": "Engineering and waste",
+      "asset_type": "maintenance labels",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A199",
+      "family": "Rail and heritage",
+      "asset_type": "rail section",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A200",
+      "family": "Rail and heritage",
+      "asset_type": "sleepers",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A201",
+      "family": "Rail and heritage",
+      "asset_type": "ballast",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A202",
+      "family": "Rail and heritage",
+      "asset_type": "buffer stop",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A203",
+      "family": "Rail and heritage",
+      "asset_type": "rail loading platform",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A204",
+      "family": "Rail and heritage",
+      "asset_type": "rail canopy",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A205",
+      "family": "Rail and heritage",
+      "asset_type": "wagon",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A206",
+      "family": "Rail and heritage",
+      "asset_type": "retired rail spur",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A207",
+      "family": "Rail and heritage",
+      "asset_type": "hydraulic pump house",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A208",
+      "family": "Rail and heritage",
+      "asset_type": "accumulator tower",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A209",
+      "family": "Rail and heritage",
+      "asset_type": "caisson recess",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A210",
+      "family": "Rail and heritage",
+      "asset_type": "dry dock block",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A211",
+      "family": "Rail and heritage",
+      "asset_type": "vessel cradle",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A212",
+      "family": "Rail and heritage",
+      "asset_type": "slipway rail",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A213",
+      "family": "Rail and heritage",
+      "asset_type": "repair gantry",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A214",
+      "family": "Rail and heritage",
+      "asset_type": "heritage interpretation panel",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A215",
+      "family": "Rail and heritage",
+      "asset_type": "repaired masonry",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A216",
+      "family": "Rail and heritage",
+      "asset_type": "old industrial machinery",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A217",
+      "family": "Waterfront and freighter",
+      "asset_type": "mooring bollards",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A218",
+      "family": "Waterfront and freighter",
+      "asset_type": "fenders",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A219",
+      "family": "Waterfront and freighter",
+      "asset_type": "fairleads",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A220",
+      "family": "Waterfront and freighter",
+      "asset_type": "mooring ropes",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A221",
+      "family": "Waterfront and freighter",
+      "asset_type": "water ladder",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A222",
+      "family": "Waterfront and freighter",
+      "asset_type": "lifebuoy",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A223",
+      "family": "Waterfront and freighter",
+      "asset_type": "rescue signs",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A224",
+      "family": "Waterfront and freighter",
+      "asset_type": "shore power",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A225",
+      "family": "Waterfront and freighter",
+      "asset_type": "shore water cabinet",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A226",
+      "family": "Waterfront and freighter",
+      "asset_type": "dock crane rail",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A227",
+      "family": "Waterfront and freighter",
+      "asset_type": "dock crane",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A228",
+      "family": "Waterfront and freighter",
+      "asset_type": "cargo jib crane",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A229",
+      "family": "Waterfront and freighter",
+      "asset_type": "tug",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A230",
+      "family": "Waterfront and freighter",
+      "asset_type": "work barge",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A231",
+      "family": "Waterfront and freighter",
+      "asset_type": "hull bow",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A232",
+      "family": "Waterfront and freighter",
+      "asset_type": "hull stern",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A233",
+      "family": "Waterfront and freighter",
+      "asset_type": "hatch cover",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A234",
+      "family": "Waterfront and freighter",
+      "asset_type": "hatch coaming",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A235",
+      "family": "Waterfront and freighter",
+      "asset_type": "deck scupper",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A236",
+      "family": "Waterfront and freighter",
+      "asset_type": "deck vent",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A237",
+      "family": "Waterfront and freighter",
+      "asset_type": "winch",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A238",
+      "family": "Waterfront and freighter",
+      "asset_type": "capstan",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A239",
+      "family": "Waterfront and freighter",
+      "asset_type": "anchor chain",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A240",
+      "family": "Waterfront and freighter",
+      "asset_type": "crew door",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A241",
+      "family": "Waterfront and freighter",
+      "asset_type": "bridge glazing",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A242",
+      "family": "Waterfront and freighter",
+      "asset_type": "radar",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A243",
+      "family": "Waterfront and freighter",
+      "asset_type": "mast",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A244",
+      "family": "Waterfront and freighter",
+      "asset_type": "navigation light",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A245",
+      "family": "Waterfront and freighter",
+      "asset_type": "funnel",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A246",
+      "family": "Waterfront and freighter",
+      "asset_type": "lifeboat",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A247",
+      "family": "Waterfront and freighter",
+      "asset_type": "davit",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A248",
+      "family": "Waterfront and freighter",
+      "asset_type": "gangway deck",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A249",
+      "family": "Waterfront and freighter",
+      "asset_type": "gangway guardrail",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A250",
+      "family": "Waterfront and freighter",
+      "asset_type": "gangway landing plate",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A251",
+      "family": "Waterfront and freighter",
+      "asset_type": "ship toe board",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A252",
+      "family": "Waterfront and freighter",
+      "asset_type": "deck anti-slip finish",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A253",
+      "family": "Waterfront and freighter",
+      "asset_type": "draft marks",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A254",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "transition mesh",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A255",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "90 degree vert extension",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A256",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "coping tube",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A257",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "coping end cap",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A258",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "halfpipe flat bottom",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A259",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "quarterpipe",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A260",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "bowl shallow end",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A261",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "spherical pocket",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A262",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "spine",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A263",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "hip",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A264",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "bank",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A265",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "roller",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A266",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "manual pad",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A267",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "ledge stone cap",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A268",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "grind rail",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A269",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "stairs",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A270",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "wallride curved entry",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A271",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "retaining wall quarter",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A272",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "loading bank",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A273",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "roof skate deck",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A274",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "container bank",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A275",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "ship deck bank",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A276",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "loop fixture",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A277",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "access deck",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A278",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "recovery apron",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A279",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "bypass",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A280",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "rideable collision surface",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A281",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "landing marker",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A282",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "spectator ledge",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A283",
+      "family": "Skate geometry and integrated architecture",
+      "asset_type": "route sign",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A284",
+      "family": "Lighting and living detail",
+      "asset_type": "road lamp column",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A285",
+      "family": "Lighting and living detail",
+      "asset_type": "pedestrian lamp",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A286",
+      "family": "Lighting and living detail",
+      "asset_type": "flood mast",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A287",
+      "family": "Lighting and living detail",
+      "asset_type": "wall luminaire",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A288",
+      "family": "Lighting and living detail",
+      "asset_type": "loading light",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A289",
+      "family": "Lighting and living detail",
+      "asset_type": "feeder cabinet",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A290",
+      "family": "Lighting and living detail",
+      "asset_type": "CCTV camera",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A291",
+      "family": "Lighting and living detail",
+      "asset_type": "cable clip",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A292",
+      "family": "Lighting and living detail",
+      "asset_type": "junction box",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A293",
+      "family": "Lighting and living detail",
+      "asset_type": "inspection sticker",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A294",
+      "family": "Lighting and living detail",
+      "asset_type": "weathered notice",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A295",
+      "family": "Lighting and living detail",
+      "asset_type": "poster",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A296",
+      "family": "Lighting and living detail",
+      "asset_type": "graffiti layers",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A297",
+      "family": "Lighting and living detail",
+      "asset_type": "oil stain",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A298",
+      "family": "Lighting and living detail",
+      "asset_type": "tyre scuff",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A299",
+      "family": "Lighting and living detail",
+      "asset_type": "wheel mark",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A300",
+      "family": "Lighting and living detail",
+      "asset_type": "rust streak",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A301",
+      "family": "Lighting and living detail",
+      "asset_type": "salt residue",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A302",
+      "family": "Lighting and living detail",
+      "asset_type": "moss",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A303",
+      "family": "Lighting and living detail",
+      "asset_type": "weed crack",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A304",
+      "family": "Lighting and living detail",
+      "asset_type": "grass verge",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A305",
+      "family": "Lighting and living detail",
+      "asset_type": "hardy shrub",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A306",
+      "family": "Lighting and living detail",
+      "asset_type": "street tree",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A307",
+      "family": "Lighting and living detail",
+      "asset_type": "puddle decal",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A308",
+      "family": "Lighting and living detail",
+      "asset_type": "patched brick",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A309",
+      "family": "Lighting and living detail",
+      "asset_type": "replacement slab",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A310",
+      "family": "Lighting and living detail",
+      "asset_type": "distant cranes",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A311",
+      "family": "Lighting and living detail",
+      "asset_type": "distant sheds",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A312",
+      "family": "Lighting and living detail",
+      "asset_type": "distant ships",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A313",
+      "family": "Lighting and living detail",
+      "asset_type": "ambient gulls sound",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A314",
+      "family": "Lighting and living detail",
+      "asset_type": "industrial ambience",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    },
+    {
+      "id": "A315",
+      "family": "Lighting and living detail",
+      "asset_type": "footstep surface audio",
+      "quantity": "derive from surveyed placement anchors",
+      "status": "audit existing / reuse / source or author",
+      "placement_rule": "attach to actual functional host; keep pedestrian, service and stunt clearances; preserve licensed source and exact collision intent",
+      "licensing": "record original or redistributable license and attribution; no unverified paid or private models"
+    }
+  ]
+}
