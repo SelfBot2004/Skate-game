@@ -1,0 +1,1143 @@
+{
+  "schema_version": 1,
+  "status": "placement_catalogue_not_instantiated",
+  "scope": "BD04 expanded port; reuse existing accepted assets before creating new",
+  "groups": [
+    {
+      "id": "arrival",
+      "name": "Entrance, security and parking",
+      "placement_rule": "Use actual parking polygons and access aisles; park vehicles inside bays with correct wheel contact and varied occupancy. No vehicle props in through routes.",
+      "assets": [
+        {
+          "id": "arrival_01",
+          "name": "gatehouse intercom",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_02",
+          "name": "visitor barrier and raised island",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_03",
+          "name": "port wayfinding sign",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_04",
+          "name": "staff badge reader",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_05",
+          "name": "visitor sign-in notice",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_06",
+          "name": "staff parking marked bays",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_07",
+          "name": "visitor parking bays",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_08",
+          "name": "accessible parking and transfer aisle",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_09",
+          "name": "EV chargers with cable stowage",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_10",
+          "name": "cycle shelter and racks",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_11",
+          "name": "motorcycle parking",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_12",
+          "name": "wheel stops only outside skate lines",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_13",
+          "name": "parking pay or permit sign where justified",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_14",
+          "name": "parked hatchbacks and estates",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_15",
+          "name": "parked staff vans",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_16",
+          "name": "HGV waiting area",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_17",
+          "name": "weighbridge booth and display",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "arrival_18",
+          "name": "roadside verge and boundary fence",
+          "placement_status": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "streets",
+      "name": "Roads and pedestrian infrastructure",
+      "placement_rule": "Anchor to approved road/path network, terrain low points, junctions and furniture strips. No random drains or posts in clear footway or skate runout.",
+      "assets": [
+        {
+          "id": "streets_01",
+          "name": "kerb runs and curved returns",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_02",
+          "name": "paired dropped kerbs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_03",
+          "name": "context-appropriate tactile paving",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_04",
+          "name": "pavement slabs and expansion joints",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_05",
+          "name": "kerbside drainage gullies",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_06",
+          "name": "flush manhole covers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_07",
+          "name": "utility inspection covers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_08",
+          "name": "linear channel drains",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_09",
+          "name": "road crown and crossfall",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_10",
+          "name": "patch-repaired asphalt",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_11",
+          "name": "worn road markings",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_12",
+          "name": "give-way markings and signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_13",
+          "name": "yellow parking restriction markings where appropriate",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_14",
+          "name": "low-speed road hump where justified",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_15",
+          "name": "street name signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_16",
+          "name": "bollards with reflective strips",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_17",
+          "name": "pedestrian guardrail where justified",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_18",
+          "name": "road lighting columns",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_19",
+          "name": "pedestrian-scale lights",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_20",
+          "name": "lighting feeder cabinets",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_21",
+          "name": "verges and planted islands",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_22",
+          "name": "bus stop or staff shuttle shelter if route exists",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_23",
+          "name": "pedestrian direction signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_24",
+          "name": "crossing landing areas",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_25",
+          "name": "surface transition thresholds",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "streets_26",
+          "name": "drainage outfall with protected edge",
+          "placement_status": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "admin",
+      "name": "Administration and staff welfare",
+      "placement_rule": "Place at actual doors, facades, roof drainage paths and welfare courtyards; reserve accessible entrance and emergency exits.",
+      "assets": [
+        {
+          "id": "admin_01",
+          "name": "reception glazing and opening doors where accessible",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_02",
+          "name": "office windows blinds and interior silhouettes",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_03",
+          "name": "building number plaques",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_04",
+          "name": "visitor notice board",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_05",
+          "name": "fire exit signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_06",
+          "name": "external stairs and handrails",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_07",
+          "name": "door access keypad",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_08",
+          "name": "staff smoking shelter",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_09",
+          "name": "canteen picnic tables",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_10",
+          "name": "benches",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_11",
+          "name": "litter and recycling bins",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_12",
+          "name": "planters and low planting",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_13",
+          "name": "bike repair point",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_14",
+          "name": "parcel delivery drop",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_15",
+          "name": "air conditioning units",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_16",
+          "name": "roof vents",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_17",
+          "name": "rainwater downpipes and hoppers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_18",
+          "name": "external taps",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_19",
+          "name": "meter boxes",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_20",
+          "name": "first aid and assembly point signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_21",
+          "name": "locker-room frosted glazing",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_22",
+          "name": "cleaner trolley in service alcove",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "admin_23",
+          "name": "employee walkway canopy",
+          "placement_status": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouses and loading docks",
+      "placement_rule": "Align equipment to bay geometry, parked trailer positions, canopy and building services; keep truck swept paths and skating lanes clear.",
+      "assets": [
+        {
+          "id": "warehouse_01",
+          "name": "roller shutters varied open and closed",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_02",
+          "name": "dock shelter seals",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_03",
+          "name": "dock leveller plates",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_04",
+          "name": "rubber dock bumpers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_05",
+          "name": "wheel chocks in parked loading positions",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_06",
+          "name": "bay numbers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_07",
+          "name": "loading status lights",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_08",
+          "name": "height clearance signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_09",
+          "name": "personnel doors",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_10",
+          "name": "warehouse canopy",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_11",
+          "name": "steel protective bollards",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_12",
+          "name": "pallet stacks",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_13",
+          "name": "wrapped pallets",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_14",
+          "name": "empty pallet cages",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_15",
+          "name": "parked forklift with forks down",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_16",
+          "name": "pallet jack",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_17",
+          "name": "safety barrier rails",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_18",
+          "name": "fire hose cabinets",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_19",
+          "name": "yard drain channels",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_20",
+          "name": "service door gutters",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_21",
+          "name": "roof rainwater pipes",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_22",
+          "name": "roof skylights",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_23",
+          "name": "ventilation ducts",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_24",
+          "name": "industrial wall lighting",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_25",
+          "name": "parked tractor unit and trailer",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "warehouse_26",
+          "name": "empty trailer bay",
+          "placement_status": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "freight",
+      "name": "Container and freight operations",
+      "placement_rule": "Use loading plan and realistic container alignment; avoid active cargo lanes and route envelopes; secure all elevated skateable platforms.",
+      "assets": [
+        {
+          "id": "freight_01",
+          "name": "20-foot shipping containers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_02",
+          "name": "40-foot shipping containers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_03",
+          "name": "reefer containers and plug bank",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_04",
+          "name": "container identification and warning labels",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_05",
+          "name": "twistlocks and lashings",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_06",
+          "name": "flat-rack cargo",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_07",
+          "name": "secured cable drums",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_08",
+          "name": "freight tarpaulins",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_09",
+          "name": "container chassis",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_10",
+          "name": "parked reach stacker",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_11",
+          "name": "parked terminal tractor",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_12",
+          "name": "painted stacking slots",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_13",
+          "name": "yard equipment inspection station",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_14",
+          "name": "gantry crane tracks",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_15",
+          "name": "cargo office cabin",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_16",
+          "name": "weighing and dispatch signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_17",
+          "name": "cargo seals and tags",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_18",
+          "name": "fuel or equipment cabinet in protected area",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_19",
+          "name": "empty loading spaces",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "freight_20",
+          "name": "yard floodlight masts",
+          "placement_status": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "Maintenance and services",
+      "placement_rule": "Cluster by task and utilities; place hazardous or machinery equipment behind believable boundaries.",
+      "assets": [
+        {
+          "id": "engineering_01",
+          "name": "workshop tool cabinets",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_02",
+          "name": "parked service trolley",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_03",
+          "name": "workbench glimpses",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_04",
+          "name": "compressor enclosure",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_05",
+          "name": "coiled hose",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_06",
+          "name": "welding screens in retired service bay",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_07",
+          "name": "pipe racks",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_08",
+          "name": "valve assemblies",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_09",
+          "name": "electrical substation fence",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_10",
+          "name": "transformer cabinets",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_11",
+          "name": "gas meter cage",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_12",
+          "name": "bunded storage tanks",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_13",
+          "name": "oil drum spill pallets",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_14",
+          "name": "waste skips",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_15",
+          "name": "scrap metal bin",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_16",
+          "name": "recycling cages",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_17",
+          "name": "locked chemical storage exterior",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_18",
+          "name": "service ladder with controlled access",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_19",
+          "name": "inspection pit covers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_20",
+          "name": "spare tyres",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_21",
+          "name": "equipment parts crates",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "engineering_22",
+          "name": "maintenance signage",
+          "placement_status": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "quay",
+      "name": "Waterfront and harbour",
+      "placement_rule": "Tie to berth, edge, tide datum and vessel mooring geometry; no water edge stunt landings.",
+      "assets": [
+        {
+          "id": "quay_01",
+          "name": "mooring bollards",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_02",
+          "name": "rubber quay fenders",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_03",
+          "name": "tidal stains on quay wall",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_04",
+          "name": "water ladders",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_05",
+          "name": "lifebuoy stations",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_06",
+          "name": "rescue signage",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_07",
+          "name": "quay edge guardrails in public areas",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_08",
+          "name": "protected working berth boundary",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_09",
+          "name": "crane rails and cable trenches",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_10",
+          "name": "shore power cabinets",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_11",
+          "name": "hose connection points",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_12",
+          "name": "mooring ropes",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_13",
+          "name": "navigation lights",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_14",
+          "name": "harbour depth or berth signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_15",
+          "name": "gangway safety rails",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_16",
+          "name": "gangway landing plates",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_17",
+          "name": "pier light columns",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_18",
+          "name": "rust streaks beneath fittings",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_19",
+          "name": "seaweed at tidal zone",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_20",
+          "name": "waterfront seating inland of barriers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_21",
+          "name": "drain outfalls",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "quay_22",
+          "name": "tug and work barge as existing scenery",
+          "placement_status": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "ship",
+      "name": "Boardable freighter details",
+      "placement_rule": "Fit to actual deck layout; preserve longitudinal clear path, gangway, exits and stunt approach; avoid clutter.",
+      "assets": [
+        {
+          "id": "ship_01",
+          "name": "hatch covers and coamings",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_02",
+          "name": "deck drain scuppers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_03",
+          "name": "deck anti-slip texture",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_04",
+          "name": "bollards and fairleads",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_05",
+          "name": "winches and capstans",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_06",
+          "name": "anchor chain protected zone",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_07",
+          "name": "deck vents and goose necks",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_08",
+          "name": "pipe runs outside skate lanes",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_09",
+          "name": "lifeboat or rescue boat",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_10",
+          "name": "davits",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_11",
+          "name": "bridge windows and wipers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_12",
+          "name": "navigation mast and radar",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_13",
+          "name": "funnel and exhausts",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_14",
+          "name": "deck floodlights",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_15",
+          "name": "crew doors and stairs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_16",
+          "name": "guardrails and toe boards",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_17",
+          "name": "lifebuoys",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_18",
+          "name": "fire equipment boxes",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_19",
+          "name": "cargo lashing points",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_20",
+          "name": "container corner castings",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_21",
+          "name": "draft marks and hull name",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_22",
+          "name": "rust and salt-weathering",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_23",
+          "name": "deck directional signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "ship_24",
+          "name": "shore connection cabinet",
+          "placement_status": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "stunt",
+      "name": "Skating-specific dressing",
+      "placement_rule": "Place beside entries and spectator/maintenance zones, never in takeoff, air, landing or recovery corridor.",
+      "assets": [
+        {
+          "id": "stunt_01",
+          "name": "coping end caps",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_02",
+          "name": "stunt difficulty signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_03",
+          "name": "wayfinding at route splits",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_04",
+          "name": "bench outside landing",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_05",
+          "name": "deck stairs and return ramp signs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_06",
+          "name": "rubber or concrete expansion strips flush to travel",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_07",
+          "name": "maintenance access panels",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_08",
+          "name": "floodlight posts outside air envelopes",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_09",
+          "name": "low barriers separating public path",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_10",
+          "name": "graffiti layers on appropriate walls",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_11",
+          "name": "wheel scuffs at coping and approaches",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_12",
+          "name": "worn painted route markers",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_13",
+          "name": "spectator ledge behind protection",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "stunt_14",
+          "name": "water station near plaza",
+          "placement_status": "survey_required"
+        }
+      ]
+    },
+    {
+      "id": "landscape",
+      "name": "Atmosphere and lived-in surfaces",
+      "placement_rule": "Use surface/material masks and plausible environmental causes; no scattered collision debris on ride lines.",
+      "assets": [
+        {
+          "id": "landscape_01",
+          "name": "grass in cracks outside ride lines",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_02",
+          "name": "weeds at fence bases",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_03",
+          "name": "moss in damp corners",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_04",
+          "name": "small hardy shrubs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_05",
+          "name": "trees near staff areas",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_06",
+          "name": "windblown litter in non-riding corners",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_07",
+          "name": "puddle decals at low spots",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_08",
+          "name": "oil stains near workshop bays",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_09",
+          "name": "tyre marks in truck turning areas",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_10",
+          "name": "rust beneath steel fixings",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_11",
+          "name": "faded paint on old bollards",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_12",
+          "name": "patched brickwork",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_13",
+          "name": "replacement pavement slabs",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_14",
+          "name": "salt deposits on waterfront surfaces",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_15",
+          "name": "bird droppings on selected roof edges",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_16",
+          "name": "old stickers on cabinets",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_17",
+          "name": "weathered posters on noticeboards",
+          "placement_status": "survey_required"
+        },
+        {
+          "id": "landscape_18",
+          "name": "clean newer repairs contrasting old surfaces",
+          "placement_status": "survey_required"
+        }
+      ]
+    }
+  ],
+  "asset_type_count": 213
+}
