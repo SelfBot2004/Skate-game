@@ -1,0 +1,6 @@
+Super Low Poly Container — Designed By Jonathan — CC BY 4.0
+https://sketchfab.com/3d-models/super-low-poly-container-01c9733c805d425a8c463333c1e0bbfc
+https://creativecommons.org/licenses/by/4.0/
+Changes: scaled to existing Breakwater Docks container dimensions; instances mirror original collision bounds. Original GLB untouched.
+
+Rev D: dimensions fitted, batched and tinted; original GLB unchanged.

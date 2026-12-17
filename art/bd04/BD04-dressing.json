@@ -1,0 +1,410 @@
+{
+  "props": [
+    {
+      "id": "D01",
+      "kind": "gate sign",
+      "x": -10,
+      "z": -86,
+      "yaw_deg": 0,
+      "placement_rule": "verify footprint and camera before lock"
+    },
+    {
+      "id": "D02",
+      "kind": "bollard pair",
+      "x": -25,
+      "z": -70,
+      "yaw_deg": 0,
+      "placement_rule": "verify footprint and camera before lock"
+    },
+    {
+      "id": "D04",
+      "kind": "cable reel",
+      "x": -56,
+      "z": 20,
+      "yaw_deg": 0,
+      "placement_rule": "verify footprint and camera before lock"
+    },
+    {
+      "id": "D05",
+      "kind": "bin cluster",
+      "x": -11,
+      "z": 94,
+      "yaw_deg": 0,
+      "placement_rule": "verify footprint and camera before lock"
+    },
+    {
+      "id": "D06",
+      "kind": "bollard pair",
+      "x": 77,
+      "z": -82,
+      "yaw_deg": 0,
+      "placement_rule": "verify footprint and camera before lock"
+    },
+    {
+      "id": "D07",
+      "kind": "parked van",
+      "x": 13.0,
+      "z": -85,
+      "yaw_deg": 90,
+      "placement_rule": "verify footprint and camera before lock",
+      "adjustment": "centered on P01"
+    },
+    {
+      "id": "D08",
+      "kind": "parked car",
+      "x": 23.0,
+      "z": -85,
+      "yaw_deg": 90,
+      "placement_rule": "verify footprint and camera before lock",
+      "adjustment": "centered on P05"
+    },
+    {
+      "id": "D09",
+      "kind": "parked car",
+      "x": 28.0,
+      "z": -85,
+      "yaw_deg": 90,
+      "placement_rule": "verify footprint and camera before lock",
+      "adjustment": "centered on P07"
+    },
+    {
+      "id": "D10",
+      "kind": "gate cabinet",
+      "x": -4,
+      "z": -86,
+      "yaw_deg": 0,
+      "placement_rule": "verify footprint and camera before lock"
+    }
+  ],
+  "lamps": [
+    {
+      "id": "L01",
+      "x": -13.49,
+      "z": -45.66,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": -13.206,
+      "lit_z": -40.264
+    },
+    {
+      "id": "L02",
+      "x": -24.61,
+      "z": -25.97,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": -29.793,
+      "lit_z": -27.472
+    },
+    {
+      "id": "L03",
+      "x": -25.56,
+      "z": -5.11,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": -30.943,
+      "lit_z": -4.62
+    },
+    {
+      "id": "L04",
+      "x": -24.91,
+      "z": 18.38,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": -30.311,
+      "lit_z": 18.349
+    },
+    {
+      "id": "L05",
+      "x": -24.24,
+      "z": 42.66,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": -21.218,
+      "lit_z": 38.19
+    },
+    {
+      "id": "L06",
+      "x": 0.43,
+      "z": 38.71,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": 0.621,
+      "lit_z": 44.11
+    },
+    {
+      "id": "L07",
+      "x": 25.54,
+      "z": 42.69,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": 22.568,
+      "lit_z": 38.179
+    },
+    {
+      "id": "L08",
+      "x": 25.77,
+      "z": 17.82,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": 31.164,
+      "lit_z": 17.949
+    },
+    {
+      "id": "L09",
+      "x": 35.75,
+      "z": -5.3,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": 30.357,
+      "lit_z": -5.051
+    },
+    {
+      "id": "L10",
+      "x": 24.06,
+      "z": -26.92,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": 29.339,
+      "lit_z": -28.038
+    },
+    {
+      "id": "L11",
+      "x": 14.5,
+      "z": -48.06,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R01",
+      "lit_x": 13.551,
+      "lit_z": -42.741
+    },
+    {
+      "id": "L12",
+      "x": 37.55,
+      "z": -35.42,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R02",
+      "lit_x": 34.25,
+      "lit_z": -39.689
+    },
+    {
+      "id": "L13",
+      "x": 62.15,
+      "z": -47.14,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R02",
+      "lit_x": 59.884,
+      "lit_z": -42.235
+    },
+    {
+      "id": "L14",
+      "x": 81.42,
+      "z": -23.17,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R02",
+      "lit_x": 76.187,
+      "lit_z": -21.852
+    },
+    {
+      "id": "L15",
+      "x": 83.32,
+      "z": 5.26,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R02",
+      "lit_x": 77.924,
+      "lit_z": 5.038
+    },
+    {
+      "id": "L16",
+      "x": 77.19,
+      "z": 33.48,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R02",
+      "lit_x": 72.274,
+      "lit_z": 31.253
+    },
+    {
+      "id": "L17",
+      "x": 59.6,
+      "z": 56.76,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R02",
+      "lit_x": 56.111,
+      "lit_z": 52.634
+    },
+    {
+      "id": "L18",
+      "x": 31.82,
+      "z": 56.09,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R02",
+      "lit_x": 31.387,
+      "lit_z": 61.472
+    },
+    {
+      "id": "L19",
+      "x": 2.98,
+      "z": 55.35,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R02",
+      "lit_x": 6.811,
+      "lit_z": 51.546
+    },
+    {
+      "id": "L20",
+      "x": -56.25,
+      "z": 48.56,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R03",
+      "lit_x": -59.589,
+      "lit_z": 45.543
+    },
+    {
+      "id": "L21",
+      "x": -61.74,
+      "z": 72.25,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R03",
+      "lit_x": -58.618,
+      "lit_z": 69.009
+    },
+    {
+      "id": "L22",
+      "x": -34.75,
+      "z": 67.5,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R03",
+      "lit_x": -33.802,
+      "lit_z": 71.9
+    },
+    {
+      "id": "L23",
+      "x": -8.56,
+      "z": 62.53,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R03",
+      "lit_x": -11.576,
+      "lit_z": 59.192
+    },
+    {
+      "id": "L24",
+      "x": -42.01,
+      "z": -60.98,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R04",
+      "lit_x": -42.174,
+      "lit_z": -56.481
+    },
+    {
+      "id": "L25",
+      "x": -57.05,
+      "z": -68.25,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R04",
+      "lit_x": -61.541,
+      "lit_z": -68.014
+    },
+    {
+      "id": "L26",
+      "x": 2.07,
+      "z": -46.82,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R05",
+      "lit_x": -1.062,
+      "lit_z": -50.053
+    },
+    {
+      "id": "L27",
+      "x": 21.91,
+      "z": -60.38,
+      "height": 7,
+      "kind": "road column",
+      "aim": "toward R05",
+      "lit_x": 21.701,
+      "lit_z": -55.882
+    },
+    {
+      "id": "L28",
+      "x": -94,
+      "z": -45,
+      "height": 12,
+      "kind": "mega flood mast",
+      "aim": "toward adjacent apron",
+      "lit_x": -79,
+      "lit_z": -45
+    },
+    {
+      "id": "L29",
+      "x": -94,
+      "z": 12,
+      "height": 12,
+      "kind": "mega flood mast",
+      "aim": "toward adjacent apron",
+      "lit_x": -79,
+      "lit_z": 12
+    },
+    {
+      "id": "L30",
+      "x": -94,
+      "z": 48,
+      "height": 12,
+      "kind": "mega flood mast",
+      "aim": "toward adjacent apron",
+      "lit_x": -79,
+      "lit_z": 48
+    },
+    {
+      "id": "L31",
+      "x": 83,
+      "z": 44,
+      "height": 10,
+      "kind": "apron flood mast",
+      "aim": "toward adjacent apron",
+      "lit_x": 76,
+      "lit_z": 47
+    },
+    {
+      "id": "L32",
+      "x": 41,
+      "z": -83,
+      "height": 6,
+      "kind": "parking column",
+      "aim": "toward adjacent apron",
+      "lit_x": 34,
+      "lit_z": -81
+    }
+  ],
+  "held": {
+    "D03": "S04",
+    "D11": "needs road decal/surface attachment",
+    "D12": "needs road decal/surface attachment",
+    "D13": "needs road decal/surface attachment",
+    "D14": "needs facade anchor",
+    "D15": "needs facade anchor",
+    "D16": "S18"
+  }
+}

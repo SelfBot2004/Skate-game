@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://examples/map_assets/pumpworks_preview.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/pumpworks_spillway.gd" id="2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMaterial"]
+sky_top_color = Color(0.28, 0.42, 0.6, 1)
+sky_horizon_color = Color(0.72, 0.76, 0.8, 1)
+ground_horizon_color = Color(0.48, 0.47, 0.43, 1)
+
+[sub_resource type="Sky" id="PreviewSky"]
+sky_material = SubResource("SkyMaterial")
+
+[sub_resource type="Environment" id="PreviewEnvironment"]
+background_mode = 2
+sky = SubResource("PreviewSky")
+ambient_light_source = 3
+ambient_light_color = Color(0.76, 0.82, 0.9, 1)
+ambient_light_energy = 0.48
+
+[node name="PumpworksAssetPreview" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Spillway" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("PreviewEnvironment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-53, -28, 0)
+light_energy = 0.9
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(139, 117, -151)
+current = true
+fov = 57.0
+far = 650.0

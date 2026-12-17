@@ -1,0 +1,2 @@
+Worn Brick Wall — Poly Haven; original CC0 material: https://polyhaven.com/a/worn_brick_wall
+Only the diffuse image is used. Publisher file worn_brick_wall_diff_1k.jpg (MD5 17f8d2555ab15093c27e08a5f12397ac); resized to 512x512, saturation and value adapted to the local palette, stored as harbour_brick_diffuse.jpg. Material and facade meshes in SkateLab are original.
