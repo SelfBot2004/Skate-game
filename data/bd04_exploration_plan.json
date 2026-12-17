@@ -1,10 +1,10 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "status": "design_inventory_not_runtime_placement",
   "existing_map": "BD-04 Rev D",
   "proposed_land_envelope_m": [
-    400,
-    400
+    450,
+    450
   ],
   "preserve_existing_footprint_m": [
     194,
@@ -26,7 +26,7 @@
     "static_moored": true,
     "physical_access_required": true
   },
-  "feature_count": 69,
+  "feature_count": 158,
   "zones": [
     {
       "id": "admin",
@@ -67,6 +67,70 @@
           "name": "accessible plaza approach and skate bypass",
           "status": "proposed",
           "placement": "survey_required"
+        },
+        {
+          "id": "admin_7",
+          "name": "three-height curved plaza ledge",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "admin_8",
+          "name": "recessed brick-wall bank",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "admin_9",
+          "name": "stair-gap with adjacent rolling bypass",
+          "category": "air",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "admin_10",
+          "name": "low slanted plinth manual",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "admin_11",
+          "name": "perimeter seat-wall grind",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "admin_12",
+          "name": "split-level entrance hip",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "admin_13",
+          "name": "covered arcade flatground pocket",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "admin_14",
+          "name": "landscaped terrace bank-to-ledge",
+          "category": "combo",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
         }
       ]
     },
@@ -109,6 +173,70 @@
           "name": "curved garden path rollers",
           "status": "proposed",
           "placement": "survey_required"
+        },
+        {
+          "id": "staff_7",
+          "name": "rounded courtyard pocket bowl",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "staff_8",
+          "name": "back-to-back low spine",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "staff_9",
+          "name": "garden retaining-wall quarter",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "staff_10",
+          "name": "wave-shaped concrete seating edge",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "staff_11",
+          "name": "sunken courtyard roll-in and exit bank",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "staff_12",
+          "name": "canteen terrace manual drop",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "staff_13",
+          "name": "shelter-side slappy curb",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "staff_14",
+          "name": "low pumpable landscaped berm",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
         }
       ]
     },
@@ -163,6 +291,102 @@
           "name": "wide roof-to-yard return bank",
           "status": "proposed",
           "placement": "survey_required"
+        },
+        {
+          "id": "warehouse_9",
+          "name": "recessed dock-wall vert quarter",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_10",
+          "name": "paired loading-bay bank gap",
+          "category": "air",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_11",
+          "name": "roof ridge hip transfer",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_12",
+          "name": "roof-level wall pocket quarter",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_13",
+          "name": "warehouse-to-annex optional roof gap",
+          "category": "air",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_14",
+          "name": "covered transit shed spine",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_15",
+          "name": "retired loading-dock stair rail",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_16",
+          "name": "interior wall-to-bank corner",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_17",
+          "name": "mezzanine edge manual",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_18",
+          "name": "sloping roof apron roller",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_19",
+          "name": "warehouse wallride with curved entry and exit",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "warehouse_20",
+          "name": "wide dock-to-ground bank with ledge choice",
+          "category": "combo",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
         }
       ]
     },
@@ -217,6 +441,94 @@
           "name": "container alley roller line",
           "status": "proposed",
           "placement": "survey_required"
+        },
+        {
+          "id": "freight_9",
+          "name": "two-tier container staircase ledge",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_10",
+          "name": "container canyon wall bank",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_11",
+          "name": "container-roof sloped bridge",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_12",
+          "name": "retired flat-rack platform manual",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_13",
+          "name": "protected container-end pocket quarter",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_14",
+          "name": "paired low loading blocks with optional gap",
+          "category": "air",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_15",
+          "name": "long sorting-platform down ledge",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_16",
+          "name": "container top hip into bank",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_17",
+          "name": "ground-level container alley slappy rail",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_18",
+          "name": "raised cargo inspection platform bank",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "freight_19",
+          "name": "diagonal freight terrace manual",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
         }
       ]
     },
@@ -265,6 +577,78 @@
           "name": "covered workshop manual pad",
           "status": "proposed",
           "placement": "survey_required"
+        },
+        {
+          "id": "engineering_8",
+          "name": "retired pipe rack low rail combo",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "engineering_9",
+          "name": "workshop retaining-wall curved quarter",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "engineering_10",
+          "name": "maintenance trench bridge manual",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "engineering_11",
+          "name": "reclaimed service ramp channel hip",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "engineering_12",
+          "name": "old inspection pit banked pocket with solid floor",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "engineering_13",
+          "name": "fabricated steel spine in retired test bay",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "engineering_14",
+          "name": "banked service terrace corner",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "engineering_15",
+          "name": "steel platform to concrete bank transfer",
+          "category": "combo",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "engineering_16",
+          "name": "covered repair-bay flatground line",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
         }
       ]
     },
@@ -313,6 +697,78 @@
           "name": "quay-side transfer hip",
           "status": "proposed",
           "placement": "survey_required"
+        },
+        {
+          "id": "waterfront_8",
+          "name": "inland floodwall quarterpipe pocket",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "waterfront_9",
+          "name": "long protected seawall-side manual ledge",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "waterfront_10",
+          "name": "terraced lookout banks",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "waterfront_11",
+          "name": "wide quay promenade pumping chicane",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "waterfront_12",
+          "name": "former crane plinth bank-to-ledge",
+          "category": "combo",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "waterfront_13",
+          "name": "inland drainage-channel shallow bank crossing",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "waterfront_14",
+          "name": "sheltered dockside hip",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "waterfront_15",
+          "name": "quay access ramp manual strip",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "waterfront_16",
+          "name": "retired pier-side wallride with inland runout",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
         }
       ]
     },
@@ -367,6 +823,86 @@
           "name": "low-speed bypass and recovery apron",
           "status": "proposed",
           "placement": "survey_required"
+        },
+        {
+          "id": "extreme_9",
+          "name": "opposing vert quarter transfer option",
+          "category": "air",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "extreme_10",
+          "name": "big-air catch-to-quarter return",
+          "category": "combo",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "extreme_11",
+          "name": "deep bowl shallow satellite pocket",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "extreme_12",
+          "name": "rounded bowl hip",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "extreme_13",
+          "name": "oververt pocket experimental fixture",
+          "category": "experimental",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "extreme_14",
+          "name": "offset spine-to-quarter transfer",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "extreme_15",
+          "name": "wide banked speed-building turn",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "extreme_16",
+          "name": "low roller approach choice",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "extreme_17",
+          "name": "coping stall practice strip",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "extreme_18",
+          "name": "medium vert progression halfpipe",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
         }
       ]
     },
@@ -439,6 +975,102 @@
           "name": "stern return route",
           "status": "proposed",
           "placement": "survey_required"
+        },
+        {
+          "id": "ship_12",
+          "name": "forecastle step-up bank with return",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_13",
+          "name": "bow-side curved pocket quarter",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_14",
+          "name": "hatch-to-hatch optional transfer",
+          "category": "air",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_15",
+          "name": "cargo hatch perimeter low ledge",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_16",
+          "name": "protected deck alley slappy rail",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_17",
+          "name": "low container roof manual strip",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_18",
+          "name": "cargo deck spine linking quarters",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_19",
+          "name": "aft accommodation wall bank",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_20",
+          "name": "stern terrace hip",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_21",
+          "name": "raised lookout manual pad with guard separation",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_22",
+          "name": "retired cargo deck shallow bowl pocket",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "ship_23",
+          "name": "midship deck roller pair",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
         }
       ]
     },
@@ -493,6 +1125,86 @@
           "name": "optional elevated crossing",
           "status": "proposed",
           "placement": "survey_required"
+        },
+        {
+          "id": "connectors_9",
+          "name": "underpass retaining-wall curved bank",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "connectors_10",
+          "name": "switchback landing manual pad",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "connectors_11",
+          "name": "bridge approach hip",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "connectors_12",
+          "name": "banked alley exit",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "connectors_13",
+          "name": "pedestrian plaza low slappy curb",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "connectors_14",
+          "name": "terraced slope diagonal ledge",
+          "category": "technical",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "connectors_15",
+          "name": "covered walkway side bank",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "connectors_16",
+          "name": "landscape pumpable S-turn",
+          "category": "flow",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "connectors_17",
+          "name": "low step-down with rolling alternative",
+          "category": "air",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
+        },
+        {
+          "id": "connectors_18",
+          "name": "raised path side pocket quarter",
+          "category": "transition",
+          "status": "proposed_candidate",
+          "placement": "survey_required",
+          "requires_clear_approach_and_exit": true
         }
       ]
     }
@@ -584,5 +1296,89 @@
       "physical_continuous_bypass_required": true,
       "status": "proposed"
     }
-  ]
+  ],
+  "alternative_land_envelope_m": [
+    500,
+    400
+  ],
+  "hero_attractions": [
+    {
+      "id": "mega_air",
+      "name": "Mega air and giant retaining-wall quarter",
+      "features": [
+        "extreme_1",
+        "extreme_3"
+      ],
+      "note": "Preserve existing 15m ramp; link only after landing analysis; giant quarter may be a separate connected branch."
+    },
+    {
+      "id": "vert",
+      "name": "Mega vert halfpipe",
+      "features": [
+        "extreme_2"
+      ]
+    },
+    {
+      "id": "sphere",
+      "name": "Deep vert bowl and spherical pocket",
+      "features": [
+        "extreme_5"
+      ]
+    },
+    {
+      "id": "ship",
+      "name": "Boardable freighter stunt circuit",
+      "features": [
+        "ship_2",
+        "ship_5",
+        "ship_7",
+        "ship_9"
+      ]
+    },
+    {
+      "id": "roof",
+      "name": "Warehouse rooftop transfer run",
+      "features": [
+        "warehouse_3",
+        "warehouse_4",
+        "warehouse_8"
+      ]
+    },
+    {
+      "id": "loading",
+      "name": "Loading dock launch and transfer district",
+      "features": [
+        "warehouse_1",
+        "warehouse_2",
+        "warehouse_7"
+      ]
+    },
+    {
+      "id": "container",
+      "name": "Container canyon",
+      "features": [
+        "freight_1",
+        "freight_3",
+        "freight_4"
+      ]
+    },
+    {
+      "id": "loop",
+      "name": "Experimental loop-de-loop",
+      "features": [
+        "extreme_6"
+      ],
+      "note": "Isolated until inverted contact validated, with bypass."
+    }
+  ],
+  "density_rules": {
+    "status": "design gates, not validated placement",
+    "prioritize": "natural architecture and multifunctional lines; place hero attractions apart",
+    "target_medium_lines": "20–35 connected named routes or spots, not standalone object quota",
+    "quiet_space": "keep clear open circulation and visual breathing room; never fill leftover space just to reach count",
+    "placement_gate": "candidate must have approach, recovery, optional bypass where needed, plausible purpose and distinct gameplay value; merge or omit redundant candidates",
+    "ship_gate": "fit to actual deck footprint and freeboard; no overlapping features or blocked exits; candidates are alternatives when needed",
+    "speed_gate": "measure approach speed and ballistic/contact envelope at intended difficulty; preserve existing landings",
+    "safety": "no active loading or vehicle swept path, exposed water-edge landing, or obstructed public/fire access"
+  }
 }
