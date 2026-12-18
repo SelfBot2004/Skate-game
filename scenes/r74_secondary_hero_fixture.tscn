@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/r74_secondary_hero_fixture.gd" id="1"]
+[node name="SecondaryHeroFixture" type="Node3D"]
+script = ExtResource("1")
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(-245, 360, 420)
+rotation_degrees = Vector3(-65, 0, 0)
+current = true
+far = 1500.0
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55,-30,0)
+shadow_enabled = true
