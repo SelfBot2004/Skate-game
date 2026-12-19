@@ -1,0 +1,103 @@
+{
+    "checks": 14,
+    "errors": [],
+    "fixture": "res://examples/breakwater_r74/e02_lower_join/EastClosedRoadLinksQA.tscn",
+    "scope": "static source witnesses, not automated travel, camera activation, elapsed playtest or release approval",
+    "witnesses": [
+        {
+            "eye_station_m": 137.0,
+            "eye_x_y_z_m": [
+                -15.1552858352661,
+                2.00839996337891,
+                -47.1656684875488
+            ],
+            "first_visibility_collider": null,
+            "road": "E01",
+            "scope": "previously unbuilt Customs join s140.25\u2013146.25",
+            "suggested_fov_deg": 67,
+            "target_station_m": 143.25,
+            "target_x_y_z_m": [
+                -9.24892997741699,
+                0.932299971580505,
+                -44.6236381530762
+            ],
+            "witness": "customs_join"
+        },
+        {
+            "eye_station_m": 147.75,
+            "eye_x_y_z_m": [
+                -5.24858808517456,
+                1.96795010566711,
+                -42.3617057800293
+            ],
+            "first_visibility_collider": null,
+            "road": "E01",
+            "scope": "previously unbuilt quay join s151.25\u2013154.25",
+            "suggested_fov_deg": 67,
+            "target_station_m": 152.75,
+            "target_x_y_z_m": [
+                -0.188787698745728,
+                0.896000027656555,
+                -41.7294502258301
+            ],
+            "witness": "quay_join"
+        },
+        {
+            "eye_station_m": 162.0,
+            "eye_x_y_z_m": [
+                8.5029125213623,
+                1.92900002002716,
+                -38.6147651672363
+            ],
+            "first_visibility_collider": "E01Section01EndHold",
+            "road": "E01",
+            "scope": "actual terminal, not a through exit",
+            "suggested_fov_deg": 67,
+            "target_station_m": 170.25,
+            "target_x_y_z_m": [
+                15.6126680374146,
+                0.777480006217957,
+                -34.7712860107422
+            ],
+            "witness": "quay_far_hold"
+        },
+        {
+            "eye_station_m": 13.0,
+            "eye_x_y_z_m": [
+                35.1612739562988,
+                1.79739999771118,
+                -19.7361660003662
+            ],
+            "first_visibility_collider": null,
+            "road": "E02",
+            "scope": "E02 is an independent trial, not accessed through E01",
+            "suggested_fov_deg": 67,
+            "target_station_m": 19.625,
+            "target_x_y_z_m": [
+                38.7781867980957,
+                0.722124993801117,
+                -14.1356410980225
+            ],
+            "witness": "e02_lower_join"
+        },
+        {
+            "eye_station_m": 25.5,
+            "eye_x_y_z_m": [
+                39.7987670898438,
+                1.78999996185303,
+                -8.40599536895752
+            ],
+            "first_visibility_collider": "E02LowerJoinEndHold",
+            "road": "E02",
+            "scope": "actual terminal, not through J17",
+            "suggested_fov_deg": 67,
+            "target_station_m": 31.0,
+            "target_x_y_z_m": [
+                41.4358863830566,
+                0.690400004386902,
+                -3.24542427062988
+            ],
+            "witness": "e02_far_hold"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/east_wayfinding/EastClosedRoadWayfindingQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/east_quay_portal/east_quay_portal.gd" id="2"]
+
+[node name="EastQuayPortalQA" instance=ExtResource("1")]
+metadata/status = "CLOSED_E01_QUAY_RETURN_SPAWN_ONLY_NO_CONNECTION"
+
+[node name="QuayReturnPortal" type="Node3D" parent="."]
+script = ExtResource("2")

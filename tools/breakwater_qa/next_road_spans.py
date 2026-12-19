@@ -103,11 +103,11 @@ def registered_buffers(traffic):
     return result
 
 
-def screen():
+def screen(ledger_override=None, layouts=None, min_length=MIN_LENGTH):
     traffic = get("R7_2_Traffic_and_Detail_Register.json")
     plan = get("Breakwater_Docks_Masterplan_R7_1.json")
     overlay = get("R7_4_Integration_and_Stunt_Register.json")
-    ledger = get("R74_Road_Staging_Public_Handoff.json")
+    ledger = get("R74_Road_Staging_Public_Handoff.json") if ledger_override is None else ledger_override
     profiles = {r["id"]:r["stations_m_x_z_y"] for r in get("Breakwater_Docks_R7_1_Terrain_and_Levels.json")["road_profiles"]}
     profiles.update({r["id"]:r["stations_m_x_z_y"] for r in overlay["terrain_profile_overrides"]})
     spatial = {}
@@ -151,9 +151,9 @@ def screen():
                                                if g is not None else ["INVALID_SECTION"])
             bridge.append(item)
 
-        for layout,(extra_left,extra_right) in LAYOUTS.items():
+        for layout,(extra_left,extra_right) in (LAYOUTS if layouts is None else layouts).items():
             for a,b in intervals_complement(station_limit, holds+stage):
-                if b-a < MIN_LENGTH + 2*CAP:
+                if b-a < min_length + 2*CAP:
                     continue
                 n = math.ceil((b-a)/STEP)
                 station = [a+(b-a)*j/n for j in range(n+1)]
@@ -171,7 +171,7 @@ def screen():
                         lo,hi = station[good_from],station[j]
                         s0,s1 = math.ceil((lo+CAP)*4)/4, math.floor((hi-CAP)*4)/4
                         good_from = None
-                        if s1-s0 < MIN_LENGTH:
+                        if s1-s0 < min_length:
                             continue
                         formation = geometry(profile,s0-CAP,s1+CAP,width+extra_left,width+extra_right,.10)
                         if formation is None:

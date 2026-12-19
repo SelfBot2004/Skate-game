@@ -1,0 +1,45 @@
+{
+    "bidirectional_barrier_rays": 108,
+    "center_xz_m": [
+        26.0,
+        -29.0
+    ],
+    "checks": 913,
+    "controlled_roads": [
+        "E01",
+        "E02",
+        "E04"
+    ],
+    "failures": [],
+    "panel_center_separation_m": 21.8928813934326,
+    "panels": [
+        {
+            "bidirectional_hits": 54,
+            "center_xz_m": [
+                15.6126680374146,
+                -34.7712860107422
+            ],
+            "depth_m": 0.180000007152557,
+            "margin_from_surveyed_j16_8m_reservation_m": 3.79294586181641,
+            "panel": "E01Section01EndHold",
+            "physical_width_m": 12.62
+        },
+        {
+            "bidirectional_hits": 54,
+            "center_xz_m": [
+                33.3260955810547,
+                -21.9053344726562
+            ],
+            "depth_m": 0.180000007152557,
+            "margin_from_surveyed_j16_8m_reservation_m": 2.06988906860352,
+            "panel": "E02LowerJoinStartHold",
+            "physical_width_m": 10.84
+        }
+    ],
+    "protected_columns": 797,
+    "protected_floor_owners": {
+        "MacroFormationCollision": 797
+    },
+    "radius_m": 8.0,
+    "scope": "held geometry witness only; does not approve road use, walking bypasses, rider duration or release"
+}

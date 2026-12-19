@@ -170,6 +170,14 @@ untracked or locally modified Python/JSON ledger inputs. It does **not**
 certify native collision or rider behavior. Use `--check-head` for an
 already committed change in a checkout that includes its parent.
 
+For a fresh list of independent full-asphalt opportunities, run
+`/usr/bin/python3 tools/breakwater_qa/live_road_opportunities.py`.
+It reads the latest tested road ledger rather than re-suggesting already
+built stretches. The length threshold is adjustable; alternative shoulder
+layouts can describe the same stretch and must not be summed. Short gaps
+between existing caps and shared grades at loading entrances still need
+site-specific design: this command is not a splice, crossing or native gate.
+
 ## Acceptance and counting
 
 - **Roads:** count unique, newly tested full-hard surveyed chainage. Keep

@@ -32,6 +32,24 @@ columns, 1,053 capsule-clear locations and 20 retained barrier rays.
 This is a 70 m verification of already-built footway, not new length
 and not evidence of player route completion.
 
+## Recovery and rehearsal aids
+
+- The [east-quay recovery preview](../../../examples/breakwater_r74/east_quay_portal/README.md)
+  adds a distinct inward-facing entry at E01 s166.75, 3.34 m before the
+  existing far stop. All 116 native checks passed, including a deliberate
+  obstructed-spawn rejection and exact co-mounted signs/holds. The short
+  stock run made 1.252 m of progress with one raw ground-contact flag.
+  This is not acceptance for a full ride.
+- The [rehearsal witness sheet](EAST_REHEARSAL_WITNESSES.md) checks five
+  world-space anchors and the two separate route-end caps. It's source
+  evidence, not an actual camera, player control, or rendered screenshot.
+
+The E02 west-side footway passed [4,236 native
+checks](EAST_E02_WEST_FOOTWAY_CLEARANCE.md) across s10.8–30.2, including
+603 clear standing capsule locations, roughly 119 mm true kerb reveal,
+and opposed barrier rays. This is floor/edge clearance only; it changes
+no access and does not add length.
+
 ## Playtest acceptance
 
 1. Mount the east route fixture once, preserve the same world/collider owner

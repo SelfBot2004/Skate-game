@@ -178,6 +178,22 @@
         "file": "docs/breakwater-docks/qa/e06-p72-approach-native.json",
         "object": "native"
       }
+    },
+    {
+      "road": "N02",
+      "new_s_m": [
+        16.75,
+        19.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n02-early-join-native.json",
+        "object": "native",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n02-early-join-native.json",
+        "object": "native"
+      }
     }
   ],
   "junctions": [

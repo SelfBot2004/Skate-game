@@ -13,8 +13,10 @@ separate opt-in test scenes, not updates to the playable build.
 
 Start from the [road and path workflow](docs/breakwater-docks/qa/ROAD_PATH_WORKFLOW.md)
 and [reproducible surveyed queue](docs/breakwater-docks/qa/road-path-workflow-status.json).
-Keep review work and tested public handoffs moving independently, without
-counting closed split fixtures as ordinary map completion.
+The [live road ledger](docs/breakwater-docks/qa/road-link-pass-progress.json)
+is the source for current road length, not the older staging checkpoint
+below. It counts tested sections once across separate fixtures; that
+does not make them one connected or playable map.
 
 ## Run from the repository root
 
@@ -26,7 +28,7 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 1,174.65 m in 36 documented spans across 12 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+The [historical staging checkpoint](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) recorded 1,174.65 m in 36 documented spans across 12 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 

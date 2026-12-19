@@ -1,0 +1,28 @@
+{
+  "checks": 4236,
+  "entry": "res://examples/breakwater_r74/e02_lower_join/EastClosedRoadLinksQA.tscn",
+  "failure_count": 0,
+  "failures": [],
+  "kerb_ray_count": 402,
+  "kerb_reveal_mm": [
+    118.761390447617,
+    118.946075439453
+  ],
+  "longitudinal_grade_max_pct": 0.535854337518145,
+  "max_crossfall_pct": 1.50117729649399,
+  "max_floor_delta_mm": 0.131040811538696,
+  "native_footway_supports": 1005,
+  "opposed_cap_rays": 16,
+  "road_span_m": [
+    10.0,
+    31.0
+  ],
+  "route_geometry_modified": false,
+  "standing_clearance_capsules": 603,
+  "status": "ACTIVE_EAST_HOST_E02_WEST_FOOTWAY_AND_KERB_ENVELOPE_ONLY",
+  "tested_base": "6317c1b",
+  "tested_footway_s_m": [
+    10.8,
+    30.2
+  ]
+}

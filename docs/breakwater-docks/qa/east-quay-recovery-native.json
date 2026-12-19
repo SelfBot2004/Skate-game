@@ -1,0 +1,26 @@
+{
+  "status": "CLOSED_STANDALONE_SPAWN_SUPPORT",
+  "base_public": "6317c1b",
+  "fixture": "res://examples/breakwater_r74/east_quay_portal/EastQuayPortalQA.tscn",
+  "portal_id": "e01-quay-recovery",
+  "native": {
+    "checks": 116,
+    "failure_count": 0,
+    "failures": [],
+    "far_stop_standoff_m": 3.34,
+    "max_floor_delta_mm": 0.00733137130737305,
+    "min_floor_normal_y": 0.999792039394379,
+    "raw_grounded_flags_in_initial_105_ticks": 1,
+    "rider_controls_unmodified": true,
+    "short_stock_initial_progress_m": 1.25152266025543,
+    "spawn_obstruction_rejected": true,
+    "station_m": 166.75,
+    "support_rays": 18,
+    "unregistered_portals_blocked": true
+  },
+  "constraints": [
+    "Wayfinding and native end barriers co-mounted and unchanged.",
+    "Short inward stock reset/runout only; one raw grounded-state flag remains.",
+    "No cross-route traversal, new road, default build or Android QA."
+  ]
+}

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/k702_promenade/K702PromenadeQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/k702_finish/k702_finish.gd" id="finish"]
+
+[node name="K702FinishQA" instance=ExtResource("base")]
+
+[node name="SurveyAxisFinish" type="Node" parent="."]
+script = ExtResource("finish")

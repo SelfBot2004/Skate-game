@@ -1,0 +1,44 @@
+{
+  "base": "316c855",
+  "entry": "res://examples/breakwater_r74/n02_early_join/N02EarlyJoinQA.tscn",
+  "independent_plan": {
+    "checked_plan_reserves": 850,
+    "exact_polygon_count": 15,
+    "footprint_m2": 32.220641,
+    "footprint_sha256": "2289421b7767383b98925a3d1828c1b0d4f04b18b3e8425b00b5bf7fd7163836",
+    "minimum_clearance_gate_m": 0.4,
+    "nearest_m": {
+      "K3-13": 4.012177,
+      "L-N02-01": 1.76547
+    },
+    "new_gap_station_m": [
+      16.75,
+      19.75
+    ],
+    "new_length_m": 3.0,
+    "passes": true,
+    "status": "NATIVE_JOIN_FORMATION_FOOTPRINT_ONLY"
+  },
+  "native": {
+    "all_other_caps": 82,
+    "checks": 1758,
+    "continuous_hard_m": 62.5,
+    "failure_count": 0,
+    "failures": [],
+    "hard_station_m": [
+      9.75,
+      72.25
+    ],
+    "interior_cap_shots": 10,
+    "max_floor_delta_mm": 0.562727451324463,
+    "native_floor_samples": 864,
+    "new_cut_polygons": 15,
+    "new_hard_m": 3.0,
+    "new_station_m": [
+      16.75,
+      19.75
+    ],
+    "outside_cap_rays": 20
+  },
+  "status": "CAPPED_NATIVE_N02_JOIN_NO_PROTECTED_ROUTES_OPENED"
+}

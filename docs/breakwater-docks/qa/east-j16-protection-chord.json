@@ -1,0 +1,8 @@
+{
+  "status": "JUNCTION_HOLD_NOT_A_ROUTABLE_CONNECTION",
+  "exact_native_panel_gap_m": 21.892881,
+  "straight_chord_min_distance_to_j16_center_m": 1.43488,
+  "j16_radius_m": 8.0,
+  "protected_disk_intrusion_depth_m": 6.56512,
+  "explanatory_scope": "A straight test-link between existing closures intersects a planned hold; no physical or graph link is generated."
+}
