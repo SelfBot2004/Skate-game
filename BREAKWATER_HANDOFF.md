@@ -182,6 +182,32 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   r401_central_terminal_guard 9.75 36.5 2.75 --unbraked-hold
 ```
 
+The [directional contact study](docs/breakwater-docks/qa/e06-contact-observations.json)
+repeated all 48 stock outcomes unchanged. All 230 flags occurred uphill on
+a measured +0.256–0.347% grade. In 198 shared one-metre bins matched by trial
+phase, target speed and lateral offset, 209 flags occurred uphill and none
+downhill. Of 144 braking-trial flags, 139 occurred before braking. None of
+the 224 coast/brake flags moved more than 0.098 mm away from the previous
+floor plane. The other six coincided with the held barrier. This narrows
+the problem to near-contact uphill travel, not a large physical lift or a
+fault exclusive to braking; it does not establish the engine cause.
+
+Append `--trace-contact-grade` to the E06 stock command above and save
+stdout as `/tmp/e06-grade.log` (stock exit 1 is expected). The separate
+negative test checks both grade directions on E06 and a true drop onto a
+lower slab of the same collider. Stock and the existing opt-in contact
+helper produce byte-identical traces for all eight ollies and that drop.
+These are controls only; the helper was not enabled for the stock trial
+and the road remains closed.
+
+```sh
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_rolling_contact_negative_gate.gd -- --e06-workshop \
+  >/tmp/e06-negative.log
+python3 tools/breakwater_qa/e06_contact_observations.py /tmp/e06-grade.log \
+  --negative-log /tmp/e06-negative.log
+```
+
 ### N01 lower freight approach (separate fixture)
 
 **21.75 m** of capped road at s80.50–102.25, with 7.3 m of asphalt

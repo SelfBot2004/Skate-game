@@ -1,18 +1,20 @@
 extends SceneTree
 const Rider=preload("res://scripts/rider.gd")
 var issues: Array[String]=[]
+var workshop := "--e06-workshop" in OS.get_cmdline_user_args()
 func _initialize() -> void:
 	call_deferred("run")
 func frame() -> void:
 	await physics_frame
 	await process_frame
 func run() -> void:
-	var scene = load("res://examples/breakwater_r74/BreakwaterR74ExpandedQA.tscn").instantiate()
+	var path := "res://examples/breakwater_r74/BreakwaterR74E06WorkshopClosedQA.tscn" if workshop else "res://examples/breakwater_r74/BreakwaterR74ExpandedQA.tscn"
+	var scene = load(path).instantiate()
 	root.add_child(scene)
-	var road: Node3D = scene.get_node("Street")
-	var surface: StaticBody3D = road.get_node("E01 | crowned freight carriageway/Collision")
+	var road: Node3D = scene.get_node("R74Terrain" if workshop else "Street")
+	var surface: StaticBody3D = road.get_node("E06WorkshopCarriageway/Collision" if workshop else "E01 | crowned freight carriageway/Collision")
 	var summaries: Array[Dictionary] = []
-	for origin: float in [27.0,41.4]:
+	for origin: float in ([16.0,29.0] if workshop else [27.0,41.4]):
 		for side: float in [-1.25,1.25]:
 			for direction: float in [-1.0,1.0]:
 				var a := await ollie(road,surface,origin,side,direction,false)
@@ -33,7 +35,7 @@ func run() -> void:
 	var drop_ok: bool = a.trace == b.trace and b.air_frames > 10 and b.landed_lower
 	if not drop_ok:
 		issues.append("actual drop masked or did not complete")
-	print("E01_NEGATIVE_CONTROLS ",JSON.stringify({"issues":issues,"ollies":summaries,"drop":{"air_frames":b.air_frames,"landed_lower":b.landed_lower,"byte_identical":a.trace==b.trace,"passed":drop_ok}}))
+	print("E06_NEGATIVE_CONTROLS " if workshop else "E01_NEGATIVE_CONTROLS ",JSON.stringify({"issues":issues,"ollies":summaries,"drop":{"air_frames":b.air_frames,"landed_lower":b.landed_lower,"byte_identical":a.trace==b.trace,"passed":drop_ok}}))
 	quit(0 if issues.is_empty() else 1)
 
 func setup(start: Vector3, heading: Vector3, speed: float, surface: StaticBody3D, enabled: bool) -> SkateRider:
@@ -54,8 +56,18 @@ func stamp(r: SkateRider) -> Array:
 	return [r.position.x,r.position.y,r.position.z,r.velocity.x,r.velocity.y,r.velocity.z,r.is_on_floor(),r.is_on_wall()]
 
 func ollie(road: Node3D,surface: StaticBody3D,s: float,u: float,dir: float,enabled: bool) -> Dictionary:
-	var p: Vector3 = road.sample_position(s,u,road.road_height(s,u)+.302)
-	var q: Vector3 = road.sample_position(s+dir*.5,u,0.0)
+	var p: Vector3
+	var q: Vector3
+	if workshop:
+		var center: Vector3 = road.call("r401_central_center_at",s)
+		var right: Vector2 = road.call("r401_central_right_at",s)
+		p=Vector3(center.x+u*right.x,float(road.call("r401_central_surface_y",s,u))+.302,center.z+u*right.y)
+		var next: Vector3 = road.call("r401_central_center_at",s+dir*.5)
+		var next_right: Vector2 = road.call("r401_central_right_at",s+dir*.5)
+		q=next+u*Vector3(next_right.x,0,next_right.y)
+	else:
+		p=road.sample_position(s,u,road.road_height(s,u)+.302)
+		q=road.sample_position(s+dir*.5,u,0.0)
 	var heading := Vector3(q.x-p.x,0,q.z-p.z).normalized()
 	var r := await setup(p,heading,2.6,surface,enabled)
 	var y0 := r.position.y

@@ -19,6 +19,7 @@ var guard_group: StringName
 var unbraked_hold := false
 var qa_contact_assist := false
 var trace_contact_inputs := false
+var trace_contact_grade := false
 
 func _initialize() -> void:
 	call_deferred("run")
@@ -30,7 +31,8 @@ func step() -> void:
 func run() -> void:
 	var args := OS.get_cmdline_user_args()
 	unbraked_hold = "--unbraked-hold" in args
-	trace_contact_inputs = "--trace-contact-inputs" in args
+	trace_contact_grade = "--trace-contact-grade" in args
+	trace_contact_inputs = "--trace-contact-inputs" in args or trace_contact_grade
 	if args.size()<7:
 		printerr("required: scene center_method right_method pavement_node guard_group [start_s end_s or start_prop end_prop or vector_span -] [half_width] [--wide]")
 		quit(2)
@@ -174,7 +176,7 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 	var start_s := s
 	var h := ground(start,4.,-4.)
 	if h.is_empty() or h.collider!=paving:
-		return {"name":name,"kind":kind,"pass":false,"errors":["no actual surveyed ground at start"]}
+		var result := {"name":name,"kind":kind,"pass":false,"errors":["no actual surveyed ground at start"]}
 	var r := Rider.new()
 	if qa_contact_assist:
 		r.rolling_contact_surface = paving
@@ -219,6 +221,7 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 	var braked_speed := -1.0
 	var time_at_guard := -1
 	var settled_guard_frames := 0
+	var grade_trace: Array[Array] = []
 
 	for i in (2300 if kind=="brake" else 620):
 		var p := closest(r.global_position,s)
@@ -254,6 +257,13 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 		var support := ground(finish,1.0,-1.6,[r.get_rid()])
 		if support.is_empty(): off_body["no native ground"]=true
 		elif support.collider!=paving: off_body[body_label(support.collider)]=true
+		if trace_contact_grade:
+			var slope_heading := line_heading(s,dir)
+			var grade: Variant = -100.*support.normal.dot(slope_heading)/support.normal.y if not support.is_empty() and support.normal.y>.5 else null
+			# One observational record per native step; no changes to controller inputs.
+			grade_trace.append([i,s,int(r.is_on_floor()),int(was_grounded),
+				int(throttle_before<0.),grade,int(not support.is_empty() and support.collider==paving),
+				1000.*(finish.y-before.y)])
 		if not r.is_on_floor():
 			floor_losses+=1
 			if trace.size()<600:
@@ -332,7 +342,7 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 	if kind!="held" and not side_contacts.is_empty(): err.append("unexpected sideways or terminal collision")
 	if kind=="brake" and margin<3.25: err.append("did not retain minimum 3.25m stopping margin")
 	if kind=="held" and (not guard or margin<.20): err.append("missed endpoint did not stop at real held barrier")
-	return {"name":name,"kind":kind,"pass":err.is_empty(),"errors":err,"stopped":stopped,
+	var result := {"name":name,"kind":kind,"pass":err.is_empty(),"errors":err,"stopped":stopped,
 		"goal_reached":crossed_goal,"guard_contact":guard,"side_contacts":side_contacts.keys(),"side_trace":side_trace,
 		"peak_mps":peak,"speed_at_brake_mps":braked_speed,"start_s":start_s,
 		"last_xyz":[finish.x,finish.y,finish.z],"end_s":s,"stop_margin_m":margin,
@@ -341,6 +351,9 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 		"off_body":off_body.keys(),"floor_losses":floor_losses,"loss_trace":trace,
 		"wheel_samples":samples,"wheel_ray_misses":wheel_ray_misses,
 		"all_tires_over_5mm":gap_events,"worst_nearest_tire_mm":max_tire if is_finite(max_tire) else null}
+	if trace_contact_grade:
+		result["contact_grade_ticks"]=grade_trace
+	return result
 
 func capsule(r:SkateRider) -> Dictionary:
 	var query := PhysicsTestMotionParameters3D.new()

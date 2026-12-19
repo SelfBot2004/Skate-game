@@ -8,7 +8,7 @@ PREFIX = "CLOSED_SURVEYED_NATIVE_RIDE "
 BASELINE = "docs/breakwater-docks/qa/r401-long-stock.json"
 
 
-def summarize(run, baseline):
+def summarize(run, baseline, pavement="R401CentralCarriageway"):
     keys = ("stock_controller", "qa_contact_assist", "survey_bounds_m",
             "trial_count", "physical_terminal_rays")
     if (run["scene"].removeprefix("res://") != baseline["scene"].removeprefix("res://")
@@ -45,7 +45,7 @@ def summarize(run, baseline):
             "max_world_up_travel_mm": max((d["world_vertical_travel_mm"] for d in data), default=None),
             "prior_plane_normal_travel_mm_range": [min(travel), max(travel)] if travel else None,
             "same_pavement_within_3mm": sum(
-                f["capsule_sweep"].get("floor") == "R401CentralCarriageway"
+                f["capsule_sweep"].get("floor") == pavement
                 and f["capsule_sweep"]["sweep_mm"] <= 3.0 for f in flags
             ),
         }

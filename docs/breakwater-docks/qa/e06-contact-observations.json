@@ -1,0 +1,181 @@
+{
+  "stock_results_matched": 48,
+  "strict_pass": 24,
+  "by_phase": {
+    "coast": {
+      "flags": 80,
+      "following_grounded_tick": 80,
+      "wall_or_ceiling": 0,
+      "previous_upward_velocity": 78,
+      "max_world_up_travel_mm": 0.351309776306152,
+      "prior_plane_normal_travel_mm_range": [
+        -4.81086317449808e-05,
+        0.0477172725368291
+      ],
+      "same_pavement_within_3mm": 80
+    },
+    "brake_approach": {
+      "flags": 139,
+      "following_grounded_tick": 139,
+      "wall_or_ceiling": 0,
+      "previous_upward_velocity": 137,
+      "max_world_up_travel_mm": 0.408530235290527,
+      "prior_plane_normal_travel_mm_range": [
+        -4.97675500810146e-05,
+        0.0974146532826126
+      ],
+      "same_pavement_within_3mm": 139
+    },
+    "brake_applied": {
+      "flags": 5,
+      "following_grounded_tick": 5,
+      "wall_or_ceiling": 0,
+      "previous_upward_velocity": 5,
+      "max_world_up_travel_mm": 0.189900398254395,
+      "prior_plane_normal_travel_mm_range": [
+        -1.54650479089469e-05,
+        0.00599324630456977
+      ],
+      "same_pavement_within_3mm": 5
+    },
+    "held": {
+      "flags": 6,
+      "following_grounded_tick": 6,
+      "wall_or_ceiling": 6,
+      "previous_upward_velocity": 6,
+      "max_world_up_travel_mm": 0.178515911102295,
+      "prior_plane_normal_travel_mm_range": [
+        0.0477016947115771,
+        0.132007320644334
+      ],
+      "same_pavement_within_3mm": 6
+    }
+  },
+  "directions": {
+    "higher": {
+      "all_flags": 0,
+      "flags_with_exact_ground_body": 0,
+      "flags_with_positive_road_grade": 0,
+      "flag_road_grade_pct_range": null,
+      "flag_station_m_range": null,
+      "same_phase_speed_lane_one_m_bins": 198,
+      "matched_bin_ticks": 3541,
+      "matched_bin_flags": 0,
+      "matched_bin_grade_pct_range": [
+        -0.38179896,
+        -0.25844571
+      ]
+    },
+    "lower": {
+      "all_flags": 230,
+      "flags_with_exact_ground_body": 230,
+      "flags_with_positive_road_grade": 230,
+      "flag_road_grade_pct_range": [
+        0.25577494,
+        0.3464728
+      ],
+      "flag_station_m_range": [
+        10.24088669,
+        29.98220062
+      ],
+      "same_phase_speed_lane_one_m_bins": 198,
+      "matched_bin_ticks": 3617,
+      "matched_bin_flags": 209,
+      "matched_bin_grade_pct_range": [
+        0.25899625,
+        0.380545
+      ]
+    }
+  },
+  "negative_controls": {
+    "drop": {
+      "air_frames": 11,
+      "byte_identical": true,
+      "landed_lower": true,
+      "passed": true
+    },
+    "issues": [],
+    "ollies": [
+      {
+        "air_frames": 59,
+        "apex_m": 1.21781831979752,
+        "byte_identical": true,
+        "direction": -1.0,
+        "landed": true,
+        "passed": true,
+        "s": 16.0,
+        "u": -1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21061211824417,
+        "byte_identical": true,
+        "direction": 1.0,
+        "landed": true,
+        "passed": true,
+        "s": 16.0,
+        "u": -1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21799927949905,
+        "byte_identical": true,
+        "direction": -1.0,
+        "landed": true,
+        "passed": true,
+        "s": 16.0,
+        "u": 1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.20998603105545,
+        "byte_identical": true,
+        "direction": 1.0,
+        "landed": true,
+        "passed": true,
+        "s": 16.0,
+        "u": 1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.2179074883461,
+        "byte_identical": true,
+        "direction": -1.0,
+        "landed": true,
+        "passed": true,
+        "s": 29.0,
+        "u": -1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21050101518631,
+        "byte_identical": true,
+        "direction": 1.0,
+        "landed": true,
+        "passed": true,
+        "s": 29.0,
+        "u": -1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21798098087311,
+        "byte_identical": true,
+        "direction": -1.0,
+        "landed": true,
+        "passed": true,
+        "s": 29.0,
+        "u": 1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21002757549286,
+        "byte_identical": true,
+        "direction": 1.0,
+        "landed": true,
+        "passed": true,
+        "s": 29.0,
+        "u": 1.25
+      }
+    ]
+  }
+}
