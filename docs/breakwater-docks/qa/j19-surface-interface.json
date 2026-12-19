@@ -1,0 +1,13 @@
+{
+  "tests": "PASS",
+  "triangles": 8647,
+  "native_macro_formation_gap_to_old_E05_mm": 49.998298,
+  "physical_xz_overlap_old_E05_m2": 0.0,
+  "native_pad_area_m2": 270.305446,
+  "exact_repeated_XZ_y_vertices": 21316,
+  "portal_names": [
+    "east",
+    "north",
+    "south"
+  ]
+}

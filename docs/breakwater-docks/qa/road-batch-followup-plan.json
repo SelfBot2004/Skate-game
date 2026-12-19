@@ -1,0 +1,91 @@
+{
+  "status": "plan checks only, not a native or route-release result",
+  "prior_public_batch_m": 584.75,
+  "new_additive_m": 42.5,
+  "rows": [
+    {
+      "id": "NorthServiceN01S03700",
+      "road": "N01",
+      "hard_s_m": [
+        37.0,
+        44.5
+      ],
+      "section": "maintenance",
+      "evidence": "north_service_phase2.json",
+      "unique_new_m": 7.5,
+      "survey_width_m": 7.3
+    },
+    {
+      "id": "NorthServiceN02S34750",
+      "road": "N02",
+      "hard_s_m": [
+        347.5,
+        355.25
+      ],
+      "section": "maintenance",
+      "evidence": "north_service_phase2.json",
+      "unique_new_m": 7.75,
+      "survey_width_m": 7.3
+    },
+    {
+      "id": "NorthServiceN02S37800",
+      "road": "N02",
+      "hard_s_m": [
+        378.0,
+        384.25
+      ],
+      "section": "maintenance",
+      "evidence": "north_service_phase2.json",
+      "unique_new_m": 6.25,
+      "survey_width_m": 7.3
+    },
+    {
+      "id": "NorthServiceN03S27775",
+      "road": "N03",
+      "hard_s_m": [
+        277.75,
+        286.75
+      ],
+      "section": "maintenance",
+      "evidence": "north_service_phase2.json",
+      "unique_new_m": 9.0,
+      "survey_width_m": 7.3
+    },
+    {
+      "id": "EastExtraE01Verge",
+      "road": "E01",
+      "hard_s_m": [
+        146.25,
+        151.25
+      ],
+      "section": "left",
+      "evidence": "east_spans.json",
+      "unique_new_m": 5.0,
+      "survey_width_m": 7.3
+    },
+    {
+      "id": "EastExtraE05WorkshopEast",
+      "road": "E05",
+      "hard_s_m": [
+        97.75,
+        104.75
+      ],
+      "section": "right",
+      "evidence": "east_spans.json",
+      "unique_new_m": 7.0,
+      "survey_width_m": 7
+    }
+  ],
+  "shared_formation_clearance": {
+    "runtime_candidates": 40,
+    "station_issues": [],
+    "pair_issues": [],
+    "narrowest_pair": [
+      "NorthN02S01975",
+      "N06ServiceBeforeJ14"
+    ],
+    "narrowest_pair_m": 0.473696,
+    "note": "Source QA only; it does not replace curve-native ray, sweeps or clearance tests."
+  },
+  "open_junctions": 0
+}

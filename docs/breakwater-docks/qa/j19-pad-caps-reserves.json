@@ -1,0 +1,60 @@
+{
+  "guard_reservation_pass": true,
+  "caps": {
+    "J19EastPadHold": {
+      "nearest": [
+        {
+          "reservation": "PC18:1",
+          "clearance_m": 22.67605
+        },
+        {
+          "reservation": "PC33:1",
+          "clearance_m": 38.92736
+        },
+        {
+          "reservation": "PC05:1",
+          "clearance_m": 40.76925
+        }
+      ],
+      "tested": 82,
+      "passed": true
+    },
+    "J19NorthPadHold": {
+      "nearest": [
+        {
+          "reservation": "PC18:1",
+          "clearance_m": 28.12624
+        },
+        {
+          "reservation": "PC17:1",
+          "clearance_m": 43.82553
+        },
+        {
+          "reservation": "PC17:2",
+          "clearance_m": 43.82553
+        }
+      ],
+      "tested": 82,
+      "passed": true
+    },
+    "J19SouthPadHold": {
+      "nearest": [
+        {
+          "reservation": "PC18:1",
+          "clearance_m": 29.55648
+        },
+        {
+          "reservation": "PC33:1",
+          "clearance_m": 35.28052
+        },
+        {
+          "reservation": "PC05:1",
+          "clearance_m": 37.29841
+        }
+      ],
+      "tested": 82,
+      "passed": true
+    }
+  },
+  "scope": "6m crossing strips, 8m unrelated junctions; no road or pedestrian opening"
+}

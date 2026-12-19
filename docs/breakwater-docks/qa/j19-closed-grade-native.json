@@ -1,0 +1,15 @@
+{
+  "checks": 27637,
+  "errors": [],
+  "formation_projected_m2": 270.305439766496,
+  "inherited_nonmacro_bodies": 1206,
+  "max_native_control_shift_m": 1.9073486328125e-06,
+  "max_region_height_residual_m": 6.03795051574707e-05,
+  "native_region_rays": 8480,
+  "no_duplicate_floor_columns": 8480,
+  "previous_batch_span_count": 34,
+  "surface_sha256": "9becef24d3f6705ce6b72c193b1b38a7169d4a0712ad1f3fc672e77f152a2e5a",
+  "three_new_caps": 3,
+  "unchanged_protected_control_columns": 492,
+  "unexpected_owners": {}
+}

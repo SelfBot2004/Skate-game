@@ -112,6 +112,11 @@ adds a separate opt-in district fixture with native pavement and closed
 ends. It preserves the default game and holds, and is not another
 claim against the older staged-road ledger.
 
+The [road follow-up and J19 pad](docs/breakwater-docks/qa/ROAD_FOLLOWUP_AND_J19.md)
+add 60.25 m of distinct capped road in a separate fixture and a native
+closed J19 grade pad. J19 does not add credited road length or connect
+any existing approaches; the first road batch and default game stay intact.
+
 ## Continue here
 
 1. Stage only source-valid road sections against the ledger and surveyed reserves. R401 Central and E03 Central now have independent capped fixtures; neither is an accepted connection.

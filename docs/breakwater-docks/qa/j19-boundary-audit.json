@@ -1,0 +1,149 @@
+{
+  "status": "J19_WITNESS_ONLY_NO_NEW_ROUTE_OR_ASPHALT",
+  "shared_portals": {
+    "north": {
+      "road": "E03",
+      "fixture": "E03WestClosedQA",
+      "carried_forward_uncredited_hard_m": [
+        28,
+        69.75
+      ],
+      "exact_portal_station_m": 69.75,
+      "native_xz": [
+        -108.333679199219,
+        89.2612228393555
+      ],
+      "native_right_xz": [
+        0.940890252590179,
+        0.338711589574814
+      ],
+      "native_inward_xz": [
+        0.33871158816382485,
+        -0.9408902486706617
+      ],
+      "native_height_m": 0.648599982261658,
+      "inner_trial_cap_station_m": 69.59,
+      "preserve_exact_outer_cap_station_m": 28.16,
+      "clear_distance_inner_to_outer_cap_m": 41.43
+    },
+    "south": {
+      "road": "E03",
+      "fixture": "E03MidClosedQA",
+      "carried_forward_uncredited_hard_m": [
+        89.5,
+        123.25
+      ],
+      "exact_portal_station_m": 89.5,
+      "native_xz": [
+        -102.597297668457,
+        70.3880615234375
+      ],
+      "native_right_xz": [
+        0.970114469528198,
+        0.2426478266716
+      ],
+      "native_inward_xz": [
+        -0.24264782038988142,
+        0.9701144444136681
+      ],
+      "native_height_m": 0.678300023078918,
+      "inner_trial_cap_station_m": 89.66,
+      "preserve_exact_outer_cap_station_m": 123.09,
+      "clear_distance_inner_to_outer_cap_m": 33.43
+    },
+    "east": {
+      "road": "E05",
+      "fixture": "E05WestRecoveredQA",
+      "carried_forward_uncredited_hard_m": [
+        12.25,
+        27.75
+      ],
+      "exact_portal_station_m": 12.25,
+      "native_xz": [
+        -93.5981369018555,
+        84.4796676635742
+      ],
+      "native_right_xz": [
+        -0.365649431943893,
+        0.930752635002136
+      ],
+      "native_inward_xz": [
+        -0.9307526468020734,
+        -0.3656494365795397
+      ],
+      "native_height_m": 0.62090003490448,
+      "inner_trial_cap_station_m": 12.41,
+      "preserve_exact_outer_cap_station_m": 27.59,
+      "clear_distance_inner_to_outer_cap_m": 15.18
+    }
+  },
+  "gaps": {
+    "E03": {
+      "centerline_boundary_m": [
+        69.75,
+        89.5
+      ],
+      "theoretical_new_hard_m": 19.75,
+      "within_current_chainage_hold_m": 16.0,
+      "not_in_chainage_hold_but_not_route_approved_m": 3.75,
+      "surveyed_intersection_station_m": 79.594337
+    },
+    "E05": {
+      "centerline_boundary_m": [
+        0,
+        12.25
+      ],
+      "theoretical_new_hard_m": 12.25,
+      "within_current_chainage_hold_m": 8.0,
+      "not_in_chainage_hold_but_not_route_approved_m": 4.25,
+      "surveyed_intersection_station_m": 0.0
+    }
+  },
+  "theoretical_centreline_length_sum_m": 32.0,
+  "nearer_assessment": {
+    "asphalt_area_m2": 201.5761,
+    "grade_max_pct": 2.340217,
+    "kerb_walk_portal_witnesses": {
+      "east": {
+        "kerb_and_walk_portal_y_m": {
+          "-3.67": 0.67344987,
+          "-4.56": 0.68679988,
+          "-5.45": 0.70014995,
+          "3.67": 0.67345005,
+          "4.56": 0.6868,
+          "5.45": 0.70014995
+        },
+        "signed_portal_centre_inward_slope_pct": 0.3600121
+      },
+      "north": {
+        "kerb_and_walk_portal_y_m": {
+          "-3.67": 0.70115006,
+          "-4.56": 0.71450001,
+          "-5.45": 0.72785002,
+          "3.67": 0.70114994,
+          "4.56": 0.71450007,
+          "5.45": 0.72785002
+        },
+        "signed_portal_centre_inward_slope_pct": 0.1599789
+      },
+      "south": {
+        "kerb_and_walk_portal_y_m": {
+          "-3.67": 0.73084998,
+          "-4.56": 0.74420005,
+          "-5.45": 0.75755012,
+          "3.67": 0.73084992,
+          "4.56": 0.74420005,
+          "5.45": 0.75755006
+        },
+        "signed_portal_centre_inward_slope_pct": -0.1399517
+      }
+    }
+  },
+  "limits": [
+    "E03 19.75m and E05 12.25m are survey chainage at the exact ports, not native work; 24.0m is expressly held.",
+    "The three original asphalt arms must not be counted again. Preserve the three far/outside caps with identical shape, pose and swept stopping proof.",
+    "A standalone closed QA may test the former inboard guards as removed/replaced only within its own assembly. Main scenes retain all holds.",
+    "The grade fit has 11 pins per arm but does not supply an exact collision-vertex weld, a coplanar-free surface owner or the separate return sidewalk/kerb geometry.",
+    "Angular panel fit, seam and skew diagnostics, actual vehicle swept paths, stock rider continuity and crossing/path native floor preservation are required before route approval."
+  ]
+}

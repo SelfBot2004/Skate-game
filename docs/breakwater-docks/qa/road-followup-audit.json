@@ -1,0 +1,996 @@
+{
+  "baseline": "db03c3a5f3525e0abd6bfebda720a23ceafc2053",
+  "scope": "plan only: no routes, colliders or approvals",
+  "accounting": {
+    "survey": 3833.007,
+    "old_public": 1174.65,
+    "older_opt_in": 40.5,
+    "heavy_new_preview": 584.75,
+    "old_union": 1799.9,
+    "still_not_built": 2033.107,
+    "registered_holds": 663.157,
+    "unbuilt_outside_holds": 1369.95,
+    "claimed_new_nonheld": 0.0
+  },
+  "minimum_independent_hard_span_m": 8.0,
+  "by_road": [
+    {
+      "road": "N01",
+      "heavy_preview_m": 22.75,
+      "fresh_m": 123.544,
+      "still_held_m": 80.294,
+      "outside_hold_m": 43.25,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            35.673,
+            50.744
+          ],
+          "m": 15.071
+        },
+        {
+          "s_m": [
+            236.38,
+            246.0
+          ],
+          "m": 9.62
+        },
+        {
+          "s_m": [
+            54.744,
+            62.615
+          ],
+          "m": 7.871
+        }
+      ]
+    },
+    {
+      "road": "N02",
+      "heavy_preview_m": 62.0,
+      "fresh_m": 178.01,
+      "still_held_m": 63.023,
+      "outside_hold_m": 114.987,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            345.0,
+            394.01
+          ],
+          "m": 49.01
+        },
+        {
+          "s_m": [
+            8.0,
+            19.75
+          ],
+          "m": 11.75
+        },
+        {
+          "s_m": [
+            136.0,
+            147.621
+          ],
+          "m": 11.621
+        }
+      ]
+    },
+    {
+      "road": "N03",
+      "heavy_preview_m": 35.25,
+      "fresh_m": 271.622,
+      "still_held_m": 104.0,
+      "outside_hold_m": 167.622,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            271.0,
+            299.25
+          ],
+          "m": 28.25
+        },
+        {
+          "s_m": [
+            524.482,
+            550.872
+          ],
+          "m": 26.39
+        },
+        {
+          "s_m": [
+            384.0,
+            399.939
+          ],
+          "m": 15.939
+        }
+      ]
+    },
+    {
+      "road": "N04",
+      "heavy_preview_m": 5.5,
+      "fresh_m": 75.365,
+      "still_held_m": 30.362,
+      "outside_hold_m": 45.003,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            110.0,
+            129.77
+          ],
+          "m": 19.77
+        },
+        {
+          "s_m": [
+            26.0,
+            35.0
+          ],
+          "m": 9.0
+        },
+        {
+          "s_m": [
+            133.77,
+            139.0
+          ],
+          "m": 5.23
+        }
+      ]
+    },
+    {
+      "road": "N05",
+      "heavy_preview_m": 56.75,
+      "fresh_m": 108.855,
+      "still_held_m": 0.0,
+      "outside_hold_m": 108.855,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            22.25,
+            47.75
+          ],
+          "m": 25.5
+        },
+        {
+          "s_m": [
+            69.5,
+            92.25
+          ],
+          "m": 22.75
+        },
+        {
+          "s_m": [
+            101.0,
+            121.25
+          ],
+          "m": 20.25
+        }
+      ]
+    },
+    {
+      "road": "N06",
+      "heavy_preview_m": 15.0,
+      "fresh_m": 186.357,
+      "still_held_m": 59.357,
+      "outside_hold_m": 127.0,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            142.0,
+            186.0
+          ],
+          "m": 44.0
+        },
+        {
+          "s_m": [
+            28.0,
+            61.497
+          ],
+          "m": 33.497
+        },
+        {
+          "s_m": [
+            65.497,
+            81.75
+          ],
+          "m": 16.253
+        }
+      ]
+    },
+    {
+      "road": "N07",
+      "heavy_preview_m": 79.0,
+      "fresh_m": 24.24,
+      "still_held_m": 0.0,
+      "outside_hold_m": 24.24,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            0.0,
+            16.25
+          ],
+          "m": 16.25
+        },
+        {
+          "s_m": [
+            72.0,
+            78.25
+          ],
+          "m": 6.25
+        },
+        {
+          "s_m": [
+            101.5,
+            103.24
+          ],
+          "m": 1.74
+        }
+      ]
+    },
+    {
+      "road": "N08",
+      "heavy_preview_m": 25.75,
+      "fresh_m": 97.779,
+      "still_held_m": 32.429,
+      "outside_hold_m": 65.35,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            119.25,
+            159.0
+          ],
+          "m": 39.75
+        },
+        {
+          "s_m": [
+            83.014,
+            93.5
+          ],
+          "m": 10.486
+        },
+        {
+          "s_m": [
+            72.25,
+            79.014
+          ],
+          "m": 6.764
+        }
+      ]
+    },
+    {
+      "road": "N10",
+      "heavy_preview_m": 0.0,
+      "fresh_m": 33.75,
+      "still_held_m": 0.0,
+      "outside_hold_m": 33.75,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            0.0,
+            33.75
+          ],
+          "m": 33.75
+        }
+      ]
+    },
+    {
+      "road": "N11",
+      "heavy_preview_m": 0.0,
+      "fresh_m": 12.5,
+      "still_held_m": 0.0,
+      "outside_hold_m": 12.5,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            0.0,
+            12.5
+          ],
+          "m": 12.5
+        }
+      ]
+    },
+    {
+      "road": "N12",
+      "heavy_preview_m": 39.5,
+      "fresh_m": 45.926,
+      "still_held_m": 0.0,
+      "outside_hold_m": 45.926,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            63.0,
+            85.426
+          ],
+          "m": 22.426
+        },
+        {
+          "s_m": [
+            0.0,
+            16.75
+          ],
+          "m": 16.75
+        },
+        {
+          "s_m": [
+            39.5,
+            46.25
+          ],
+          "m": 6.75
+        }
+      ]
+    },
+    {
+      "road": "E01",
+      "heavy_preview_m": 43.75,
+      "fresh_m": 91.823,
+      "still_held_m": 14.243,
+      "outside_hold_m": 77.58,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            58.394,
+            96.5
+          ],
+          "m": 38.106
+        },
+        {
+          "s_m": [
+            0.0,
+            19.0
+          ],
+          "m": 19.0
+        },
+        {
+          "s_m": [
+            140.25,
+            154.25
+          ],
+          "m": 14.0
+        }
+      ]
+    },
+    {
+      "road": "E02",
+      "heavy_preview_m": 15.75,
+      "fresh_m": 75.402,
+      "still_held_m": 47.0,
+      "outside_hold_m": 28.402,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            145.0,
+            153.68
+          ],
+          "m": 8.68
+        },
+        {
+          "s_m": [
+            178.0,
+            184.152
+          ],
+          "m": 6.152
+        },
+        {
+          "s_m": [
+            17.0,
+            22.25
+          ],
+          "m": 5.25
+        }
+      ]
+    },
+    {
+      "road": "E03",
+      "heavy_preview_m": 19.25,
+      "fresh_m": 110.717,
+      "still_held_m": 67.28,
+      "outside_hold_m": 43.437,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            223.25,
+            234.25
+          ],
+          "m": 11.0
+        },
+        {
+          "s_m": [
+            123.25,
+            130.519
+          ],
+          "m": 7.269
+        },
+        {
+          "s_m": [
+            21.187,
+            28.0
+          ],
+          "m": 6.813
+        }
+      ]
+    },
+    {
+      "road": "E04",
+      "heavy_preview_m": 37.0,
+      "fresh_m": 57.449,
+      "still_held_m": 0.0,
+      "outside_hold_m": 57.449,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            41.25,
+            76.5
+          ],
+          "m": 35.25
+        },
+        {
+          "s_m": [
+            0.0,
+            20.5
+          ],
+          "m": 20.5
+        },
+        {
+          "s_m": [
+            92.75,
+            94.449
+          ],
+          "m": 1.699
+        }
+      ]
+    },
+    {
+      "road": "E05",
+      "heavy_preview_m": 12.25,
+      "fresh_m": 128.9,
+      "still_held_m": 47.071,
+      "outside_hold_m": 81.829,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            42.983,
+            62.21
+          ],
+          "m": 19.227
+        },
+        {
+          "s_m": [
+            95.945,
+            113.188
+          ],
+          "m": 17.243
+        },
+        {
+          "s_m": [
+            170.5,
+            181.9
+          ],
+          "m": 11.4
+        }
+      ]
+    },
+    {
+      "road": "E06",
+      "heavy_preview_m": 0.0,
+      "fresh_m": 39.048,
+      "still_held_m": 0.0,
+      "outside_hold_m": 39.048,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            36.5,
+            65.798
+          ],
+          "m": 29.298
+        },
+        {
+          "s_m": [
+            0.0,
+            9.75
+          ],
+          "m": 9.75
+        }
+      ]
+    },
+    {
+      "road": "R401",
+      "heavy_preview_m": 72.0,
+      "fresh_m": 212.05,
+      "still_held_m": 95.0,
+      "outside_hold_m": 117.05,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            342.169,
+            372.169
+          ],
+          "m": 30.0
+        },
+        {
+          "s_m": [
+            70.5,
+            89.25
+          ],
+          "m": 18.75
+        },
+        {
+          "s_m": [
+            38.75,
+            48.135
+          ],
+          "m": 9.385
+        }
+      ]
+    },
+    {
+      "road": "R402",
+      "heavy_preview_m": 13.5,
+      "fresh_m": 33.133,
+      "still_held_m": 0.0,
+      "outside_hold_m": 33.133,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            0.0,
+            19.25
+          ],
+          "m": 19.25
+        },
+        {
+          "s_m": [
+            32.75,
+            46.633
+          ],
+          "m": 13.883
+        }
+      ]
+    },
+    {
+      "road": "R403",
+      "heavy_preview_m": 19.75,
+      "fresh_m": 34.501,
+      "still_held_m": 23.098,
+      "outside_hold_m": 11.403,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            29.75,
+            39.153
+          ],
+          "m": 9.403
+        },
+        {
+          "s_m": [
+            8.0,
+            10.0
+          ],
+          "m": 2.0
+        }
+      ]
+    },
+    {
+      "road": "R404",
+      "heavy_preview_m": 0.0,
+      "fresh_m": 28.21,
+      "still_held_m": 0.0,
+      "outside_hold_m": 28.21,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            0.0,
+            28.21
+          ],
+          "m": 28.21
+        }
+      ]
+    },
+    {
+      "road": "R405",
+      "heavy_preview_m": 10.0,
+      "fresh_m": 63.926,
+      "still_held_m": 0.0,
+      "outside_hold_m": 63.926,
+      "largest_unscreened_intervals": [
+        {
+          "s_m": [
+            0.0,
+            57.75
+          ],
+          "m": 57.75
+        },
+        {
+          "s_m": [
+            67.75,
+            73.926
+          ],
+          "m": 6.176
+        }
+      ]
+    }
+  ],
+  "secondary_screen": {
+    "raw_variants": 1,
+    "metres_union": 9.0,
+    "simultaneous_greedy_m": 9.0,
+    "simultaneous_greedy_one_or_more_walk_m": 0,
+    "picks": [
+      {
+        "road": "N03",
+        "hard_s_m": [
+          277.75,
+          286.75
+        ],
+        "length_m": 9.0,
+        "layout": "maintenance",
+        "nearest_m": 0.44286,
+        "nearest_id": "P03"
+      }
+    ],
+    "picks_with_walk": [],
+    "primary_work": [
+      {
+        "road": "R405",
+        "raw_s_m": [
+          0.0,
+          57.75
+        ],
+        "raw_m": 57.75,
+        "main_reserve_ids_nearest_m": {
+          "R401": 14.935,
+          "K5-07": 8.961,
+          "K5-06": 8.961,
+          "J25": 8.463,
+          "PC44:1": 7.468,
+          "PC45:1": 4.978,
+          "clear_raw_cells": 1.991,
+          "HEAVY:R405RepairTerraceApproach": 1.991
+        },
+        "major_overlapping_reserve_ids_m": {
+          "R401": 23.399,
+          "PC45:1": 17.922,
+          "PC44:1": 17.922,
+          "K5-06": 10.953,
+          "K5-07": 8.961
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N02",
+        "raw_s_m": [
+          345.0,
+          394.01
+        ],
+        "raw_m": 49.01,
+        "main_reserve_ids_nearest_m": {
+          "clear_raw_cells": 20.792,
+          "K3-20": 17.327,
+          "E02": 5.446,
+          "J07": 2.97,
+          "L-N02-13": 2.475
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-20": 23.267,
+          "J07": 8.416,
+          "E02": 5.941,
+          "L-N02-13": 2.97
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N06",
+        "raw_s_m": [
+          142.0,
+          186.0
+        ],
+        "raw_m": 44.0,
+        "main_reserve_ids_nearest_m": {
+          "K3-16": 30.5,
+          "PC15:1": 8.5,
+          "clear_raw_cells": 4.5,
+          "invalid_curve": 0.5
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-16": 31.0,
+          "PC15:1": 8.5,
+          "PC14:1": 4.5,
+          "L-N06-06": 3.0,
+          "ACC-B10": 2.0
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N08",
+        "raw_s_m": [
+          119.25,
+          159.0
+        ],
+        "raw_m": 39.75,
+        "main_reserve_ids_nearest_m": {
+          "K3-22": 31.303,
+          "K3-23": 6.459,
+          "HEAVY:NorthN08S09350": 1.988
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-23": 38.259,
+          "K5-12": 38.259,
+          "K3-22": 33.291,
+          "PC24:1": 4.472,
+          "PC24:2": 4.472
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "E01",
+        "raw_s_m": [
+          58.394,
+          96.5
+        ],
+        "raw_m": 38.106,
+        "main_reserve_ids_nearest_m": {
+          "K3-04": 26.229,
+          "PC06:1": 3.959,
+          "ACC-B16": 1.98,
+          "ACC-B20": 1.98,
+          "HEAVY:E01Middle": 1.98,
+          "W6-B20": 1.485,
+          "K3-09": 0.495
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-04": 33.652,
+          "W6-B20": 9.403,
+          "PC06:1": 4.949,
+          "PC32:1": 2.969,
+          "W6-B16": 2.969
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "E04",
+        "raw_s_m": [
+          41.25,
+          76.5
+        ],
+        "raw_m": 35.25,
+        "main_reserve_ids_nearest_m": {
+          "K3-04": 19.363,
+          "K3-05": 8.937,
+          "HEAVY:E04Lower": 1.986,
+          "HEAVY:E04Upper": 1.986,
+          "W6-B18": 0.993,
+          "ACC-B18": 0.993,
+          "invalid_curve": 0.993
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-04": 21.349,
+          "K3-05": 10.923,
+          "W6-B18": 2.482,
+          "HEAVY:E04Lower": 1.986,
+          "ACC-B18": 1.986
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N10",
+        "raw_s_m": [
+          0.0,
+          33.75
+        ],
+        "raw_m": 33.75,
+        "main_reserve_ids_nearest_m": {
+          "P01": 25.312,
+          "J12": 8.437
+        },
+        "major_overlapping_reserve_ids_m": {
+          "W6-B02": 33.75,
+          "P01": 25.809,
+          "J12": 8.437,
+          "P01-44": 5.956,
+          "N05": 3.474
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N06",
+        "raw_s_m": [
+          28.0,
+          61.497
+        ],
+        "raw_m": 33.497,
+        "main_reserve_ids_nearest_m": {
+          "K3-12": 18.998,
+          "K3-13": 14.499
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-13": 33.497,
+          "K3-12": 20.498,
+          "PC08:1": 4.5,
+          "PC09:1": 4.5,
+          "L-N06-02": 3.0
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "R401",
+        "raw_s_m": [
+          342.169,
+          372.169
+        ],
+        "raw_m": 30.0,
+        "main_reserve_ids_nearest_m": {
+          "R405": 16.0,
+          "clear_raw_cells": 9.0,
+          "PC46:1": 4.5,
+          "J25": 0.5
+        },
+        "major_overlapping_reserve_ids_m": {
+          "R405": 16.5,
+          "PC46:1": 4.5,
+          "J25": 0.5,
+          "K5-08": 0.5
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "E06",
+        "raw_s_m": [
+          36.5,
+          65.798
+        ],
+        "raw_m": 29.298,
+        "main_reserve_ids_nearest_m": {
+          "P72": 11.421,
+          "P72-D": 5.959,
+          "J21": 4.469,
+          "E05": 3.973,
+          "clear_raw_cells": 3.476
+        },
+        "major_overlapping_reserve_ids_m": {
+          "P72": 18.373,
+          "J21": 8.442,
+          "P72-D": 6.455,
+          "E05": 3.973
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N03",
+        "raw_s_m": [
+          271.0,
+          299.25
+        ],
+        "raw_m": 28.25,
+        "main_reserve_ids_nearest_m": {
+          "clear_raw_cells": 13.382,
+          "P03": 9.417,
+          "K3-23": 3.469,
+          "K3-22": 1.487,
+          "PC22:1": 0.496
+        },
+        "major_overlapping_reserve_ids_m": {
+          "P03": 9.417,
+          "K3-23": 5.452,
+          "K5-12": 5.452,
+          "PC22:1": 4.461,
+          "K3-22": 3.965
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "R404",
+        "raw_s_m": [
+          0.0,
+          28.21
+        ],
+        "raw_m": 28.21,
+        "main_reserve_ids_nearest_m": {
+          "J24": 8.414,
+          "K7-02": 6.929,
+          "PC52:1": 5.939,
+          "clear_raw_cells": 4.454,
+          "P06": 2.475
+        },
+        "major_overlapping_reserve_ids_m": {
+          "PC52:1": 15.837,
+          "J24": 8.414,
+          "K7-02": 7.919,
+          "R401": 4.454,
+          "X71-058": 2.969
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N03",
+        "raw_s_m": [
+          524.482,
+          550.872
+        ],
+        "raw_m": 26.39,
+        "main_reserve_ids_nearest_m": {
+          "K3-25": 19.419,
+          "PC31:1": 3.485,
+          "K7-03": 1.992,
+          "W3-07": 1.494
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-25": 19.917,
+          "W3-07": 15.436,
+          "PC31:1": 5.477,
+          "Y06": 3.983,
+          "K7-03": 3.485
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N05",
+        "raw_s_m": [
+          22.25,
+          47.75
+        ],
+        "raw_m": 25.5,
+        "main_reserve_ids_nearest_m": {
+          "K3-01": 11.5,
+          "PC01:1": 6.5,
+          "clear_raw_cells": 3.0,
+          "PC28:1": 2.5,
+          "HEAVY:N05CampusSouthEdge": 2.0
+        },
+        "major_overlapping_reserve_ids_m": {
+          "PC01:1": 18.0,
+          "PC28:1": 13.5,
+          "K3-01": 12.5,
+          "W3-01": 5.0,
+          "K5-01": 4.0
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N05",
+        "raw_s_m": [
+          69.5,
+          92.25
+        ],
+        "raw_m": 22.75,
+        "main_reserve_ids_nearest_m": {
+          "J12": 16.815,
+          "PC48:1": 2.967,
+          "clear_raw_cells": 1.484,
+          "HEAVY:N05CampusMidApproach": 1.484
+        },
+        "major_overlapping_reserve_ids_m": {
+          "J12": 17.31,
+          "PC48:1": 13.353,
+          "N10": 6.429,
+          "W6-B02": 4.451,
+          "X71-054": 2.967
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N12",
+        "raw_s_m": [
+          63.0,
+          85.426
+        ],
+        "raw_m": 22.426,
+        "main_reserve_ids_nearest_m": {
+          "N03": 10.964,
+          "J08": 8.472,
+          "HEAVY:ConnectorN12S04625": 1.993,
+          "L-N03-14": 0.997
+        },
+        "major_overlapping_reserve_ids_m": {
+          "N03": 20.931,
+          "J08": 8.472,
+          "N04": 4.485,
+          "L-N03-14": 2.492,
+          "HEAVY:ConnectorN12S04625": 1.993
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      }
+    ]
+  },
+  "claims": [],
+  "claim_formation_check": {},
+  "limits": [
+    "Further plan variants must not cut the 34 latest preview or its 1.25m feathers, even on another road.",
+    "Raw outside-hold length is unfit for counting. Neutral 0.4m clearance and land edge, fully independent closed widths only.",
+    "Second screen does not include imported building solids beyond their surveyed reservations, traffic and actual native cuts or rider tests."
+  ]
+}

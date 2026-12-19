@@ -1,0 +1,144 @@
+{
+  "status": "NATIVE_GEOMETRY_AND_CLOSURE_PASS_NOT_RIDE_APPROVAL",
+  "baseline": "db03c3a5f3525e0abd6bfebda720a23ceafc2053",
+  "native": {
+    "caps": 72,
+    "checks": 2483,
+    "errors": [],
+    "metres": 596.75,
+    "native": {
+      "EastExtraE01Verge": {
+        "cap_rays": 36,
+        "floor_rays": 168,
+        "hard_s_m": [
+          146.25,
+          151.25
+        ],
+        "longitudinal_gap_controls": 6,
+        "max_floor_delta_mm": 0.00095367431640625
+      },
+      "EastExtraE05WorkshopEast": {
+        "cap_rays": 36,
+        "floor_rays": 248,
+        "hard_s_m": [
+          97.75,
+          104.75
+        ],
+        "longitudinal_gap_controls": 6,
+        "max_floor_delta_mm": 0.000715255737304688
+      }
+    }
+  },
+  "exact_layout": {
+    "status": "NATIVE_FOOTPRINT_ONLY_ALL_ROUTES_HELD",
+    "normal_direction": "+ offset is geometrical left in plan convention",
+    "prior_native_owner_count": 41,
+    "prior_native_cap_count": 102,
+    "prior_native_asset_mesh_count": 670,
+    "uses_exact_opt_in_e02": true,
+    "total_hard_surveyed_m": 12.0,
+    "passed_hard_surveyed_m": 12.0,
+    "spans": [
+      {
+        "id": "EastExtraE01Verge",
+        "road": "E01",
+        "hard_s_m": [
+          146.25,
+          151.25
+        ],
+        "formation_s_m": [
+          145.0,
+          152.5
+        ],
+        "new_hard_m": 5.0,
+        "section": "left",
+        "asphalt_m": 7.3,
+        "footway_m": 1.8,
+        "formation_width_m": 10.74,
+        "formed_m2": 80.560714,
+        "screened": 1667,
+        "clearance_m": 0.500061,
+        "closest_formation": {
+          "prior:_e01_east_cuts": 0.500061,
+          "ENV-RT04": 0.616548,
+          "ACC-B17": 0.636474,
+          "W6-B17": 0.636718,
+          "RT04-assembly": 0.706514
+        },
+        "closest_caps": {
+          "ENV-RT04": 1.132143,
+          "RT04-assembly": 1.222035,
+          "prior:_e01_east_cuts": 1.82025,
+          "W6-B17": 1.867922,
+          "ACC-B17": 1.875361
+        },
+        "nearest_prior_or_peer_formation_station_m": 0.5,
+        "registered_station_overlaps": [],
+        "prior_intervals_excluded": [
+          [
+            19,
+            49.4,
+            "published"
+          ],
+          [
+            154.25,
+            170.25,
+            "published"
+          ]
+        ],
+        "pass_clearance": true
+      },
+      {
+        "id": "EastExtraE05WorkshopEast",
+        "road": "E05",
+        "hard_s_m": [
+          97.75,
+          104.75
+        ],
+        "formation_s_m": [
+          96.5,
+          106.0
+        ],
+        "new_hard_m": 7.0,
+        "section": "right",
+        "asphalt_m": 7.0,
+        "footway_m": 1.8,
+        "formation_width_m": 10.44,
+        "formed_m2": 98.990718,
+        "screened": 1667,
+        "clearance_m": 0.555589,
+        "closest_formation": {
+          "J21": 0.555589,
+          "PC50:1": 0.663974,
+          "W3-10": 0.698837,
+          "W6-B24": 2.529394,
+          "E06": 5.805747
+        },
+        "closest_caps": {
+          "W3-10": 0.657042,
+          "J21": 1.875454,
+          "PC50:1": 2.072826,
+          "W6-B24": 3.60788,
+          "E06": 7.125611
+        },
+        "nearest_prior_or_peer_formation_station_m": 14.75,
+        "registered_station_overlaps": [],
+        "prior_intervals_excluded": [
+          [
+            12.25,
+            27.75,
+            "published"
+          ],
+          [
+            122,
+            155.25,
+            "published"
+          ]
+        ],
+        "pass_clearance": true
+      }
+    ],
+    "previous_approved_batch_m": 584.75,
+    "physical_scope_m": 596.75
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "cases": [
+    {
+      "actual_wheels": 4,
+      "floor_flags": [],
+      "id": "J19NorthPadHold",
+      "lateral_m": -1.1,
+      "margin_m": 0.490933626890182,
+      "native_stop": true,
+      "non_j19_support_frames": 0,
+      "strict": true,
+      "unrelated_sides": [],
+      "wheel_misses": 0
+    },
+    {
+      "actual_wheels": 4,
+      "floor_flags": [
+        [
+          45,
+          -106.787406921387,
+          0.955644845962524,
+          84.9736404418945,
+          "J19PadCarriageway"
+        ],
+        [
+          50,
+          -106.849708557129,
+          0.955758631229401,
+          85.1476974487305,
+          "J19PadCarriageway"
+        ],
+        [
+          53,
+          -106.887001037598,
+          0.955736994743347,
+          85.2520980834961,
+          "J19PadCarriageway"
+        ],
+        [
+          68,
+          -107.074378967285,
+          0.954578816890717,
+          85.7738189697266,
+          "J19PadCarriageway"
+        ],
+        [
+          77,
+          -107.186729431152,
+          0.954554438591003,
+          86.0869064331055,
+          "J19PadCarriageway"
+        ],
+        [
+          79,
+          -107.211585998535,
+          0.954605460166931,
+          86.1565017700195,
+          "J19PadCarriageway"
+        ],
+        [
+          96,
+          -107.424713134766,
+          0.953133285045624,
+          86.7476654052734,
+          "J19PadCarriageway"
+        ],
+        [
+          104,
+          -107.524703979492,
+          0.953289926052094,
+          87.025764465332,
+          "J19PadCarriageway"
+        ],
+        [
+          106,
+          -107.549652099609,
+          0.953147530555725,
+          87.0952835083008,
+          "J19PadCarriageway"
+        ],
+        [
+          114,
+          -107.650321960449,
+          0.951949775218964,
+          87.3734588623047,
+          "J19PadCarriageway"
+        ],
+        [
+          120,
+          -107.724418640137,
+          0.951203346252441,
+          87.5771026611328,
+          "J19PadCarriageway"
+        ]
+      ],
+      "id": "J19NorthPadHold",
+      "lateral_m": 0.0,
+      "margin_m": 0.490948647260666,
+      "native_stop": true,
+      "non_j19_support_frames": 0,
+      "strict": false,
+      "unrelated_sides": [],
+      "wheel_misses": 0
+    },
+    {
+      "actual_wheels": 4,
+      "floor_flags": [],
+      "id": "J19NorthPadHold",
+      "lateral_m": 1.1,
+      "margin_m": 0.490922927856445,
+      "native_stop": true,
+      "non_j19_support_frames": 0,
+      "strict": true,
+      "unrelated_sides": [],
+      "wheel_misses": 0
+    },
+    {
+      "actual_wheels": 4,
+      "floor_flags": [],
+      "id": "J19SouthPadHold",
+      "lateral_m": -1.1,
+      "margin_m": 0.490120530128479,
+      "native_stop": true,
+      "non_j19_support_frames": 0,
+      "strict": true,
+      "unrelated_sides": [],
+      "wheel_misses": 0
+    },
+    {
+      "actual_wheels": 4,
+      "floor_flags": [
+        [
+          8,
+          -104.034950256348,
+          0.969512283802032,
+          76.1367340087891,
+          "J19PadCarriageway"
+        ],
+        [
+          17,
+          -103.953842163086,
+          0.970091938972473,
+          75.8141326904297,
+          "J19PadCarriageway"
+        ],
+        [
+          26,
+          -103.872459411621,
+          0.970597147941589,
+          75.4916915893555,
+          "J19PadCarriageway"
+        ],
+        [
+          35,
+          -103.791053771973,
+          0.97117805480957,
+          75.1692123413086,
+          "J19PadCarriageway"
+        ],
+        [
+          44,
+          -103.709999084473,
+          0.971922755241394,
+          74.8467864990234,
+          "J19PadCarriageway"
+        ],
+        [
+          48,
+          -103.674133300781,
+          0.972298264503479,
+          74.7034225463867,
+          "J19PadCarriageway"
+        ],
+        [
+          61,
+          -103.556953430176,
+          0.972690641880035,
+          74.2376403808594,
+          "J19PadCarriageway"
+        ],
+        [
+          70,
+          -103.475700378418,
+          0.973224759101868,
+          73.9151611328125,
+          "J19PadCarriageway"
+        ],
+        [
+          79,
+          -103.395126342773,
+          0.974084317684174,
+          73.5926132202148,
+          "J19PadCarriageway"
+        ],
+        [
+          83,
+          -103.359672546387,
+          0.974541008472443,
+          73.4492492675781,
+          "J19PadCarriageway"
+        ],
+        [
+          88,
+          -103.31517791748,
+          0.974560558795929,
+          73.2699890136719,
+          "J19PadCarriageway"
+        ],
+        [
+          97,
+          -103.234283447266,
+          0.974687039852142,
+          72.9474563598633,
+          "J19PadCarriageway"
+        ],
+        [
+          106,
+          -103.153419494629,
+          0.975187540054321,
+          72.6249008178711,
+          "J19PadCarriageway"
+        ],
+        [
+          115,
+          -103.073509216309,
+          0.976132869720459,
+          72.3021011352539,
+          "J19PadCarriageway"
+        ],
+        [
+          119,
+          -103.038444519043,
+          0.976631045341492,
+          72.1584930419922,
+          "J19PadCarriageway"
+        ]
+      ],
+      "id": "J19SouthPadHold",
+      "lateral_m": 0.0,
+      "margin_m": 0.490942418575287,
+      "native_stop": true,
+      "non_j19_support_frames": 0,
+      "strict": false,
+      "unrelated_sides": [],
+      "wheel_misses": 0
+    },
+    {
+      "actual_wheels": 4,
+      "floor_flags": [],
+      "id": "J19SouthPadHold",
+      "lateral_m": 1.1,
+      "margin_m": 0.489939719438553,
+      "native_stop": true,
+      "non_j19_support_frames": 0,
+      "strict": true,
+      "unrelated_sides": [],
+      "wheel_misses": 0
+    },
+    {
+      "actual_wheels": 4,
+      "floor_flags": [],
+      "id": "J19EastPadHold",
+      "lateral_m": -1.1,
+      "margin_m": 0.490926921367645,
+      "native_stop": true,
+      "non_j19_support_frames": 0,
+      "strict": true,
+      "unrelated_sides": [],
+      "wheel_misses": 0
+    },
+    {
+      "actual_wheels": 4,
+      "floor_flags": [],
+      "id": "J19EastPadHold",
+      "lateral_m": 0.0,
+      "margin_m": 0.489765644073486,
+      "native_stop": true,
+      "non_j19_support_frames": 0,
+      "strict": true,
+      "unrelated_sides": [],
+      "wheel_misses": 0
+    },
+    {
+      "actual_wheels": 4,
+      "floor_flags": [],
+      "id": "J19EastPadHold",
+      "lateral_m": 1.1,
+      "margin_m": 0.490931183099747,
+      "native_stop": true,
+      "non_j19_support_frames": 0,
+      "strict": true,
+      "unrelated_sides": [],
+      "wheel_misses": 0
+    }
+  ],
+  "exact_stops": 9,
+  "floor_flags": 26,
+  "issues": [
+    "J19NorthPadHold 0.00 not strict",
+    "J19SouthPadHold 0.00 not strict"
+  ],
+  "native_stock_controller": true,
+  "strict_pass": 7,
+  "total": 9
+}

@@ -255,6 +255,11 @@ func _batch_stations(row:Dictionary,span:Vector2) -> Array[float]:
 		# changing the cross-section or collision query.
 		if row.id=="E02Upper" and is_equal_approx(regular,30.5):
 			list.append_array([30.375,30.625])
+		# Interior N01 slice met the raster feather edge at the exact
+		# regular 38.50m sample, giving an independent outer-floor miss.
+		# Resample the section, leaving road and formation limits fixed.
+		elif row.id=="NorthServiceN01S03700" and is_equal_approx(regular,38.5):
+			list.append_array([38.375,38.625])
 		else:
 			list.append(regular)
 	for pin:Array in row.profile:
@@ -303,6 +308,10 @@ func _batch_build(row:Dictionary,span:Vector2) -> Dictionary:
 	for name:String in P75_REGIONS:
 		pieces[name]={"faces":PackedVector3Array(),"coords":PackedVector2Array()}
 	var w:=_batch_half(row)
+	# Keep the same asphalt crown. The two halves are just raster
+	# subdivisions; this one was coincident with a reproducible
+	# short floor-ray crack on the N01 maintenance strip.
+	var negative_division:float=-w*(0.48 if row.id=="NorthServiceN01S03700" else 0.5)
 	var regions: Array[int]=[0,1,2,2,3,3,3,3,3,3,4,4,5,6]
 	for i in range(1,breaks.size()):
 		var a:=breaks[i-1]
@@ -311,8 +320,8 @@ func _batch_build(row:Dictionary,span:Vector2) -> Dictionary:
 		var cb:=_batch_cut(row,1.)
 		var ap:=_batch_pave(row,1.)
 		var bp:=_batch_pave(row,1.)
-		var ax: Array[float]=[-_batch_cut(row,-1.),-_batch_pave(row,-1.),-w-N02_KERB_M,-w-N02_TOE_M,-w,-w*.5,-.24,0.,.24,w*.5,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
-		var bx: Array[float]=[-_batch_cut(row,-1.),-_batch_pave(row,-1.),-w-N02_KERB_M,-w-N02_TOE_M,-w,-w*.5,-.24,0.,.24,w*.5,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
+		var ax: Array[float]=[-_batch_cut(row,-1.),-_batch_pave(row,-1.),-w-N02_KERB_M,-w-N02_TOE_M,-w,negative_division,-.24,0.,.24,w*.5,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
+		var bx: Array[float]=[-_batch_cut(row,-1.),-_batch_pave(row,-1.),-w-N02_KERB_M,-w-N02_TOE_M,-w,negative_division,-.24,0.,.24,w*.5,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
 		var cut: Array=[_batch_xyz(row,a,ca,span),_batch_xyz(row,a,ax[0],span),_batch_xyz(row,b,bx[0],span),_batch_xyz(row,b,cb,span)]
 		if not _is_convex(cut):
 			cut.reverse()

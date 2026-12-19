@@ -1,0 +1,208 @@
+{
+  "state": "PLAN_CLEARANCE_ONLY_CLOSED_ROAD_CANDIDATES",
+  "kept_plan_feature_count": 885,
+  "required_clearance_m": 0.4,
+  "required_coastline_clearance_m": 0.5,
+  "ribbon_count": 4,
+  "total_hard_m": 30.5,
+  "spans": [
+    {
+      "id": "NorthServiceN01S03700",
+      "road": "N01",
+      "hard_s_m": [
+        37.0,
+        44.5
+      ],
+      "formation_s_m": [
+        35.75,
+        45.75
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 0.83,
+      "positive_shoulder_m": 0.83,
+      "length_m": 7.5,
+      "formation_m2": 89.5984,
+      "coastline_clearance_m": 34.67084,
+      "stock_raster_cells": 8,
+      "max_survey_grade_percent": 0.08,
+      "nearest_reserves": [
+        {
+          "id": "PC38:1",
+          "clearance_m": 0.78869
+        },
+        {
+          "id": "L-N01-02",
+          "clearance_m": 1.02529
+        },
+        {
+          "id": "W6-B01",
+          "clearance_m": 2.18007
+        },
+        {
+          "id": "W6-P01",
+          "clearance_m": 2.72354
+        }
+      ],
+      "wider_footway_conflicts": {
+        "left_walk": [],
+        "right_walk": [
+          "L-N01-02"
+        ],
+        "dual_walk": [
+          "L-N01-02"
+        ]
+      }
+    },
+    {
+      "id": "NorthServiceN02S34750",
+      "road": "N02",
+      "hard_s_m": [
+        347.5,
+        355.25
+      ],
+      "formation_s_m": [
+        346.25,
+        356.5
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 0.83,
+      "positive_shoulder_m": 0.83,
+      "length_m": 7.75,
+      "formation_m2": 91.83842,
+      "coastline_clearance_m": 10.20828,
+      "stock_raster_cells": 6,
+      "max_survey_grade_percent": 0.04,
+      "nearest_reserves": [
+        {
+          "id": "K3-20",
+          "clearance_m": 0.45981
+        },
+        {
+          "id": "L-N02-12",
+          "clearance_m": 1.43848
+        },
+        {
+          "id": "K3-07",
+          "clearance_m": 3.67409
+        }
+      ],
+      "wider_footway_conflicts": {
+        "left_walk": [
+          "K3-20"
+        ],
+        "right_walk": [],
+        "dual_walk": [
+          "K3-20"
+        ]
+      }
+    },
+    {
+      "id": "NorthServiceN02S37800",
+      "road": "N02",
+      "hard_s_m": [
+        378.0,
+        384.25
+      ],
+      "formation_s_m": [
+        376.75,
+        385.5
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 0.83,
+      "positive_shoulder_m": 0.83,
+      "length_m": 6.25,
+      "formation_m2": 78.39576,
+      "coastline_clearance_m": 12.20924,
+      "stock_raster_cells": 9,
+      "max_survey_grade_percent": 0.44,
+      "nearest_reserves": [
+        {
+          "id": "K3-20",
+          "clearance_m": 0.45924
+        },
+        {
+          "id": "J07",
+          "clearance_m": 0.51101
+        },
+        {
+          "id": "W3-10",
+          "clearance_m": 0.6555
+        },
+        {
+          "id": "L-N02-13",
+          "clearance_m": 0.94389
+        }
+      ],
+      "wider_footway_conflicts": {
+        "left_walk": [
+          "K3-20"
+        ],
+        "right_walk": [
+          "W3-10",
+          "K3-07"
+        ],
+        "dual_walk": [
+          "K3-20",
+          "W3-10",
+          "K3-07"
+        ]
+      }
+    },
+    {
+      "id": "NorthServiceN03S27775",
+      "road": "N03",
+      "hard_s_m": [
+        277.75,
+        286.75
+      ],
+      "formation_s_m": [
+        276.5,
+        288.0
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 0.83,
+      "positive_shoulder_m": 0.83,
+      "length_m": 9.0,
+      "formation_m2": 103.04063,
+      "coastline_clearance_m": 19.99022,
+      "stock_raster_cells": 9,
+      "max_survey_grade_percent": 0.34,
+      "nearest_reserves": [
+        {
+          "id": "P03",
+          "clearance_m": 0.44286
+        },
+        {
+          "id": "K3-23",
+          "clearance_m": 0.5552
+        },
+        {
+          "id": "K5-12",
+          "clearance_m": 0.5552
+        },
+        {
+          "id": "K3-22",
+          "clearance_m": 0.74022
+        }
+      ],
+      "wider_footway_conflicts": {
+        "left_walk": [
+          "K3-22",
+          "K3-23",
+          "K5-12",
+          "K7-02"
+        ],
+        "right_walk": [
+          "P03"
+        ],
+        "dual_walk": [
+          "K3-22",
+          "K3-23",
+          "K5-12",
+          "P03",
+          "K7-02"
+        ]
+      }
+    }
+  ]
+}

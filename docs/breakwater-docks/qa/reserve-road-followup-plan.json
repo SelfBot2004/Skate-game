@@ -1,0 +1,93 @@
+{
+  "status": "OPT_IN_FORMATION_PREFLIGHT_ONLY_NO_NATIVE_ADDITION",
+  "results": [
+    {
+      "id": "ReserveN02Lower",
+      "hard_s_m": [
+        9.75,
+        16.75
+      ],
+      "accepted": true,
+      "witnesses": {
+        "plan_or_peer": [
+          {
+            "id": "Peer:NorthN02S01975",
+            "clearance_m": 0.500002
+          },
+          {
+            "id": "J04",
+            "clearance_m": 0.500951
+          },
+          {
+            "id": "L-N02-01",
+            "clearance_m": 1.018715
+          },
+          {
+            "id": "K3-13",
+            "clearance_m": 2.802786
+          }
+        ],
+        "existing_native": []
+      },
+      "land_edge_m": 195.930602,
+      "formation_m2": 102.032148
+    },
+    {
+      "id": "ReserveR401Spur",
+      "hard_s_m": [
+        360.0,
+        366.25
+      ],
+      "accepted": true,
+      "witnesses": {
+        "plan_or_peer": [
+          {
+            "id": "R405",
+            "clearance_m": 0.609229
+          },
+          {
+            "id": "PC46:1",
+            "clearance_m": 0.669
+          },
+          {
+            "id": "W402",
+            "clearance_m": 1.883546
+          }
+        ],
+        "existing_native": []
+      },
+      "land_edge_m": 101.669,
+      "formation_m2": 78.4
+    },
+    {
+      "id": "ReserveR402Upper",
+      "hard_s_m": [
+        40.25,
+        44.75
+      ],
+      "accepted": true,
+      "witnesses": {
+        "plan_or_peer": [
+          {
+            "id": "Peer:R402Middle",
+            "clearance_m": 0.569253
+          },
+          {
+            "id": "Y42",
+            "clearance_m": 0.633
+          }
+        ],
+        "existing_native": []
+      },
+      "land_edge_m": 78.77816,
+      "formation_m2": 84.528382
+    }
+  ],
+  "accepted_new_hard_m": 17.75,
+  "checked_actual_footprints": 2419,
+  "baseline_native_export_sha256": "1ebc42d539d853aa97ad939b50f6caedc3b9decf5fbf3dd3b13745980a05ce55",
+  "limits": [
+    "Existing native extents are from the Pass4 Godot export. Heavy and follow-up peer extents use authored ribbons.",
+    "The proposed strips have no real edge support, physical cap or rider evidence until the native gate runs."
+  ]
+}

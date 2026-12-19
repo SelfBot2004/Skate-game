@@ -1,0 +1,6 @@
+{
+  "spans": [
+    {"id":"EastExtraE01Verge","road":"E01","start_m":146.25,"end_m":151.25,"section":"left"},
+    {"id":"EastExtraE05WorkshopEast","road":"E05","start_m":97.75,"end_m":104.75,"section":"right"}
+  ]
+}

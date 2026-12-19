@@ -1,0 +1,25 @@
+{
+  "spans": [
+    {
+      "id": "ReserveN02Lower",
+      "road": "N02",
+      "start_m": 9.75,
+      "end_m": 16.75,
+      "section": "right"
+    },
+    {
+      "id": "ReserveR401Spur",
+      "road": "R401",
+      "start_m": 360.0,
+      "end_m": 366.25,
+      "section": "maintenance"
+    },
+    {
+      "id": "ReserveR402Upper",
+      "road": "R402",
+      "start_m": 40.25,
+      "end_m": 44.75,
+      "section": "dual"
+    }
+  ]
+}
