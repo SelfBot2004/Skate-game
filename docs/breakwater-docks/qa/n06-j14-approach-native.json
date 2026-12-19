@@ -1,0 +1,24 @@
+{
+  "altered_existing_interval_upper_bound_s_m": [
+    81.75,
+    88.5
+  ],
+  "asphalt_rays": 774,
+  "caps_after": 80,
+  "checks": 2045,
+  "closed_hard_m": 12.75,
+  "errors": [],
+  "exact_outer_cap_rays": 20,
+  "kerb_rays": 258,
+  "max_pedestrian_drift_mm": 0.0391006469726562,
+  "max_profile_delta_mm": 0.638465309143021,
+  "new_m": 4.25,
+  "new_s_m": [
+    77.5,
+    81.75
+  ],
+  "other_shapes_exact": 1287,
+  "protected_pedestrian_witnesses": 979,
+  "untouched_hard_vertices": 216,
+  "verification": "Closed opt-in Godot 4.8 native A/B against inherited N12 approach baseline, ff940d1. No device, rider, or through-route approval."
+}

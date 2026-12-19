@@ -17,6 +17,7 @@ each independently; do not layer whole fixtures on top of one another.
 | [N03 compact approaches](examples/breakwater_r74/n03_compact_batch/README.md) | 23.00 m | Three separate full-width capped sections |
 | [N03 P03 west](examples/breakwater_r74/n03_p03_west_join/README.md) | 2.75 m | 18.75 m closed approach; stock ground-state flags still fail strict approval |
 | [N04 basin approach](examples/breakwater_r74/district_extra_roads/README.md) | 9.00 m | Independent capped approach, no repeat credit for older west pavement |
+| [N06 J14 approach](examples/breakwater_r74/n06_j14_approach/README.md) | 4.25 m | 12.75 m continuous capped approach; J14 and K3-13 held |
 | [N07 B05](examples/breakwater_r74/n07_b05_link/README.md) | 6.25 m | 85.25 m capped road; B05 pedestrian access and PC07 held |
 | [N10 staff parking](examples/breakwater_r74/n10_parking_approach/README.md) | 19.00 m | New capped access; parking bays, aisle and footway preserved |
 | [N12 west](examples/breakwater_r74/n12_west_approach/README.md) | 5.50 m | 28.25 m capped N12 with a compact verge |

@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n12_west_approach/N12WestApproachQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n06_j14_approach/n06_j14_terrain.gd" id="terrain"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n06_j14_approach/n06_j14_caps.gd" id="caps"]
+
+[node name="N06J14WestApproachQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_CAPPED_N06_APPROACH_J14_AND_PC09_HELD"
+
+[node name="R74Terrain" parent="." index="4"]
+script=ExtResource("terrain")
+batch_allows = PackedStringArray("res://examples/breakwater_r74/n12_west_approach/connector_spans.json", "res://examples/breakwater_r74/road_batch/east_spans.json", "res://examples/breakwater_r74/road_batch/industrial_spans.json", "res://examples/breakwater_r74/road_batch/north_spans.json", "res://examples/breakwater_r74/n06_j14_approach/south_with_n06.json", "res://examples/breakwater_r74/road_batch/north_service_phase2.json", "res://examples/breakwater_r74/road_batch_followup/east_spans.json")
+
+[node name="RoadBatchHolds" parent="."]
+script=ExtResource("caps")

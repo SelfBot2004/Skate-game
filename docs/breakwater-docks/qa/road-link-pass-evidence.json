@@ -544,6 +544,20 @@
       "barriers": {
         "file": "docs/breakwater-docks/qa/e05-west-guarded-reach-native.json"
       }
+    },
+    {
+      "road": "N06",
+      "new_s_m": [
+        77.5,
+        81.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n06-j14-approach-native.json",
+        "proof_chainage_field": "new_s_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n06-j14-approach-native.json"
+      }
     }
   ],
   "junctions": [
