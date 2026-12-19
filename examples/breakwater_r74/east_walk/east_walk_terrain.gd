@@ -112,6 +112,9 @@ func walk_point(row: Dictionary,s:float,u:float)->Vector3:
 	var blend := smoothstep(0.,WALK_END_M,maxf(row.start-s,s-row.end))
 	return Vector3(p.x,lerpf(top,ground,blend),p.y)
 
+func _walk_centre_mesh_knot() -> float:
+	return 0.
+
 func _walk_mesh(row:Dictionary)->Dictionary:
 	var w: float= row.half
 	var terms: Array[float]=[row.start-WALK_END_M,row.start,row.end,row.end+WALK_END_M]
@@ -136,7 +139,7 @@ func _walk_mesh(row:Dictionary)->Dictionary:
 					if knots.all(func(prior: float):return absf(prior-at)>=.005):knots.append(at)
 	knots.sort()
 	var names := ["SouthTie","SouthKerb","SouthKerb","SouthKerb","Pavement","Pavement","NorthKerb","NorthKerb","NorthKerb","NorthTie"]
-	var offsets: Array[float]=[-w-.25,-w-.125,-w-.106,-w-.04,-w,0.,w,w+.04,w+.106,w+.125,w+.25]
+	var offsets: Array[float]=[-w-.25,-w-.125,-w-.106,-w-.04,-w,_walk_centre_mesh_knot(),w,w+.04,w+.106,w+.125,w+.25]
 	var parts := {}
 	for name: String in names:parts[name]={"faces":PackedVector3Array(),"coords":PackedVector2Array()}
 	var cuts: Array[Dictionary]=[]

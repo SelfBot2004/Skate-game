@@ -1,0 +1,115 @@
+{
+  "entry": "res://examples/breakwater_r74/w3_10_quay/W310QuayFootwayQA.tscn",
+  "footprint": {
+    "minimum_gate_m": 0.4,
+    "passes": true,
+    "spans": {
+      "W310TransitShedEast": {
+        "footprint_m2": 35.257202,
+        "nearest_m": {
+          "ACC-B09": 3.328529,
+          "B09": 1.989998,
+          "E05": 8.311533,
+          "J18": 9.648544,
+          "K3-07": 4.239998,
+          "W310TransitShedWest": 8.75
+        },
+        "passes": true,
+        "reserves_checked": 853
+      },
+      "W310TransitShedWest": {
+        "footprint_m2": 22.507202,
+        "nearest_m": {
+          "ACC-B09": 3.421471,
+          "B09": 1.989998,
+          "ENV-FT09": 0.999998,
+          "FT09-access": 3.288529,
+          "FT09-actual": 1.089998,
+          "K3-07": 4.239998
+        },
+        "passes": true,
+        "reserves_checked": 853
+      },
+      "W310WorkshopSide": {
+        "footprint_m2": 36.007224,
+        "nearest_m": {
+          "E05": 7.593889,
+          "ENV-RT25": 1.036091,
+          "PC50:1": 4.423518,
+          "RT25-access": 3.246721,
+          "RT25-actual": 1.126091,
+          "W6-B24": 8.858669
+        },
+        "passes": true,
+        "reserves_checked": 853
+      }
+    },
+    "status": "W3_10_NATIVE_CLOSED_FOOTWAY_ONLY"
+  },
+  "interior_triangulation_edge_offset_m": 0.07,
+  "native": {
+    "checks": 2571,
+    "existing_road_controls": 123,
+    "failure_count": 0,
+    "failures": [],
+    "rows": {
+      "W310TransitShedEast": {
+        "cap_rays": 28,
+        "clear_width_m": 2.5,
+        "hard_s_m": [
+          124.0,
+          133.75
+        ],
+        "kerb_reveal_mm": [
+          82.5903713703156,
+          97.2279906272888
+        ],
+        "kerb_top_and_face_rays": 252,
+        "max_native_seam_delta_mm": 0.0240736007690312,
+        "max_surface_delta_mm": 0.0753551721572876,
+        "native_seam_rays": 168,
+        "paving_rays": 378,
+        "route": "W3-10"
+      },
+      "W310TransitShedWest": {
+        "cap_rays": 28,
+        "clear_width_m": 2.5,
+        "hard_s_m": [
+          107.75,
+          113.25
+        ],
+        "kerb_reveal_mm": [
+          85.9843045473099,
+          95.8430022001266
+        ],
+        "kerb_top_and_face_rays": 132,
+        "max_native_seam_delta_mm": 0.00115442276002464,
+        "max_surface_delta_mm": 0.000119209289550781,
+        "native_seam_rays": 88,
+        "paving_rays": 198,
+        "route": "W3-10"
+      },
+      "W310WorkshopSide": {
+        "cap_rays": 28,
+        "clear_width_m": 2.5,
+        "hard_s_m": [
+          74.75,
+          84.75
+        ],
+        "kerb_reveal_mm": [
+          78.7172317504883,
+          103.468596935272
+        ],
+        "kerb_top_and_face_rays": 258,
+        "max_native_seam_delta_mm": 0.0120363235473486,
+        "max_surface_delta_mm": 0.000178813934326172,
+        "native_seam_rays": 172,
+        "paving_rays": 387,
+        "route": "W3-10"
+      }
+    },
+    "walk_hard_m": 25.25
+  },
+  "native_footprint_sha256": "b09b8c94f6bb1a021aa60bf2cf8281ba9d82a90f2c28074a0e0fcecb466c2941",
+  "status": "SEPARATE_NATIVE_GEOMETRY_AND_CLOSURE_ONLY"
+}

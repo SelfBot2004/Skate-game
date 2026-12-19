@@ -1,0 +1,53 @@
+{
+  "status": "GODOT_GENERATOR_CUT_AND_CONSERVATIVE_CAP_SCREEN",
+  "surveyed_width_m": 5.5,
+  "survey_offset_m": 0.75,
+  "shoulder": "compact shoulders/no footway",
+  "tested_reserves": 850,
+  "candidate_metres": 5.5,
+  "spans": [
+    {
+      "exact_cut": {
+        "formation_m2": 52.640748,
+        "nearest_reserves": [
+          {
+            "id": "ACC-B04",
+            "clearance_m": 0.711504
+          },
+          {
+            "id": "W6-B04",
+            "clearance_m": 0.712205
+          },
+          {
+            "id": "W6-B03",
+            "clearance_m": 2.631245
+          }
+        ]
+      },
+      "id": "N05WelfareBoundedEast",
+      "hard_s_m": [
+        160.75,
+        166.25
+      ],
+      "hard_m": 5.5,
+      "formation_s_m": [
+        159.5,
+        167.5
+      ],
+      "nearest_reserves": [
+        {
+          "id": "ACC-B04",
+          "clearance_m": 0.661504
+        },
+        {
+          "id": "W6-B04",
+          "clearance_m": 0.662205
+        },
+        {
+          "id": "W6-B03",
+          "clearance_m": 2.581508
+        }
+      ]
+    }
+  ]
+}

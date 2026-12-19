@@ -2,8 +2,8 @@
   "scope": "Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",
   "roads": {
     "count": 22,
-    "screened_preview_m": 1979.15,
-    "outstanding_m": 1853.857,
+    "screened_preview_m": 1984.65,
+    "outstanding_m": 1848.357,
     "by_road": [
       {
         "road": "N01",
@@ -151,8 +151,8 @@
       },
       {
         "road": "N05",
-        "tested_closed_preview_m": 78.5,
-        "unbuilt_m": 108.855,
+        "tested_closed_preview_m": 84.0,
+        "unbuilt_m": 103.355,
         "unbuilt_intervals_s_m": [
           [
             0.0,
@@ -176,6 +176,10 @@
           ],
           [
             158.0,
+            160.75
+          ],
+          [
+            166.25,
             169.0
           ],
           [
@@ -536,7 +540,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 407.772557,
+    "verified_new_standalone_m": 455.522557,
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes"
     },
@@ -1010,7 +1014,7 @@
         "label": "Public path corridor: east_s to quay_s",
         "aligned_m": 168.07,
         "plan_width_m": 2.5,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "parking_access",
@@ -1025,7 +1029,7 @@
         "label": "Rail terminal protected staff path",
         "aligned_m": 47.295,
         "plan_width_m": 2.5,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths",

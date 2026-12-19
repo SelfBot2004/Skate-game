@@ -1,0 +1,76 @@
+{
+  "status": "CAPPED_NATIVE_QA_ONLY_NOT_CONNECTED",
+  "counted_m": 5.5,
+  "old_and_new_y02_exact": true,
+  "y02_disposition": "authored existing pose revalidated at nine live support points",
+  "y02_live_shape_traces": [
+    [
+      "BreakwaterN06ReprofileQA",
+      -217.498443603516,
+      2.14599895477295,
+      100.001037597656,
+      0.999999284744263,
+      -0.00119999528396875,
+      -4.79998846003582e-07,
+      0.00119999528396875,
+      0.999998986721039,
+      0.000800000852905214,
+      -4.79998846003582e-07,
+      -0.000800000852905214,
+      0.999999701976776,
+      1,
+      false,
+      "BoxShape3D",
+      "391c2255a4cbd5252dc057ca6a1d287b07690796237d1bd6ccd64281d5ba45a3"
+    ],
+    [
+      "BreakwaterN05WelfareBoundedQA",
+      -217.498443603516,
+      2.14599895477295,
+      100.001037597656,
+      0.999999284744263,
+      -0.00119999528396875,
+      -4.79998846003582e-07,
+      0.00119999528396875,
+      0.999998986721039,
+      0.000800000852905214,
+      -4.79998846003582e-07,
+      -0.000800000852905214,
+      0.999999701976776,
+      1,
+      false,
+      "BoxShape3D",
+      "391c2255a4cbd5252dc057ca6a1d287b07690796237d1bd6ccd64281d5ba45a3"
+    ]
+  ],
+  "trial": {
+    "assertions": 14823,
+    "carriageway_columns": 40,
+    "edge_support_columns": 18,
+    "errors": [],
+    "failure_count": 0,
+    "failure_groups": {},
+    "formation_profile_tolerance_mm": 8.0,
+    "max_profile_delta_mm": 0.00512599945068359,
+    "max_protected_floor_drift_mm": 0.0019073486328125,
+    "native_claimed_metres": 5.5,
+    "pavement_ray_terminal_exclusions": 86,
+    "protected_floor_columns": 13343,
+    "replaced_road_probe_columns": 20,
+    "retained_baseline_shapes": 1317,
+    "scope": "opt-in closed prototype; not stock or device acceptance",
+    "spans": {
+      "N05WelfareBoundedEast": {
+        "from_m": 160.75,
+        "max_profile_delta_mm": 0.00512599945068359,
+        "paving_collision_shapes": 8,
+        "road": "N05",
+        "sampled_carriageway_columns": 40,
+        "span_m": 5.5,
+        "to_m": 166.25,
+        "width_m": 5.5
+      }
+    },
+    "terrain_rejections": []
+  }
+}

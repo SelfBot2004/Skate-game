@@ -24,7 +24,14 @@ The [western follow-on](../../../examples/breakwater_r74/west_walk_followup/READ
 adds 46.50 m across W402 and the W403 heritage arm, preserving all eight
 earlier cut and cap pairs. 16,125 native assertions and exact clearance
 passed; the four new sections still stop before their protected joins.
-Total credited in separate closed footway fixtures is now **407.773 m**,
+The [W401 staff approach](../../../examples/breakwater_r74/w401_staff/README.md)
+adds 22.50 m of separate 2.5 m-wide pavement. The full mounted scene
+passed 13,813 checks; PC40 and the rail terminal stay held.
+The [W3-10 quayside path](../../../examples/breakwater_r74/w3_10_quay/README.md)
+adds 25.25 m over three 2.50 m-wide sections while keeping B09, PC50 and
+the skate crossings held. All 2,571 native checks passed with a minimum
+0.999998 m separation from the screened clearances.
+Total credited in separate closed footway fixtures is now **455.523 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)

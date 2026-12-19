@@ -285,9 +285,76 @@
           "credited_m": 11.0
         }
       ]
+    },
+    {
+      "path_ids": [
+        "W401"
+      ],
+      "native_report": "w401-staff-length-proof.json",
+      "added_footway_m": 22.5,
+      "clear_width_m": [
+        2.5
+      ],
+      "metres_field": "new_hard_m",
+      "check_field": "checks",
+      "error_field": "failures",
+      "coverage_intervals": [
+        {
+          "path": "W401",
+          "axis": "plan_chainage",
+          "limits_m": [
+            12.75,
+            35.25
+          ],
+          "credited_m": 22.5
+        }
+      ]
+    },
+    {
+      "path_ids": [
+        "W3-10"
+      ],
+      "native_report": "w3-10-quay-footway.json",
+      "native_object": "native",
+      "added_footway_m": 25.25,
+      "clear_width_m": [
+        2.5
+      ],
+      "metres_field": "walk_hard_m",
+      "check_field": "checks",
+      "error_field": "failures",
+      "coverage_intervals": [
+        {
+          "path": "W3-10",
+          "axis": "plan_chainage",
+          "limits_m": [
+            124.0,
+            133.75
+          ],
+          "credited_m": 9.75
+        },
+        {
+          "path": "W3-10",
+          "axis": "plan_chainage",
+          "limits_m": [
+            107.75,
+            113.25
+          ],
+          "credited_m": 5.5
+        },
+        {
+          "path": "W3-10",
+          "axis": "plan_chainage",
+          "limits_m": [
+            74.75,
+            84.75
+          ],
+          "credited_m": 10.0
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 407.772557,
+  "total_new_footway_m": 455.522557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

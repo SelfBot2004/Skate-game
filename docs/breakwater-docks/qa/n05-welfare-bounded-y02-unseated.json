@@ -1,0 +1,115 @@
+{
+  "stage": "UNSEATED_ORIGINAL_BASIS_DIAGNOSTIC",
+  "repeat_baseline": {
+    "checks": 1319,
+    "errors": [],
+    "shapes": 1318
+  },
+  "before": [
+    "BreakwaterN06ReprofileQA",
+    -217.498443603516,
+    2.14599895477295,
+    100.001037597656,
+    0.999999284744263,
+    -0.00119999528396875,
+    -4.79998846003582e-07,
+    0.00119999528396875,
+    0.999998986721039,
+    0.000800000852905214,
+    -4.79998846003582e-07,
+    -0.000800000852905214,
+    0.999999701976776,
+    1,
+    false,
+    "BoxShape3D",
+    "391c2255a4cbd5252dc057ca6a1d287b07690796237d1bd6ccd64281d5ba45a3"
+  ],
+  "east_unseated": [
+    "BreakwaterN05WelfareBoundedQA",
+    -217.498443603516,
+    2.14599895477295,
+    100.001037597656,
+    0.999999284744263,
+    -0.00119999528396875,
+    -4.79991683732806e-07,
+    0.00119999528396875,
+    0.999998986721039,
+    0.000799988920334727,
+    -4.79991683732806e-07,
+    -0.000799988920334727,
+    0.999999701976776,
+    1,
+    false,
+    "BoxShape3D",
+    "391c2255a4cbd5252dc057ca6a1d287b07690796237d1bd6ccd64281d5ba45a3"
+  ],
+  "position_equal_exact": true,
+  "shape_payload_equal_exact": true,
+  "basis_max_component_delta": 1.1932570487043978e-08,
+  "qualified_m": 0,
+  "local_exact_macro_triangles": [
+    {
+      "path": "res://examples/breakwater_r74/n06_reprofile/BreakwaterN06ReprofileQA.tscn",
+      "rays": [
+        [
+          "Pass2WesternFreight/Y02GoodsBox2",
+          3.44100904464722,
+          0.00119999528396875,
+          0.999998986721039,
+          0.000800000852905214
+        ],
+        [
+          "Pass2WesternFreight/Y02GoodsBox2",
+          3.44100284576416,
+          0.00119999528396875,
+          0.999998986721039,
+          0.000800000852905214
+        ],
+        [
+          "Pass2WesternFreight/Y02GoodsBox2",
+          3.44099688529968,
+          0.00119999528396875,
+          0.999998986721039,
+          0.000800000852905214
+        ]
+      ],
+      "triangle_count": 12,
+      "triangle_sha": "76dbc0c6c4ac897fa4cdcb75fc0cec20f3e261489beb89fd9e17cdcab70053da"
+    },
+    {
+      "path": "res://examples/breakwater_r74/n05_welfare_bounded/BreakwaterN05WelfareBoundedQA.tscn",
+      "rays": [
+        [
+          "Pass2WesternFreight/Y02GoodsBox2",
+          3.44100904464722,
+          0.00119999528396875,
+          0.999998986721039,
+          0.000799988920334727
+        ],
+        [
+          "Pass2WesternFreight/Y02GoodsBox2",
+          3.44100308418274,
+          0.00119999528396875,
+          0.999998986721039,
+          0.000799988920334727
+        ],
+        [
+          "Pass2WesternFreight/Y02GoodsBox2",
+          3.44099712371826,
+          0.00119999528396875,
+          0.999998986721039,
+          0.000799988920334727
+        ]
+      ],
+      "triangle_count": 12,
+      "triangle_sha": "76dbc0c6c4ac897fa4cdcb75fc0cec20f3e261489beb89fd9e17cdcab70053da"
+    }
+  ],
+  "ray_scope": "Diagnostic rays strike the static box; the separate triangle hashes measure the local macro substrate.",
+  "local_cut_bin_comparison": {
+    "after_rejected": [],
+    "before_rejected": [],
+    "changed_bins": [],
+    "traced_y02_bins": 20
+  }
+}

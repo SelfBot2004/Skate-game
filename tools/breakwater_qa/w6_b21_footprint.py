@@ -15,16 +15,12 @@ def load(file):
     return json.loads(Path(file).read_text())
 
 
-def main():
-    p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("witness", type=Path)
-    a = p.parse_args()
-    walk = load(a.witness)
-    if walk.keys() != SPANS or any(len(row["caps"]) != 2 for row in walk.values()):
-        raise ValueError("Unexpected W6-B21 layout or cap count.")
+def screen(walk, route, expected_spans):
+    if walk.keys() != expected_spans or any(len(row["caps"]) != 2 for row in walk.values()):
+        raise ValueError(f"Unexpected {route} layout or cap count.")
     reservations = {}
     for row in get("Breakwater_Docks_Masterplan_R7_1.json")["items"]:
-        if row["layer"] not in ADVISORY and row["id"] != "W6-B21":
+        if row["layer"] not in ADVISORY and row["id"] != route:
             g = site(row)
             if g is not None and not g.IsEmpty():
                 reservations[row["id"]] = g if g.IsValid() else g.MakeValid()
@@ -55,9 +51,17 @@ def main():
             "reserves_checked": len(tests), "passes": dist[0][0] >= MIN_CLEARANCE_M,
         }
     ok = all(r["passes"] for r in reports.values())
-    print(json.dumps({"status": "W6_B21_NATIVE_CLOSED_FOOTWAY_ONLY", "minimum_gate_m": MIN_CLEARANCE_M,
-                      "passes": ok, "spans": reports}, indent=2, sort_keys=True))
-    return 0 if ok else 1
+    return {"status": route.replace("-", "_") + "_NATIVE_CLOSED_FOOTWAY_ONLY",
+            "minimum_gate_m": MIN_CLEARANCE_M, "passes": ok, "spans": reports}
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("witness", type=Path)
+    a = p.parse_args()
+    report = screen(load(a.witness), "W6-B21", SPANS)
+    print(json.dumps(report, indent=2, sort_keys=True))
+    return 0 if report["passes"] else 1
 
 
 if __name__ == "__main__":

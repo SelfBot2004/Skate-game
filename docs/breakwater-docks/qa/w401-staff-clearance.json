@@ -1,0 +1,44 @@
+{
+  "status": "CLOSED_RAIL_STAFF_PATH_NO_ACTIVE_RAIL_OR_CROSSING",
+  "id": "W401ProtectedStaffApproach",
+  "route": "W401",
+  "hard_s_m": [
+    12.75,
+    35.25
+  ],
+  "new_hard_m": 22.5,
+  "clear_width_m": 2.5,
+  "crossing_buffer_m": 6.0,
+  "junction_buffer_m": 8.0,
+  "previous_native_paths_unchanged": true,
+  "minimum_clearance_m": 0.4,
+  "guards": 899,
+  "exact": {
+    "cut": {
+      "m2": 73.50004,
+      "nearest_m": {
+        "K7-04": 0.750488,
+        "WT5-02-access": 0.934671,
+        "ENV-WT5-02": 1.264561,
+        "native-plan-WT5-02": 1.354557,
+        "BatchFormation:R402Middle": 1.482858,
+        "exact_prior_road_cuts": 1.482879,
+        "exact_prior_road_caps": 1.625708,
+        "PC40:1": 2.351973
+      }
+    },
+    "caps": {
+      "m2": 1.087097,
+      "nearest_m": {
+        "BatchFormation:R402Middle": 1.505036,
+        "exact_prior_road_cuts": 1.505108,
+        "K7-04": 1.866821,
+        "WT5-02-access": 2.146365,
+        "ENV-WT5-02": 2.484348,
+        "exact_prior_road_caps": 2.49113,
+        "native-plan-WT5-02": 2.574311,
+        "PC40:1": 3.271206
+      }
+    }
+  }
+}

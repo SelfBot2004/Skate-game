@@ -131,6 +131,21 @@
         "file": "docs/breakwater-docks/qa/e02-lower-join-native.json",
         "object": "native"
       }
+    },
+    {
+      "road": "N05",
+      "new_s_m": [
+        160.75,
+        166.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n05-welfare-bounded-native.json",
+        "object": "trial",
+        "proof_metres_field": "counted_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n05-welfare-bounded-caps.json"
+      }
     }
   ],
   "junctions": [

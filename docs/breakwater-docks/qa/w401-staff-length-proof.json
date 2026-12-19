@@ -1,0 +1,11 @@
+{
+  "checks": 13813,
+  "failures": [],
+  "new_hard_m": 22.5,
+  "hard_s_m": [
+    12.75,
+    35.25
+  ],
+  "native_evidence": "w401-staff-native.json",
+  "footprint_evidence": "w401-staff-clearance.json"
+}
