@@ -32,6 +32,11 @@ passed, but no equivalent stock-rider claim is made.
   physical guard interceptions at the three original outer stops. Maximum
   measured change across any 16 mm seam pair was 0.472 mm. No road metres are
   counted again for the pre-existing approaches.
+- **J20:** [E06 workshop tie](../../../examples/breakwater_r74/j20_preview/README.md).
+  The existing E06 strip joins the new graded workshop pad inside this
+  separate preview. All 169 seam probes found one floor, with a maximum
+  0.024 mm change across a 16 mm pair. All 22 outside barrier rays passed;
+  both E03 arms remain capped. No centreline length counted again.
 - **J22:** [East-half approach and footway](../../../examples/breakwater_r74/j22_east_grade/README.md).
   A 19.25 m bounded approach witness preserves PC36, PC40 and W404. It is not
   a complete T or drivable join. Native comparison passed 3,374 checks,

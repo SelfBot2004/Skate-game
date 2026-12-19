@@ -93,6 +93,12 @@
       "scope": "Bounded 15.75m N02 half-width approach and footway; full bend, crossing pair and E02 stay held",
       "native": "j07-half-approach-native.json",
       "new_road_metres": 0
+    },
+    {
+      "id": "J20",
+      "scope": "E06 workshop ties to a shared grade pad; the two E03 portal faces and the E06 far end remain capped",
+      "native": "j20-workshop-native.json",
+      "new_road_metres": 0
     }
   ],
   "remaining_by_road": [

@@ -35,6 +35,9 @@ func _j19_fail(reason: String) -> void:
 	_j19_parts.clear()
 	_j19_cuts.clear()
 
+func _j19_domain() -> Rect2:
+	return J19_DOMAIN
+
 func _j19_data_path() -> String:
 	return J19_GRADE_DATA
 
@@ -62,7 +65,7 @@ func _j19_prepare() -> void:
 			return
 		var anchor := Vector2(xz[0],xz[1])
 		var direction := Vector2(into[0],into[1])
-		if not J19_DOMAIN.has_point(anchor) or not is_equal_approx(direction.length(),1.):
+		if not _j19_domain().has_point(anchor) or not is_equal_approx(direction.length(),1.):
 			_j19_fail("portal direction or station invalid: "+id)
 			return
 		var portal_inset := float(p.get("inset_m",preview_inset))
@@ -82,7 +85,7 @@ func _j19_prepare() -> void:
 		j19_portals[id] = exported
 	var surface := []
 	for xz: Array in data.formation_xz:
-		if xz.size()!=2 or not J19_DOMAIN.has_point(Vector2(xz[0],xz[1])):
+		if xz.size()!=2 or not _j19_domain().has_point(Vector2(xz[0],xz[1])):
 			_j19_fail("invalid foundation ring")
 			return
 		var v := Vector3(xz[0],0.,xz[1])
@@ -122,7 +125,7 @@ func _j19_prepare() -> void:
 					_j19_fail("incomplete surveyed vertex")
 					return
 				var p := Vector3(raw[0],raw[1],raw[2])
-				if not p.is_finite() or not J19_DOMAIN.has_point(Vector2(p.x,p.z)) or p.y<-.5 or p.y>2.:
+				if not p.is_finite() or not _j19_domain().has_point(Vector2(p.x,p.z)) or p.y<-.5 or p.y>2.:
 					_j19_fail("surveyed triangle outside held engineering envelope")
 					return
 				if not _j19_inside_portals(p,halfspaces):
@@ -187,7 +190,7 @@ func cut_additional(polys: Array,cell: Rect2) -> Array:
 	if not _j19_loaded:
 		_j19_loaded = true
 		_j19_prepare()
-	if _j19_cuts.is_empty() or not J19_DOMAIN.intersects(cell,true): return out
+	if _j19_cuts.is_empty() or not _j19_domain().intersects(cell,true): return out
 	var key := Vector2i(((cell.position-Vector2(grid.x_origin,grid.z_origin))/float(grid.step)).round())
 	for cut: Dictionary in _j19_cuts.get(key,[]):
 		var next: Array = []

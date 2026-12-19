@@ -1347,7 +1347,7 @@
   },
   "junctions": {
     "count": 25,
-    "closed_preview_evidence_count": 5,
+    "closed_preview_evidence_count": 6,
     "by_site": [
       {
         "id": "J01",
@@ -1532,7 +1532,7 @@
           "E03",
           "E06"
         ],
-        "closed_preview": null,
+        "closed_preview": "E06 workshop ties to a shared grade pad; the two E03 portal faces and the E06 far end remain capped",
         "ordinary_access": "held"
       },
       {

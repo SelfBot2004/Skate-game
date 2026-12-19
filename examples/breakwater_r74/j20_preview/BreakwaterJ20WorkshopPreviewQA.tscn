@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch/BreakwaterR74HeavyRoadBatchQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j20_preview/j20_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j20_preview/j20_holds.gd" id="3"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j20_preview/e06_far_hold.gd" id="4"]
+[node name="BreakwaterJ20WorkshopPreviewQA" instance=ExtResource("1")]
+metadata/status="OPT_IN_CLOSED_J20_E06_WORKSHOP_GRADE_ONLY"
+[node name="R74Terrain" parent="." index="4"]
+script=ExtResource("2")
+[node name="J20E03Holds" type="Node3D" parent="."]
+script=ExtResource("3")
+[node name="E06WorkshopHolds" type="Node3D" parent="."]
+script=ExtResource("4")
+route="E06"
+native_prefix="j20_workshop"
+approved_spans=Array[Vector2]([Vector2(9.75,36.5)])
+approved_cut_half=5.36
