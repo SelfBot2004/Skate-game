@@ -10,13 +10,16 @@ var _r401_central_bounds := Rect2()
 var _r401_central_parts: Array[Dictionary] = []
 var _r401_central_reservations: Array[Dictionary] = []
 
+func _closed_paving_prefix(i:int) -> String:
+	return R401Central_PREFIXES[i]
+
 func _ready() -> void:
 	super._ready()
 	if not generated or _r401_central_parts.size() != 1 or _r401_central_cuts.is_empty():
 		return
 	for i in _r401_central_parts.size():
 		for part: String in P75_REGIONS:
-			var name: String = R401Central_PREFIXES[i]+part
+			var name: String = _closed_paving_prefix(i)+part
 			_emit_n02_part(name,_r401_central_parts[i][part])
 			if part == "Carriageway":
 				get_node(name).material_override = preload("res://examples/breakwater_r74/streets/n02_art/N02AsphaltFinish.tres")

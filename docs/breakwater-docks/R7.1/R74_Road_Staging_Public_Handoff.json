@@ -240,5 +240,15 @@
       "status": "isolated_native_preview",
       "evidence": "docs/breakwater-docks/qa/n08-south-native.json"
     }
+  ],
+  "N01": [
+    {
+      "s_m": [
+        136.5,
+        162.0
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/n01-freight-native.json"
+    }
   ]
 }

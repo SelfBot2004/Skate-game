@@ -3,6 +3,8 @@ const OLD="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn"
 const NEW="res://examples/breakwater_r74/BreakwaterR74R401CentralRecoveredQA.tscn"
 const LONG="res://examples/breakwater_r74/BreakwaterR74R401LongClosedQA.tscn"
 const NORTH="res://examples/breakwater_r74/BreakwaterR74R401NorthClosedQA.tscn"
+const N01="res://examples/breakwater_r74/BreakwaterR74N01FreightClosedQA.tscn"
+var n01_pass := "--n01" in OS.get_cmdline_user_args()
 var north_pass := OS.get_cmdline_user_args().has("--north")
 var long_pass := OS.get_cmdline_user_args().has("--long")
 var errs:Array=[]
@@ -15,10 +17,10 @@ func ray(a:Vector3,b:Vector3,ex:Array[RID]=[])->Dictionary:
  return root.world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(a,b,1,ex))
 func protected()->Array:
  var found:Array=[]
- for i in range(94 if north_pass else 83):
+ for i in range(94 if north_pass or n01_pass else 83):
   for j in range(105):
-   var x:float=-403.17+.492*i
-   var z:float=(143.11+.60*j) if north_pass else (82.11+.439*j)
+   var x:float=(-349.17 if n01_pass else -403.17)+.492*i
+   var z:float=(21.11+.50*j) if n01_pass else ((143.11+.60*j) if north_pass else (82.11+.439*j))
    var h:=ray(Vector3(x,7,z),Vector3(x,-5,z))
    found.append([Vector2(x,z),str(h.collider.name),h.position.y] if not h.is_empty() else [Vector2(x,z)])
  return found
@@ -40,7 +42,7 @@ func run()->void:
  var before:=protected()
  var old_shapes:=shape_locks(prev)
  prev.free()
- var w:Node3D=load(NORTH if north_pass else (LONG if long_pass else NEW)).instantiate()
+ var w:Node3D=load(N01 if n01_pass else (NORTH if north_pass else (LONG if long_pass else NEW))).instantiate()
  root.add_child(w)
  for i in 8:await physics_frame
  var t:Node=w.get_node("R74Terrain")
@@ -76,10 +78,11 @@ func run()->void:
   var expected:Array=old_shapes[key]
   var actual:Array=new_shapes.get(key,[])
   ck(actual.size()==3 and actual[0].is_equal_approx(expected[0]) and actual[1]==expected[1] and actual[2]==expected[2],["old body",key,expected,actual])
+ var prefix := "N01Freight" if n01_pass else "R401Central"
  var max_floor:=0.
- var floor_steps := 500 if north_pass else (820 if long_pass else 141)
+ var floor_steps := 280 if n01_pass else (500 if north_pass else (820 if long_pass else 141))
  for i in range(floor_steps):
-  var s:=270.01+.10015*i if north_pass else (122.51+.09997*i if long_pass else 219.01+.0998*i)
+  var s:=135.26+.1000*i if n01_pass else (270.01+.10015*i if north_pass else (122.51+.09997*i if long_pass else 219.01+.0998*i))
   for u:float in [-6.20,-5.72,-5.48,-4.11,-3.59,-1.81,-.21,0.,.21,1.81,3.59,4.11,5.48,5.72,6.20]:
    var p:Vector2=t._r401_central_xz(s,u)
    var y:float=t.r401_central_surface_y(s,u)
@@ -87,14 +90,14 @@ func run()->void:
    var b:=Vector3(p.x,y-.06,p.y)
    var h:=ray(a,b)
    var owner: String=str(h.collider.get_parent().name) if not h.is_empty() else ""
-   ck(owner.begins_with("R401Central"),["owner",s,u,owner])
+   ck(owner.begins_with(prefix),["owner",s,u,owner])
    if not h.is_empty():
     var d:=absf(h.position.y-y)
     max_floor=maxf(max_floor,d)
     ck(d<.0041,["grade",s,u,d])
     var other:=ray(Vector3(p.x,y+.025,p.y),Vector3(p.x,-4,p.y),[h.rid])
     ck(other.is_empty(),["underlay",s,u,str(other.collider.name) if not other.is_empty() else ""])
- for pair:Vector2 in ([Vector2(271.41,1.),Vector2(318.59,-1.)] if north_pass else [Vector2(123.91,1.),Vector2(203.09,-1.)] if long_pass else [Vector2(220.41,1.),Vector2(231.59,-1.)]):
+ for pair:Vector2 in ([Vector2(136.66,1.),Vector2(161.84,-1.)] if n01_pass else [Vector2(271.41,1.),Vector2(318.59,-1.)] if north_pass else [Vector2(123.91,1.),Vector2(203.09,-1.)] if long_pass else [Vector2(220.41,1.),Vector2(231.59,-1.)]):
   var n:Vector2=t.r401_central_right_at(pair.x)
   var q:=Vector3(-n.y,0,n.x)
   for u:float in [-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5]:
@@ -103,13 +106,14 @@ func run()->void:
    var base:=Vector3(p.x,y+.46,p.y)
    for d:float in [-1.,1.]:
     var h:=ray(base+q*.7*d,base-q*.7*d)
-    ck(not h.is_empty() and str(h.collider.name).begins_with("R401"),["cap",pair.x,u,d,str(h.collider.name) if not h.is_empty() else ""])
+    ck(not h.is_empty() and (h.collider.is_in_group("r401_central_terminal_guard") if n01_pass else str(h.collider.name).begins_with("R401")),["cap",pair.x,u,d,str(h.collider.name) if not h.is_empty() else ""])
  ck(w.find_children("MacroFormationCollision","StaticBody3D",true,false).size()==1,"one macro")
+ var seams:=n01_native_seams(t,prefix) if n01_pass else {}
  var footprint:Dictionary={"formation":[],"asphalt":[],"caps":[]}
  for tag:String in ["formation","asphalt"]:
   for region:String in t.P75_REGIONS:
    if tag=="asphalt" and region!="Carriageway":continue
-   var collider:CollisionShape3D=t.get_node("R401Central"+region+"/Collision").get_child(0)
+   var collider:CollisionShape3D=t.get_node(prefix+region+"/Collision").get_child(0)
    var verts:PackedVector3Array=collider.shape.get_faces()
    for j:int in range(0,verts.size(),3):
     var tri:Array=[]
@@ -127,5 +131,33 @@ func run()->void:
   ck(f!=null,"opened native footprint output")
   if f!=null:f.store_string(JSON.stringify(footprint))
  ck(outside>=7000,"adequate exterior coverage")
- print(JSON.stringify({"checks":checks,"fail":errs.size(),"first":errs.slice(0,5),"last":errs.slice(-12),"max_exterior_drift_mm":1000.*max_old,"max_floor_delta_mm":1000.*max_floor,"retained_shapes":old_shapes.size(),"exterior_columns":outside,"floor_rays":floor_steps*15,"bidirectional_cap_rays":36}))
+ var result:Dictionary={"checks":checks,"fail":errs.size(),"first":errs.slice(0,5),"last":errs.slice(-12),"max_exterior_drift_mm":1000.*max_old,"max_floor_delta_mm":1000.*max_floor,"retained_shapes":old_shapes.size(),"exterior_columns":outside,"floor_rays":floor_steps*15,"bidirectional_cap_rays":36}
+ if n01_pass:result["n01_seams"]=seams
+ print(JSON.stringify(result))
  quit(int(not errs.is_empty()))
+
+func n01_native_seams(t:Node,prefix:String) -> Dictionary:
+ var vertices:Dictionary={}
+ var pairs:=0
+ var max_seam:=0.
+ for region:String in t.P75_REGIONS:
+  var collider:CollisionShape3D=t.get_node(prefix+region+"/Collision").get_child(0)
+  var faces:PackedVector3Array=collider.shape.get_faces()
+  var coords:PackedVector2Array=t._r401_central_parts[0][region].coords
+  ck(faces.size()==coords.size(),["face coordinate count",region])
+  var seen:Dictionary={}
+  for i in mini(faces.size(),coords.size()):
+   var key:Vector2=coords[i]
+   if seen.has(key):
+    continue
+   seen[key]=true
+   var point:=collider.to_global(faces[i])
+   if vertices.has(key):
+    var jump:float=point.distance_to(vertices[key])
+    max_seam=maxf(max_seam,jump)
+    pairs+=1
+    ck(jump<=.00002,["native region seam",region,key,jump])
+   else:
+    vertices[key]=point
+ ck(pairs>=250,"sampled sufficient hard/feather/footway joins")
+ return {"shared_vertices":pairs,"delta_mm":1000.*max_seam}

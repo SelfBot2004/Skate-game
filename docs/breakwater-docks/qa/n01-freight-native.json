@@ -1,0 +1,76 @@
+{
+  "road": "N01",
+  "hard_s_m": [
+    136.5,
+    162.0
+  ],
+  "formation_s_m": [
+    135.25,
+    163.25
+  ],
+  "asphalt_width_m": 7.3,
+  "footway_widths_m": [
+    1.8,
+    1.8
+  ],
+  "status": "isolated_native_preview",
+  "native": {
+    "bidirectional_cap_rays": 36,
+    "checks": 22179,
+    "exterior_columns": 8433,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 4200,
+    "last": [],
+    "max_exterior_drift_mm": 0.00476837158203125,
+    "max_floor_delta_mm": 1.43513745806068,
+    "n01_seams": {
+      "delta_mm": 0.0,
+      "shared_vertices": 456
+    },
+    "retained_shapes": 640
+  },
+  "footprints": {
+    "formation_m2": 350.70944326111874,
+    "asphalt_m2": 186.43475169571911,
+    "caps": 2,
+    "protected_footprints": 774,
+    "nearest_m": {
+      "L-N01-05": 0.5165462445911464,
+      "L-N01-06": 0.7885349206593311,
+      "H06": 12.215393066406023,
+      "B13": 12.698642635099857,
+      "WST03": 13.299424220975814,
+      "B05": 13.930423607426018,
+      "H05": 13.930423607426018,
+      "K7-01": 18.67802664889067,
+      "FL07": 25.455448667191394,
+      "PROP05": 26.07735575510454,
+      "ENV-T7-02": 27.06167034030349,
+      "T7-02-actual": 27.15159871340127
+    },
+    "below_040m": [],
+    "crossing_junction_clearances_m": {
+      "J03": 52.269010721712405,
+      "J02": 54.080619294689456,
+      "PC43-0": 71.62986682583383,
+      "PC38-0": 72.09406487843658,
+      "PC10-0": 74.00718273263506,
+      "J04": 80.04683766893,
+      "J01": 100.16159169318497
+    }
+  },
+  "r401_north_regression_without_optional_footprint_write": {
+    "bidirectional_cap_rays": 36,
+    "checks": 30920,
+    "exterior_columns": 7740,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 7500,
+    "last": [],
+    "max_exterior_drift_mm": 0.00238418579101562,
+    "max_floor_delta_mm": 1.29234595506733,
+    "retained_shapes": 640
+  },
+  "stock_rider": "see n01-freight-stock.json; no through access"
+}
