@@ -5,31 +5,13 @@ import math
 from pathlib import Path
 from osgeo import ogr
 from j17_grade_fixture import build
-from j17_preflight import get
+from j17_preflight import authored_at, get
 from j17_turn_screen import add, dot, left, polygon, unit
 
 TARGET = Path("docs/breakwater-docks/qa/j17-portal-fit.json")
 # Diagnostic thresholds only, not a standard or evidence of ride readiness.
 MAX_SLOPE = .04
 FD = .001
-
-
-def authored_at(rows, s):
-    """Match e02_center_at / e03_j17_approach_center_at interpolation."""
-    for i, (a, b) in enumerate(zip(rows, rows[1:])):
-        if s > b[0] and i < len(rows)-2:
-            continue
-        prev, nex = rows[max(0, i-1)], rows[min(len(rows)-1, i+2)]
-        ds = b[0]-a[0]
-        t = max(0., min(1., (s-a[0])/ds))
-        pos = []
-        for j in (1,2):
-            da = (b[j]-prev[j])*ds/(b[0]-prev[0])
-            db = (nex[j]-a[j])*ds/(nex[0]-a[0])
-            pos.append((2*t**3-3*t*t+1)*a[j]+(t**3-2*t*t+t)*da
-                       +(-2*t**3+3*t*t)*b[j]+(t**3-t*t)*db)
-        return tuple(pos), a[3]+t*(b[3]-a[3])
-    raise ValueError("Empty road profile")
 
 
 def crown(u):
@@ -51,8 +33,8 @@ def round_record(obj):
     return round(obj, 7) if isinstance(obj, float) else obj
 
 
-def run():
-    f = build()
+def run(align_north=False):
+    f = build(align_north)
     origin = f["origin_xzy_m"]
     grad = f["gradient_xz"]
     raw = get("Breakwater_Docks_R7_1_Terrain_and_Levels.json")["road_profiles"]
@@ -75,6 +57,9 @@ def run():
         v0, v1 = abs(y1-sy), abs(sy-y0)
         assert abs(v0-v1) < 1e-7, "one-sided grade differs; pick the actual approach side"
         slope = sign*(y1-y0)/math.dist(before, after)
+        ca,_ = authored_at(track, s-.12)
+        cb,_ = authored_at(track, s+.12)
+        tangent = tuple(sign*x for x in unit(add(cb,ca,-1.)))
         transverse = left(d)
         probes = [i*width/20 for i in range(-20,21)]
         plan_gaps = [math.dist(add(p, transverse,u), add(source,left(tangent),u)) for u in probes]

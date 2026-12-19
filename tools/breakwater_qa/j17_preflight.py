@@ -19,6 +19,25 @@ def at(st,s):
    t=(s-a[0])/(b[0]-a[0])
    return tuple(a[i]+t*(b[i]-a[i]) for i in (1,2,3))
  raise ValueError(s)
+
+def authored_at(rows, s):
+    """Match e02_center_at / e03_j17_approach_center_at interpolation."""
+    for i, (a, b) in enumerate(zip(rows, rows[1:])):
+        if s > b[0] and i < len(rows)-2:
+            continue
+        prev, nex = rows[max(0, i-1)], rows[min(len(rows)-1, i+2)]
+        ds = b[0]-a[0]
+        t = max(0., min(1., (s-a[0])/ds))
+        pos = []
+        for j in (1,2):
+            da = (b[j]-prev[j])*ds/(b[0]-prev[0])
+            db = (nex[j]-a[j])*ds/(nex[0]-a[0])
+            pos.append((2*t**3-3*t*t+1)*a[j]+(t**3-2*t*t+t)*da
+                       +(-2*t**3+3*t*t)*b[j]+(t**3-t*t)*db)
+        return tuple(pos), a[3]+t*(b[3]-a[3])
+    raise ValueError("Empty road profile")
+
+
 def project(st,p):
  choices=[]
  for a,b in zip(st,st[1:]):

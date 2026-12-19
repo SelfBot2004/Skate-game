@@ -4,7 +4,7 @@ import json
 import math
 from pathlib import Path
 from osgeo import ogr
-from j17_single_owner_screen import screen
+from j17_single_owner_screen import authored_north_portal, screen
 from j17_preflight import at, get, polygon
 
 KERB = .15
@@ -67,12 +67,13 @@ def poses(a, b, radius):
             + pose_line(end, add(q, v, -LEAD), add((0., 0.), v, -1))[1:])
 
 
-def plan_inputs():
-    source, geo = screen()
+def plan_inputs(align_north=False):
+    source, geo = screen(align_north)
     g = {f['properties']['id']: ogr.CreateGeometryFromJson(json.dumps(f['geometry']))
          for f in geo['features']}
     core, works = (g.pop('J17-core'), g.pop('J17-clipped-works'))
-    profiles = get('Breakwater_Docks_R7_1_Terrain_and_Levels.json')['road_profiles']
+    terrain = get('Breakwater_Docks_R7_1_Terrain_and_Levels.json')
+    profiles = terrain['road_profiles']
     arms = {}
     keep = None
     portals = {}
@@ -82,9 +83,13 @@ def plan_inputs():
         st = next(x['stations_m_x_z_y'] for x in profiles if x['id'] == road)
         p = at(st, s)[:2]
         d = unit(add(at(st, s+direction*.25)[:2], p, -1.))
+        y = at(st, s)[2]
+        if align_north and label == 'north':
+            aligned = authored_north_portal(terrain, get('R7_4_Integration_and_Stunt_Register.json'), s)
+            p, d, y = aligned['xz'], aligned['inward_xz'], aligned['datum_y_m']
         arms[label] = (p, d, data['width_m']/2)
         portals[label] = {'xz': p, 'inward_xz': d, 'half_width_m': arms[label][2],
-                          'road': road, 'chainage_m': s, 'datum_y_m': at(st, s)[2]}
+                          'road': road, 'chainage_m': s, 'datum_y_m': y}
         clip = polygon([add(add(p, d, x), left(d), z) for x,z in
                         [(0,-100), (100,-100), (100,100), (0,100)]])
         keep = clip if keep is None else keep.Intersection(clip)
@@ -95,8 +100,8 @@ def fillet_pavement(core, keep, radius):
     return core.Buffer(radius, 48).Buffer(-radius, 48).Union(core).Intersection(keep)
 
 
-def screen_kerbs_and_turns():
-    core, works, g, arms, keep, _ = plan_inputs()
+def screen_kerbs_and_turns(align_north=False):
+    core, works, g, arms, keep, _ = plan_inputs(align_north)
     # Only near the junction. Explicitly exclude the three terminal faces
     # via the same half-planes; these are not across-road kerbs or reopened exits.
     variants = []

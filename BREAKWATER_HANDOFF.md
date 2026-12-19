@@ -128,11 +128,11 @@ The 2 m, 4 m and 6 m nominal plan fillets all retain the source-width
 carriageways and fit a 150 mm kerb ribbon. The tightest kerb-to-buffered
 B22 path margin is 0.193 m; no extra path fits there. Use the 2 m plan
 fillet for the first grade prototype: it is the smallest tested addition
-(1.2382 m²) and already accommodates all four centred service-van turn
-witnesses between E03 west and the two E02 arms, in either direction.
+(1.2382 m²) and already accommodates centred service-van and rigid-freight turn
+witnesses between E03 west and E02 south, in either direction.
 
-The 8 m rear-axle-radius rigid-freight proxy needs tangency beyond a
-terminal hold on every tested centreline turn. This rejects those paths,
+The E02 north turns need tangency beyond a terminal hold, for both the
+5 m service-van and 8 m rigid-freight proxies. This rejects those paths,
 not every possible truck manoeuvre. Keep freight unapproved; assess a
 different axle path or revise the junction's freight role before moving
 any protected boundary. The model uses padded body rectangles and
@@ -179,7 +179,7 @@ Do not join the planar QA pad directly to E02 or E03. Evaluating the same
 Hermite centreline, linear heights and eased 2% crown as the approach
 generators shows the plane is 49–92 mm above the crowned road edges.
 The north portal also misses the authored E02 cross-section by up to
-48.65 mm in plan, despite agreeing at the surveyed centre height.
+48.55 mm in plan, despite agreeing at the surveyed centre height.
 
 The height-only screen reproduced that mismatch and screened four
 additive and five normalized crown blends at 21,958 interior points
@@ -197,3 +197,28 @@ re-run the core/work/reserve/swept-path checks. Use exact portal heights
 and gradients as constraints in a single interior solve and inspect
 the recorded steep spots; do not weld the existing plane or relax the
 threshold based on these trials alone.
+
+
+#### J17 aligned north plan candidate
+
+The north cross-section now follows the authored E02 Hermite frame at the
+same chainage (s49.063). Centre moves 6.97 mm and the terminal turns
+0.730 degrees. The alignment feathers into the last 2 m; the south and
+west terminal frames are unchanged. The full 7.3 m north width is
+retained and the plan remains cut at the hold. Godot independently
+matched 81 points within 0.075 mm. The 2 m kerb fillet
+still clears the buffered B22 paths by at least 0.193 m.
+
+Repeat of the turn screen: south↔west van and rigid body proxies fit
+in plan with virtual leads, while both north↔west movements fail their
+centred tangency screen. Neither result approves traffic or a route.
+All nine old height methods remain rejected on the aligned plan; the
+best reaches 4.71% versus the 4% diagnostic limit. Keep the existing
+Godot pad unchanged and use this candidate for a single constrained
+grade solve, not an additive crown blend.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/j17_north_alignment.py --verify --sketch /tmp/j17-aligned.geojson
+godot --headless --editor --import --path . --quit
+godot --headless --disable-render-loop --path . -s tests/breakwater_r74_j17_north_alignment.gd
+```

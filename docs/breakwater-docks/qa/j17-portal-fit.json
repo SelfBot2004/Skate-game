@@ -5,8 +5,8 @@
   "base_formation": {
     "south": {
       "authored_centre_xz_error_m": 5.32e-05,
-      "max_cross_section_xz_error_m": 0.0001255,
-      "heading_error_deg": 0.0014977,
+      "max_cross_section_xz_error_m": 0.0001253,
+      "heading_error_deg": 0.0014954,
       "surveyed_centre_height_delta_m": 0.0,
       "plane_over_source_edge_m": [
         0.0490065,
@@ -17,8 +17,8 @@
     },
     "north": {
       "authored_centre_xz_error_m": 0.0069674,
-      "max_cross_section_xz_error_m": 0.0486454,
-      "heading_error_deg": 0.7311186,
+      "max_cross_section_xz_error_m": 0.0485472,
+      "heading_error_deg": 0.7295631,
       "surveyed_centre_height_delta_m": 0.0,
       "plane_over_source_edge_m": [
         0.0900872,
@@ -29,8 +29,8 @@
     },
     "west": {
       "authored_centre_xz_error_m": 3.29e-05,
-      "max_cross_section_xz_error_m": 6.76e-05,
-      "heading_error_deg": 0.0005776,
+      "max_cross_section_xz_error_m": 6.75e-05,
+      "heading_error_deg": 0.0005758,
       "surveyed_centre_height_delta_m": 0.0,
       "plane_over_source_edge_m": [
         0.0706319,

@@ -1,0 +1,249 @@
+{
+  "status": "ALIGNED_PLAN_CANDIDATE_ONLY_JUNCTION_HELD",
+  "north_frame": {
+    "xz": [
+      39.47721401356337,
+      14.590649828211896
+    ],
+    "inward_xz": [
+      0.32822191774374176,
+      -0.9446006419183827
+    ],
+    "half_width_m": 3.65,
+    "road": "E02",
+    "chainage_m": 49.063,
+    "datum_y_m": 0.2595638
+  },
+  "north_chainage_m": 49.063,
+  "north_centre_moved_m": 0.0069674,
+  "north_heading_shift_deg": 0.7295631,
+  "north_cross_section_xz_error_m": 0.0,
+  "north_full_width_m": 7.3,
+  "pavement_outside_north_hold_line_m": 0.0,
+  "new_only_asphalt_m2": 0.0990889,
+  "old_only_asphalt_m2": 0.1041378,
+  "plan_kerb": {
+    "radius_m": 2.0,
+    "passes_plan": true,
+    "fillet_asphalt_m2": 1.22792,
+    "nominal_core_loss_m2": 0.0,
+    "outside_works_m2": 0.0,
+    "kerb_to_reserves_m": {
+      "ACC-B22": 0.19308,
+      "W6-B22": 0.19311,
+      "RT15-filled": 2.89957,
+      "RT15-access": 5.75295,
+      "B22": 7.35014
+    }
+  },
+  "swept_path_witnesses": [
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "south",
+      "to": "west",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 1624,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.8526,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "south",
+      "to": "west",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 1576,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.92795,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "west",
+      "to": "south",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 1624,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.85259,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "west",
+      "to": "south",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 1576,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.92794,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "north",
+      "to": "west",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "north",
+      "to": "west",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "west",
+      "to": "north",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "west",
+      "to": "north",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    }
+  ],
+  "height_trials": [
+    {
+      "scheme": "additive",
+      "collar_length_m": 2.0,
+      "max_sampled_slope_pct": 10.1236638,
+      "steepest_xz_m": [
+        35.773,
+        12.911
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0069111,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "additive",
+      "collar_length_m": 3.0,
+      "max_sampled_slope_pct": 12.6760212,
+      "steepest_xz_m": [
+        35.853,
+        12.351
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0030719,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "additive",
+      "collar_length_m": 4.0,
+      "max_sampled_slope_pct": 14.6503257,
+      "steepest_xz_m": [
+        35.853,
+        12.351
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0017281,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "additive",
+      "collar_length_m": 5.0,
+      "max_sampled_slope_pct": 15.8286443,
+      "steepest_xz_m": [
+        35.933,
+        12.271
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.001106,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 3.0,
+      "max_sampled_slope_pct": 6.057363,
+      "steepest_xz_m": [
+        37.533,
+        1.071
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0098373,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 4.0,
+      "max_sampled_slope_pct": 4.710477,
+      "steepest_xz_m": [
+        35.613,
+        12.751
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0114181,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 5.0,
+      "max_sampled_slope_pct": 4.7721917,
+      "steepest_xz_m": [
+        35.533,
+        12.671
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0123578,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 6.0,
+      "max_sampled_slope_pct": 4.8041818,
+      "steepest_xz_m": [
+        35.533,
+        12.671
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0129807,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 8.0,
+      "max_sampled_slope_pct": 4.834223,
+      "steepest_xz_m": [
+        35.533,
+        12.671
+      ],
+      "peak_concurrent_collars": 3,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0137551,
+      "passes_height_screen": false
+    }
+  ],
+  "limits": "Plan-only, source match at same portal frame; unchanged Godot fixture. Turns use virtual leads and do not authorize freight or live access."
+}

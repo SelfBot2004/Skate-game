@@ -8,8 +8,8 @@ from j17_turn_screen import plan_inputs, fillet_pavement
 TARGET = Path("examples/breakwater_r74/j17_qa/formation.json")
 
 
-def build():
-    core, works, reserves, _, keep, portals = plan_inputs()
+def build(align_north=False):
+    core, works, reserves, _, keep, portals = plan_inputs(align_north)
     surface = fillet_pavement(core, keep, 2.)
     assert surface.GetGeometryName() == "POLYGON" and surface.GetGeometryCount() == 1
     assert surface.IsValid() and surface.Difference(works).GetArea() < 1e-7

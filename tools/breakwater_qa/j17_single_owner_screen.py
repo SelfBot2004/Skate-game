@@ -2,19 +2,43 @@
 import argparse
 import json
 import math
-from j17_preflight import get, at, project, line, polygon
+from j17_preflight import authored_at, get, at, project, line, polygon
 
 
-def strip(stations, bounds, half_width):
+def strip(stations, bounds, half_width, north=None):
     """Full width with flat end sections at the source hold boundaries."""
     a, b = bounds
     p, q = at(stations, a)[:2], at(stations, b)[:2]
     points = [p] + [tuple(row[1:3]) for row in stations if a < row[0] < b] + [q]
-    result = line(points).Buffer(half_width, 16)
+    if north:
+        # Last two metres only: blend the surveyed straight profile into
+        # the stock Hermite X/Z profile without changing the hold chainage.
+        start = b - 2.
+        chain = sorted({a, b, start, *(r[0] for r in stations if a < r[0] < b),
+                        *(start + i*.05 for i in range(1,40))})
+        points = []
+        for station in chain:
+            old = at(stations, station)[:2]
+            new = authored_at(north["profile"], station)[0] if station > start else old
+            f = max(0., (station-start)/2.)
+            f = f*f*(3-2*f)
+            points.append(tuple(x+f*(y-x) for x,y in zip(old,new)))
+        q = tuple(north["xz"])
+        points[-1] = q
+        # Extend the line along the mandatory final tangent before buffering,
+        # then clip. Buffering a skew final chord and clipping can lose one
+        # corner of the specified full-width terminal section.
+        out = tuple(x-d*(half_width+1.) for x,d in zip(q,north["inward_xz"]))
+        result = line([*points,out]).Buffer(half_width, 48)
+    else:
+        result = line(points).Buffer(half_width, 16)
     # Clip circular caps by endpoint tangent planes; retain GEOS's
     # valid round join at the surveyed bend, not a crossed offset strip.
     for origin, inward in [(p, points[1]), (q, points[-2])]:
-        dx, dz = inward[0] - origin[0], inward[1] - origin[1]
+        if north and origin == q:
+            dx, dz = north["inward_xz"]
+        else:
+            dx, dz = inward[0] - origin[0], inward[1] - origin[1]
         mag = math.hypot(dx, dz)
         ux, uz = dx / mag, dz / mag
         span = 100.
@@ -26,7 +50,17 @@ def strip(stations, bounds, half_width):
     return result
 
 
-def screen():
+def authored_north_portal(terrain, overlay, station):
+    profiles = [*terrain['road_profiles'], *overlay['terrain_profile_overrides']]
+    rows = [x['stations_m_x_z_y'] for x in profiles if x['id']=='E02'][-1]
+    p,y = authored_at(rows, station)
+    a,_ = authored_at(rows, station-.12)
+    b,_ = authored_at(rows, station+.12)
+    inward = tuple((x-z)/math.dist(a,b) for x,z in zip(a,b))
+    return {"profile":rows, "xz":p, "inward_xz":inward, "datum_y_m":y}
+
+
+def screen(align_north=False):
     traffic = get('R7_2_Traffic_and_Detail_Register.json')
     terrain = get('Breakwater_Docks_R7_1_Terrain_and_Levels.json')
     plan = get('Breakwater_Docks_Masterplan_R7_1.json')
@@ -41,8 +75,9 @@ def screen():
         hold = next((x['from_m'], x['to_m']) for x in r['sections']
                     if x['type'] == 'hold' and x['from_m'] <= s <= x['to_m'] + .001)
         half = r['width_m'] * .5
-        cores.append(strip(st, hold, half))
-        works.append(strip(st, hold, half + 2.61))
+        north = authored_north_portal(terrain, overlay, hold[1]) if align_north and road == 'E02' else None
+        cores.append(strip(st, hold, half, north))
+        works.append(strip(st, hold, half + 2.61, north))
         arms[road] = {'junction_chainage_m': round(s, 3), 'survey_y_m': round(y, 4),
                       'hold_m': hold, 'width_m': r['width_m']}
     core, work = cores[0].Union(cores[1]), works[0].Union(works[1])
