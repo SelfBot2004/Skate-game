@@ -20,7 +20,11 @@ The [W6-B08 frontage](../../../examples/breakwater_r74/w6_b08_pavement/README.md
 adds 25.50 m of 2 m-wide concrete and modeled kerbs. The physical floor
 passed 3,697 checks and the neighboring W6-B14 replay passed all 2,401.
 The larger 27 m alternative was rejected because it cut a crossing reserve.
-Total credited in separate closed footway fixtures is now **361.273 m**,
+The [western follow-on](../../../examples/breakwater_r74/west_walk_followup/README.md)
+adds 46.50 m across W402 and the W403 heritage arm, preserving all eight
+earlier cut and cap pairs. 16,125 native assertions and exact clearance
+passed; the four new sections still stop before their protected joins.
+Total credited in separate closed footway fixtures is now **407.773 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)
@@ -28,6 +32,11 @@ adds a recessed-style gully, duct cover, irregular pothole fill and utility
 trench repair on the existing unmarked road. All 2,230 native geometry and
 preservation checks passed, with no new collision, new road mileage or
 change to the existing crossing holds.
+
+The [R401 south service detail preview](../../../examples/breakwater_r74/r401_street_details/README.md)
+adds three surveyed centre dashes and thirteen concrete joints. The
+1,112-check native pass preserved the existing road and all collision.
+These are visual details only and add no road or footway metres.
 
 ## Run the next pass
 

@@ -1,0 +1,141 @@
+{
+  "status": "CLOSED_WESTERN_FOOTWAY_FOLLOWUP",
+  "new_hard_m": 46.5,
+  "existing_hard_m": 111.25,
+  "minimum_clearance_m": 0.4,
+  "previous_footway_cut_and_cap_shapes_unchanged": true,
+  "spans": {
+    "W403HeritageArm": {
+      "route": "W403",
+      "hard_s_m": [
+        16.25,
+        34.25
+      ],
+      "walk_hard_m": 18.0,
+      "clear_width_m": 2.5,
+      "guards": 904,
+      "exact": {
+        "cut": {
+          "m2": 60.0,
+          "nearest_m": {
+            "ACC-B26": 0.750371,
+            "Walk:W404WestArmFootway": 0.901388,
+            "W404": 1.0,
+            "B26": 4.75
+          }
+        },
+        "caps": {
+          "m2": 1.087157,
+          "nearest_m": {
+            "ACC-B26": 1.880375,
+            "Walk:W404WestArmFootway": 1.942811,
+            "W404": 2.130005
+          }
+        }
+      }
+    },
+    "W402RepairNorthApproach": {
+      "route": "W402",
+      "hard_s_m": [
+        70.25,
+        77.25
+      ],
+      "walk_hard_m": 7.0,
+      "clear_width_m": 2.5,
+      "guards": 904,
+      "exact": {
+        "cut": {
+          "m2": 27.0,
+          "nearest_m": {
+            "J25": 0.720927,
+            "L4-08": 0.936736,
+            "J25PadAndCapReserve": 1.3647,
+            "R401": 2.278438,
+            "CV05-access": 3.037503,
+            "Walk:W402MiddleFootway": 4.5
+          }
+        },
+        "caps": {
+          "m2": 1.087163,
+          "nearest_m": {
+            "J25PadAndCapReserve": 1.430167,
+            "J25": 1.617474,
+            "L4-08": 2.030738,
+            "R401": 2.341989,
+            "CV05-access": 4.167508
+          }
+        }
+      }
+    },
+    "W402MarineUpper": {
+      "route": "W402",
+      "hard_s_m": [
+        92.75,
+        103.25
+      ],
+      "walk_hard_m": 10.5,
+      "clear_width_m": 2.5,
+      "guards": 904,
+      "exact": {
+        "cut": {
+          "m2": 37.500263,
+          "nearest_m": {
+            "L4-09": 0.649984,
+            "J25": 0.836079,
+            "J25PadAndCapReserve": 1.108854,
+            "Walk:W402MarineSouth": 1.500011,
+            "R401": 2.018854,
+            "R405": 4.455561
+          }
+        },
+        "caps": {
+          "m2": 1.087124,
+          "nearest_m": {
+            "J25PadAndCapReserve": 1.127103,
+            "L4-09": 1.54659,
+            "J25": 1.740648,
+            "R401": 2.037103,
+            "Walk:W402MarineSouth": 2.630012,
+            "R405": 4.815541
+          }
+        }
+      }
+    },
+    "W402MarineSouth": {
+      "route": "W402",
+      "hard_s_m": [
+        106.75,
+        117.75
+      ],
+      "walk_hard_m": 11.0,
+      "clear_width_m": 2.5,
+      "guards": 904,
+      "exact": {
+        "cut": {
+          "m2": 39.00024,
+          "nearest_m": {
+            "L4-09": 0.552818,
+            "PC46:1": 0.794629,
+            "Walk:W402MarineUpper": 1.500011,
+            "exact_prior_road_caps": 1.616527,
+            "exact_prior_road_cuts": 1.633528,
+            "BatchFormation:ReserveR401Spur": 1.633539,
+            "J25PadAndCapReserve": 1.648801
+          }
+        },
+        "caps": {
+          "m2": 1.087124,
+          "nearest_m": {
+            "L4-09": 1.402941,
+            "exact_prior_road_cuts": 1.820892,
+            "BatchFormation:ReserveR401Spur": 1.820903,
+            "exact_prior_road_caps": 1.825749,
+            "PC46:1": 1.831479,
+            "R401": 2.386987,
+            "J25PadAndCapReserve": 2.405306
+          }
+        }
+      }
+    }
+  }
+}

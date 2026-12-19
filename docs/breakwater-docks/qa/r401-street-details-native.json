@@ -1,0 +1,24 @@
+{
+  "godot": "4.8.stable",
+  "kernel": {
+    "meshes": 16,
+    "ok": true,
+    "upward_faces": 218
+  },
+  "native": {
+    "added_road_m": 0,
+    "checks": 1112,
+    "collision_signatures_unchanged": 1318,
+    "concrete_joints": 13,
+    "error_count": 0,
+    "errors": [],
+    "max_detail_lift_mm": 4.1961669921875,
+    "min_detail_lift_mm": 3.59475612640381,
+    "native_support_rays": 436,
+    "protected_columns": 120,
+    "registered_1008_dashes": 3,
+    "roads_opened": 0
+  },
+  "source_base": "a5a8469cee63725dfe13acd065bcaae4f1b8d18c",
+  "status": "PASS_RENDER_ONLY_STREET_DETAIL"
+}

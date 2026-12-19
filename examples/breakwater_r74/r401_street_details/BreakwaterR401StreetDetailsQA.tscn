@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n06_reprofile/BreakwaterN06ReprofileQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/r401_street_details/r401_street_details.gd" id="detail"]
+
+[node name="BreakwaterR401StreetDetailsQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_R401_REGISTERED_MARKS_NO_TRAFFIC_OPENINGS"
+
+[node name="R401StreetDetails" type="Node3D" parent="." index="9"]
+script = ExtResource("detail")

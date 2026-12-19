@@ -540,7 +540,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 361.272557,
+    "verified_new_standalone_m": 407.772557,
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes"
     },
@@ -1054,7 +1054,7 @@
         "label": "Marine heritage viewing access",
         "aligned_m": 37.0,
         "plan_width_m": 2.5,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "paths"
         ],

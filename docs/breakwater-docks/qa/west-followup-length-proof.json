@@ -1,0 +1,48 @@
+{
+  "checks": 16125,
+  "failures": [],
+  "new_walk_hard_m": 46.5,
+  "existing_walk_hard_m": 111.25,
+  "proof": {
+    "final_native": "west-followup-native.json",
+    "exact_footprint": "west-followup-clearance.json"
+  },
+  "intervals": [
+    {
+      "path": "W403",
+      "axis": "plan_chainage",
+      "limits_m": [
+        16.25,
+        34.25
+      ],
+      "credited_m": 18.0
+    },
+    {
+      "path": "W402",
+      "axis": "plan_chainage",
+      "limits_m": [
+        70.25,
+        77.25
+      ],
+      "credited_m": 7.0
+    },
+    {
+      "path": "W402",
+      "axis": "plan_chainage",
+      "limits_m": [
+        92.75,
+        103.25
+      ],
+      "credited_m": 10.5
+    },
+    {
+      "path": "W402",
+      "axis": "plan_chainage",
+      "limits_m": [
+        106.75,
+        117.75
+      ],
+      "credited_m": 11.0
+    }
+  ]
+}
