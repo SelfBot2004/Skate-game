@@ -191,7 +191,17 @@ uses one collision surface to match both existing 7 m road edges and the
 6 m gate corridor. The isolated native proof does not integrate into the
 district: the west footway still needs a lamp bypass and a flush crossing
 at the driveway. Keep the original gate closed and preserve the separate
-older native cuts until a whole-world single-owner join is verified.
+older native cuts until a whole-world single-owner join is verified. The
+[west footway bypass study](../../../examples/breakwater_r74/n04_va_y04_walk/README.md)
+now finds a 1.8 m usable route that clears the lamp and matches the old
+driveway floor. It still needs native district integration and adds no
+path length to the ledger.
+
+The [J08 shared merge study](J08-SHARED-MERGE-PLAN.md) tests an earlier N12
+merge with N03 instead of three overlapping road ribbons. The surveyed lamp
+positions and three clear walking widths fit in plan. The native west N03
+tie-in, N04 footway detour, drainage and vehicle clearance are still unresolved;
+keep J08 and its crossings closed.
 
 At J21 the independent E05 and E06 foundations overlap by about 50 m²,
 even though the crown levels agree within 1.8 mm. The W3-10 footway
@@ -203,6 +213,14 @@ carriageway, crossing and protected footway before any future native
 junction prototype. Re-run with `tools/breakwater_qa/j21_shared_grade_preflight.py`
 and `tools/breakwater_qa/j21_joint_owner_proof.py` under `/usr/bin/python3`.
 Neither proof adds asphalt to the verified ledger or opens a route.
+
+The [N05 B03 apron screen](n05-b03-shared-grade-plan.md) distinguishes
+shoulder overlap from a carriageway conflict, and records the grade change
+and protected floor checks needed before any local fit. The
+[N12 / B08 access study](N12_B08_HELD_ACCESS.md) keeps the two existing
+pedestrian connections; a pedestrian tie-in fits the surveyed grade, but
+no surveyed vehicle entrance axis or width is available. Both remain closed;
+neither package installs or counts new pavement.
 
 ## Acceptance and counting
 

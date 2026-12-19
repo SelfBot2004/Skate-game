@@ -1,0 +1,105 @@
+{
+  "scope": "Source-only closed N12/B08 coordination; no staged road, no installed shared access and no counted growth.",
+  "new_road_credit_m": 0,
+  "examined_gap_s_m": [
+    39.5,
+    46.25
+  ],
+  "verified_source_road_width_m": 6.0,
+  "vehicle_corridor_registered_for_B08": false,
+  "vehicle_width_m": null,
+  "B08_mapped_parking_assignment": {
+    "id": "P73",
+    "registered_straight_line_distance_m": 163.6
+  },
+  "asphalt_native_cut_m2": 40.534209,
+  "formation_native_cut_m2": 70.97459,
+  "native_interference": {
+    "W6-B08": {
+      "asphalt_clear_m": 0.0,
+      "asphalt_overlap_m2": 0.0,
+      "formation_overlap_m2": 1.281176
+    },
+    "ACC-B08": {
+      "asphalt_clear_m": 0.5,
+      "asphalt_overlap_m2": 0.0,
+      "formation_overlap_m2": 0.337842
+    }
+  },
+  "existing_physical_stop_specs_held": {
+    "ConnectorN12S01675StartHold": {
+      "s_m": 11.41,
+      "terminal_s_m": 11.25,
+      "width_m": 7.76,
+      "reserve_clearance_m": {
+        "W6-B08": 8.121429,
+        "ACC-B08": 29.289433,
+        "J08": 60.406695,
+        "J09": 3.323481
+      }
+    },
+    "ConnectorN12S01675EndHold": {
+      "s_m": 39.34,
+      "terminal_s_m": 39.5,
+      "width_m": 9.54,
+      "reserve_clearance_m": {
+        "W6-B08": 1.120026,
+        "ACC-B08": 2.332735,
+        "J08": 36.898086,
+        "J09": 27.807624
+      }
+    },
+    "ConnectorN12S04625StartHold": {
+      "s_m": 46.41,
+      "terminal_s_m": 46.25,
+      "width_m": 9.54,
+      "reserve_clearance_m": {
+        "W6-B08": 1.935727,
+        "ACC-B08": 2.359055,
+        "J08": 29.871876,
+        "J09": 35.285026
+      }
+    },
+    "ConnectorN12S04625EndHold": {
+      "s_m": 62.84,
+      "terminal_s_m": 63.0,
+      "width_m": 9.54,
+      "reserve_clearance_m": {
+        "W6-B08": 19.42664,
+        "ACC-B08": 20.054023,
+        "J08": 14.40684,
+        "J09": 49.067755
+      }
+    }
+  },
+  "pedestrian_only_interface_plan": {
+    "W6_built_end_center_xz": [
+      -114.5,
+      308.0
+    ],
+    "W6_built_end_model_y": 0.3805,
+    "ACC_W6_common_node_xz": [
+      -111.5,
+      309.5
+    ],
+    "common_node_model_deck_y": 0.3688,
+    "overlapping_W6_backtrack_requires_single_owner": true,
+    "carriageway_curb_side_interface_xz": [
+      -111.5,
+      310.84
+    ],
+    "road_native_kerb_top_y": 0.31814,
+    "native_asphalt_edge_y": 0.19814,
+    "nominal_connector_width_m": 2.0,
+    "curb_transition_run_m": 1.34,
+    "linear_pedestrian_to_kerb_grade_pct": 3.780603,
+    "direct_pedestrian_to_asphalt_grade_pct": 11.377338,
+    "other_clearances_m": {}
+  },
+  "floor_ownership_required": {
+    "N12_6m_through_asphalt": "One RoadBatch carriageway owner; no pedestrian overlay.",
+    "W6_B08_and_ACC_B08": "Keep installed W6 geometry exact up to x=-114.5. Future single pedestrian deck owns the shared node and stops at matched kerb.",
+    "world_substrate": "Trim the local N12 shoulder feather and any overlapping macro floor to the new deck contour before installing either owner.",
+    "vehicle_crossing": "Held; requires surveyed door, independent corridor width and a single crossing-grade owner with a pedestrian-priority design."
+  }
+}

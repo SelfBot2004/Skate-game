@@ -1,0 +1,272 @@
+{
+  "status": "PLANNING_ONLY_J08_REMAINS_CLOSED",
+  "junction_xz_m": [
+    -70,
+    323
+  ],
+  "unique_credit_m": 0,
+  "surveyed_widths_m": {
+    "N03": 7.3,
+    "N04": 7.0,
+    "N12": 6.0
+  },
+  "screened_domain_s_m": {
+    "N03": [
+      394.25,
+      425.25
+    ],
+    "N04": [
+      165.0,
+      179.865
+    ],
+    "N12": [
+      63.0,
+      85.426
+    ]
+  },
+  "registered_holds": {
+    "N03": [
+      [
+        399.939,
+        423.939
+      ]
+    ],
+    "N04": [
+      [
+        167.865,
+        179.865
+      ]
+    ],
+    "N12": []
+  },
+  "unaltered_vehicle_gate_reserves": 4,
+  "protected_footprint_count": 851,
+  "grade_at_junction": {
+    "N03": {
+      "s_m": 411.930469,
+      "y_m": 0.132367,
+      "offset_m": 0.301801,
+      "xz_m": [
+        -70.003589,
+        323.30178
+      ],
+      "surveyed_tangent_deg": 0.681373
+    },
+    "N04": {
+      "s_m": 179.865,
+      "y_m": 0.132,
+      "offset_m": 0.0,
+      "xz_m": [
+        -70.0,
+        323.0
+      ],
+      "surveyed_tangent_deg": 93.429398
+    },
+    "N12": {
+      "s_m": 85.426,
+      "y_m": 0.132,
+      "offset_m": 0.0,
+      "xz_m": [
+        -70.0,
+        323.0
+      ],
+      "surveyed_tangent_deg": 11.257077
+    }
+  },
+  "lamp": {
+    "id": "L-N03-14",
+    "point_xz": [
+      -77.75,
+      317.91
+    ],
+    "protected_radius_m": 0.65,
+    "minimum_separation_m": 0.4,
+    "n03_projection": {
+      "s_m": 405.002999,
+      "y_m": 0.151991,
+      "offset_m": 6.152691,
+      "xz_m": [
+        -76.864032,
+        323.998568
+      ],
+      "surveyed_tangent_deg": -8.279192
+    },
+    "n12_projection": {
+      "s_m": 76.827465,
+      "y_m": 0.149614,
+      "offset_m": 3.471007,
+      "xz_m": [
+        -78.430987,
+        321.313549
+      ],
+      "surveyed_tangent_deg": 11.314427
+    },
+    "ground_treatment": "No mesh or grade change under fixed lamp support unless separately authorized."
+  },
+  "exact_prior_tie_conditions": {
+    "N03_west": {
+      "chainage_m": 394.25,
+      "compact_lateral_m": 2.0,
+      "requirement": "Prior capped maintenance approach is not this surveyed axis at its end; design an explicit offset transition."
+    },
+    "N03_east": {
+      "chainage_m": 425.25,
+      "requirement": "Match unchanged arm and retain its outside stop unless separately tested."
+    },
+    "N04_south": {
+      "chainage_m": 165.0,
+      "requirement": "East walk detour begins at s161.5 in prior approach territory; check its exact native tie and lamp foundation."
+    },
+    "N12_west": {
+      "chainage_m": 63.0,
+      "requirement": "Validate actual terminal elevation, both feet and full-width swept clearance; no cap retirement in this screen."
+    }
+  },
+  "shared_grade": {
+    "n03_primary_crown_ratio": 0.02,
+    "n04_n03_blend_s_m": [
+      173.0,
+      179.865
+    ],
+    "sampled_n04_strips": {
+      "-3.5": {
+        "max_vertical_revision_mm": 58.414503,
+        "max_longitudinal_grade_pct": 2.294326,
+        "terminal_shared_grade_error_mm": 0.0,
+        "unchanged_s173_tie_error_mm": 0.0
+      },
+      "-1.75": {
+        "max_vertical_revision_mm": 26.760614,
+        "max_longitudinal_grade_pct": 2.049292,
+        "terminal_shared_grade_error_mm": 0.0,
+        "unchanged_s173_tie_error_mm": 0.0
+      },
+      "0.0": {
+        "max_vertical_revision_mm": 33.760452,
+        "max_longitudinal_grade_pct": 2.009091,
+        "terminal_shared_grade_error_mm": 0.0,
+        "unchanged_s173_tie_error_mm": 0.0
+      },
+      "1.75": {
+        "max_vertical_revision_mm": 31.880757,
+        "max_longitudinal_grade_pct": 2.073392,
+        "terminal_shared_grade_error_mm": 0.0,
+        "unchanged_s173_tie_error_mm": 0.0
+      },
+      "3.5": {
+        "max_vertical_revision_mm": 65.263417,
+        "max_longitudinal_grade_pct": 2.405853,
+        "terminal_shared_grade_error_mm": 0.0,
+        "unchanged_s173_tie_error_mm": 0.0
+      }
+    },
+    "native_requirements": [
+      "Single constrained-triangulated macro cut and collision surface.",
+      "Recheck swept freight vehicles, practical corner radii and drainage depressions.",
+      "First verify existing end feather heights, fills and frontage walks; keep every outside physical cap.",
+      "No regrade inside protected lamp base, gate corridor, footway reserve or crossing ribbon."
+    ]
+  },
+  "baseline": {
+    "raw_compact_formation_overlap_m2": {
+      "N03xN04": 36.230528,
+      "N03xN12": 95.316368,
+      "N04xN12": 19.045605
+    },
+    "independent_asphalt": {
+      "area_m2": 375.731889,
+      "minimum_m": {
+        "L-N03-14": 0.0,
+        "L-N04-06": 1.85134,
+        "L-N03-15": 9.41548
+      },
+      "conflicts": [
+        "L-N03-14"
+      ]
+    },
+    "independent_dual_formation": {
+      "area_m2": 585.907081,
+      "minimum_m": {
+        "L-N03-14": 0.0,
+        "L-N04-06": 0.0,
+        "K7-03": 7.638065,
+        "L-N03-15": 9.099352,
+        "B08": 9.546011
+      },
+      "conflicts": [
+        "L-N03-14",
+        "L-N04-06"
+      ]
+    },
+    "lamp_overlap_m2_in_n12_formation": 1.102884
+  },
+  "keep_lamp_early_merge": {
+    "branch_blend_n12_s_m": [
+      65.5,
+      81.0
+    ],
+    "max_centre_shift_m": 2.586662,
+    "max_grade_adjustment_mm": 6.784474,
+    "max_branch_longitudinal_grade_pct": 0.301959,
+    "carriageway": {
+      "area_m2": 357.53214,
+      "minimum_m": {
+        "L-N04-06": 1.85134,
+        "L-N03-14": 1.853386,
+        "L-N03-15": 9.41548
+      },
+      "conflicts": []
+    },
+    "footways": {
+      "n03_north_through": {
+        "area_m2": 56.118767,
+        "minimum_m": {
+          "K7-03": 8.273662,
+          "L-N03-15": 8.304373,
+          "L-N03-14": 9.323372
+        },
+        "conflicts": [],
+        "asphalt_overlap_area_m2": 0.0,
+        "minimum_asphalt_gap_m": 0.169766,
+        "footway_passes_plan": true
+      },
+      "n12_south_to_n04_west": {
+        "area_m2": 50.993465,
+        "minimum_m": {
+          "L-N03-14": 0.783064,
+          "L-N04-06": 9.021202
+        },
+        "conflicts": [],
+        "asphalt_overlap_area_m2": 0.0,
+        "minimum_asphalt_gap_m": 0.169967,
+        "footway_passes_plan": true
+      },
+      "n04_east_direct_blocked": {
+        "area_m2": 35.133433,
+        "minimum_m": {
+          "L-N04-06": 0.0
+        },
+        "conflicts": [
+          "L-N04-06"
+        ],
+        "asphalt_overlap_area_m2": 0.0,
+        "minimum_asphalt_gap_m": 0.169533,
+        "footway_passes_plan": false
+      },
+      "n04_east_lamp_bypass": {
+        "area_m2": 49.366021,
+        "minimum_m": {
+          "L-N04-06": 0.688826,
+          "W3-06": 8.270134,
+          "W3-07": 8.818956
+        },
+        "conflicts": [],
+        "asphalt_overlap_area_m2": 0.0,
+        "minimum_asphalt_gap_m": 0.17,
+        "footway_passes_plan": true
+      }
+    },
+    "asphalt_owner_polygon_count": 1,
+    "terrain_cut_status": "NOT DESIGNED: pavement and clear walking space only; kerb solids, closed ends, feather and foundation fit not tested."
+  }
+}

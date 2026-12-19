@@ -1,0 +1,140 @@
+{
+  "status": "PLAN_ONLY_N05_B03_HELD_NO_METRES_NO_NEW_COLLISION",
+  "target_chainage_m": [
+    139.0,
+    148.0
+  ],
+  "sample_step_m": 0.025,
+  "footprints": {
+    "ACC-B03": {
+      "compact_formation_overlap_m2": 0.019819182,
+      "asphalt_overlap_m2": 0.0,
+      "kerb_envelope_overlap_m2": 0.0,
+      "under_0_4m_compact_feather_chainage_m": [
+        141.025,
+        143.1
+      ]
+    },
+    "W6-B03": {
+      "compact_formation_overlap_m2": 0.019797453,
+      "asphalt_overlap_m2": 0.0,
+      "kerb_envelope_overlap_m2": 0.0,
+      "under_0_4m_compact_feather_chainage_m": [
+        141.025,
+        143.1
+      ]
+    }
+  },
+  "separate_compact_alignment": {
+    "lateral_offset_peak_m": 0.75,
+    "outbound_easing_s_m": [
+      135.0,
+      141.0
+    ],
+    "return_easing_s_m": [
+      143.25,
+      147.75
+    ],
+    "formation_side_width_taper_m": {
+      "old_verge_left_right": [
+        3.58,
+        3.58
+      ],
+      "compact_left_right": [
+        3.29,
+        3.29
+      ],
+      "old_stores_left_right": [
+        5.36,
+        3.58
+      ]
+    },
+    "maximum_tangent_delta_deg": 17.347383,
+    "tightest_sampled_radius_m": 4.669186,
+    "nominal_10_mph_lateral_accel_mps2": 4.280077,
+    "clearances_m": {
+      "W6-B03": 0.457736,
+      "ACC-B03": 0.700979,
+      "L-N05-05": 1.021031
+    },
+    "all_guard_margins_at_least_0_4m": true,
+    "limits": "Sampled asymmetric feather taps match original approach widths at both wings. Not a native formation/cap test or approval of the lateral curve."
+  },
+  "continuous_transition_alternative": {
+    "local_design_chainage_m": [
+      135.0,
+      158.75
+    ],
+    "required_existing_stores_reprofile": true,
+    "eastern_alignment_matches_existing_at_s158_75": true,
+    "clearances_m": {
+      "ACC-B03": 0.700979,
+      "W6-B03": 0.701518,
+      "L-N05-05": 1.021031,
+      "ACC-B04": 1.955548,
+      "W6-B04": 1.95569
+    },
+    "all_guard_margins_at_least_0_4m": true,
+    "historical_puncture_clearance_m": 2.905849,
+    "limits": "May avoid a second tight curve by touching more predecessor-owned geometry. Separate proposal, not sufficient for publishing or substituting any old traversable support."
+  },
+  "pedestrian_spur_datum": {
+    "not_a_road_crossing": true,
+    "retained_gate_xz_m": [
+      -194.9924205580633,
+      -37.399529187959914
+    ],
+    "retained_gate_y_m": 0.894,
+    "projected_apron_station_m": 142.07,
+    "apron_edge_xz_m": [
+      -195.030339,
+      -35.498939
+    ],
+    "road_asphalt_edge_y_m": 0.841744,
+    "outside_reserve_run_m": 0.901207,
+    "retained_reserve_boundary_xz_m": [
+      -195.012363,
+      -36.399966
+    ],
+    "stock_top_y_m": 0.964444,
+    "stock_top_peak_cubic_grade_percent": 11.724948,
+    "target_local_gradient_percent": 5.0,
+    "derived_max_apron_y_m": 0.92404,
+    "remaining_height_above_asphalt_edge_mm": 82.296219,
+    "minimum_descent_from_stock_top_mm": 40.403781,
+    "limits": "A centreline grade bound only; 2m width, both sides of entrance, low point drainage, crossfall and exact native support remain unverified. No turning, kerb opening or legal compliance inferred."
+  },
+  "ownership_and_rejected_witness": {
+    "exact_published_cut_parts": {
+      "N05CampusVerge": 56,
+      "N05StoresShedContinuous": 94
+    },
+    "exact_published_formation_areas_m2": {
+      "N05CampusVerge": 144.9919,
+      "N05StoresShedContinuous": 243.437402
+    },
+    "unique_B03_reservation_witnesses": 1787,
+    "witness_footprint_classes": {
+      "in_old_existing_owner": 0,
+      "outside_old_inside_trial_work": 0,
+      "outside_old_and_trial_immutable": 1787,
+      "inside_continuous_transition_alternative": 0,
+      "outside_all_geometric_support_does_not_mean_empty_native": true
+    },
+    "historical_inside_old_formation": false,
+    "historical_clearance_to_old_formation_m": 2.219524,
+    "historical_xz_m": [
+      -182.0,
+      -38.0
+    ],
+    "inside_W6_B03": true,
+    "inside_ACC_B03": false,
+    "distance_to_candidate_compact_works_m": 6.120942,
+    "historical_baseline_hit": null,
+    "historical_rejected_candidate_hit": {
+      "owner": "R74Terrain/MacroFormationCollision",
+      "y_m": 0.883600234985352
+    },
+    "native_required": "Check both directions and layered ray lists against the current mounted baseline. Preserve zero hits at old-empty outside-ownership columns, including the historical puncture if still empty; otherwise preserve exact current canonical hit and verify the historical pin is untouched. Never authorize a new macro hit by labelling an unrelated point as road."
+  }
+}
