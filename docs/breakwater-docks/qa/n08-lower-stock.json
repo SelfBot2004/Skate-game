@@ -1,0 +1,654 @@
+{
+  "stock_controller": true,
+  "qa_contact_assist": false,
+  "scene": "res://examples/breakwater_r74/BreakwaterR74N08LowerClosedQA.tscn",
+  "survey_bounds_m": [
+    17.75,
+    42.25
+  ],
+  "trial_count": 48,
+  "physical_terminal_rays": [
+    {
+      "body": "N08Section01EndHold",
+      "offset": -2.87,
+      "pass": true,
+      "station": 42.25
+    },
+    {
+      "body": "N08Section01EndHold",
+      "offset": -1.4,
+      "pass": true,
+      "station": 42.25
+    },
+    {
+      "body": "N08Section01EndHold",
+      "offset": 0.0,
+      "pass": true,
+      "station": 42.25
+    },
+    {
+      "body": "N08Section01EndHold",
+      "offset": 1.4,
+      "pass": true,
+      "station": 42.25
+    },
+    {
+      "body": "N08Section01EndHold",
+      "offset": 2.87,
+      "pass": true,
+      "station": 42.25
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": -2.87,
+      "pass": true,
+      "station": 17.75
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": -1.4,
+      "pass": true,
+      "station": 17.75
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": 0.0,
+      "pass": true,
+      "station": 17.75
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": 1.4,
+      "pass": true,
+      "station": 17.75
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": 2.87,
+      "pass": true,
+      "station": 17.75
+    }
+  ],
+  "strict_pass": 36,
+  "strict_gate": "failed",
+  "brakes_stopped": 18,
+  "min_braked_stop_margin_m": 4.72991180419922,
+  "unbraked_caps_stopped": 12,
+  "wheel_ray_misses": 0,
+  "floor_losses": 18,
+  "loss_trace_entries": 18,
+  "same_pavement_loss_sweeps": 18,
+  "max_same_pavement_sweep_mm": 1.03170145303011,
+  "unexpected_coast_or_brake_contacts": {},
+  "by_kind": {
+    "coast": {
+      "runs": 18,
+      "strict_pass": 18,
+      "floor_losses": 0
+    },
+    "brake": {
+      "runs": 18,
+      "strict_pass": 12,
+      "floor_losses": 12
+    },
+    "held": {
+      "runs": 12,
+      "strict_pass": 6,
+      "floor_losses": 6
+    }
+  },
+  "trials": [
+    {
+      "name": "coast higher s 2.17 side -1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.43901062011719,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake higher s 2.17 side -1.50",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.74324417114258,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast higher s 2.17 side +0.00",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.43564987182617,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake higher s 2.17 side +0.00",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.73731231689453,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast higher s 2.17 side +1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.44954681396484,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake higher s 2.17 side +1.50",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.73415756225586,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast higher s 3.32 side -1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.44529724121094,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake higher s 3.32 side -1.50",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.42354583740234,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast higher s 3.32 side +0.00",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.44898223876953,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake higher s 3.32 side +0.00",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.40388107299805,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast higher s 3.32 side +1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.40427780151367,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake higher s 3.32 side +1.50",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.43900299072266,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast higher s 4.82 side -1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.43358612060547,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake higher s 4.82 side -1.50",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 4.73408508300781,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast higher s 4.82 side +0.00",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.43857955932617,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake higher s 4.82 side +0.00",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 4.76885604858398,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast higher s 4.82 side +1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.44444274902344,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake higher s 4.82 side +1.50",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 4.72991180419922,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "held higher s 2.24 side -1.43",
+      "kind": "held",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.501762390136719,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "held higher s 2.24 side +0.00",
+      "kind": "held",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.50616455078125,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "held higher s 2.24 side +1.43",
+      "kind": "held",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.490940093994141,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "held higher s 4.15 side -1.43",
+      "kind": "held",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.503395080566406,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "held higher s 4.15 side +0.00",
+      "kind": "held",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.507217407226562,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "held higher s 4.15 side +1.43",
+      "kind": "held",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.490951538085938,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast lower s 2.17 side -1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.43860244750977,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake lower s 2.17 side -1.50",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.74358558654785,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast lower s 2.17 side +0.00",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.45353126525879,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake lower s 2.17 side +0.00",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.74194717407227,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast lower s 2.17 side +1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.42746162414551,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake lower s 2.17 side +1.50",
+      "kind": "brake",
+      "pass": false,
+      "floor_losses": 1,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.73872184753418,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "coast lower s 3.32 side -1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.44567489624023,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake lower s 3.32 side -1.50",
+      "kind": "brake",
+      "pass": false,
+      "floor_losses": 1,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.4290599822998,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "coast lower s 3.32 side +0.00",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.43863677978516,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake lower s 3.32 side +0.00",
+      "kind": "brake",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.40762329101562,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "coast lower s 3.32 side +1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.43503189086914,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake lower s 3.32 side +1.50",
+      "kind": "brake",
+      "pass": false,
+      "floor_losses": 2,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 5.38575744628906,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "coast lower s 4.82 side -1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.38532257080078,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake lower s 4.82 side -1.50",
+      "kind": "brake",
+      "pass": false,
+      "floor_losses": 1,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 4.74272155761719,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "coast lower s 4.82 side +0.00",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.37973022460938,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake lower s 4.82 side +0.00",
+      "kind": "brake",
+      "pass": false,
+      "floor_losses": 5,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 4.77496719360352,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "coast lower s 4.82 side +1.50",
+      "kind": "coast",
+      "pass": true,
+      "floor_losses": 0,
+      "stopped": false,
+      "guard_contact": false,
+      "stop_margin_m": 8.45244979858398,
+      "wheel_ray_misses": 0,
+      "errors": []
+    },
+    {
+      "name": "brake lower s 4.82 side +1.50",
+      "kind": "brake",
+      "pass": false,
+      "floor_losses": 2,
+      "stopped": true,
+      "guard_contact": false,
+      "stop_margin_m": 4.73176193237305,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "held lower s 2.24 side -1.43",
+      "kind": "held",
+      "pass": false,
+      "floor_losses": 1,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.49107551574707,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "held lower s 2.24 side +0.00",
+      "kind": "held",
+      "pass": false,
+      "floor_losses": 1,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.490959167480469,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "held lower s 2.24 side +1.43",
+      "kind": "held",
+      "pass": false,
+      "floor_losses": 1,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.491157531738281,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "held lower s 4.15 side -1.43",
+      "kind": "held",
+      "pass": false,
+      "floor_losses": 1,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.491073608398438,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "held lower s 4.15 side +0.00",
+      "kind": "held",
+      "pass": false,
+      "floor_losses": 1,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.490961074829102,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    },
+    {
+      "name": "held lower s 4.15 side +1.43",
+      "kind": "held",
+      "pass": false,
+      "floor_losses": 1,
+      "stopped": true,
+      "guard_contact": true,
+      "stop_margin_m": 0.491167068481445,
+      "wheel_ray_misses": 0,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ]
+    }
+  ]
+}

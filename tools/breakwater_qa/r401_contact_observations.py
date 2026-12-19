@@ -57,12 +57,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("log", type=Path)
     parser.add_argument("--baseline", type=Path, default=Path(BASELINE))
+    parser.add_argument("--pavement", default="R401CentralCarriageway")
     args = parser.parse_args()
     records = [line[len(PREFIX):] for line in args.log.read_text().splitlines()
                if line.startswith(PREFIX)]
     if len(records) != 1:
         raise SystemExit("Expected one native ride JSON record")
-    result = summarize(json.loads(records[0]), json.loads(args.baseline.read_text()))
+    result = summarize(json.loads(records[0]), json.loads(args.baseline.read_text()), args.pavement)
     print(json.dumps(result, indent=2))
 
 

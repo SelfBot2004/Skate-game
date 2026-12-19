@@ -1,0 +1,266 @@
+{
+  "stock_results_matched": 48,
+  "strict_pass": 36,
+  "by_phase": {
+    "coast": {
+      "flags": 0,
+      "following_grounded_tick": 0,
+      "wall_or_ceiling": 0,
+      "previous_upward_velocity": 0,
+      "max_world_up_travel_mm": null,
+      "prior_plane_normal_travel_mm_range": null,
+      "same_pavement_within_3mm": 0
+    },
+    "brake_approach": {
+      "flags": 12,
+      "following_grounded_tick": 12,
+      "wall_or_ceiling": 0,
+      "previous_upward_velocity": 11,
+      "max_world_up_travel_mm": 0.110864639282227,
+      "prior_plane_normal_travel_mm_range": [
+        -0.000102791091194376,
+        0.00456183624919504
+      ],
+      "same_pavement_within_3mm": 12
+    },
+    "brake_applied": {
+      "flags": 0,
+      "following_grounded_tick": 0,
+      "wall_or_ceiling": 0,
+      "previous_upward_velocity": 0,
+      "max_world_up_travel_mm": null,
+      "prior_plane_normal_travel_mm_range": null,
+      "same_pavement_within_3mm": 0
+    },
+    "held": {
+      "flags": 6,
+      "following_grounded_tick": 6,
+      "wall_or_ceiling": 6,
+      "previous_upward_velocity": 6,
+      "max_world_up_travel_mm": 0.0954866409301758,
+      "prior_plane_normal_travel_mm_range": [
+        0.024832428607624,
+        0.0708938023308292
+      ],
+      "same_pavement_within_3mm": 6
+    }
+  },
+  "trials": [
+    {
+      "name": "coast higher s 2.17 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 2.17 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast higher s 2.17 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 2.17 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast higher s 2.17 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 2.17 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast higher s 3.32 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 3.32 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast higher s 3.32 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 3.32 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast higher s 3.32 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 3.32 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast higher s 4.82 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 4.82 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast higher s 4.82 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 4.82 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast higher s 4.82 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 4.82 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held higher s 2.24 side -1.43",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held higher s 2.24 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held higher s 2.24 side +1.43",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held higher s 4.15 side -1.43",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held higher s 4.15 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held higher s 4.15 side +1.43",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast lower s 2.17 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 2.17 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast lower s 2.17 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 2.17 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast lower s 2.17 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 2.17 side +1.50",
+      "flags_by_phase": {
+        "brake_approach": 1
+      }
+    },
+    {
+      "name": "coast lower s 3.32 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 3.32 side -1.50",
+      "flags_by_phase": {
+        "brake_approach": 1
+      }
+    },
+    {
+      "name": "coast lower s 3.32 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 3.32 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "coast lower s 3.32 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 3.32 side +1.50",
+      "flags_by_phase": {
+        "brake_approach": 2
+      }
+    },
+    {
+      "name": "coast lower s 4.82 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 4.82 side -1.50",
+      "flags_by_phase": {
+        "brake_approach": 1
+      }
+    },
+    {
+      "name": "coast lower s 4.82 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 4.82 side +0.00",
+      "flags_by_phase": {
+        "brake_approach": 5
+      }
+    },
+    {
+      "name": "coast lower s 4.82 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 4.82 side +1.50",
+      "flags_by_phase": {
+        "brake_approach": 2
+      }
+    },
+    {
+      "name": "held lower s 2.24 side -1.43",
+      "flags_by_phase": {
+        "held": 1
+      }
+    },
+    {
+      "name": "held lower s 2.24 side +0.00",
+      "flags_by_phase": {
+        "held": 1
+      }
+    },
+    {
+      "name": "held lower s 2.24 side +1.43",
+      "flags_by_phase": {
+        "held": 1
+      }
+    },
+    {
+      "name": "held lower s 4.15 side -1.43",
+      "flags_by_phase": {
+        "held": 1
+      }
+    },
+    {
+      "name": "held lower s 4.15 side +0.00",
+      "flags_by_phase": {
+        "held": 1
+      }
+    },
+    {
+      "name": "held lower s 4.15 side +1.43",
+      "flags_by_phase": {
+        "held": 1
+      }
+    }
+  ]
+}

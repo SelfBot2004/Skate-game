@@ -26,9 +26,15 @@ func n08_south_right_at(s:float) -> Vector2:
 func n08_south_surface_y(s:float,u:float) -> float:
 	return e05_west_surface_y(s,u)
 
+func _n08_span() -> Vector2:
+	return N08_SPAN
+
+func _n08_lamps() -> Array:
+	return N08_LAMPS
+
 func _e05_west_prepare() -> bool:
 	e05_west_spans = n08_south_spans.duplicate()
-	if e05_west_spans != [N08_SPAN]:
+	if e05_west_spans != [_n08_span()]:
 		return false
 	for row:Dictionary in load_json(TERRAIN).get("road_profiles",[]):
 		if row.id=="N08":
@@ -37,8 +43,8 @@ func _e05_west_prepare() -> bool:
 		return false
 	var traffic:=load_json(P75_TRAFFIC)
 	var clear_section:=false
-	var lo:=N08_SPAN.x-N02_CAP_M
-	var hi:=N08_SPAN.y+N02_CAP_M
+	var lo:=_n08_span().x-N02_CAP_M
+	var hi:=_n08_span().y+N02_CAP_M
 	for row:Dictionary in traffic.get("roads",[]):
 		if row.road!="N08" or not is_equal_approx(float(row.width_m),2.*E05_HALF):
 			continue
@@ -54,7 +60,7 @@ func _e05_west_prepare() -> bool:
 			if not _n08_guard(row.points,float(row.width)*.5+.25):
 				return false
 			paths+=1
-		elif row.id in N08_LAMPS:
+		elif row.id in _n08_lamps():
 			_n08_point(Vector2(row.point[0],row.point[1]),.65)
 			lamps+=1
 	var crossings:=0
@@ -92,7 +98,7 @@ func _n08_guard(points:Array,radius:float) -> bool:
 
 func _e05_west_build(span:Vector2) -> Dictionary:
 	var built := super._e05_west_build(span)
-	if built.is_empty():
+	if built.is_empty() or span != N08_SPAN:
 		return built
 	# Retriangulate only the two mirrored 14 mm asphalt quads implicated by
 	# the stock s60.995 coast contacts. No change to the survey, cut rings,

@@ -242,6 +242,14 @@
   "N08": [
     {
       "s_m": [
+        17.75,
+        42.25
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/n08-lower-native.json"
+    },
+    {
+      "s_m": [
         47.5,
         72.25
       ],
