@@ -1,0 +1,25 @@
+{
+  "spans": [
+    {
+      "id": "NorthServiceN01S03700",
+      "road": "N01",
+      "start_m": 37.0,
+      "end_m": 44.5,
+      "section": "maintenance"
+    },
+    {
+      "id": "NorthServiceN02S34750",
+      "road": "N02",
+      "start_m": 347.5,
+      "end_m": 355.25,
+      "section": "maintenance"
+    },
+    {
+      "id": "NorthServiceN02S37800",
+      "road": "N02",
+      "start_m": 378.0,
+      "end_m": 384.25,
+      "section": "maintenance"
+    }
+  ]
+}

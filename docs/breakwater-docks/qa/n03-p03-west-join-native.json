@@ -1,0 +1,57 @@
+{
+    "active_hard_s_m": [
+        277.75,
+        296.5
+    ],
+    "checks": 14850,
+    "continuous_hard_m": 18.75,
+    "errors": [],
+    "exact_outer_shapes": 2,
+    "explicit_retired_edge_restorations": {
+        "OldEndFeatherInteriorTrim": {
+            "analytic_macro_y_m": 0.5610224609375,
+            "closest_original_outer_panel_m": 8.75547790527344,
+            "new_physical_owner": [
+                "R74Terrain/MacroFormationCollision",
+                0.56102180480957
+            ],
+            "old_physical_owner": [
+                "R74Terrain/NorthServiceN03S27775TieInCaps/Collision",
+                0.571027755737305
+            ],
+            "xz_m": [
+                -193.605895996094,
+                319.793884277344
+            ]
+        },
+        "OldLeftFeatherInteriorTrim": {
+            "analytic_macro_y_m": 0.56685627746582,
+            "closest_original_outer_panel_m": 7.83444595336914,
+            "new_physical_owner": [
+                "R74Terrain/MacroFormationCollision",
+                0.566875457763672
+            ],
+            "old_physical_owner": [
+                "R74Terrain/NorthServiceN03S27775LeftFeather/Collision",
+                0.595169067382812
+            ],
+            "xz_m": [
+                -195.254241943359,
+                320.040863037109
+            ]
+        }
+    },
+    "failure_count": 0,
+    "interior_shapes_removed": 2,
+    "max_profile_error_mm": 0.528743267059317,
+    "max_protected_drift_mm": 0.0019073486328125,
+    "new_hard_interval_m": [
+        286.75,
+        289.5
+    ],
+    "new_hard_m": 2.75,
+    "protected_columns": 12217,
+    "retained_exact_shapes": 1329,
+    "scope": "closed same-road fixture, no crossing opened",
+    "strict_carriageway_rays": 1296
+}

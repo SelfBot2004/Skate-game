@@ -15,6 +15,7 @@ each independently; do not layer whole fixtures on top of one another.
 | [N02 K3-19](examples/breakwater_r74/n02_k319_join/README.md) | 2.75 m | 31.25 m closed connection alongside the protected path |
 | [N02 Lamp 12](examples/breakwater_r74/n02_lamp12_join/README.md) | 2.50 m | 67.25 m upper N02; tapered verge |
 | [N03 compact approaches](examples/breakwater_r74/n03_compact_batch/README.md) | 23.00 m | Three separate full-width capped sections |
+| [N03 P03 west](examples/breakwater_r74/n03_p03_west_join/README.md) | 2.75 m | 18.75 m closed approach; stock ground-state flags still fail strict approval |
 | [N10 staff parking](examples/breakwater_r74/n10_parking_approach/README.md) | 19.00 m | New capped access; parking bays, aisle and footway preserved |
 | [N12 west](examples/breakwater_r74/n12_west_approach/README.md) | 5.50 m | 28.25 m capped N12 with a compact verge |
 | [E04 P71](examples/breakwater_r74/e04_p71_approach/README.md) | 5.00 m | 25.75 m E04, stopped before the driveway |

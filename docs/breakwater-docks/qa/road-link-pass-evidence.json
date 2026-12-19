@@ -440,6 +440,20 @@
         "file": "docs/breakwater-docks/qa/n02-k319-join-native.json",
         "object": "native"
       }
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        286.75,
+        289.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n03-p03-west-join-native.json",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n03-p03-west-join-caps.json"
+      }
     }
   ],
   "junctions": [

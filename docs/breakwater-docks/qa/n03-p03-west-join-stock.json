@@ -1,0 +1,269 @@
+{
+  "status": "STRICT_STOCK_NOT_APPROVED",
+  "raw_unchanged_harness": {
+    "exact_guard_stops": 0,
+    "floor_flags": 6,
+    "held_trials": 2,
+    "issues": [
+      "N03P03WestJoin held lower s 2.24 side +0.00 [\"unexpected independently measured native floor losses\", \"did not contact this span\\'s expected guard\"]",
+      "N03P03WestJoin coast lower s 3.32 side +0.00 [\"unexpected independently measured native floor losses\"]",
+      "N03P03WestJoin held higher s 2.24 side +0.00 [\"did not contact this span\\'s expected guard\"]"
+    ],
+    "span_count": 1,
+    "spans": [
+      {
+        "id": "N03P03WestJoin",
+        "trials": [
+          {
+            "all_tires_over_5mm": 0,
+            "cross_track_m": 0.0262927673757076,
+            "end_s": 278.241027832031,
+            "errors": [
+              "unexpected independently measured native floor losses",
+              "did not contact this span's expected guard"
+            ],
+            "exact_guard": false,
+            "floor_losses": 4,
+            "goal_reached": true,
+            "guard_contact": true,
+            "guard_tick": 105,
+            "kind": "held",
+            "last_xyz": [
+              -202.14387512207,
+              0.890236377716064,
+              325.297332763672
+            ],
+            "loss_trace": [
+              {
+                "capsule_sweep": {
+                  "floor": "N03P03WestJoinCarriageway",
+                  "normal_y": 0.999943912029266,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.855468737427145
+                },
+                "side": -0.00187211099546403,
+                "station": 281.953308105469,
+                "support": "N03P03WestJoinCarriageway",
+                "tick": 6,
+                "xyz": [
+                  -198.464401245117,
+                  0.878307640552521,
+                  324.801727294922
+                ]
+              },
+              {
+                "capsule_sweep": {
+                  "floor": "N03P03WestJoinCarriageway",
+                  "normal_y": 0.999943912029266,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.867187511175871
+                },
+                "side": -0.00316637335345149,
+                "station": 281.658081054688,
+                "support": "N03P03WestJoinCarriageway",
+                "tick": 14,
+                "xyz": [
+                  -198.758483886719,
+                  0.879295885562897,
+                  324.83154296875
+                ]
+              },
+              {
+                "capsule_sweep": {
+                  "floor": "N03P03WestJoinCarriageway",
+                  "normal_y": 0.999944150447845,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.960937526542693
+                },
+                "side": -0.0201097708195448,
+                "station": 280.476776123047,
+                "support": "N03P03WestJoinCarriageway",
+                "tick": 44,
+                "xyz": [
+                  -199.932250976562,
+                  0.883144795894623,
+                  324.970306396484
+                ]
+              },
+              {
+                "capsule_sweep": {
+                  "floor": "N03P03WestJoinCarriageway",
+                  "normal_y": 0.999944865703583,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.949341396335512
+                },
+                "side": -0.0239470303058624,
+                "station": 278.240997314453,
+                "support": "N03P03WestJoinCarriageway",
+                "tick": 105,
+                "xyz": [
+                  -202.143890380859,
+                  0.890403270721436,
+                  325.29736328125
+                ]
+              }
+            ],
+            "name": "held lower s 2.24 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "passed_target_m": 5.50900268554688,
+            "peak_mps": 2.23744511604309,
+            "side_contacts": [
+              "NorthServiceN03S27775StartHold"
+            ],
+            "speed_at_brake_mps": -1.0,
+            "start_s": 282.25,
+            "stop_margin_m": 0.49102783203125,
+            "stopped": true,
+            "wheel_ray_misses": 0,
+            "wheel_samples": 27,
+            "worst_nearest_tire_mm": 1.2385182781145
+          },
+          {
+            "all_tires_over_5mm": 0,
+            "cross_track_m": 0.0306528713554144,
+            "end_s": 282.810699462891,
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 2,
+            "goal_reached": true,
+            "guard_contact": false,
+            "guard_tick": -1,
+            "kind": "coast",
+            "last_xyz": [
+              -197.607681274414,
+              0.875338077545166,
+              324.737152099609
+            ],
+            "loss_trace": [
+              {
+                "capsule_sweep": {
+                  "floor": "N03P03WestJoinCarriageway",
+                  "normal_y": 0.999944508075714,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.843750021886081
+                },
+                "side": 0.00232059042900801,
+                "station": 288.378448486328,
+                "support": "N03P03WestJoinCarriageway",
+                "tick": 7,
+                "xyz": [
+                  -191.963684082031,
+                  0.856457948684692,
+                  324.827606201172
+                ]
+              },
+              {
+                "capsule_sweep": {
+                  "floor": "N03P03WestJoinCarriageway",
+                  "normal_y": 0.999944567680359,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.843750021886081
+                },
+                "side": 0.00363364280201495,
+                "station": 288.216430664062,
+                "support": "N03P03WestJoinCarriageway",
+                "tick": 10,
+                "xyz": [
+                  -192.128463745117,
+                  0.856991469860077,
+                  324.823120117188
+                ]
+              }
+            ],
+            "name": "coast lower s 3.32 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "passed_target_m": 0.001800537109375,
+            "peak_mps": 3.31745505332947,
+            "side_contacts": [],
+            "speed_at_brake_mps": -1.0,
+            "start_s": 288.8125,
+            "stop_margin_m": 5.06069946289062,
+            "stopped": false,
+            "wheel_ray_misses": 0,
+            "wheel_samples": 28,
+            "worst_nearest_tire_mm": 2.68498971126974
+          },
+          {
+            "all_tires_over_5mm": 0,
+            "cross_track_m": 0.0233091227710247,
+            "end_s": 296.019622802734,
+            "errors": [
+              "did not contact this span's expected guard"
+            ],
+            "exact_guard": false,
+            "floor_losses": 0,
+            "goal_reached": true,
+            "guard_contact": true,
+            "guard_tick": 77,
+            "kind": "held",
+            "last_xyz": [
+              -184.275939941406,
+              0.829399883747101,
+              324.158050537109
+            ],
+            "loss_trace": [],
+            "name": "held higher s 2.24 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "passed_target_m": 5.51962280273438,
+            "peak_mps": 2.25479030609131,
+            "side_contacts": [
+              "N03CompactP03ApproachEndHold"
+            ],
+            "speed_at_brake_mps": -1.0,
+            "start_s": 292.0,
+            "stop_margin_m": 0.480377197265625,
+            "stopped": true,
+            "wheel_ray_misses": 0,
+            "wheel_samples": 20,
+            "worst_nearest_tire_mm": 2.4872946087271
+          },
+          {
+            "all_tires_over_5mm": 0,
+            "cross_track_m": 0.0217114072293043,
+            "end_s": 291.554595947266,
+            "errors": [],
+            "floor_losses": 0,
+            "goal_reached": true,
+            "guard_contact": false,
+            "guard_tick": -1,
+            "kind": "coast",
+            "last_xyz": [
+              -188.760009765625,
+              0.845670282840729,
+              324.771850585938
+            ],
+            "loss_trace": [],
+            "name": "coast higher s 3.32 side +0.00",
+            "off_body": [],
+            "pass": true,
+            "passed_target_m": 0.117095947265625,
+            "peak_mps": 3.30832862854004,
+            "side_contacts": [],
+            "speed_at_brake_mps": -1.0,
+            "start_s": 285.4375,
+            "stop_margin_m": 4.94540405273438,
+            "stopped": false,
+            "wheel_ray_misses": 0,
+            "wheel_samples": 11,
+            "worst_nearest_tire_mm": 1.86006573494524
+          }
+        ]
+      }
+    ],
+    "stock_controller": true,
+    "strict_pass": 1,
+    "trial_count": 4
+  },
+  "all_four_goals_reached": true,
+  "correct_original_panel_contacts": [
+    "NorthServiceN03S27775StartHold",
+    "N03CompactP03ApproachEndHold"
+  ],
+  "legacy_name_assumption": "The unchanged generic harness expects join-ID-prefixed guards, while this fixture preserves original exact panel identities. The original strict result and all six independent floor-state flags are unmodified.",
+  "max_native_floor_recheck_travel_mm": 0.960937526542693,
+  "native_floor_owner_on_all_rechecks": true
+}

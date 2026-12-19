@@ -1,0 +1,20 @@
+{
+  "spans": [
+    {
+      "id": "N03CompactN12Approach",
+      "road": "N03",
+      "start_m": 386.75,
+      "end_m": 394.25,
+      "section": "maintenance",
+      "lateral_m": 2.0
+    },
+    {
+      "id": "N03CompactShipOutApproach",
+      "road": "N03",
+      "start_m": 531.0,
+      "end_m": 539.5,
+      "section": "maintenance",
+      "lateral_m": -1.0
+    }
+  ]
+}

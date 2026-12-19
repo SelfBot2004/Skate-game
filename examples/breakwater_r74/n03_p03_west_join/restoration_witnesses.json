@@ -1,0 +1,4 @@
+{"witnesses":[
+  {"id":"OldLeftFeatherInteriorTrim","xz_m":[-195.2542,320.0409],"old_owner":"R74Terrain/NorthServiceN03S27775LeftFeather/Collision"},
+  {"id":"OldEndFeatherInteriorTrim","xz_m":[-193.6059,319.7939],"old_owner":"R74Terrain/NorthServiceN03S27775TieInCaps/Collision"}
+],"rounded_xz_match_m":0.00012,"required_new_owner":"R74Terrain/MacroFormationCollision"}

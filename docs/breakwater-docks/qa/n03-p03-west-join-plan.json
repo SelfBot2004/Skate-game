@@ -1,0 +1,133 @@
+{
+  "status": "EXACT_CLOSED_IN_PLACE_JOIN_FOOTPRINT",
+  "new_hard_s_m": [
+    286.75,
+    289.5
+  ],
+  "unique_new_m": 2.75,
+  "assembled_hard_s_m": [
+    277.75,
+    296.5
+  ],
+  "assembled_hard_m": 18.75,
+  "old_formation_m2": 183.105283,
+  "new_entire_formation_m2": 185.602182,
+  "added_footprint_m2": 5.651404,
+  "regraded_outside_old_boundary_reverted_m2": 3.162423,
+  "reserves_tested": 850,
+  "profile_design": {
+    "max_heading_deflection_deg": 11.35787,
+    "min_local_radius_m": 22.8656
+  },
+  "named_retired_interior_witnesses": [
+    {
+      "id": "OldLeftFeatherInteriorTrim",
+      "inside_retired_area": true,
+      "nearest_nominal_chainage_m": 285.825,
+      "retired_area_boundary_margin_m": 0.237157,
+      "original_serialized_macro_y_m": 0.5668561,
+      "nearest_protected_id": "P03",
+      "nearest_protected_clearance_m": 1.0409
+    },
+    {
+      "id": "OldEndFeatherInteriorTrim",
+      "inside_retired_area": true,
+      "nearest_nominal_chainage_m": 287.5,
+      "retired_area_boundary_margin_m": 0.280033,
+      "original_serialized_macro_y_m": 0.56102246,
+      "nearest_protected_id": "P03",
+      "nearest_protected_clearance_m": 0.7939
+    }
+  ],
+  "new_cut_nearest": [
+    {
+      "id": "K3-22",
+      "clearance_m": 1.330967
+    },
+    {
+      "id": "K3-23",
+      "clearance_m": 1.330967
+    },
+    {
+      "id": "K5-12",
+      "clearance_m": 1.330967
+    },
+    {
+      "id": "P03",
+      "clearance_m": 1.371089
+    },
+    {
+      "id": "K7-02",
+      "clearance_m": 1.664355
+    },
+    {
+      "id": "PC22:1",
+      "clearance_m": 5.514957
+    },
+    {
+      "id": "ENV-CV16",
+      "clearance_m": 7.084668
+    }
+  ],
+  "whole_formation_nearest": [
+    {
+      "id": "K3-23",
+      "clearance_m": 0.555179
+    },
+    {
+      "id": "K5-12",
+      "clearance_m": 0.555179
+    },
+    {
+      "id": "K3-22",
+      "clearance_m": 0.740204
+    },
+    {
+      "id": "P03",
+      "clearance_m": 0.988993
+    },
+    {
+      "id": "PC22:1",
+      "clearance_m": 1.499439
+    },
+    {
+      "id": "K7-02",
+      "clearance_m": 1.664355
+    },
+    {
+      "id": "ENV-CV16",
+      "clearance_m": 5.500204
+    }
+  ],
+  "baseline_nearest": [
+    {
+      "id": "P03",
+      "clearance_m": 0.442932
+    },
+    {
+      "id": "K3-23",
+      "clearance_m": 0.555179
+    },
+    {
+      "id": "K5-12",
+      "clearance_m": 0.555179
+    },
+    {
+      "id": "K3-22",
+      "clearance_m": 0.740204
+    },
+    {
+      "id": "PC22:1",
+      "clearance_m": 1.499439
+    },
+    {
+      "id": "K7-02",
+      "clearance_m": 1.931101
+    },
+    {
+      "id": "ENV-CV16",
+      "clearance_m": 5.500204
+    }
+  ],
+  "route_scope": "two former interior caps only, no PC22 or PC25 opened; upper P03 span kept separate"
+}
