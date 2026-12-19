@@ -101,3 +101,23 @@ The optional sketch uses game-local X/Z metres. The next gate is a
 dimensioned kerb return and swept-path trial inside this plan envelope,
 followed by a shared grade/collision fixture with the original holds
 intact. This is not a new road mesh, junction opening, or real-road approval.
+
+#### E03 residual witness
+
+The follow-up rerun reproduced all three frames. Both terminal flags
+occur on tick 58, precisely when the stock body records its first hit
+against the lower terminal wall (two slide hits apiece). A downward
+3 mm sweep still hits the same pavement, at 1.008 mm on Central and
+1.055 mm on the east approach. Treat these as simultaneous wall/floor
+contacts; don't widen the mid-road snap to address them.
+
+The east coast flag at s210.256 on tick 91 has no wall or terminal hit.
+Its capsule misses a 3 mm query but finds the same road in a 6 mm query
+(3.000000026 mm reported translation). This isolates a sweep-boundary
+case, not a hole in the road or proof that extending snap is safe.
+
+To reproduce, run the two existing E03 commands with `E03_CONTACT_QA=1`.
+In the emitted `CLOSED_SURVEYED_NATIVE_RIDE` JSON inspect `floor_losses`,
+`guard_tick`, `side_trace` and `loss_trace` for the three flagged trials.
+Keep both strict gates failing until an actual fix passes; no changes
+were made to the helper, guard, playback rules or default game.
