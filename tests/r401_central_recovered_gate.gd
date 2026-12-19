@@ -2,6 +2,8 @@ extends SceneTree
 const OLD="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn"
 const NEW="res://examples/breakwater_r74/BreakwaterR74R401CentralRecoveredQA.tscn"
 const LONG="res://examples/breakwater_r74/BreakwaterR74R401LongClosedQA.tscn"
+const NORTH="res://examples/breakwater_r74/BreakwaterR74R401NorthClosedQA.tscn"
+var north_pass := OS.get_cmdline_user_args().has("--north")
 var long_pass := OS.get_cmdline_user_args().has("--long")
 var errs:Array=[]
 var checks:=0
@@ -13,10 +15,10 @@ func ray(a:Vector3,b:Vector3,ex:Array[RID]=[])->Dictionary:
  return root.world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(a,b,1,ex))
 func protected()->Array:
  var found:Array=[]
- for i in range(83):
+ for i in range(94 if north_pass else 83):
   for j in range(105):
    var x:float=-403.17+.492*i
-   var z:float=82.11+.439*j
+   var z:float=(143.11+.60*j) if north_pass else (82.11+.439*j)
    var h:=ray(Vector3(x,7,z),Vector3(x,-5,z))
    found.append([Vector2(x,z),str(h.collider.name),h.position.y] if not h.is_empty() else [Vector2(x,z)])
  return found
@@ -38,7 +40,7 @@ func run()->void:
  var before:=protected()
  var old_shapes:=shape_locks(prev)
  prev.free()
- var w:Node3D=load(LONG if long_pass else NEW).instantiate()
+ var w:Node3D=load(NORTH if north_pass else (LONG if long_pass else NEW)).instantiate()
  root.add_child(w)
  for i in 8:await physics_frame
  var t:Node=w.get_node("R74Terrain")
@@ -75,9 +77,9 @@ func run()->void:
   var actual:Array=new_shapes.get(key,[])
   ck(actual.size()==3 and actual[0].is_equal_approx(expected[0]) and actual[1]==expected[1] and actual[2]==expected[2],["old body",key,expected,actual])
  var max_floor:=0.
- var floor_steps := 820 if long_pass else 141
+ var floor_steps := 500 if north_pass else (820 if long_pass else 141)
  for i in range(floor_steps):
-  var s:=122.51+.09997*i if long_pass else 219.01+.0998*i
+  var s:=270.01+.10015*i if north_pass else (122.51+.09997*i if long_pass else 219.01+.0998*i)
   for u:float in [-6.20,-5.72,-5.48,-4.11,-3.59,-1.81,-.21,0.,.21,1.81,3.59,4.11,5.48,5.72,6.20]:
    var p:Vector2=t._r401_central_xz(s,u)
    var y:float=t.r401_central_surface_y(s,u)
@@ -92,7 +94,7 @@ func run()->void:
     ck(d<.0041,["grade",s,u,d])
     var other:=ray(Vector3(p.x,y+.025,p.y),Vector3(p.x,-4,p.y),[h.rid])
     ck(other.is_empty(),["underlay",s,u,str(other.collider.name) if not other.is_empty() else ""])
- for pair:Vector2 in ([Vector2(123.91,1.),Vector2(203.09,-1.)] if long_pass else [Vector2(220.41,1.),Vector2(231.59,-1.)]):
+ for pair:Vector2 in ([Vector2(271.41,1.),Vector2(318.59,-1.)] if north_pass else [Vector2(123.91,1.),Vector2(203.09,-1.)] if long_pass else [Vector2(220.41,1.),Vector2(231.59,-1.)]):
   var n:Vector2=t.r401_central_right_at(pair.x)
   var q:=Vector3(-n.y,0,n.x)
   for u:float in [-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5]:

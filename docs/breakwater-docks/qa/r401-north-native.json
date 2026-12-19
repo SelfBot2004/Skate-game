@@ -1,0 +1,47 @@
+{
+  "road": "R401",
+  "hard_s_m": [
+    271.25,
+    318.75
+  ],
+  "formation_s_m": [
+    270,
+    320
+  ],
+  "status": "isolated_native_preview",
+  "native": {
+    "bidirectional_cap_rays": 36,
+    "checks": 30921,
+    "exterior_columns": 7740,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 7500,
+    "last": [],
+    "max_exterior_drift_mm": 0.00238418579101562,
+    "max_floor_delta_mm": 1.29234595506733,
+    "retained_shapes": 640
+  },
+  "footprints": {
+    "formation_m2": 625.8468184475778,
+    "asphalt_m2": 346.6616690163429,
+    "cap_m2": 4.543272154409834,
+    "caps": 2,
+    "protected_footprints": 257,
+    "nearest_m": {
+      "W402": 0.4251708984380116,
+      "CV05-access": 2.625088777531591,
+      "WT5-05": 3.523665094320494,
+      "J25": 6.169665145007774,
+      "WT5-05-access": 6.578421958694165,
+      "K5-04": 7.291104602111784,
+      "CV05": 10.44973416766254,
+      "J23": 19.107459750058002,
+      "R403": 23.41788744489693,
+      "K5-03": 41.00032279068767,
+      "CV08": 41.74232034154591,
+      "CV29-access": 44.313873307882744
+    },
+    "overlap": []
+  },
+  "stock_rider": "strict gate failed; see r401-north-stock.json"
+}

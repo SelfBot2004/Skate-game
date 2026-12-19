@@ -7,6 +7,9 @@ from osgeo import ogr
 native = json.loads(pathlib.Path(sys.argv[1]).read_text())
 source = pathlib.Path(sys.argv[2])
 long_pass = "--long" in sys.argv[3:]
+north_pass = "--north" in sys.argv[3:]
+if long_pass and north_pass:
+    raise ValueError("Choose one fixture")
 def doc(filename):
     return json.loads((source / filename).read_text())
 
@@ -41,8 +44,10 @@ traffic = doc("R7_2_Traffic_and_Detail_Register.json")
 overlay = doc("R7_4_Integration_and_Stunt_Register.json")
 protected = {}
 protected_paths = {"K5-03", "K5-04", "R403"}
-if long_pass:
+if long_pass or north_pass:
     protected_paths.update(("W404", "K5-02"))
+if north_pass:
+    protected_paths.add("W402")
 for item in plan["items"]:
     if item["id"] in protected_paths:
         protected[item["id"]] = line(item["points"]).Buffer(item["width"] / 2)
@@ -76,7 +81,10 @@ print(json.dumps({"formation_m2": formation.GetArea(), "asphalt_m2": asphalt.Get
                   "overlap": overlap},indent=2))
 assert all(g.IsValid() and not g.IsEmpty() for g in [formation, asphalt, caps])
 assert formation.GetGeometryName() == "POLYGON"
-if long_pass:
+if north_pass:
+    assert 615. < formation.GetArea() < 640. and 342. < asphalt.GetArea() < 351.
+    assert min(d for _,d,_ in checks) >= .40
+elif long_pass:
     assert 1010. < formation.GetArea() < 1060. and 575. < asphalt.GetArea() < 592.
     assert min(d for _,d,_ in checks) >= .40
 else:

@@ -179,6 +179,14 @@
       ],
       "status": "isolated_native_preview",
       "evidence": "tests/r401_central_recovered_gate.gd"
+    },
+    {
+      "s_m": [
+        271.25,
+        318.75
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/r401-north-native.json"
     }
   ],
   "E03": [

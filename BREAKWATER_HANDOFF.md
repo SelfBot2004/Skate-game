@@ -12,7 +12,7 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 786.65 m in 23 documented spans across 8 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 834.15 m in 24 documented spans across 8 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
@@ -91,6 +91,29 @@ failure). Then run:
 
 ```sh
 python3 tools/breakwater_qa/r401_contact_observations.py /tmp/r401-observations.log
+```
+
+### R401 north (separate fixture)
+
+Another **47.5 m** of capped, 7.3 m-wide carriageway and two 1.8 m footways
+is staged at s271.25–318.75 (formation s270–320). The 30,921 native checks passed. The actual formation
+and two caps miss all 257 audited reservations; closest is W402 at
+0.425 m. See the [geometry and footprint record](docs/breakwater-docks/qa/r401-north-native.json).
+The [stock rider](docs/breakwater-docks/qa/r401-north-stock.json) passed
+27/48 strict trials. All 18 commanded stops and 12 unbraked caps held.
+All 76 ground-state flags found the same pavement within 1.730 mm and
+no wheel rays missed. No through connection, freight approval, or Android pass.
+
+```sh
+R401_NATIVE_FOOTPRINT=/tmp/r401-north.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . -s tests/r401_central_recovered_gate.gd -- --north
+/usr/bin/python3 tools/breakwater_qa/r401_central_recovered_footprint.py \
+  /tmp/r401-north.json docs/breakwater-docks/R7.1 --north
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74R401NorthClosedQA.tscn \
+  r401_central_center_at r401_central_right_at R401CentralCarriageway/Collision \
+  r401_central_terminal_guard 271.25 318.75 3.65 --unbraked-hold
 ```
 
 ### E03 Central (separate fixture)
