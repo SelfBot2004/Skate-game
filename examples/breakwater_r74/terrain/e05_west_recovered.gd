@@ -3,7 +3,6 @@ extends "res://examples/breakwater_r74/terrain/e01_east_recovered.gd"
 const E05_HALF:=3.5
 const E05_PAVE:=5.46
 const E05_CUT:=6.11
-const E05West_PREFIXES := ["E05West"]
 var e05_west_spans: Array[Vector2] = [Vector2(12.25,27.75)]
 var e05_west_installed := false
 var _e05_west_profile: Array = []
@@ -16,6 +15,9 @@ var _e05_west_reservations: Array[Dictionary] = []
 func _recovered_road_mask() -> int:
 	return RECOVERED_E05
 
+func _e05_paving_prefix() -> String:
+	return "E05West"
+
 func _e05_span_stat() -> String:
 	return "e05_west_closed_span_m"
 
@@ -25,7 +27,7 @@ func _ready() -> void:
 		return
 	for i in _e05_west_parts.size():
 		for part: String in P75_REGIONS:
-			var name: String = E05West_PREFIXES[i]+part
+			var name: String = _e05_paving_prefix()+part
 			_emit_n02_part(name,_e05_west_parts[i][part])
 			if part == "Carriageway":
 				get_node(name).material_override = preload("res://examples/breakwater_r74/streets/n02_art/N02AsphaltFinish.tres")

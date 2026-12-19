@@ -230,5 +230,15 @@
       "status": "isolated_native_preview",
       "evidence": "tests/e03_j17_approach_recovered_gate.gd"
     }
+  ],
+  "N08": [
+    {
+      "s_m": [
+        47.5,
+        72.25
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/n08-south-native.json"
+    }
   ]
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit the actual surveyed E03 and E05 Godot triangle and terminal footprints."""
+"""Audit the actual surveyed E03, E05 and N08 Godot triangle and terminal footprints."""
 import argparse
 import json
 from pathlib import Path
@@ -21,7 +21,9 @@ def audit(shapes, plan, traffic, overlay, mid=False, route="E03"):
     assert all(g.IsValid() and not g.IsEmpty() for g in (formation, asphalt, caps))
     assert formation.GetGeometryName() == "POLYGON"
     assert len(shapes["caps"]) == 2
-    if route == "E05":
+    if route == "N08":
+        assert 330 < formation.GetArea() < 336 and 171 < asphalt.GetArea() < 176
+    elif route == "E05":
         assert 433 < formation.GetArea() < 441 and 230 < asphalt.GetArea() < 236
     elif mid:
         assert 438 < formation.GetArea() < 450 and 233 < asphalt.GetArea() < 240
@@ -61,6 +63,7 @@ def main():
     fixture = parser.add_mutually_exclusive_group()
     fixture.add_argument("--mid", action="store_true")
     fixture.add_argument("--e05-east", action="store_true")
+    fixture.add_argument("--n08-south", action="store_true")
     args = parser.parse_args()
 
     def load(name):
@@ -71,7 +74,7 @@ def main():
         load("Breakwater_Docks_Masterplan_R7_1.json"),
         load("R7_2_Traffic_and_Detail_Register.json"),
         load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid,
-        route="E05" if args.e05_east else "E03"))
+        route=("N08" if args.n08_south else "E05" if args.e05_east else "E03")))
 
 
 if __name__ == "__main__":

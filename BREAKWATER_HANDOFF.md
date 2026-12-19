@@ -12,7 +12,7 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 942.90 m in 27 documented spans across 8 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 967.65 m in 28 documented spans across 9 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
@@ -114,6 +114,35 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   res://examples/breakwater_r74/BreakwaterR74R401NorthClosedQA.tscn \
   r401_central_center_at r401_central_right_at R401CentralCarriageway/Collision \
   r401_central_terminal_guard 271.25 318.75 3.65 --unbraked-hold
+```
+
+### N08 south central link (separate fixture)
+
+The first checked-in N08 road preview adds **24.75 m** at s47.50–72.25,
+with 7 m of asphalt and two 1.8 m footways. The footways stop at physical
+caps, before the PC49 crossing reservation and clear of both lamp
+footprints and the T28 stunt reserve.
+
+All 14,758 [native checks](docs/breakwater-docks/qa/n08-south-native.json)
+passed. Across 773 audited footprints, the closest lamp reserve is
+0.596 m from the formation and PC49 is 1.514 m clear. The
+[stock rider](docs/breakwater-docks/qa/n08-south-stock.json) passed 40/48
+strict trials. All 30 stops passed and no wheel rays missed. Nine floor
+flags in lower-end barrier trials found the same pavement within 0.926 mm.
+The two failed coast trials hit a downward-facing normal on the road
+itself at s60.995, rather than a barrier. Keep the span capped; no
+Android test or through access. E05 East repeated its geometry pass.
+
+```sh
+E05_NATIVE_FOOTPRINT=/tmp/n08-south.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . -s tests/e05_west_recovered_gate.gd -- --n08
+/usr/bin/python3 tools/breakwater_qa/e03_west_footprint.py \
+  /tmp/n08-south.json docs/breakwater-docks/R7.1 --n08-south
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74N08SouthClosedQA.tscn \
+  n08_south_center_at n08_south_right_at N08SouthCarriageway/Collision \
+  n08_south_terminal_guard 47.5 72.25 3.5 --unbraked-hold
 ```
 
 ### E05 east yard return (separate fixture)
