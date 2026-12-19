@@ -20,6 +20,7 @@ var unbraked_hold := false
 var qa_contact_assist := false
 var trace_contact_inputs := false
 var trace_contact_grade := false
+var trace_contact_motion := false
 
 func _initialize() -> void:
 	call_deferred("run")
@@ -32,6 +33,7 @@ func run() -> void:
 	var args := OS.get_cmdline_user_args()
 	unbraked_hold = "--unbraked-hold" in args
 	trace_contact_grade = "--trace-contact-grade" in args
+	trace_contact_motion = "--trace-contact-motion" in args
 	trace_contact_inputs = "--trace-contact-inputs" in args or trace_contact_grade
 	if args.size()<7:
 		printerr("required: scene center_method right_method pavement_node guard_group [start_s end_s or start_prop end_prop or vector_span -] [half_width] [--wide]")
@@ -41,6 +43,12 @@ func run() -> void:
 	qa_contact_assist = OS.get_environment("E03_CONTACT_QA") == "1" and String(args[0]).get_file() in [
 		"BreakwaterR74E03CentralRecoveredQA.tscn", "BreakwaterR74E03J17ApproachRecoveredQA.tscn",
 	]
+	if "--qa-e06-existing-contact" in args:
+		if args[0] != "res://examples/breakwater_r74/BreakwaterR74E06WorkshopClosedQA.tscn" or args[3] != "E06WorkshopCarriageway/Collision":
+			printerr("Existing-contact comparison is only supported for the exact E06 QA fixture.")
+			quit(2)
+			return
+		qa_contact_assist = true
 	var packed := load(args[0]) as PackedScene
 	if packed == null:
 		quit(2)
@@ -176,7 +184,7 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 	var start_s := s
 	var h := ground(start,4.,-4.)
 	if h.is_empty() or h.collider!=paving:
-		var result := {"name":name,"kind":kind,"pass":false,"errors":["no actual surveyed ground at start"]}
+		return {"name":name,"kind":kind,"pass":false,"errors":["no actual surveyed ground at start"]}
 	var r := Rider.new()
 	if qa_contact_assist:
 		r.rolling_contact_surface = paving
@@ -222,6 +230,7 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 	var time_at_guard := -1
 	var settled_guard_frames := 0
 	var grade_trace: Array[Array] = []
+	var motion_trace: Array[Array] = []
 
 	for i in (2300 if kind=="brake" else 620):
 		var p := closest(r.global_position,s)
@@ -257,6 +266,11 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 		var support := ground(finish,1.0,-1.6,[r.get_rid()])
 		if support.is_empty(): off_body["no native ground"]=true
 		elif support.collider!=paving: off_body[body_label(support.collider)]=true
+		if trace_contact_motion:
+			var v := r.velocity
+			var axis := r.heading
+			motion_trace.append([finish.x,finish.y,finish.z,v.x,v.y,v.z,
+				axis.x,axis.y,axis.z,r.is_on_floor(),r.is_on_wall(),r.is_on_ceiling()])
 		if trace_contact_grade:
 			var slope_heading := line_heading(s,dir)
 			var grade: Variant = -100.*support.normal.dot(slope_heading)/support.normal.y if not support.is_empty() and support.normal.y>.5 else null
@@ -353,6 +367,8 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 		"all_tires_over_5mm":gap_events,"worst_nearest_tire_mm":max_tire if is_finite(max_tire) else null}
 	if trace_contact_grade:
 		result["contact_grade_ticks"]=grade_trace
+	if trace_contact_motion:
+		result["contact_motion_ticks"]=motion_trace
 	return result
 
 func capsule(r:SkateRider) -> Dictionary:

@@ -208,6 +208,27 @@ python3 tools/breakwater_qa/e06_contact_observations.py /tmp/e06-grade.log \
   --negative-log /tmp/e06-negative.log
 ```
 
+In the [QA-only A/B run](docs/breakwater-docks/qa/e06-contact-ab.json),
+the existing same-pavement contact helper improved E06 from **24/48** to
+**42/48** strict runs and removed all 224 coast/brake flags. All 24 formerly
+passing runs had identical positions, velocities, headings, collision
+flags and trial results tick for tick. All eight ollies and the real drop
+still matched exactly. The remaining six flags occurred during terminal
+wall contact and were not suppressed. All 30 stops and wheel support
+checks passed with the helper. This does not change the default rider,
+terrain, stock verdict, or capped access.
+
+For the A/B repeat, save the E06 stock command output above with
+`--trace-contact-inputs --trace-contact-motion` as `/tmp/e06-stock.log`.
+Run the exact same command with the additional `--qa-e06-existing-contact`
+as `/tmp/e06-helper.log`. This switch refuses other scenes or carriageways.
+Both commands are expected to exit 1 under the strict gate.
+
+```sh
+python3 tools/breakwater_qa/e06_contact_ab.py /tmp/e06-stock.log \
+  /tmp/e06-helper.log /tmp/e06-negative.log
+```
+
 ### N01 lower freight approach (separate fixture)
 
 **21.75 m** of capped road at s80.50–102.25, with 7.3 m of asphalt
