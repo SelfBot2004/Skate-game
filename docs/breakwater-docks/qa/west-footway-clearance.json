@@ -1,0 +1,121 @@
+{
+  "status": "CLOSED_NATIVE_WEST_FOOTWAYS",
+  "walk_hard_m": 111.25,
+  "junction_buffer_m": 8.0,
+  "crossing_buffer_m": 6.0,
+  "minimum_clearance_m": 0.4,
+  "spans": {
+    "W402LowerFootway": {
+      "route": "W402",
+      "hard_s_m": [
+        10.0,
+        20.75
+      ],
+      "walk_hard_m": 10.75,
+      "clear_width_m": 2.5,
+      "occupied_m2": {
+        "cut": 38.250277,
+        "caps": 1.087124
+      },
+      "nearest_m": {
+        "cut": {
+          "BatchFormation:R401J23North": 0.56223,
+          "exact_prior_road_cuts": 0.562238,
+          "R401": 1.391909,
+          "exact_prior_road_caps": 1.622313,
+          "L4-07": 4.730172
+        },
+        "caps": {
+          "BatchFormation:R401J23North": 0.680566,
+          "exact_prior_road_cuts": 0.680572,
+          "R401": 1.510158,
+          "exact_prior_road_caps": 1.940354
+        }
+      },
+      "guard_count": 898
+    },
+    "W402MiddleFootway": {
+      "route": "W402",
+      "hard_s_m": [
+        29.0,
+        63.75
+      ],
+      "walk_hard_m": 34.75,
+      "clear_width_m": 2.5,
+      "occupied_m2": {
+        "cut": 110.250247,
+        "caps": 1.087144
+      },
+      "nearest_m": {
+        "cut": {
+          "L4-07": 0.595385,
+          "CV05-access": 0.862497,
+          "L4-08": 2.386348,
+          "R401": 3.157006
+        },
+        "caps": {
+          "L4-07": 1.569047,
+          "CV05-access": 1.992502,
+          "R401": 3.220558,
+          "L4-08": 3.50366
+        }
+      },
+      "guard_count": 898
+    },
+    "W404EastArmFootway": {
+      "route": "W404",
+      "hard_s_m": [
+        112.0,
+        150.75
+      ],
+      "walk_hard_m": 38.75,
+      "clear_width_m": 2.5,
+      "occupied_m2": {
+        "cut": 122.25,
+        "caps": 1.087157
+      },
+      "nearest_m": {
+        "cut": {
+          "K5-02": 0.486068,
+          "ENV-WT5-03": 2.352,
+          "native-plan-WT5-03": 2.442,
+          "WST17": 2.5,
+          "K5-03": 2.860475,
+          "K5-04": 2.860475,
+          "OtherFootway:W404WestArmFootway": 3.5
+        },
+        "caps": {
+          "K5-02": 1.534174,
+          "OtherFootway:W404WestArmFootway": 3.599235,
+          "K5-03": 3.967011,
+          "K5-04": 3.967011
+        }
+      },
+      "guard_count": 898
+    },
+    "W404WestArmFootway": {
+      "route": "W404",
+      "hard_s_m": [
+        159.0,
+        186.0
+      ],
+      "walk_hard_m": 27.0,
+      "clear_width_m": 2.5,
+      "occupied_m2": {
+        "cut": 87.0,
+        "caps": 1.087163
+      },
+      "nearest_m": {
+        "cut": {
+          "W403": 0.75,
+          "OtherFootway:W404EastArmFootway": 3.5
+        },
+        "caps": {
+          "W403": 1.880005,
+          "OtherFootway:W404EastArmFootway": 4.630005
+        }
+      },
+      "guard_count": 898
+    }
+  }
+}

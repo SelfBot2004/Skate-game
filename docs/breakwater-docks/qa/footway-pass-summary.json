@@ -111,9 +111,62 @@
           "credited_m": 19.5
         }
       ]
+    },
+    {
+      "path_ids": [
+        "W402",
+        "W404"
+      ],
+      "native_report": "west-footway-native.json",
+      "added_footway_m": 111.25,
+      "clear_width_m": [
+        2.5,
+        2.5
+      ],
+      "metres_field": "walk_hard_m",
+      "check_field": "checks",
+      "error_field": "failures",
+      "coverage_intervals": [
+        {
+          "path": "W402",
+          "axis": "plan_chainage",
+          "limits_m": [
+            10.0,
+            20.75
+          ],
+          "credited_m": 10.75
+        },
+        {
+          "path": "W402",
+          "axis": "plan_chainage",
+          "limits_m": [
+            29.0,
+            63.75
+          ],
+          "credited_m": 34.75
+        },
+        {
+          "path": "W404",
+          "axis": "plan_chainage",
+          "limits_m": [
+            112.0,
+            150.75
+          ],
+          "credited_m": 38.75
+        },
+        {
+          "path": "W404",
+          "axis": "plan_chainage",
+          "limits_m": [
+            159.0,
+            186.0
+          ],
+          "credited_m": 27.0
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 157.272557,
+  "total_new_footway_m": 268.522557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

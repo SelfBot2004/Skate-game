@@ -544,7 +544,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 157.272557,
+    "verified_new_standalone_m": 268.522557,
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes"
     },
@@ -1046,7 +1046,7 @@
         "label": "Western repair district footway",
         "aligned_m": 152.525,
         "plan_width_m": 2.5,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "skate_routes"
@@ -1069,7 +1069,7 @@
         "label": "Rail/repair district pedestrian connection",
         "aligned_m": 202.0,
         "plan_width_m": 2.5,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths",

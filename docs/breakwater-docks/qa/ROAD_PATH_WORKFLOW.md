@@ -5,6 +5,16 @@ surveyed roads, 62 surveyed path records, 25 junctions and 52 crossing sites.
 It is a coverage ledger, not a statement that all previews fit together, are
 ride-ready, or represent a real public-highway approval.
 
+## Latest installed footway evidence
+
+The [western W402/W404 preview](../../../examples/breakwater_r74/west_walk/README.md)
+adds 111.25 m across four independently capped, 2.5 m-wide footway
+segments. The loaded native scene passed 11,517 assertions, preserved
+129 controls across 43 inherited roads, and retained all eight barriers.
+The exact projected clearance passed, with minimum 0.486 m to K5-02.
+Total credited in separate closed footway fixtures is now **268.523 m**.
+This is not continuous route access and adds no road centreline mileage.
+
 ## Run the next pass
 
 1. Fetch and verify the current `breakwater-road-handoff` branch. Read
