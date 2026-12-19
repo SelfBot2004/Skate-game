@@ -409,6 +409,31 @@ Both road caps and all junction/crossing holds remain.
 /usr/bin/python3 tools/breakwater_qa/test_n08_gap_screen.py
 ```
 
+### N08 detour levels from native samples (read-only)
+
+The [level screen](docs/breakwater-docks/qa/n08-detour-levels.json) sampled
+2,110 collision columns, with both N08 fixtures loaded separately and all
+four original cap polygons retained. The existing terrain alone misses
+the walk portals by up to 99.63 mm. A ribbon tied to the measured footway
+tops passes the sampled level screen (0.182% maximum longitudinal grade,
+1.5% crossfall, 18.04% maximum feather grade). The detour and its feather
+clear the actual cap footprints by at least 0.821 m in plan.
+
+Two details still block a native splice: the untrimmed inner feather
+overlaps the fixed road/kerb by 7.930 m² near the two portals and needs a
+single-owner tapered tie-in; the raw terrain under the drain anchor is
+56.12 mm above the nominal east asphalt edge. The second measurement is
+not the height of an installed grate or pipe invert. Shape the gutter
+and grate explicitly and test runoff in a separate fixture rather than
+copying the substrate elevation. No scene or ledger changed.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/n08_detour_levels.py --probes >/tmp/n08-probes.json
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/n08_detour_native_samples.gd -- /tmp/n08-probes.json >/tmp/n08-levels.log
+/usr/bin/python3 tools/breakwater_qa/n08_detour_levels.py --log /tmp/n08-levels.log --verify
+```
+
 ### N08 lower south-central link (separate fixture)
 
 **24.50 m** at s17.75–42.25, with 7.0 m asphalt and two 1.8 m footways

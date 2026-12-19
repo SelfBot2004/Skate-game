@@ -1,0 +1,193 @@
+{
+  "status": "READ_ONLY_LEVEL_SCREEN_NO_MESH_OR_ROUTE_APPROVAL",
+  "stations": 417,
+  "native_columns": {
+    "base": 2090,
+    "lower": 10,
+    "south": 10
+  },
+  "path_length_m": 52.67123,
+  "screens": {
+    "max_longitudinal_pct": 4.0,
+    "max_crossfall_pct": 2.0,
+    "max_feather_pct": 33.33333,
+    "portal_tolerance_mm": 1.5
+  },
+  "profiles": [
+    {
+      "profile": "existing_surface_at_detour",
+      "max_grade_pct": 0.23407,
+      "max_crossfall_pct": 0.41408,
+      "max_feather_grade_pct": 0.41419,
+      "worst_feather_at_s": 56.875,
+      "worst_feather_side": "outer",
+      "portal_max_mismatch_mm": 99.63322,
+      "passes_sampled_level_gate": false
+    },
+    {
+      "profile": "portal_tied_ribbon",
+      "max_grade_pct": 0.18155,
+      "max_crossfall_pct": 1.5,
+      "max_feather_grade_pct": 18.0374,
+      "worst_feather_at_s": 46.625,
+      "worst_feather_side": "outer",
+      "portal_max_mismatch_mm": 0.00069,
+      "passes_sampled_level_gate": true
+    }
+  ],
+  "portals": {
+    "lower": [
+      [
+        "N08LowerCarriageway",
+        "Collision",
+        0.552600860595703
+      ],
+      [
+        "N08LowerLeftKerb",
+        "Collision",
+        0.662798881530762
+      ],
+      [
+        "N08LowerLeftFootway",
+        "Collision",
+        0.676299571990967
+      ],
+      [
+        "N08LowerLeftFootway",
+        "Collision",
+        0.689799785614014
+      ],
+      [
+        "N08LowerLeftFeather",
+        "Collision",
+        0.588486194610596
+      ],
+      [
+        "N08LowerCarriageway",
+        "Collision",
+        0.552424907684326
+      ],
+      [
+        "N08LowerLeftFootway",
+        "Collision",
+        0.662624835968018
+      ],
+      [
+        "N08LowerLeftFootway",
+        "Collision",
+        0.676124095916748
+      ],
+      [
+        "N08LowerLeftFootway",
+        "Collision",
+        0.689625263214111
+      ],
+      [
+        "N08LowerLeftFeather",
+        "Collision",
+        0.588325023651123
+      ]
+    ],
+    "south": [
+      [
+        "N08SouthCarriageway",
+        "Collision",
+        0.478625297546387
+      ],
+      [
+        "N08SouthLeftFootway",
+        "Collision",
+        0.588825225830078
+      ],
+      [
+        "N08SouthLeftFootway",
+        "Collision",
+        0.602324962615967
+      ],
+      [
+        "N08SouthLeftFootway",
+        "Collision",
+        0.615825653076172
+      ],
+      [
+        "N08SouthLeftFeather",
+        "Collision",
+        0.51380443572998
+      ],
+      [
+        "N08SouthCarriageway",
+        "Collision",
+        0.478400707244873
+      ],
+      [
+        "N08SouthLeftFootway",
+        "Collision",
+        0.588600635528564
+      ],
+      [
+        "N08SouthLeftFootway",
+        "Collision",
+        0.602100372314453
+      ],
+      [
+        "N08SouthLeftFeather",
+        "Collision",
+        0.615600109100342
+      ],
+      [
+        "N08SouthLeftFeather",
+        "Collision",
+        0.513585567474365
+      ]
+    ]
+  },
+  "inner_feather_tie": {
+    "untrimmed_overlap_with_fixed_road_and_kerb_m2": 7.92967,
+    "sampled_conflict_intervals_s": [
+      [
+        19.0,
+        27.25
+      ],
+      [
+        62.75,
+        71.0
+      ]
+    ],
+    "requires_single_owner_portal_taper": true
+  },
+  "cap_plan_clearances": {
+    "lower:N08Section01EndHold": {
+      "walk_hard_clearance_m": 1.47131,
+      "walk_with_feather_clearance_m": 0.82131
+    },
+    "lower:N08Section01StartHold": {
+      "walk_hard_clearance_m": 1.00027,
+      "walk_with_feather_clearance_m": 1.00023
+    },
+    "south:N08Section01EndHold": {
+      "walk_hard_clearance_m": 0.99998,
+      "walk_with_feather_clearance_m": 0.99997
+    },
+    "south:N08Section01StartHold": {
+      "walk_hard_clearance_m": 1.49947,
+      "walk_with_feather_clearance_m": 0.84947
+    }
+  },
+  "drain": {
+    "anchor_y_m": 0.565515518188477,
+    "lamp_base_y_m": 0.555614948272705,
+    "raw_terrain_at_asphalt_edge_y_m": [
+      0.565023899078369,
+      0.564621925354004,
+      0.564221858978271
+    ],
+    "nominal_asphalt_edge_y_m": [
+      0.5097999999999999,
+      0.5094,
+      0.50905
+    ],
+    "anchor_minus_nominal_edge_mm": 56.11552,
+    "limitation": "Native hit is raw substrate, not an installed grate or surveyed invert. Water flow is not proven."
+  },
+  "limits": "Both fixtures sampled separately with both caps intact. The clearances are from actual cap polygons in plan, not collision proof for a new scene. No route or access changed."
+}
