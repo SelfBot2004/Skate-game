@@ -14,6 +14,7 @@ SIDECARS = (".uid", ".import", ".tmp", ".pyc", ".bak")
 EVIDENCE_ROOTS = ("docs/breakwater-docks", "examples/breakwater_r74", "tools/breakwater_qa")
 EVIDENCE_SUFFIXES = {".json", ".py"}
 SCENE_RESOURCES = re.compile(r'\bpath="res://([^"]+)"')
+SCRIPT_RESOURCES = re.compile(r"""\bpreload\s*\(\s*['"]res://([^'"]+)['"]\s*\)""")
 ROAD_CHECKS = [
     ("road ledger", ("tools/breakwater_qa/road_link_pass_progress.py","--verify")),
     ("footway ledger", ("tools/breakwater_qa/footway_pass_summary.py",)),
@@ -31,10 +32,29 @@ def allowed(name):
         name.endswith(SIDECARS) or any(x.startswith(".") for x in PurePosixPath(name).parts)
     )
 
+def resource_issues(path, content, indexed, modified=()):
+    suffix = PurePosixPath(path).suffix
+    if suffix in {".tscn", ".tres"}:
+        dependencies = set(SCENE_RESOURCES.findall(content))
+    elif suffix == ".gd":
+        # Preloads are needed at parse time. Do not treat dynamic load() calls
+        # (which can intentionally reference optional assets) as hard dependencies.
+        lines = (line for line in content.splitlines()
+                 if not line.lstrip().startswith("#"))
+        dependencies = set(SCRIPT_RESOURCES.findall("\n".join(lines)))
+    else:
+        return []
+    return [
+        f"{path}: {reason}: res://{name}"
+        for name in sorted(dependencies)
+        for reason in (["not in Git index"] if name not in indexed
+                       else ["working copy differs from screened dependency"]
+                       if name in modified else [])
+    ]
+
+
 def scene_issues(scene, content, indexed):
-    return [f"{scene}: not in Git index: res://{name}"
-            for name in sorted(set(SCENE_RESOURCES.findall(content)))
-            if name not in indexed]
+    return resource_issues(scene, content, indexed)
 
 def evidence_issues(present, indexed, modified):
     """Ensure the live ledger inputs match the audited revision."""
@@ -75,8 +95,8 @@ def main():
         if not allowed(name): problems.append(f"outside opt-in handoff scope: {name}")
         if status not in {"A","M"}: problems.append(f"unsupported change {status}: {name}")
         if name in modified: problems.append(f"working copy differs from screened revision: {name}")
-        if status in {"A","M"} and name.endswith(".tscn"):
-            problems.extend(scene_issues(name,git("show",selector+name),indexed))
+        if status in {"A","M"} and name.endswith((".tscn",".tres",".gd")):
+            problems.extend(resource_issues(name,git("show",selector+name),indexed,modified))
     # Ledger verifiers read dependency files from the working directory.
     # Permit generated editor/cache sidecars, not alternate Python/JSON inputs.
     present={p.as_posix() for root in EVIDENCE_ROOTS for p in Path(root).rglob("*")
@@ -89,7 +109,7 @@ def main():
             run([sys.executable,*argv])
         except subprocess.CalledProcessError as error:
             raise SystemExit(f"{label} failed:\n{error.stdout}{error.stderr}") from None
-    print(f"PASS: {len(entries)} handoff paths, indexed scene references and 3 ledgers in "
+    print(f"PASS: {len(entries)} handoff paths, indexed Godot dependencies and 3 ledgers in "
           f"{time.monotonic()-start:.2f}s (source preflight only; no native/rider approval).")
 
 if __name__=="__main__":

@@ -1,5 +1,5 @@
 import unittest
-from batch_preflight import allowed, evidence_issues, scene_issues
+from batch_preflight import allowed, evidence_issues, resource_issues, scene_issues
 
 
 class PreflightTests(unittest.TestCase):
@@ -17,6 +17,28 @@ class PreflightTests(unittest.TestCase):
         self.assertEqual(["preview.tscn: not in Git index: res://tests/native.gd"],
                          scene_issues("preview.tscn",src,set()))
 
+
+    def test_godot_script_literal_preload_requires_tracked_clean_file(self):
+        src = """# preload("res://tests/retired.gd")
+const Probe = preload(
+    'res://tests/native.gd'
+)
+func _ready():
+    load("res://tests/optional.gd")
+"""
+        self.assertEqual([], resource_issues("tests/entry.gd", src, {"tests/native.gd"}))
+        self.assertEqual(
+            ["tests/entry.gd: working copy differs from screened dependency: res://tests/native.gd"],
+            resource_issues("tests/entry.gd", src, {"tests/native.gd"}, {"tests/native.gd"}))
+        self.assertEqual(
+            ["tests/entry.gd: not in Git index: res://tests/native.gd"],
+            resource_issues("tests/entry.gd", src, set()))
+
+    def test_text_resource_requires_indexed_dependency(self):
+        src = '[ext_resource type="Shader" path="res://art/road.gdshader" id="1"]'
+        self.assertEqual(
+            ["tests/surface.tres: not in Git index: res://art/road.gdshader"],
+            resource_issues("tests/surface.tres", src, set()))
 
     def test_working_copy_cannot_supply_other_ledger_evidence(self):
         foo="docs/breakwater-docks/qa/footway-pass-summary.json"
