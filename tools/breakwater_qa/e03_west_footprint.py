@@ -87,6 +87,7 @@ def main():
                          help="Audit N01 North and its separation from the first native N01 fixture")
     fixture.add_argument("--n01-south", type=Path, metavar="PRIOR_N01_FOOTPRINT")
     fixture.add_argument("--r401-far", action="store_true")
+    fixture.add_argument("--n01-approach", type=Path, metavar="N01_SOUTH_FOOTPRINT")
     args = parser.parse_args()
 
     def load(name):
@@ -97,10 +98,10 @@ def main():
         load("Breakwater_Docks_Masterplan_R7_1.json"),
         load("R7_2_Traffic_and_Detail_Register.json"),
         load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid,
-        route=("N01" if args.n01_freight or args.n01_north or args.n01_south else "N08" if args.n08_south
+        route=("N01" if args.n01_freight or args.n01_north or args.n01_south or args.n01_approach else "N08" if args.n08_south
                else "E05" if args.e05_east else "R401" if args.r401_far else "E03"),
-        previous_n01=json.loads((args.n01_north or args.n01_south).read_text())
-        if args.n01_north or args.n01_south else None, n01_south=args.n01_south is not None))
+        previous_n01=json.loads((args.n01_north or args.n01_south or args.n01_approach).read_text())
+        if args.n01_north or args.n01_south or args.n01_approach else None, n01_south=bool(args.n01_south or args.n01_approach)))
 
 
 if __name__ == "__main__":

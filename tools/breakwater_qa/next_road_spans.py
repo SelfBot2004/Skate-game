@@ -12,6 +12,8 @@ CAP = 1.25
 CLEAR = .40
 STEP = .50
 MIN_LENGTH = 8.
+JUNCTION_BUFFER = 8.
+CROSSING_BUFFER = 6.
 # 160mm kerb + 1.8m walk + .65m edge tie-in. The narrow alternative
 # preserves full asphalt but does not promise a footway on both sides.
 LAYOUTS = {"dual_walk":(2.61,2.61), "left_walk":(2.61,.83),"right_walk":(.83,2.61)}
@@ -87,6 +89,20 @@ def footprint_checks(g, objects, near):
     return sorted(pairs)
 
 
+def registered_buffers(traffic):
+    """Widen only the reservations owned by each candidate road."""
+    result = {}
+    for rec in traffic["physical_crossing_candidates"]:
+        own = result.setdefault(rec["road"], {})
+        for i, ends in enumerate(rec["ends"]):
+            own[f'{rec["id"]}:{i+1}'] = line(ends).Buffer(CROSSING_BUFFER, 24)
+    for rec in traffic["junctions"]:
+        g = point(rec["point_xz"]).Buffer(JUNCTION_BUFFER, 24)
+        for road in rec["roads"]:
+            result.setdefault(road, {})[rec["id"]] = g
+    return result
+
+
 def screen():
     traffic = get("R7_2_Traffic_and_Detail_Register.json")
     plan = get("Breakwater_Docks_Masterplan_R7_1.json")
@@ -110,11 +126,14 @@ def screen():
         if len(rec["access_link_xz"]) > 1:
             spatial["R74-link:"+rec["id"]] = line(rec["access_link_xz"]).Buffer(.30,16)
     footprint = [(k,v,v.GetEnvelope()) for k,v in spatial.items()]
+    buffers = registered_buffers(traffic)
     candidates, bridge = [],[]
     for road in traffic["roads"]:
         id = road["road"]
         profile = profiles[id]
-        own = [x for x in footprint if x[0] != id]
+        widened = buffers.get(id, {})
+        own = [x for x in footprint if x[0] != id and x[0] not in widened]
+        own.extend((key, g, g.GetEnvelope()) for key, g in widened.items())
         width = road["width_m"]/2
         stage = sorted(row["s_m"] for row in ledger.get(id,[]))
         holds = [(x["from_m"],x["to_m"]) for x in road["sections"] if x["type"]=="hold"]
@@ -168,10 +187,12 @@ def screen():
     candidates.sort(key=lambda x:(-x["hard_length_m"],x["road"],x["layout"],x["hard_s_m"]))
     return dict(status="PLAN_SHORTLIST_ONLY_ALL_ROUTES_HELD",minimum_screen_clearance_m=CLEAR,
                 formation_weld_allowance_m=CAP, screened_features=len(spatial),
+                same_road_junction_buffer_m=JUNCTION_BUFFER,
+                same_road_crossing_segment_buffer_m=CROSSING_BUFFER,
                 roads=len(traffic["roads"]), registered_junctions=len(traffic["junctions"]),
                 registered_crossings=len(traffic["physical_crossing_candidates"]),
                 ledger_gap_diagnostics=bridge, candidate_windows=candidates,
-                limits="Sampled authored-or-survey profile widths. Independent plan reservations only: no native cut/collider, kerb, traffic, public opening, ride or drainage acceptance. Left/right are geometric plus/minus offsets in rising chainage; competing windows can overlap; not additive. Unspecified point anchors, in-game collision, parcel overlays and detailed drainage still require site checks.")
+                limits="Sampled authored-or-survey profile widths. Expanded buffers apply only to registered roads; narrow base reservations on other roads are unchanged. Formation only; physical terminal caps require native audit. Independent plan reservations only: no native cut/collider, kerb, traffic, public opening, ride or drainage acceptance. Left/right are geometric plus/minus offsets in rising chainage; competing windows can overlap; not additive. Unspecified point anchors, in-game collision, parcel overlays and detailed drainage still require site checks.")
 
 
 if __name__ == "__main__":

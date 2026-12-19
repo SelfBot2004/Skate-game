@@ -12,7 +12,7 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 1,079.90 m in 32 documented spans across 10 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 1,101.65 m in 33 documented spans across 10 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
@@ -38,8 +38,16 @@ it needs a purpose-designed throat, not a fill across the existing caps.
 /usr/bin/python3 tools/breakwater_qa/next_road_spans.py --verify
 ```
 
-The plan shortlist treats crossings as ribbons only. A native candidate
-must model the wider exclusion and prove the actual collision footprint.
+The shortlist screens the sampled road formation against 8 m junction
+buffers and 6 m crossing-segment buffers on their registered roads.
+Other roads keep the original narrow reservations. Native checks still
+need to audit the actual collision and both terminal-cap footprints.
+The regression test rejects the old R401, N01 and E06 candidates that
+came too close to J10, J02 and J20 respectively.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/test_next_road_spans.py
+```
 
 ### R401 Central (separate fixture)
 
@@ -142,6 +150,34 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   res://examples/breakwater_r74/BreakwaterR74R401FarClosedQA.tscn \
   r401_central_center_at r401_central_right_at R401CentralCarriageway/Collision \
   r401_central_terminal_guard 412.5 452.75 3.65 --unbraked-hold
+```
+
+### N01 lower freight approach (separate fixture)
+
+**21.75 m** of capped road at s80.50–102.25, with 7.3 m of asphalt
+and two 1.8 m footways. The rebuilt shortlist moved the start back
+from s80.00 to protect J02. The actual footprint leaves
+0.639 m beyond the J02 buffer
+and 2.713 m to the N01 South fixture.
+
+[Geometry and reserve checks](docs/breakwater-docks/qa/n01-approach-native.json):
+20,681 native checks, 426 exact shared
+vertices, 774 footprints. The N01 South results
+repeated exactly. [Stock rider](docs/breakwater-docks/qa/n01-approach-stock.json):
+**25/48** strict and all 30 stops; no missed wheel rays or
+unexpected side hits. The span stays capped; this is not device acceptance.
+
+```sh
+# First export /tmp/n01-south.json with the N01 South command below.
+R401_NATIVE_FOOTPRINT=/tmp/n01-approach.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . -s tests/r401_central_recovered_gate.gd -- --n01-approach
+/usr/bin/python3 tools/breakwater_qa/e03_west_footprint.py \
+  /tmp/n01-approach.json docs/breakwater-docks/R7.1 --n01-approach /tmp/n01-south.json
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74N01ApproachClosedQA.tscn \
+  r401_central_center_at r401_central_right_at N01ApproachCarriageway/Collision \
+  r401_central_terminal_guard 80.5 102.25 3.65 --unbraked-hold
 ```
 
 ### N01 west freight spine (separate fixture)
