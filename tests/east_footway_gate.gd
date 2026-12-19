@@ -17,14 +17,15 @@ func ray(from: Vector3,to:Vector3, exclusion:RID=RID())->Dictionary:
 	return root.world_3d.direct_space_state.intersect_ray(query)
 
 func run() -> void:
-	var s: Node3D=load(ENTRY).instantiate()
+	var entry := OS.get_environment("EAST_WALK_ENTRY")
+	var s: Node3D=load(ENTRY if entry.is_empty() else entry).instantiate()
 	root.add_child(s)
 	for j in 36:await physics_frame
 	var t:=s.get_node("R74Terrain")
 	var h:=s.get_node("EastFootwayHolds")
 	var rh:=s.get_node("RoadBatchHolds")
-	assert_gate(t.walk_rejected.is_empty() and t.walk_rows.size()==4,t.walk_rejected)
-	assert_gate(h.closed_ready and h.installed.size()==8,"eight footway works closures")
+	assert_gate(t.walk_rejected.is_empty() and t.walk_rows.size()==t._walk_specs().size(),t.walk_rejected)
+	assert_gate(h.closed_ready and h.installed.size()==t._walk_specs().size()*2,"both footway works closures per span")
 	assert_gate(rh.closed_ready and rh.installed.size()==82 and is_equal_approx(float(t.stats.get("batch_length_m",0)),646.5),
 		["previous routes/caps unchanged",rh.installed.size(),t.stats])
 	var all_road_controls:=0

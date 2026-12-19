@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n08_west_shift/N08CrossingApproachesQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_b08_pavement/w6_b08_pavement.gd" id="pavement"]
+
+[node name="W6B08PavementQA" instance=ExtResource("base")]
+metadata/status = "LOCAL_PAVEMENT_QA_B08_AND_N12_ACCESS_HELD"
+
+[node name="W6B08Pavement" type="Node3D" parent="."]
+script=ExtResource("pavement")

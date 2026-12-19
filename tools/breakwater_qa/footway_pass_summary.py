@@ -31,7 +31,7 @@ def register_coverage(seen, fixture):
         axis=r["axis"]
         a,b=r["limits_m"]
         m=r["credited_m"]
-        if axis not in {"world_z","plan_chainage"} or not all(math.isfinite(v) for v in (a,b,m)) or b<=a or m<=0:
+        if axis not in {"world_x","world_z","plan_chainage"} or not all(math.isfinite(v) for v in (a,b,m)) or b<=a or m<=0:
             raise ValueError(f"Invalid measured path interval: {r}")
         if key in seen:
             prior=seen[key]

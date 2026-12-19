@@ -17,6 +17,12 @@ var pavement_body: StaticBody3D
 
 func _ready() -> void: call_deferred("_assemble")
 
+func limits()->Vector2:return Vector2(Z_START,Z_END)
+func label()->String:return "W6-B14"
+func pavement_name()->String:return "W6B14PavementSolid"
+func road_body_name()->String:return "N08WestShiftApproachCarriageway"
+func station_for_point(p:Vector3)->float:return p.z
+
 func axis(z:float)->Vector2:
 	var t := clampf((z-246.5)/5.,0.,1.)
 	return Vector2(-145.+2.*t*t*t*(10.+t*(-15.+6.*t)),z)
@@ -31,7 +37,7 @@ func top_y(z:float,u:float)->float:
 
 func _assemble()->void:
 	terrain=get_parent().get_node_or_null("R74Terrain")
-	if terrain==null or not terrain.has_method("macro_y") or not terrain.has_node("N08WestShiftApproachCarriageway"):
+	if terrain==null or not terrain.has_method("macro_y") or not terrain.has_node(road_body_name()):
 		return
 	for i:int in 4:await get_tree().physics_frame
 	var space:=get_world_3d().direct_space_state
@@ -42,12 +48,13 @@ func _assemble()->void:
 	deck.begin(Mesh.PRIMITIVE_TRIANGLES)
 	edging.begin(Mesh.PRIMITIVE_TRIANGLES)
 	var rows: Array[PackedVector3Array] = []
-	var span_n:=ceili((Z_END-Z_START)/STEP)
+	var range_m:=limits()
+	var span_n:=ceili((range_m.y-range_m.x)/STEP)
 	var offsets: Array[float]=[-KERB_HALF,-WALK_HALF,-WALK_HALF,-.5,0.,.5,WALK_HALF,WALK_HALF,KERB_HALF]
 	var roles: Array[int]=[1,1,0,0,0,0,1,1]
 	var max_slope:=0.
 	for i:int in range(span_n+1):
-		var z:=lerpf(Z_START,Z_END,float(i)/span_n)
+		var z:=lerpf(range_m.x,range_m.y,float(i)/span_n)
 		var row:=PackedVector3Array()
 		for j:int in offsets.size():
 			var u:=offsets[j]
@@ -56,11 +63,11 @@ func _assemble()->void:
 			var floor:=space.intersect_ray(PhysicsRayQueryParameters3D.create(
 				Vector3(p.x,anchor_y+2.,p.y),Vector3(p.x,anchor_y-1.,p.y),1))
 			if floor.is_empty() or floor.collider.name!="MacroFormationCollision" or absf(floor.position.y-anchor_y)>.014:
-				push_error("W6-B14 rejected: no exact native substrate at "+str(Vector2(z,u)))
+				push_error(label()+" rejected: no exact native substrate at "+str(Vector2(z,u)))
 				return
 			var y:=top_y(z,u)+(.004 if j in [1,7] else 0.)
 			if y<=anchor_y+.030:
-				push_error("W6-B14 rejected: deck intersects substrate at "+str(Vector2(z,u)))
+				push_error(label()+" rejected: deck intersects substrate at "+str(Vector2(z,u)))
 				return
 			row.append(Vector3(p.x,y,p.y))
 		if not rows.is_empty():
@@ -70,7 +77,7 @@ func _assemble()->void:
 			built_length_m+=Vector2(d.x,d.z).length()
 		rows.append(row)
 	if max_slope>.05:
-		push_error("W6-B14 rejected: local footway longitudinal grade exceeds 5 percent")
+		push_error(label()+" rejected: local footway longitudinal grade exceeds 5 percent")
 		return
 	for i:int in range(1,rows.size()):
 		var a:=rows[i-1]
@@ -101,7 +108,7 @@ func _assemble()->void:
 	_mesh("JointedConcreteWalk",deck)
 	_mesh("MouldedKerb",edging)
 	pavement_body=StaticBody3D.new()
-	pavement_body.name="W6B14PavementSolid"
+	pavement_body.name=pavement_name()
 	pavement_body.collision_mask=0
 	var collision:=CollisionShape3D.new()
 	var backing:=ConcavePolygonShape3D.new()
@@ -131,7 +138,8 @@ func _quad(st:SurfaceTool,faces:PackedVector3Array,a:Vector3,b:Vector3,c:Vector3
 	if normal.length_squared()<.5:return
 	for p:Vector3 in vertices:
 		st.set_normal(normal)
-		var dir:Vector2=(axis(p.z+.03)-axis(p.z-.03)).normalized()
-		st.set_uv(Vector2((Vector2(p.x,p.z)-axis(p.z)).dot(Vector2(-dir.y,dir.x)),p.z-Z_START))
+		var station:=station_for_point(p)
+		var dir:Vector2=(axis(station+.03)-axis(station-.03)).normalized()
+		st.set_uv(Vector2((Vector2(p.x,p.z)-axis(station)).dot(Vector2(-dir.y,dir.x)),station-limits().x))
 		st.add_vertex(p)
 		faces.append(p)

@@ -29,12 +29,18 @@ func _ready() -> void:
 			_emit_n02_part(id+region,info.pieces[region])
 			get_node(id+region).material_override = WALK_E01_VISUAL.concrete(kind,Vector3(mid.x,mid.y,at),dir,dir)
 
+func _walk_specs() -> Dictionary:
+	return WALK_SPANS
+
 func _prepare_walks() -> void:
+	var specs := _walk_specs()
+	var sources := {}
+	for spec: Array in specs.values(): sources[spec[0]] = true
 	var paths := {}
 	for item: Dictionary in load_json(PLAN).get("items",[]):
-		if item.id in ["K3-04","W6-B20"]: paths[item.id]=item
-	for id: String in WALK_SPANS:
-		var spec: Array = WALK_SPANS[id]
+		if sources.has(item.id): paths[item.id]=item
+	for id: String in specs:
+		var spec: Array = specs[id]
 		if not paths.has(spec[0]) or not is_equal_approx(float(paths[spec[0]].width),float(spec[3])):
 			walk_rejected.append(id+": surveyed source width mismatch")
 			continue

@@ -2,8 +2,8 @@
   "scope": "Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",
   "roads": {
     "count": 22,
-    "screened_preview_m": 1970.9,
-    "outstanding_m": 1862.107,
+    "screened_preview_m": 1973.9,
+    "outstanding_m": 1859.107,
     "by_road": [
       {
         "road": "N01",
@@ -292,8 +292,8 @@
       },
       {
         "road": "E01",
-        "tested_closed_preview_m": 120.4,
-        "unbuilt_m": 61.573,
+        "tested_closed_preview_m": 123.4,
+        "unbuilt_m": 58.573,
         "unbuilt_intervals_s_m": [
           [
             0.0,
@@ -306,10 +306,6 @@
           [
             87.75,
             96.5
-          ],
-          [
-            151.25,
-            154.25
           ],
           [
             170.25,
@@ -544,7 +540,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 268.522557,
+    "verified_new_standalone_m": 361.272557,
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes"
     },
@@ -1148,7 +1144,7 @@
         "label": "B08 entrance to continuous circulation",
         "aligned_m": 35.536,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths",
@@ -1225,7 +1221,7 @@
         "label": "B21 entrance to continuous circulation",
         "aligned_m": 95.07,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "paths",
           "roads",

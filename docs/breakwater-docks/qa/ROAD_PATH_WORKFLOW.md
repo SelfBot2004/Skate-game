@@ -12,8 +12,16 @@ adds 111.25 m across four independently capped, 2.5 m-wide footway
 segments. The loaded native scene passed 11,517 assertions, preserved
 129 controls across 43 inherited roads, and retained all eight barriers.
 The exact projected clearance passed, with minimum 0.486 m to K5-02.
-Total credited in separate closed footway fixtures is now **268.523 m**.
-This is not continuous route access and adds no road centreline mileage.
+The [W6-B21 workshop paths](../../../examples/breakwater_r74/w6_b21_workshop/README.md)
+add another 67.25 m across three 2 m-wide sections. All 6,993 native
+checks passed; the closest protected area was the J20 reserve at 0.760 m.
+Crossings and workshop threshold stay held.
+The [W6-B08 frontage](../../../examples/breakwater_r74/w6_b08_pavement/README.md)
+adds 25.50 m of 2 m-wide concrete and modeled kerbs. The physical floor
+passed 3,697 checks and the neighboring W6-B14 replay passed all 2,401.
+The larger 27 m alternative was rejected because it cut a crossing reserve.
+Total credited in separate closed footway fixtures is now **361.273 m**,
+not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)
 adds a recessed-style gully, duct cover, irregular pothole fill and utility

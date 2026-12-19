@@ -3,7 +3,7 @@ extends "res://examples/breakwater_r74/network_holds/network_road_holds.gd"
 func _install() -> void:
 	if closed_ready: return
 	var t := get_parent().get_node("R74Terrain")
-	if t.walk_rows.size()!=4: return
+	if t.walk_rows.size()!=t._walk_specs().size(): return
 	_material(_metal,Color("#435354"),.51,.71)
 	_material(_zinc,Color("#96a4a7"),.61,.59)
 	_material(_warning,Color("#cd9c4f"),.06,.73)
@@ -29,4 +29,4 @@ func _install() -> void:
 				"bottom":bottom-.14,"width":half*2.,"station":at,"footprint":hull})
 			for label: Label3D in get_node(panel_id).find_children("*","Label3D",false,false):
 				label.text = "FOOTWAY CLOSED"
-	closed_ready=installed.size()==8
+	closed_ready=installed.size()==t.walk_rows.size()*2

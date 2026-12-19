@@ -1,0 +1,115 @@
+{
+  "base": "2ee30c2",
+  "entry": "res://examples/breakwater_r74/w6_b21_workshop/W6B21WorkshopFootwayQA.tscn",
+  "footprint": {
+    "minimum_gate_m": 0.4,
+    "passes": true,
+    "spans": {
+      "B21WorkshopFrontage": {
+        "footprint_m2": 28.132201,
+        "nearest_m": {
+          "ACC-B21": 3.261538,
+          "B21WorkshopMiddle": 5.25,
+          "E03": 0.910663,
+          "ENV-RT12": 8.507598,
+          "RT12-access": 2.129944,
+          "RT13-access": 5.741023
+        },
+        "passes": true,
+        "reserves_checked": 853
+      },
+      "B21WorkshopMiddle": {
+        "footprint_m2": 46.882195,
+        "nearest_m": {
+          "B21WorkshopFrontage": 5.25,
+          "E03": 5.155328,
+          "J20": 0.760067,
+          "RT10-access": 2.529946,
+          "RT12-access": 2.540056,
+          "native:J20-workshop-pad": 2.544059
+        },
+        "passes": true,
+        "reserves_checked": 853
+      },
+      "B21WorkshopWest": {
+        "footprint_m2": 108.1322,
+        "nearest_m": {
+          "E03": 1.250175,
+          "J20": 2.434256,
+          "K3-08": 2.819946,
+          "RT10-access": 2.890054,
+          "W3-09": 3.319946,
+          "native:J20-workshop-pad": 0.801328
+        },
+        "passes": true,
+        "reserves_checked": 853
+      }
+    },
+    "status": "W6_B21_NATIVE_CLOSED_FOOTWAY_ONLY"
+  },
+  "native": {
+    "checks": 6993,
+    "existing_road_controls": 123,
+    "failure_count": 0,
+    "failures": [],
+    "rows": {
+      "B21WorkshopFrontage": {
+        "cap_rays": 28,
+        "clear_width_m": 2.0,
+        "hard_s_m": [
+          7.5,
+          16.75
+        ],
+        "kerb_reveal_mm": [
+          78.9349675178528,
+          103.065013885498
+        ],
+        "kerb_top_and_face_rays": 240,
+        "max_native_seam_delta_mm": 0.000166654586797321,
+        "max_surface_delta_mm": 0.000178813934326172,
+        "native_seam_rays": 160,
+        "paving_rays": 360,
+        "route": "W6-B21"
+      },
+      "B21WorkshopMiddle": {
+        "cap_rays": 28,
+        "clear_width_m": 2.0,
+        "hard_s_m": [
+          24.0,
+          40.75
+        ],
+        "kerb_reveal_mm": [
+          78.9349675178528,
+          103.065013885498
+        ],
+        "kerb_top_and_face_rays": 456,
+        "max_native_seam_delta_mm": 0.00303459167472209,
+        "max_surface_delta_mm": 0.000178813934326172,
+        "native_seam_rays": 304,
+        "paving_rays": 684,
+        "route": "W6-B21"
+      },
+      "B21WorkshopWest": {
+        "cap_rays": 28,
+        "clear_width_m": 2.0,
+        "hard_s_m": [
+          48.75,
+          90.0
+        ],
+        "kerb_reveal_mm": [
+          75.7569670677185,
+          106.243014335632
+        ],
+        "kerb_top_and_face_rays": 1152,
+        "max_native_seam_delta_mm": 0.0360031127929483,
+        "max_surface_delta_mm": 0.0760555267333984,
+        "native_seam_rays": 768,
+        "paving_rays": 1728,
+        "route": "W6-B21"
+      }
+    },
+    "walk_hard_m": 67.25
+  },
+  "native_footprint_sha256": "a46c8b34878683451fde392751ea3ef5651d9b726c743e00cfd8932c975d3942",
+  "status": "SEPARATE_NATIVE_GEOMETRY_AND_CLOSURE_ONLY"
+}

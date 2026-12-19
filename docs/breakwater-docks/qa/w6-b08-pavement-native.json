@@ -1,0 +1,30 @@
+{
+  "scope": "Native opt-in B08 frontage only; no pedestrian or road connection opened; no device or stock-rider approval.",
+  "source_base": "a5a8469cee63725dfe13acd065bcaae4f1b8d18c",
+  "native_candidate": {
+    "checks": 3697,
+    "deck_kerb_rays": 1632,
+    "exact_kerb_side_hits": 16,
+    "failures": [],
+    "kerb_each_m": 0.16,
+    "max_floor_delta_mm": 0.000756225585984982,
+    "maximum_grade_percent": 0.420045852661133,
+    "measured_worst_crossfall_percent": 1.20001179831369,
+    "preserved_exterior_macro_rays": 408,
+    "walk_m": 25.5,
+    "walk_width_m": 2.0
+  },
+  "retained_w6_b14_regression": {
+    "checks": 2401,
+    "deck_kerb_rays": 1056,
+    "exact_kerb_side_hits": 16,
+    "failures": [],
+    "kerb_each_m": 0.16,
+    "max_floor_delta_mm": 0.021572723388652,
+    "maximum_grade_percent": 0.383792578718749,
+    "measured_worst_crossfall_percent": 1.2004506456983,
+    "preserved_exterior_macro_rays": 264,
+    "walk_m": 17.0225573182106,
+    "walk_width_m": 2.0
+  }
+}

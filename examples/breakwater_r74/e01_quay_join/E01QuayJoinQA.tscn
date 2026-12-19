@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/e01_customs_join/E01CustomsJoinQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e01_quay_join/e01_quay_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e01_quay_join/quay_west_holds.gd" id="3"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e01_quay_join/quay_east_holds.gd" id="4"]
+
+[node name="E01QuayJoinQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_E01_CUSTOMS_TO_QUAY_NO_JUNCTIONS_OPEN"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="E01EastHolds" parent="."]
+script = ExtResource("4")
+
+[node name="RoadBatchHolds" parent="."]
+script = ExtResource("3")

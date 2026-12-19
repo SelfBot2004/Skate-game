@@ -164,9 +164,77 @@
           "credited_m": 27.0
         }
       ]
+    },
+    {
+      "path_ids": [
+        "W6-B21"
+      ],
+      "native_report": "w6-b21-workshop.json",
+      "native_object": "native",
+      "added_footway_m": 67.25,
+      "clear_width_m": [
+        2.0
+      ],
+      "metres_field": "walk_hard_m",
+      "check_field": "checks",
+      "error_field": "failures",
+      "coverage_intervals": [
+        {
+          "path": "W6-B21",
+          "axis": "plan_chainage",
+          "limits_m": [
+            7.5,
+            16.75
+          ],
+          "credited_m": 9.25
+        },
+        {
+          "path": "W6-B21",
+          "axis": "plan_chainage",
+          "limits_m": [
+            24.0,
+            40.75
+          ],
+          "credited_m": 16.75
+        },
+        {
+          "path": "W6-B21",
+          "axis": "plan_chainage",
+          "limits_m": [
+            48.75,
+            90.0
+          ],
+          "credited_m": 41.25
+        }
+      ]
+    },
+    {
+      "path_ids": [
+        "W6-B08"
+      ],
+      "native_report": "w6-b08-pavement-native.json",
+      "native_object": "native_candidate",
+      "added_footway_m": 25.5,
+      "clear_width_m": [
+        2.0
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "failures",
+      "coverage_intervals": [
+        {
+          "path": "W6-B08",
+          "axis": "world_x",
+          "limits_m": [
+            -140.0,
+            -114.5
+          ],
+          "credited_m": 25.5
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 268.522557,
+  "total_new_footway_m": 361.272557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

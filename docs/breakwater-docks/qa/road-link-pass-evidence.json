@@ -99,6 +99,22 @@
         "file": "docs/breakwater-docks/qa/n08-j06-held-native.json",
         "object": "physical_caps"
       }
+    },
+    {
+      "road": "E01",
+      "new_s_m": [
+        151.25,
+        154.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e01-quay-join-native.json",
+        "object": "whole_district_native",
+        "proof_metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e01-quay-join-native.json",
+        "object": "original_far_caps_exact_native"
+      }
     }
   ],
   "junctions": [

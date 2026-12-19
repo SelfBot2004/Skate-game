@@ -1,0 +1,70 @@
+{
+  "status": "CLOSED_STANDALONE_SOURCE_QA",
+  "base_public": "0edf0d4",
+  "fixture": "res://examples/breakwater_r74/e01_quay_join/E01QuayJoinQA.tscn",
+  "new_hard_m": 3.0,
+  "continuous_hard_m": 73.75,
+  "hard_s_m": [
+    96.5,
+    170.25
+  ],
+  "new_hard_s_m": [
+    151.25,
+    154.25
+  ],
+  "carriageway_width_m": 7.3,
+  "full_positive_footway_width_m": 1.8,
+  "whole_district_native": {
+    "checks": 3651,
+    "configured_s_m": [
+      96.5,
+      170.25
+    ],
+    "failure_count": 0,
+    "failures": [],
+    "max_floor_delta_mm": 1.22153759002686,
+    "sampled_s_m": [
+      96.76,
+      169.95
+    ]
+  },
+  "original_far_caps_exact_native": {
+    "bidirectional_capsules": 20,
+    "bidirectional_rays": 20,
+    "checks": 49,
+    "failure_count": 0,
+    "failures": []
+  },
+  "independent_source_emitted_formation": {
+    "status": "CLOSED_NATIVE_LINK_ONLY",
+    "hard_s_m": [
+      151.25,
+      154.25
+    ],
+    "new_formation_m2_in_gap": 34.269488,
+    "nearest_guard": "ENV-RT04",
+    "minimum_gap_clearance_m": 0.950948,
+    "nearest_clearances_m": {
+      "ENV-RT04": 0.950948,
+      "RT04-actual": 1.040948,
+      "RT04-access": 5.57541,
+      "K3-04-future-sleeve": 5.740948,
+      "built-footway:K304MiddleFootway": 5.740948,
+      "K3-04": 5.990948,
+      "W6-B17": 6.673237,
+      "ACC-B17": 6.766104,
+      "built-footway:K304WestFootway": 12.415294,
+      "built-lamp:B17_Starboard": 13.357023,
+      "B17": 13.740948,
+      "B21": 15.316296
+    },
+    "existing_excluded_overlap_before_after_m2": {},
+    "added_reserve_encroachments_m2": {},
+    "protected_footprint_count": 786,
+    "passes": true
+  },
+  "limits": [
+    "No stock rider, mobile, planned junction, crossing, traffic or release approval.",
+    "Original far caps kept. Only former interior QA panels omitted."
+  ]
+}
