@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "mandatory": [
+    "AGENTS.md",
+    "EXTREME_HANDOFF.md",
+    "DEVELOPMENT_PLAN.md"
+  ],
+  "routes": {
+    "plugins": [
+      "toolchain",
+      "downloads",
+      "review"
+    ],
+    "assets": [
+      "assets",
+      "acquisition",
+      "qa"
+    ],
+    "map": [
+      "plan",
+      "assets",
+      "lod"
+    ],
+    "performance": [
+      "lod",
+      "qa"
+    ],
+    "sandbox": [
+      "sandbox",
+      "implementation"
+    ],
+    "physics": [
+      "handoff",
+      "plan"
+    ],
+    "blender": [
+      "blender",
+      "toolchain",
+      "qa"
+    ]
+  },
+  "documents": [
+    {
+      "id": "handoff",
+      "path": "EXTREME_HANDOFF.md",
+      "purpose": "Mandatory execution order",
+      "blob_sha": "6bbb0f3d843789e0638bb49e700630847f6b2cfa",
+      "exists": true
+    },
+    {
+      "id": "plan",
+      "path": "DEVELOPMENT_PLAN.md",
+      "purpose": "Full project requirements",
+      "blob_sha": "ba6db217948c5f26bc92c1d10acd39b6184a7789",
+      "exists": true
+    },
+    {
+      "id": "toolchain",
+      "path": "tools/CODEX_TOOLCHAIN_MASTER.md",
+      "purpose": "Plugin selection and installation",
+      "blob_sha": "94fb12bd6b8cc01ed0b3ffb336711d5dc6332b36",
+      "exists": true
+    },
+    {
+      "id": "downloads",
+      "path": "tools/PLUGIN_DOWNLOADS.md",
+      "purpose": "Official entry URLs",
+      "blob_sha": "fc3b1615179a01c078695e71b7a04d0f124c2f80",
+      "exists": true
+    },
+    {
+      "id": "review",
+      "path": "tools/PRODUCTION_PLUGIN_REVIEW.md",
+      "purpose": "Plugin review evidence",
+      "blob_sha": "0a21906f54b8522fa55e0f20447036ca5cc24625",
+      "exists": true
+    },
+    {
+      "id": "blender",
+      "path": "tools/blender/TOOLCHAIN.md",
+      "purpose": "Blender workflow",
+      "blob_sha": "35e0826ef78d99c38ad585e42c24601d8f1c6d6c",
+      "exists": true
+    },
+    {
+      "id": "qa",
+      "path": "tools/blender/FREE_TOOLCHAIN_QA.md",
+      "purpose": "Licensing and optimisation gates",
+      "blob_sha": "d4573790f7b1bf9152db2ad4a31f1814611167bf",
+      "exists": true
+    },
+    {
+      "id": "lod",
+      "path": "tools/WORLD_LOD_STREAMING_SPEC.md",
+      "purpose": "Streaming and LOD",
+      "blob_sha": "0a5d72a3eb472784a4862e5cbc0c58cc0fdb1ff4",
+      "exists": true
+    },
+    {
+      "id": "sandbox",
+      "path": "tools/SANDBOX_MASTER_PLAN.md",
+      "purpose": "Sandbox scope",
+      "blob_sha": "9fcbe273a78281e8aff47b07f511595010e096dc",
+      "exists": true
+    },
+    {
+      "id": "implementation",
+      "path": "tools/SANDBOX_IMPLEMENTATION_MATRIX.md",
+      "purpose": "Native vs plugin vs bespoke",
+      "blob_sha": "475a052f7cfe6a05eff2692c5bc3dfc8c37b59a7",
+      "exists": true
+    },
+    {
+      "id": "assets",
+      "path": "tools/ASSET_LIBRARY_MASTER.md",
+      "purpose": "Asset inventory",
+      "blob_sha": "12675967dd4104d97e7fa40c315882811153a348",
+      "exists": true
+    },
+    {
+      "id": "acquisition",
+      "path": "tools/FREE_ASSET_ACQUISITION.md",
+      "purpose": "Asset sourcing",
+      "blob_sha": "b2736b2f2ab05bd2cc0c245e74fba6b8e84f0f92",
+      "exists": true
+    }
+  ],
+  "status_note": "Existence verified at indexing time only; blob changes invalidate cached summaries. Specifications are not evidence of implementation."
+}
