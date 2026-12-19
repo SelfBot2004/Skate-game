@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "policy": {
+    "cost": 0,
+    "verify_license": true,
+    "verify_compatibility": true,
+    "record_sha256": true,
+    "install_automatically": false
+  },
+  "blender_registry": "https://extensions.blender.org/",
+  "blender_candidates": [
+    "ND",
+    "LoopTools",
+    "Bool Tool",
+    "Ucupaint",
+    "UniV",
+    "Texel Density Checker",
+    "Node Wrangler",
+    "F2"
+  ],
+  "github_releases": [
+    {
+      "repo": "hlorus/CAD_Sketcher",
+      "host": "blender"
+    },
+    {
+      "repo": "nortikin/sverchok",
+      "host": "blender"
+    },
+    {
+      "repo": "DmitriySalnikov/godot_debug_draw_3d",
+      "host": "godot",
+      "debug_only": true
+    },
+    {
+      "repo": "zeux/meshoptimizer",
+      "host": "offline"
+    },
+    {
+      "repo": "KhronosGroup/glTF-Validator",
+      "host": "offline"
+    },
+    {
+      "repo": "KhronosGroup/KTX-Software",
+      "host": "offline",
+      "conditional": true
+    }
+  ],
+  "resolution": "Resolve registry IDs and compatible release assets on host; do not use source archives as native binaries. Stage outside runtime; verify license, archive safety, platform, version and hash before installation.",
+  "status": "Source manifest only; no binaries fetched or verified."
+}
