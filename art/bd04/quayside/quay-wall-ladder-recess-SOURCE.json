@@ -1,0 +1,44 @@
+{
+  "asset": "quay-wall-ladder-recess",
+  "source": "https://tevy.dev/models/quay-wall-ladder-recess",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/quay-wall-ladder-recess/v1/lod0.glb",
+      "sha256": "b5b89680cb1c1ecd01456ffb31c9473242bda47f813ed03a9a8561d7250d73a5",
+      "bytes": 1388248,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/quay-wall-ladder-recess/v1/lod1.glb",
+      "sha256": "0d6fe18ad8e4ec2d2562e17afcf68acafe9f058e7ea2e4a1967f191ee9374ea6",
+      "bytes": 391076,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/quay-wall-ladder-recess/v1/lod2.glb",
+      "sha256": "fd127ca1cf9936fda5cba46a6bf040dc5b0ae6382282a6ec198830a62ddb73d6",
+      "bytes": 113004,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}

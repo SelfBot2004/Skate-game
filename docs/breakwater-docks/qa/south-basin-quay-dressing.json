@@ -1,0 +1,106 @@
+{
+  "native": {
+    "checks": 977,
+    "errors": [],
+    "footway_samples_each": 188,
+    "max_solid_bottom_above_existing_surface_mm": 56.1980754137039,
+    "original_static_bodies": 463,
+    "premade_instances": 13,
+    "solids": 18,
+    "triangles": 26501
+  },
+  "plan_tested_reserves": 721,
+  "solids": {
+    "CraneRailSeat1/Solid": {
+      "nearest_reserve": "ENV-FT16",
+      "clearance_m": 15.27697,
+      "quay_footway_clearance_m": 0.67
+    },
+    "CraneFoot1": {
+      "nearest_reserve": "ENV-FT16",
+      "clearance_m": 15.72731,
+      "quay_footway_clearance_m": 1.08
+    },
+    "CraneRailSeat2/Solid": {
+      "nearest_reserve": "Y06",
+      "clearance_m": 6.69,
+      "quay_footway_clearance_m": 0.67
+    },
+    "CraneFoot2": {
+      "nearest_reserve": "Y06",
+      "clearance_m": 6.99,
+      "quay_footway_clearance_m": 1.08
+    },
+    "CraneRailSeat3/Solid": {
+      "nearest_reserve": "ENV-FT16",
+      "clearance_m": 4.25272,
+      "quay_footway_clearance_m": 12.13002
+    },
+    "CraneFoot3": {
+      "nearest_reserve": "ENV-FT16",
+      "clearance_m": 4.75838,
+      "quay_footway_clearance_m": 12.54002
+    },
+    "CraneRailSeat4/Solid": {
+      "nearest_reserve": "LB20",
+      "clearance_m": 3.45517,
+      "quay_footway_clearance_m": 12.13002
+    },
+    "CraneFoot4": {
+      "nearest_reserve": "LB20",
+      "clearance_m": 3.88572,
+      "quay_footway_clearance_m": 12.54002
+    },
+    "MooringModule1CapSolid": {
+      "nearest_reserve": "Y06",
+      "clearance_m": 3.34,
+      "quay_footway_clearance_m": 0.37
+    },
+    "MooringModule2CapSolid": {
+      "nearest_reserve": "Y06",
+      "clearance_m": 9.34,
+      "quay_footway_clearance_m": 0.37
+    },
+    "MooringModule3CapSolid": {
+      "nearest_reserve": "Y06",
+      "clearance_m": 15.34,
+      "quay_footway_clearance_m": 0.37
+    },
+    "MooringModule4CapSolid": {
+      "nearest_reserve": "ENV-FT16",
+      "clearance_m": 19.98152,
+      "quay_footway_clearance_m": 0.37
+    },
+    "MarineStoresISO/GameplaySolid": {
+      "nearest_reserve": "ENV-FT16",
+      "clearance_m": 6.70318,
+      "quay_footway_clearance_m": 8.5413
+    },
+    "LiftOnStandby/GameplaySolid": {
+      "nearest_reserve": "ENV-FT16",
+      "clearance_m": 12.86089,
+      "quay_footway_clearance_m": 3.03889
+    },
+    "QuayLashingRack/GameplaySolid": {
+      "nearest_reserve": "Y06",
+      "clearance_m": 2.94305,
+      "quay_footway_clearance_m": 11.68879
+    },
+    "QuayTwistlockBin/GameplaySolid": {
+      "nearest_reserve": "Y06",
+      "clearance_m": 2.87369,
+      "quay_footway_clearance_m": 9.88817
+    },
+    "FluidPalletUnderBoom/GameplaySolid": {
+      "nearest_reserve": "ENV-FT16",
+      "clearance_m": 13.04168,
+      "quay_footway_clearance_m": 6.67805
+    },
+    "FluidPalletAtStores/GameplaySolid": {
+      "nearest_reserve": "ENV-FT16",
+      "clearance_m": 10.89731,
+      "quay_footway_clearance_m": 10.62034
+    }
+  },
+  "limits": "Visual wall and rescue ladder do not alter macro terrain or water collision. No asset lane was mounted in the public default scene."
+}

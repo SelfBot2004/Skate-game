@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74H07CopedQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/skate_destination/H07PracticeRail.tscn" id="2"]
+
+[node name="BreakwaterR74H07DressedQA" instance=ExtResource("1")]
+metadata/status = "CLOSED_H07_PRACTICE_RAIL_ASSET_QA_ONLY"
+
+[node name="Overview" parent="." index="6"]
+current = false
+
+[node name="H07PracticeRail" parent="." instance=ExtResource("2")]
+
+[node name="PracticeRailReview" type="Camera3D" parent="."]
+position = Vector3(-197, 9.0, 282)
+rotation_degrees = Vector3(-38, -34, 0)
+projection = 1
+size = 12.50
+current = true
+far = 1000.0

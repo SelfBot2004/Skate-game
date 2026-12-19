@@ -1,0 +1,11 @@
+{
+    "checks": 850,
+    "failures": [],
+    "floor_variation_m": 0.0189542770385742,
+    "inherited": 283,
+    "origin_y_m": 0.575726211071014,
+    "protected_t34_columns": 469,
+    "run_out_per_end_m": 3.4,
+    "scene": "res://examples/breakwater_r74/BreakwaterR74H07DressedQA.tscn",
+    "steel_world_y_m": 1.07972621917725
+}

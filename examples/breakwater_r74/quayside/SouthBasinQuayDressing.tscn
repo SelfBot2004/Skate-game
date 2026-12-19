@@ -1,0 +1,394 @@
+[gd_scene load_steps=43 format=3]
+
+[ext_resource type="PackedScene" path="res://art/bd04/sketchfab/crane.glb" id="crane"]
+[ext_resource type="PackedScene" path="res://art/bd04/sketchfab/tug.glb" id="tug"]
+[ext_resource type="PackedScene" path="res://art/bd04/sketchfab/container.glb" id="container"]
+[ext_resource type="PackedScene" path="res://art/bd04/sketchfab/forklift.glb" id="forklift"]
+[ext_resource type="PackedScene" path="res://art/bd04/sketchfab/drum.glb" id="drum"]
+[ext_resource type="PackedScene" path="res://art/bd04/freight/container-lashing-bar-rack.glb" id="rack"]
+[ext_resource type="PackedScene" path="res://art/bd04/freight/container-twistlock-bin.glb" id="twist"]
+[ext_resource type="PackedScene" path="res://art/bd04/quayside/quay-wall-straight-bollard-lod2.glb" id="bollard"]
+[ext_resource type="PackedScene" path="res://art/bd04/quayside/quay-wall-ladder-recess-lod2.glb" id="ladder"]
+
+[sub_resource type="StandardMaterial3D" id="plate"]
+albedo_color = Color(0.34, 0.34, 0.30, 1)
+roughness = 0.94
+
+[sub_resource type="StandardMaterial3D" id="rubber"]
+albedo_color = Color(0.15, 0.17, 0.15, 1)
+roughness = 0.97
+
+[sub_resource type="StandardMaterial3D" id="line"]
+albedo_color = Color(0.29, 0.21, 0.14, 1)
+roughness = 0.97
+
+[sub_resource type="BoxMesh" id="m_CraneRailSeat1"]
+size = Vector3(1.12, 0.14, 1.42)
+material = SubResource("plate")
+
+[sub_resource type="BoxShape3D" id="s_CraneRailSeat1"]
+size = Vector3(1.12, 0.14, 1.42)
+
+[sub_resource type="BoxShape3D" id="s_CraneFoot1"]
+size = Vector3(0.52, 1.56, 0.6)
+
+[sub_resource type="BoxMesh" id="m_CraneRailSeat2"]
+size = Vector3(1.12, 0.14, 1.42)
+material = SubResource("plate")
+
+[sub_resource type="BoxShape3D" id="s_CraneRailSeat2"]
+size = Vector3(1.12, 0.14, 1.42)
+
+[sub_resource type="BoxShape3D" id="s_CraneFoot2"]
+size = Vector3(0.52, 1.56, 0.6)
+
+[sub_resource type="BoxMesh" id="m_CraneRailSeat3"]
+size = Vector3(1.12, 0.14, 1.42)
+material = SubResource("plate")
+
+[sub_resource type="BoxShape3D" id="s_CraneRailSeat3"]
+size = Vector3(1.12, 0.14, 1.42)
+
+[sub_resource type="BoxShape3D" id="s_CraneFoot3"]
+size = Vector3(0.52, 1.56, 0.6)
+
+[sub_resource type="BoxMesh" id="m_CraneRailSeat4"]
+size = Vector3(1.12, 0.14, 1.42)
+material = SubResource("plate")
+
+[sub_resource type="BoxShape3D" id="s_CraneRailSeat4"]
+size = Vector3(1.12, 0.14, 1.42)
+
+[sub_resource type="BoxShape3D" id="s_CraneFoot4"]
+size = Vector3(0.52, 1.56, 0.6)
+
+[sub_resource type="BoxShape3D" id="s_MooringModule1"]
+size = Vector3(0.42, 0.42, 0.42)
+
+[sub_resource type="BoxShape3D" id="s_MooringModule2"]
+size = Vector3(0.42, 0.42, 0.42)
+
+[sub_resource type="BoxShape3D" id="s_MooringModule3"]
+size = Vector3(0.42, 0.42, 0.42)
+
+[sub_resource type="BoxShape3D" id="s_MooringModule4"]
+size = Vector3(0.42, 0.42, 0.42)
+
+[sub_resource type="BoxMesh" id="m_QuayRubberFender1"]
+size = Vector3(0.5, 0.99, 0.42)
+material = SubResource("rubber")
+
+[sub_resource type="BoxMesh" id="m_QuayRubberFender2"]
+size = Vector3(0.5, 0.99, 0.42)
+material = SubResource("rubber")
+
+[sub_resource type="BoxMesh" id="m_QuayRubberFender3"]
+size = Vector3(0.5, 0.99, 0.42)
+material = SubResource("rubber")
+
+[sub_resource type="BoxMesh" id="m_QuayRubberFender4"]
+size = Vector3(0.5, 0.99, 0.42)
+material = SubResource("rubber")
+
+[sub_resource type="BoxMesh" id="m_QuayRubberFender5"]
+size = Vector3(0.5, 0.99, 0.42)
+material = SubResource("rubber")
+
+[sub_resource type="BoxMesh" id="m_QuayRubberFender6"]
+size = Vector3(0.5, 0.99, 0.42)
+material = SubResource("rubber")
+
+[sub_resource type="BoxMesh" id="m_TugLine1"]
+size = Vector3(0.057, 5.284118, 0.057)
+material = SubResource("line")
+
+[sub_resource type="BoxMesh" id="m_TugLine2"]
+size = Vector3(0.057, 5.325589, 0.057)
+material = SubResource("line")
+
+[sub_resource type="BoxShape3D" id="s_MarineStoresISO"]
+size = Vector3(2.4, 2.53, 6.0)
+
+[sub_resource type="BoxShape3D" id="s_LiftOnStandby"]
+size = Vector3(1.08, 1.49, 3.15)
+
+[sub_resource type="BoxShape3D" id="s_QuayLashingRack"]
+size = Vector3(1.22, 3.58, 0.76)
+
+[sub_resource type="BoxShape3D" id="s_QuayTwistlockBin"]
+size = Vector3(1.24, 0.72, 1.0)
+
+[sub_resource type="BoxShape3D" id="s_FluidPalletUnderBoom"]
+size = Vector3(0.5, 0.42, 1.44)
+
+[sub_resource type="BoxShape3D" id="s_FluidPalletAtStores"]
+size = Vector3(0.5, 0.36, 1.12)
+
+[node name="SouthBasinQuayDressing" type="Node3D"]
+metadata/status = "OPT_IN_VISUAL_EXTENT_AND_SMALL_STATIC_SOLIDS_ONLY"
+
+[node name="CraneRailSeat1" type="MeshInstance3D" parent="."]
+position = Vector3(82.25, 0.03, 293.58)
+mesh = SubResource("m_CraneRailSeat1")
+
+[node name="Solid" type="StaticBody3D" parent="CraneRailSeat1"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="CraneRailSeat1/Solid"]
+shape = SubResource("s_CraneRailSeat1")
+
+[node name="CraneFoot1" type="StaticBody3D" parent="."]
+position = Vector3(82.25, 0.87, 293.58)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="CraneFoot1"]
+shape = SubResource("s_CraneFoot1")
+
+[node name="CraneRailSeat2" type="MeshInstance3D" parent="."]
+position = Vector3(72.25, 0.03, 293.58)
+mesh = SubResource("m_CraneRailSeat2")
+
+[node name="Solid" type="StaticBody3D" parent="CraneRailSeat2"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="CraneRailSeat2/Solid"]
+shape = SubResource("s_CraneRailSeat2")
+
+[node name="CraneFoot2" type="StaticBody3D" parent="."]
+position = Vector3(72.25, 0.87, 293.58)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="CraneFoot2"]
+shape = SubResource("s_CraneFoot2")
+
+[node name="CraneRailSeat3" type="MeshInstance3D" parent="."]
+position = Vector3(82.25, 0.03, 305.04)
+mesh = SubResource("m_CraneRailSeat3")
+
+[node name="Solid" type="StaticBody3D" parent="CraneRailSeat3"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="CraneRailSeat3/Solid"]
+shape = SubResource("s_CraneRailSeat3")
+
+[node name="CraneFoot3" type="StaticBody3D" parent="."]
+position = Vector3(82.25, 0.87, 305.04)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="CraneFoot3"]
+shape = SubResource("s_CraneFoot3")
+
+[node name="CraneRailSeat4" type="MeshInstance3D" parent="."]
+position = Vector3(72.25, 0.03, 305.04)
+mesh = SubResource("m_CraneRailSeat4")
+
+[node name="Solid" type="StaticBody3D" parent="CraneRailSeat4"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="CraneRailSeat4/Solid"]
+shape = SubResource("s_CraneRailSeat4")
+
+[node name="CraneFoot4" type="StaticBody3D" parent="."]
+position = Vector3(72.25, 0.87, 305.04)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="CraneFoot4"]
+shape = SubResource("s_CraneFoot4")
+
+[node name="MooringModule1" parent="." instance=ExtResource("bollard")]
+position = Vector3(68.55, -0.18, 289.42)
+rotation_degrees = Vector3(0, 180, 0)
+scale = Vector3(0.6, 1, 1)
+metadata/placement_role = "waterfront_wall_dressing_asset"
+
+[node name="MooringModule1CapSolid" type="StaticBody3D" parent="."]
+position = Vector3(68.55, 0.21, 290.42)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="MooringModule1CapSolid"]
+shape = SubResource("s_MooringModule1")
+
+[node name="MooringModule2" parent="." instance=ExtResource("bollard")]
+position = Vector3(74.55, -0.18, 289.42)
+rotation_degrees = Vector3(0, 180, 0)
+scale = Vector3(0.6, 1, 1)
+metadata/placement_role = "waterfront_wall_dressing_asset"
+
+[node name="MooringModule2CapSolid" type="StaticBody3D" parent="."]
+position = Vector3(74.55, 0.21, 290.42)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="MooringModule2CapSolid"]
+shape = SubResource("s_MooringModule2")
+
+[node name="MooringModule3" parent="." instance=ExtResource("bollard")]
+position = Vector3(80.55, -0.18, 289.42)
+rotation_degrees = Vector3(0, 180, 0)
+scale = Vector3(0.6, 1, 1)
+metadata/placement_role = "waterfront_wall_dressing_asset"
+
+[node name="MooringModule3CapSolid" type="StaticBody3D" parent="."]
+position = Vector3(80.55, 0.21, 290.42)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="MooringModule3CapSolid"]
+shape = SubResource("s_MooringModule3")
+
+[node name="MooringModule4" parent="." instance=ExtResource("bollard")]
+position = Vector3(86.55, -0.18, 289.42)
+rotation_degrees = Vector3(0, 180, 0)
+scale = Vector3(0.6, 1, 1)
+metadata/placement_role = "waterfront_wall_dressing_asset"
+
+[node name="MooringModule4CapSolid" type="StaticBody3D" parent="."]
+position = Vector3(86.55, 0.21, 290.42)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="MooringModule4CapSolid"]
+shape = SubResource("s_MooringModule4")
+
+[node name="RecessedWaterRescueLadder" parent="." instance=ExtResource("ladder")]
+position = Vector3(65.73, -0.18, 289.42)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(1, 1, 0.6)
+metadata/placement_role = "locked_visual_rescue_recess_no_climb_route"
+
+[node name="QuayRubberFender1" type="MeshInstance3D" parent="."]
+position = Vector3(67.0, -0.68, 289.8)
+mesh = SubResource("m_QuayRubberFender1")
+
+[node name="QuayRubberFender2" type="MeshInstance3D" parent="."]
+position = Vector3(70.65, -0.68, 289.8)
+mesh = SubResource("m_QuayRubberFender2")
+
+[node name="QuayRubberFender3" type="MeshInstance3D" parent="."]
+position = Vector3(74.8, -0.68, 289.8)
+mesh = SubResource("m_QuayRubberFender3")
+
+[node name="QuayRubberFender4" type="MeshInstance3D" parent="."]
+position = Vector3(78.45, -0.68, 289.8)
+mesh = SubResource("m_QuayRubberFender4")
+
+[node name="QuayRubberFender5" type="MeshInstance3D" parent="."]
+position = Vector3(83.8, -0.68, 289.8)
+mesh = SubResource("m_QuayRubberFender5")
+
+[node name="QuayRubberFender6" type="MeshInstance3D" parent="."]
+position = Vector3(89.0, -0.68, 289.8)
+mesh = SubResource("m_QuayRubberFender6")
+
+[node name="TugLine1" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.95522902, -0.2958674, 0.0, 0.06623622, -0.21384838, -0.97461871, 0.2883579, -0.93098408, 0.22387132, 68.725, -0.195, 287.825)
+mesh = SubResource("m_TugLine1")
+
+[node name="TugLine2" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.83318291, 0.55299751, 0.0, -0.14082949, -0.2121831, -0.96702916, -0.53476471, -0.80571216, 0.25466569, 80.175, -0.195, 287.825)
+mesh = SubResource("m_TugLine2")
+
+[node name="ShipToShoreCrane" parent="." instance=ExtResource("crane")]
+position = Vector3(82.25, 0.107, 310.5)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(1.0, 1.0, 1.0)
+metadata/placement_role = "gantry"
+
+[node name="TugAtStandbyBerth" parent="." instance=ExtResource("tug")]
+position = Vector3(74.4, -3.82, 283.85)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(1.0, 1.0, 1.0)
+metadata/placement_role = "waterborne_visual_only"
+
+[node name="MarineStoresISO" parent="." instance=ExtResource("container")]
+position = Vector3(86.8, 0.018, 303.8)
+rotation_degrees = Vector3(0, 3, 0)
+scale = Vector3(1.0, 1.0, 1.0)
+metadata/placement_role = "closed_spares_container"
+
+[node name="GameplaySolid" type="StaticBody3D" parent="MarineStoresISO"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Bounds" type="CollisionShape3D" parent="MarineStoresISO/GameplaySolid"]
+position = Vector3(0, 1.265, 0)
+shape = SubResource("s_MarineStoresISO")
+
+[node name="LiftOnStandby" parent="." instance=ExtResource("forklift")]
+position = Vector3(86.9, 0.014, 296.9)
+rotation_degrees = Vector3(0, -15, 0)
+scale = Vector3(1.0, 1.0, 1.0)
+metadata/placement_role = "parked_lift"
+
+[node name="GameplaySolid" type="StaticBody3D" parent="LiftOnStandby"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Bounds" type="CollisionShape3D" parent="LiftOnStandby/GameplaySolid"]
+position = Vector3(0, 0.745, 0)
+shape = SubResource("s_LiftOnStandby")
+
+[node name="QuayLashingRack" parent="." instance=ExtResource("rack")]
+position = Vector3(68.6, 0.021, 304.35)
+rotation_degrees = Vector3(0, -8, 0)
+scale = Vector3(1.0, 1.0, 1.0)
+metadata/placement_role = "lashing_checks"
+
+[node name="GameplaySolid" type="StaticBody3D" parent="QuayLashingRack"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Bounds" type="CollisionShape3D" parent="QuayLashingRack/GameplaySolid"]
+position = Vector3(0, 1.79, 0)
+shape = SubResource("s_QuayLashingRack")
+
+[node name="QuayTwistlockBin" parent="." instance=ExtResource("twist")]
+position = Vector3(68.55, 0.012, 302.66)
+rotation_degrees = Vector3(0, 7, 0)
+scale = Vector3(1.0, 1.0, 1.0)
+metadata/placement_role = "lashing_checks"
+
+[node name="GameplaySolid" type="StaticBody3D" parent="QuayTwistlockBin"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Bounds" type="CollisionShape3D" parent="QuayTwistlockBin/GameplaySolid"]
+position = Vector3(0, 0.36, 0)
+shape = SubResource("s_QuayTwistlockBin")
+
+[node name="FluidPalletUnderBoom" parent="." instance=ExtResource("drum")]
+position = Vector3(88.9, 0.01, 299.4)
+rotation_degrees = Vector3(0, 75, 0)
+scale = Vector3(1.22, 1.22, 1.22)
+metadata/placement_role = "contained_service_fluids"
+
+[node name="GameplaySolid" type="StaticBody3D" parent="FluidPalletUnderBoom"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Bounds" type="CollisionShape3D" parent="FluidPalletUnderBoom/GameplaySolid"]
+position = Vector3(0, 0.21, 0)
+shape = SubResource("s_FluidPalletUnderBoom")
+
+[node name="FluidPalletAtStores" parent="." instance=ExtResource("drum")]
+position = Vector3(89.2, 0.01, 303.4)
+rotation_degrees = Vector3(0, 5, 0)
+scale = Vector3(1.0, 1.0, 1.0)
+metadata/placement_role = "contained_service_fluids"
+
+[node name="GameplaySolid" type="StaticBody3D" parent="FluidPalletAtStores"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Bounds" type="CollisionShape3D" parent="FluidPalletAtStores/GameplaySolid"]
+position = Vector3(0, 0.18, 0)
+shape = SubResource("s_FluidPalletAtStores")

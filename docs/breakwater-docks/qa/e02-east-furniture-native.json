@@ -1,0 +1,200 @@
+{
+  "native": {
+    "caps": 2,
+    "checks": 1477,
+    "errors": [],
+    "failures": 0,
+    "last": [],
+    "models": [
+      {
+        "bounds": [
+          42.6304740905762,
+          30.5344562530518,
+          44.4655418395996,
+          31.3446598052979
+        ],
+        "centre_xz": [
+          44.2056655883789,
+          30.7943344116211
+        ],
+        "id": "E02_VergeLamp01",
+        "solid": true
+      },
+      {
+        "bounds": [
+          45.0709609985352,
+          34.426700592041,
+          45.7157249450684,
+          35.1386375427246
+        ],
+        "centre_xz": [
+          45.3934555053711,
+          34.7826538085938
+        ],
+        "id": "E02_InspectionCover01",
+        "solid": false
+      },
+      {
+        "bounds": [
+          54.6178855895996,
+          55.0765075683594,
+          56.4311141967773,
+          56.1663475036621
+        ],
+        "centre_xz": [
+          56.1459083557129,
+          55.3617134094238
+        ],
+        "id": "E02_VergeLamp02",
+        "solid": true
+      },
+      {
+        "bounds": [
+          56.8635139465332,
+          57.8937606811523,
+          58.0132865905762,
+          59.9037170410156
+        ],
+        "centre_xz": [
+          57.4396514892578,
+          58.8986663818359
+        ],
+        "id": "E02_ServiceChannel01",
+        "solid": false
+      },
+      {
+        "bounds": [
+          62.721378326416,
+          70.8542251586914,
+          63.3822364807129,
+          71.5728454589844
+        ],
+        "centre_xz": [
+          63.0519371032715,
+          71.2135314941406
+        ],
+        "id": "E02_InspectionCover02",
+        "solid": false
+      },
+      {
+        "bounds": [
+          66.9865493774414,
+          80.4117202758789,
+          68.7620010375977,
+          81.6442489624023
+        ],
+        "centre_xz": [
+          68.4664916992188,
+          80.7072296142578
+        ],
+        "id": "E02_VergeLamp03",
+        "solid": true
+      },
+      {
+        "bounds": [
+          71.0413436889648,
+          85.9881820678711,
+          72.3569869995117,
+          87.9499435424805
+        ],
+        "centre_xz": [
+          71.7003860473633,
+          86.9690628051758
+        ],
+        "id": "E02_ServiceChannel02",
+        "solid": false
+      }
+    ],
+    "retained_collision_shapes": 541,
+    "status": "installed"
+  },
+  "reserved_shapes_including_road_and_caps": 775,
+  "footprint_policy": "Conservative XZ bounds of the whole visible asset, including the high lamp arm.",
+  "assets": [
+    {
+      "id": "E02_VergeLamp01",
+      "pavement_clearance_m": 0.580678,
+      "caps_clearance_m": 10.925745,
+      "nearest_m": {
+        "e02_trial_road": 0.580678,
+        "ENV-RT15": 5.339991,
+        "RT15-actual": 5.429988,
+        "B22": 9.237389
+      },
+      "passes": true
+    },
+    {
+      "id": "E02_InspectionCover01",
+      "pavement_clearance_m": 1.545855,
+      "caps_clearance_m": 14.831044,
+      "nearest_m": {
+        "e02_trial_road": 1.545855,
+        "ENV-RT15": 8.871092,
+        "RT15-actual": 8.961086,
+        "B22": 10.402718
+      },
+      "passes": true
+    },
+    {
+      "id": "E02_VergeLamp02",
+      "pavement_clearance_m": 0.520046,
+      "caps_clearance_m": 36.896811,
+      "nearest_m": {
+        "e02_trial_road": 0.520046,
+        "WST15": 20.617886,
+        "LB10": 23.739647,
+        "ENV-RT26": 26.926431
+      },
+      "passes": true
+    },
+    {
+      "id": "E02_ServiceChannel01",
+      "pavement_clearance_m": 1.175138,
+      "caps_clearance_m": 40.247607,
+      "nearest_m": {
+        "e02_trial_road": 1.175138,
+        "LB10": 21.404383,
+        "WST15": 22.941809,
+        "ENV-RT26": 23.575211
+      },
+      "passes": true
+    },
+    {
+      "id": "E02_InspectionCover02",
+      "pavement_clearance_m": 1.529376,
+      "caps_clearance_m": 28.749819,
+      "nearest_m": {
+        "e02_trial_road": 1.529376,
+        "ENV-RT26": 15.028808,
+        "RT26-actual": 15.118801,
+        "LB10": 17.581358
+      },
+      "passes": true
+    },
+    {
+      "id": "E02_VergeLamp03",
+      "pavement_clearance_m": 0.492413,
+      "caps_clearance_m": 17.398926,
+      "nearest_m": {
+        "e02_trial_road": 0.492413,
+        "ENV-RT26": 9.647999,
+        "RT26-actual": 9.737999,
+        "K3-06": 14.487999
+      },
+      "passes": true
+    },
+    {
+      "id": "E02_ServiceChannel02",
+      "pavement_clearance_m": 1.047901,
+      "caps_clearance_m": 10.312876,
+      "nearest_m": {
+        "e02_trial_road": 1.047901,
+        "ENV-RT26": 7.668068,
+        "RT26-actual": 7.758027,
+        "e02_trial_outer_caps": 10.312876
+      },
+      "passes": true
+    }
+  ],
+  "passes": true
+}

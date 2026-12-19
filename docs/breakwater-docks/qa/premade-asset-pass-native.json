@@ -1,0 +1,92 @@
+{
+  "validated_fresh": {
+    "district": {
+      "assertions": 12957,
+      "failure_count": 0,
+      "failures": [],
+      "lanes": {
+        "PremadeFreight": {
+          "active_collision_shapes": 4,
+          "visible_mesh_instances": 7
+        },
+        "PremadeGate": {
+          "active_collision_shapes": 41,
+          "visible_mesh_instances": 102
+        },
+        "PremadeService": {
+          "active_collision_shapes": 4,
+          "visible_mesh_instances": 10
+        },
+        "PremadeSkate": {
+          "active_collision_shapes": 5,
+          "visible_mesh_instances": 1
+        },
+        "PremadeViewing": {
+          "active_collision_shapes": 4,
+          "visible_mesh_instances": 16
+        },
+        "PremadeWaterfront": {
+          "active_collision_shapes": 18,
+          "visible_mesh_instances": 25
+        }
+      },
+      "max_floor_drift_mm": 0.0,
+      "new_collision_shapes": 76,
+      "reserved_access_probe_columns": 747,
+      "retained_collision_shapes": 671,
+      "road_probe_columns": 11525
+    },
+    "east": {
+      "assertions": 12817,
+      "failure_count": 0,
+      "failures": [],
+      "lanes": {
+        "EastRoadFurniture": {
+          "active_collision_shapes": 3,
+          "visible_mesh_instances": 19
+        }
+      },
+      "max_floor_drift_mm": 0.0,
+      "new_collision_shapes": 3,
+      "reserved_access_probe_columns": 747,
+      "retained_collision_shapes": 541,
+      "road_probe_columns": 11525
+    }
+  },
+  "district_same_host": {
+    "assertions": 12963,
+    "failure_count": 0,
+    "failures": [],
+    "lanes": {
+      "PremadeFreight": {
+        "active_collision_shapes": 4,
+        "visible_mesh_instances": 7
+      },
+      "PremadeGate": {
+        "active_collision_shapes": 41,
+        "visible_mesh_instances": 102
+      },
+      "PremadeService": {
+        "active_collision_shapes": 4,
+        "visible_mesh_instances": 10
+      },
+      "PremadeSkate": {
+        "active_collision_shapes": 5,
+        "visible_mesh_instances": 1
+      },
+      "PremadeViewing": {
+        "active_collision_shapes": 4,
+        "visible_mesh_instances": 16
+      },
+      "PremadeWaterfront": {
+        "active_collision_shapes": 18,
+        "visible_mesh_instances": 25
+      }
+    },
+    "max_floor_drift_mm": 0.0,
+    "new_collision_shapes": 76,
+    "reserved_access_probe_columns": 747,
+    "retained_collision_shapes": 671,
+    "road_probe_columns": 11525
+  }
+}

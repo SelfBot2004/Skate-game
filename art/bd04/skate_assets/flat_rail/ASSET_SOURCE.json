@@ -1,0 +1,44 @@
+{
+  "asset": "skate-flat-rail",
+  "source": "https://tevy.dev/models/skate-flat-rail",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/skate-flat-rail/v1/lod0.glb",
+      "sha256": "1dfce09d27695118bf85d6e4a9e10128a1930d06274dfa159dd3a170b7076b38",
+      "bytes": 629000,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/skate-flat-rail/v1/lod1.glb",
+      "sha256": "c2004964799b23631a70774fa9492c12be6f7e19b8babf606d74c40f9b5976e3",
+      "bytes": 200424,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/skate-flat-rail/v1/lod2.glb",
+      "sha256": "24038b6384a354c418c6e1b18b14f181017b76d66b258835430f1b9dc7cde20d",
+      "bytes": 64932,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}

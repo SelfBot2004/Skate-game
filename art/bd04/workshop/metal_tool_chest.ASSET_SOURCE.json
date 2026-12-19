@@ -1,0 +1,96 @@
+{
+  "asset": "metal_tool_chest",
+  "type": "models",
+  "source": "https://polyhaven.com/a/metal_tool_chest",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "Yann Kervran": "Rigging",
+    "John Hutcheson": "Modeling & Texturing"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 7,
+    "materials": 1,
+    "textures": 3
+  },
+  "files": [
+    {
+      "path": "models/metal_tool_chest/metal_tool_chest_4k.gltf",
+      "bytes": 12256,
+      "sha256": "2e261aa4a29de9ba529279049d3135c841e3cd1807272dbd16c64b07937bf0c6",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/metal_tool_chest/metal_tool_chest_4k.gltf"
+    },
+    {
+      "path": "models/metal_tool_chest/textures/metal_tool_chest_diff_4k.jpg",
+      "bytes": 8224869,
+      "sha256": "6b5e9d4cf3f9d14e99600fdc9fd82cdd8ff7d54dd88d12cf4eaf7424060c4611",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/metal_tool_chest/metal_tool_chest_diff_4k.jpg"
+    },
+    {
+      "path": "models/metal_tool_chest/metal_tool_chest.bin",
+      "bytes": 434496,
+      "sha256": "c2bde4e96af4aad171e57e00ff78f0aa9e3b603286a2c74cd6d7c2a20c487342",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_tool_chest/metal_tool_chest.bin"
+    },
+    {
+      "path": "models/metal_tool_chest/textures/metal_tool_chest_nor_gl_4k.jpg",
+      "bytes": 10331171,
+      "sha256": "fb98cfbb63d08a69fddd615799860d671230c012aac21049d4e76746cb5f450e",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/metal_tool_chest/metal_tool_chest_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/metal_tool_chest/textures/metal_tool_chest_arm_4k.jpg",
+      "bytes": 10178796,
+      "sha256": "0352f59940323e1089789d2579fe208531f5d4b984e1d4289abddba9ecc6d741",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/metal_tool_chest/metal_tool_chest_arm_4k.jpg"
+    }
+  ],
+  "runtime": {
+    "file": "metal_tool_chest_review.glb",
+    "archive": "Breakwater_Docks_Acquired_08_Workshop_and_Logistics_Props_4K.zip",
+    "bytes": 1173952,
+    "sha256": "ec5e9c362714335e179641e4962b3f3e2f815a051f17eacfcfce59d77b165653",
+    "conversion": "Source glTF geometry and mesh transforms retained unmodified; verified original payload SHA-256; bundled as single GLB with all three texture maps downsampled to 1024 px max dimension using Lanczos and recompressed as 85 quality JPEG 4:4:4.",
+    "triangles": 13360,
+    "textures": [
+      {
+        "file": "textures/metal_tool_chest_nor_gl_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          1024,
+          1024
+        ],
+        "packed_bytes": 212867
+      },
+      {
+        "file": "textures/metal_tool_chest_diff_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          1024,
+          1024
+        ],
+        "packed_bytes": 188040
+      },
+      {
+        "file": "textures/metal_tool_chest_arm_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          1024,
+          1024
+        ],
+        "packed_bytes": 331165
+      }
+    ]
+  }
+}

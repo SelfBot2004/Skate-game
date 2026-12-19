@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74E02WstJoinTrialQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/streets/e02_furniture/EastRoadFurniture.tscn" id="2"]
+
+[node name="BreakwaterR74E02FurnitureQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_E02_ROADSIDE_FURNITURE_OUTER_HOLDS_UNCHANGED"
+
+[node name="EastRoadFurniture" parent="." instance=ExtResource("2")]

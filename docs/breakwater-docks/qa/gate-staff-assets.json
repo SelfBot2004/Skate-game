@@ -1,0 +1,143 @@
+{
+  "status": "OPT_IN_STATIC_MODEL_PREVIEW_NO_ACCESS_CHANGE",
+  "protected_footprints": 851,
+  "minimum_clearance_m": 0.4,
+  "native": {
+    "checks": 114,
+    "drawn_signs": 4,
+    "errors": [],
+    "groups": {
+      "AuxiliaryStaffCheckIn": {
+        "bottom": 0.980520009994507,
+        "bounds_xz": [
+          -305.590026855469,
+          -91.4308166503906,
+          -302.309997558594,
+          -87.5074920654297
+        ],
+        "collision_boxes": 6,
+        "top": 3.68341135978699,
+        "triangle_count": 2418,
+        "underlay_range_m": [
+          0.989853858947754,
+          0.995903015136719
+        ]
+      },
+      "B01SecurityNotice": {
+        "bottom": 0.986479997634888,
+        "bounds_xz": [
+          -303.509613037109,
+          -83.1420822143555,
+          -301.675445556641,
+          -82.7960205078125
+        ],
+        "collision_boxes": 3,
+        "top": 2.86147999763489,
+        "triangle_count": 36,
+        "underlay_range_m": [
+          0.98557710647583,
+          0.987320423126221
+        ]
+      },
+      "B02AdministrationNotice": {
+        "bottom": 0.921560049057007,
+        "bounds_xz": [
+          -228.372253417969,
+          -63.0755577087402,
+          -226.533233642578,
+          -62.8830261230469
+        ],
+        "collision_boxes": 3,
+        "top": 2.54656004905701,
+        "triangle_count": 36,
+        "underlay_range_m": [
+          0.920802593231201,
+          0.92231273651123
+        ]
+      },
+      "P01StaffYardBoundary": {
+        "bottom": 0.975597441196442,
+        "bounds_xz": [
+          -295.050994873047,
+          -81.2594451904297,
+          -274.449005126953,
+          -79.9794998168945
+        ],
+        "collision_boxes": 27,
+        "top": 2.09803986549377,
+        "triangle_count": 1889,
+        "underlay_range_m": [
+          0.963547229766846,
+          0.979048252105713
+        ]
+      },
+      "StationaryCheckInProcessMast": {
+        "bottom": 0.980939924716949,
+        "bounds_xz": [
+          -301.459991455078,
+          -90.4099960327148,
+          -300.639984130859,
+          -89.4699935913086
+        ],
+        "collision_boxes": 2,
+        "top": 4.62294006347656,
+        "triangle_count": 3500,
+        "underlay_range_m": [
+          0.990087509155273,
+          0.991578578948975
+        ]
+      }
+    },
+    "mesh_instances": 102,
+    "new_static_collision_boxes": 41,
+    "retained_collision_bodies": 641
+  },
+  "groups": {
+    "AuxiliaryStaffCheckIn": {
+      "nearest": {
+        "B01": 3.40997,
+        "ENV-FT01": 6.35755,
+        "FT01-actual": 6.4475,
+        "PROP01": 7.82399,
+        "P01": 9.50749
+      }
+    },
+    "B01SecurityNotice": {
+      "nearest": {
+        "PROP01": 4.35763,
+        "P01": 4.79602,
+        "B01": 5.49039,
+        "P01-05": 7.79602,
+        "P01-06": 7.79602
+      }
+    },
+    "B02AdministrationNotice": {
+      "nearest": {
+        "P02": 2.88303,
+        "B02": 2.92444,
+        "P02-08": 5.88303,
+        "P02-07": 5.88441,
+        "P02-09": 5.90714
+      }
+    },
+    "P01StaffYardBoundary": {
+      "nearest": {
+        "P01": 1.9795,
+        "P01-09": 4.9795,
+        "P01-10": 4.9795,
+        "P01-11": 4.9795,
+        "P01-12": 4.9795
+      }
+    },
+    "StationaryCheckInProcessMast": {
+      "nearest": {
+        "B01": 7.54001,
+        "ENV-FT01": 9.43745,
+        "FT01-actual": 9.52734,
+        "PROP01": 11.04536,
+        "P01": 11.46999
+      }
+    }
+  },
+  "limits": "Conservative axis-aligned runtime mesh/collision envelopes against mapped roads, paths, stunt envelopes, fixtures and reservations. Not game/device or turn approval."
+}

@@ -79,6 +79,13 @@ collision behavior and defaults have not been changed. A stock-rider
 gate exit on retained contact flags does not invalidate the independent
 native geometry passes or waive the flags.
 
+## Premade assets: first six-area pass
+
+The [premade pass](docs/breakwater-docks/qa/PREMADE_ASSET_PASS.md) adds
+native freight, waterfront, street, gate, workshop and skate dressing.
+Both the district assembly and separate dressed E02 trial are opt-in;
+the default game and existing closures remain unchanged.
+
 ## Continue here
 
 1. Stage only source-valid road sections against the ledger and surveyed reserves. R401 Central and E03 Central now have independent capped fixtures; neither is an accepted connection.

@@ -1,0 +1,25 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/lu02_freight_assets/LU02FreightAssetDressing.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/quayside/SouthBasinQuayDressing.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/gate_staff_assets/GateStaffStreetscape.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/workshop_assets/B23ServiceAssets.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/skate_destination/H07PracticeRail.tscn" id="6"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/skate_destination/H03ViewingFurniture.tscn" id="7"]
+
+[node name="BreakwaterR74PremadeAssetPassQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_PREMADE_PASS_NO_ROAD_OR_CROSSING_OPENINGS"
+
+[node name="PremadeFreight" parent="." instance=ExtResource("2")]
+
+[node name="PremadeWaterfront" parent="." instance=ExtResource("3")]
+
+[node name="PremadeGate" parent="." instance=ExtResource("4")]
+
+[node name="PremadeService" parent="." instance=ExtResource("5")]
+
+[node name="PremadeSkate" parent="." instance=ExtResource("6")]
+
+[node name="PremadeViewing" parent="." instance=ExtResource("7")]

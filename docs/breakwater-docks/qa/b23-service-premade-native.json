@@ -1,0 +1,60 @@
+{
+  "assets": [
+    {
+      "collision_shapes": 1,
+      "extent_xz": [
+        -62.7234992980957,
+        37.644905090332,
+        -59.7765007019043,
+        40.5550918579102
+      ],
+      "name": "ScaffoldInspectionBay",
+      "support_points": 9,
+      "support_range_mm": 11.0416412353516,
+      "visible_meshes": 1
+    },
+    {
+      "collision_shapes": 1,
+      "extent_xz": [
+        -65.7060699462891,
+        38.9294891357422,
+        -64.3939361572266,
+        39.9105072021484
+      ],
+      "name": "RepairStockPallet",
+      "support_points": 9,
+      "support_range_mm": 3.67856025695801,
+      "visible_meshes": 1
+    },
+    {
+      "collision_shapes": 1,
+      "extent_xz": [
+        -59.2448120117188,
+        39.0250511169434,
+        -58.5159034729004,
+        39.512336730957
+      ],
+      "name": "ToolChestForInspection",
+      "support_points": 9,
+      "support_range_mm": 2.44283676147461,
+      "visible_meshes": 7
+    },
+    {
+      "collision_shapes": 1,
+      "extent_xz": [
+        -58.1039505004883,
+        38.6307754516602,
+        -55.6960525512695,
+        39.8692245483398
+      ],
+      "name": "FluidReturnsOnPallet",
+      "support_points": 9,
+      "support_range_mm": 6.94036483764648,
+      "visible_meshes": 1
+    }
+  ],
+  "errors": [],
+  "tested_outer_caps": 14,
+  "unchanged_native_columns": 1702,
+  "unchanged_outer_caps": true
+}

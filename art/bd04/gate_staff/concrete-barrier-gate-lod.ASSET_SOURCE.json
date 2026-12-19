@@ -1,0 +1,57 @@
+{
+  "asset": "concrete_road_barrier_02",
+  "type": "models",
+  "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "Amal Kumar": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 1,
+    "materials": 1,
+    "textures": 3
+  },
+  "files": [
+    {
+      "path": "models/concrete_road_barrier_02/concrete_road_barrier_02_4k.gltf",
+      "bytes": 2910,
+      "sha256": "119a88ce9c35c5e7478879b468622a1b0993775b7ef3ac14a0f296dc2cbe6ddf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/concrete_road_barrier_02/concrete_road_barrier_02_4k.gltf"
+    },
+    {
+      "path": "models/concrete_road_barrier_02/concrete_road_barrier_02.bin",
+      "bytes": 542900,
+      "sha256": "254ee05467733e224e127dc76e019e5b5211c0da4248fa3fc75117ec005d7c90",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/concrete_road_barrier_02/concrete_road_barrier_02.bin"
+    },
+    {
+      "path": "models/concrete_road_barrier_02/textures/concrete_road_barrier_02_diff_4k.jpg",
+      "bytes": 11720016,
+      "sha256": "343bbeae8098818e13680d2bc8fbde274a46f91fd8096e98db8a76dff2a9db34",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/concrete_road_barrier_02/concrete_road_barrier_02_diff_4k.jpg"
+    },
+    {
+      "path": "models/concrete_road_barrier_02/textures/concrete_road_barrier_02_nor_gl_4k.jpg",
+      "bytes": 12493839,
+      "sha256": "e92db04a840125a8ff24712c7fb6d30917c102fbdfc08350a29731b2475c5511",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/concrete_road_barrier_02/concrete_road_barrier_02_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/concrete_road_barrier_02/textures/concrete_road_barrier_02_arm_4k.jpg",
+      "bytes": 10637245,
+      "sha256": "878d65acde19c90008b5b8ace5d40b7d23e322dd5d23f5ed1889b7747cc83b09",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/concrete_road_barrier_02/concrete_road_barrier_02_arm_4k.jpg"
+    }
+  ],
+  "derivative": {
+    "file": "concrete-barrier-gate-lod.glb",
+    "sha256": "ec91a8bb80cb17e9d90deb6fefce1075e6b9a35517485e10271bf6c5e2b66977",
+    "bytes": 83932,
+    "triangles": 905,
+    "changes": "Decimated scan with original UVs; diffuse downscaled to 512px and embedded as JPEG. Normal and ARM maps omitted; conservative author-supplied collision boxes are in the separate scene. Two static back-of-house placements, no traffic control."
+  },
+  "pack": "Breakwater_Docks_Acquired_07_Street_Furniture_and_Barriers_4K.zip"
+}

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn" id="base"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/gate_staff_assets/GateStaffStreetscape.tscn" id="gate"]
+
+[node name="BreakwaterR74GateStaffAssetsQA" instance=ExtResource("base")]
+metadata/status = "QA_ONLY_STATIC_GATE_AND_STAFF_DETAILS_NO_ACCESS_OR_SIGNAL_CONTROL"
+
+[node name="GateStaffStreetscape" parent="." instance=ExtResource("gate")]

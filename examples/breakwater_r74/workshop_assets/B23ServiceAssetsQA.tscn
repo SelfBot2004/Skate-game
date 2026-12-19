@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74E06WorkshopClosedQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/workshop_assets/B23ServiceAssets.tscn" id="2"]
+
+[node name="B23ServiceAssetsQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_E06_OUTER_HOLDS_UNCHANGED_B23_SERVICE_ASSETS"
+
+[node name="B23ServiceAssets" parent="." instance=ExtResource("2")]

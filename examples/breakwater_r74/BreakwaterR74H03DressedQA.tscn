@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74H03BowlQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/skate_destination/H03ViewingFurniture.tscn" id="2"]
+
+[node name="BreakwaterR74H03DressedQA" instance=ExtResource("1")]
+metadata/status = "CLOSED_H03_VIEWING_ASSET_QA_ONLY"
+
+[node name="H03ViewingFurniture" parent="." instance=ExtResource("2")]
+
+[node name="ViewingFurnitureReview" type="Camera3D" parent="."]
+position = Vector3(-150.25, 5.2, 195.75)
+rotation_degrees = Vector3(-23, 54, 0)
+projection = 1
+size = 10.7
+current = true
+far = 1000.0

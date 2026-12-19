@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/gate_staff_assets/gate_staff_streetscape.gd" id="kit"]
+
+[node name="GateStaffStreetscape" type="Node3D"]
+script = ExtResource("kit")

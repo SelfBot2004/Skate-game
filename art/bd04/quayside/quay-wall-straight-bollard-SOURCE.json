@@ -1,0 +1,44 @@
+{
+  "asset": "quay-wall-straight-bollard",
+  "source": "https://tevy.dev/models/quay-wall-straight-bollard",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/quay-wall-straight-bollard/v1/lod0.glb",
+      "sha256": "cc57201166fddc402ebf45109f99a602a5507694c36d1fa88200c1ba25460f40",
+      "bytes": 1387468,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/quay-wall-straight-bollard/v1/lod1.glb",
+      "sha256": "edff03f766fedfded41bd8064b889a4fe111575db9d1f682575afedcaf991a92",
+      "bytes": 388116,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/quay-wall-straight-bollard/v1/lod2.glb",
+      "sha256": "f55b2e749a870e4a2504db1aeab18de3844aef72db2e6b772808c99cf135dc60",
+      "bytes": 112692,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}

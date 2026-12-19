@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/skate_destination/h07_practice_rail.gd" id="1"]
+
+[node name="H07PracticeRail" type="Node3D"]
+position = Vector3(-191,0,273)
+script = ExtResource("1")
+metadata/status = "STANDALONE_CLOSED_ASSET_QA_NO_MAP_ENTRY"
