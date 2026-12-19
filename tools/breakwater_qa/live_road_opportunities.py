@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from next_road_spans import LAYOUTS, screen
+from next_road_spans import LAYOUTS, get, line, screen
 from road_additive_batch import union, sub, nom
 from road_completion_inventory import work_index
 
@@ -45,6 +45,28 @@ def shared_preview_exclusions(qa):
     }
 
 
+def vehicle_access_reserves(overlay, access):
+    """Use authored physical corridor widths, not thin masterplan line defaults."""
+    result = {}
+    for row in overlay["terrain_profile_overrides"]:
+        key = row["id"]
+        if not key.startswith("VA-"):
+            continue
+        width = float(row["width_m"])
+        points = [(x,z) for _,x,z,_ in row["stations_m_x_z_y"]]
+        if width <= 0 or len(points) < 2:
+            raise ValueError(f"Invalid vehicle access corridor: {key}")
+        result[key] = line(points).Buffer(width/2,24)
+    for row in access["vehicle_apron_connectors"]:
+        key = row["id"]
+        width = float(row["width"])
+        if width <= 0 or len(row["points"]) < 2:
+            raise ValueError(f"Invalid vehicle gate corridor: {key}")
+        band = line(row["points"]).Buffer(width/2,24)
+        result[key] = result[key].Union(band) if key in result else band
+    return result
+
+
 def calculate(min_length):
     base,_=work_index()
     latest=json.loads((QA/"road-link-pass-progress.json").read_text())
@@ -53,7 +75,11 @@ def calculate(min_length):
     # that omitted walks are optional or a reason to pave over any walkway.
     options={**LAYOUTS,"both_maintenance":(.83,.83)}
     excluded=shared_preview_exclusions(QA)
-    result=screen(ledger_override=ledger,layouts=options,min_length=min_length,preview_exclusions=excluded)
+    reserves=vehicle_access_reserves(get("R7_4_Integration_and_Stunt_Register.json"),
+                                    get("R7_3_Whole_Map_Corrections.json"))
+    result=screen(ledger_override=ledger,layouts=options,min_length=min_length,
+                  preview_exclusions=excluded,extra_reserves=reserves)
+    result["vehicle_gate_corridors_screened"]=sorted(reserves)
     result["uncredited_shared_preview_exclusions"]=excluded
     result["minimum_new_hard_length_m"]=min_length
     result["status"]="CURRENT_LEDGER_PLAN_OPPORTUNITIES_ONLY"

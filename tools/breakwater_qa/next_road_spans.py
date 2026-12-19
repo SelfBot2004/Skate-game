@@ -103,7 +103,7 @@ def registered_buffers(traffic):
     return result
 
 
-def screen(ledger_override=None, layouts=None, min_length=MIN_LENGTH, preview_exclusions=None):
+def screen(ledger_override=None, layouts=None, min_length=MIN_LENGTH, preview_exclusions=None, extra_reserves=None):
     traffic = get("R7_2_Traffic_and_Detail_Register.json")
     plan = get("Breakwater_Docks_Masterplan_R7_1.json")
     overlay = get("R7_4_Integration_and_Stunt_Register.json")
@@ -125,6 +125,10 @@ def screen(ledger_override=None, layouts=None, min_length=MIN_LENGTH, preview_ex
         spatial["R74:"+rec["id"]] = polygon(rec["envelope_polygon_xz"])
         if len(rec["access_link_xz"]) > 1:
             spatial["R74-link:"+rec["id"]] = line(rec["access_link_xz"]).Buffer(.30,16)
+    for key,extra in (extra_reserves or {}).items():
+        # An override may extend a mapped envelope. Preserve both rather than
+        # replacing the old reservation when the two survey registers differ.
+        spatial[key] = spatial[key].Union(extra) if key in spatial else extra
     footprint = [(k,v,v.GetEnvelope()) for k,v in spatial.items()]
     buffers = registered_buffers(traffic)
     candidates, bridge = [],[]

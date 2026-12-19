@@ -175,7 +175,9 @@ For a fresh list of independent full-asphalt opportunities, run
 It reads the latest tested road ledger rather than re-suggesting already
 built stretches. Known shared or partial previews at J22, J25 and P72
 also exclude independent cuts over occupied stations without counting
-those areas as new road. This avoids proposing a second terrain cut
+those areas as new road. Live screening also includes the full-width
+vehicle gate corridors from the two survey correction registers, including
+VA-Y04. This avoids proposing a second terrain cut
 through a real work screen or shared grade; a coordinated redesign can
 still be tested separately. The length threshold is adjustable; alternative shoulder
 layouts can describe the same stretch and must not be summed. Short gaps
