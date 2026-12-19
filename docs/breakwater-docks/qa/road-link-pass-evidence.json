@@ -558,6 +558,54 @@
       "barriers": {
         "file": "docs/breakwater-docks/qa/n06-j14-approach-native.json"
       }
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        41.5,
+        42
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n03-arm-reaches-native.json",
+        "proof_chainage_field": "segments.0.new_s_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n03-arm-reaches-native.json",
+        "object": "physical_caps",
+        "pass_field": "closed",
+        "count_field": "stops"
+      }
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        425.25,
+        429
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n03-arm-reaches-native.json",
+        "proof_chainage_field": "segments.1.new_s_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n03-arm-reaches-native.json",
+        "object": "physical_caps",
+        "pass_field": "closed",
+        "count_field": "stops"
+      }
+    },
+    {
+      "road": "R404",
+      "new_s_m": [
+        22.5,
+        26.95
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/r404-freight-approach-native.json",
+        "proof_chainage_field": "new_surveyed_s_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/r404-freight-approach-native.json"
+      }
     }
   ],
   "junctions": [

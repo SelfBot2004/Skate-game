@@ -1,0 +1,15 @@
+{
+  "checks": 297,
+  "cut_quads": 22,
+  "errors": [],
+  "floor_rays": 252,
+  "max_surface_delta_mm": 0.583737691243424,
+  "new_hard_m": 4.45,
+  "new_surveyed_s_m": [
+    22.5,
+    26.95
+  ],
+  "physical_cap_rays": 20,
+  "physical_cap_sweeps": 20,
+  "retained_hard_m": 645.0
+}

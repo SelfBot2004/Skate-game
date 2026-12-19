@@ -16,6 +16,7 @@ each independently; do not layer whole fixtures on top of one another.
 | [N02 Lamp 12](examples/breakwater_r74/n02_lamp12_join/README.md) | 2.50 m | 67.25 m upper N02; tapered verge |
 | [N03 compact approaches](examples/breakwater_r74/n03_compact_batch/README.md) | 23.00 m | Three separate full-width capped sections |
 | [N03 P03 west](examples/breakwater_r74/n03_p03_west_join/README.md) | 2.75 m | 18.75 m closed approach; stock ground-state flags still fail strict approval |
+| [N03 guarded arms](examples/breakwater_r74/n03_arm_reaches/README.md) | 4.25 m | Two full-width extensions; original through closures retained |
 | [N04 basin approach](examples/breakwater_r74/district_extra_roads/README.md) | 9.00 m | Independent capped approach, no repeat credit for older west pavement |
 | [N06 J14 approach](examples/breakwater_r74/n06_j14_approach/README.md) | 4.25 m | 12.75 m continuous capped approach; J14 and K3-13 held |
 | [N07 B05](examples/breakwater_r74/n07_b05_link/README.md) | 6.25 m | 85.25 m capped road; B05 pedestrian access and PC07 held |
@@ -29,6 +30,7 @@ each independently; do not layer whole fixtures on top of one another.
 | [R401 P74 entrance](examples/breakwater_r74/p74_held_access/README.md) | 12.75 m | Separate carriageway and flush driveway throat, all three ends closed |
 | [R402 eased corner](examples/breakwater_r74/r402_corner/README.md) | 7.50 m survey chainage | 25.50 m along the surveyed route, 7 m asphalt with both 1.8 m footways |
 | [R401 J25 spur](examples/breakwater_r74/j25_spur_join/README.md) | 7.081 m | New asphalt behind retained works screens; no through route |
+| [R404 freight approach](examples/breakwater_r74/r404_freight_approach/README.md) | 4.45 m | Full 7 m road in a separate test scene with two physical end closures |
 
 The [J25 alternate inbound pad](examples/breakwater_r74/j25_inbound/README.md)
 adds a 2.25 m approach inside an independently reviewed shared-pad

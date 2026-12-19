@@ -1,0 +1,49 @@
+{
+  "status": "CLOSED_R404_FREIGHT_APPROACH",
+  "hard_s_m": [
+    22.5,
+    26.95
+  ],
+  "new_surveyed_hard_m": 4.45,
+  "asphalt_survey_width_m": 7.0,
+  "translated_m": 1.7,
+  "protected_footprints": 920,
+  "protected_site_scope": "P06, K7-02, PC52 and nearby native footway cuts/caps unchanged; no open route",
+  "exact": {
+    "formation": {
+      "area_m2": 60.191526,
+      "nearest_m": {
+        "PC52:1": 0.621838,
+        "P06": 0.733765,
+        "K7-02": 0.828997,
+        "P06-04": 3.093094
+      }
+    },
+    "hard_asphalt": {
+      "area_m2": 31.151952,
+      "nearest_m": {
+        "K7-02": 1.732213,
+        "PC52:1": 1.871818,
+        "P06": 2.081055,
+        "P06-04": 3.923083
+      }
+    },
+    "cap_1": {
+      "area_m2": 1.57709,
+      "nearest_m": {
+        "K7-02": 1.105315,
+        "PC52:1": 1.94152,
+        "P06": 3.436768,
+        "P06-04": 4.436768
+      }
+    },
+    "cap_2": {
+      "area_m2": 1.576627,
+      "nearest_m": {
+        "K7-02": 0.857953,
+        "P06": 1.35611,
+        "P06-04": 3.06431
+      }
+    }
+  }
+}

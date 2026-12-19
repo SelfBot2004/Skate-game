@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch_followup/BreakwaterRoadReserveCompanionQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/r404_freight_approach/terrain.gd" id="terrain"]
+
+[node name="R404FreightApproachQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_CAPPED_R404_PC52_P06_UNCHANGED"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("terrain")

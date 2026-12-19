@@ -1,10 +1,10 @@
 {
   "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
   "scope": "Native closed-test mileage across distinct optional fixtures; not a single open network.",
-  "verified_added_road_m": 238.331,
+  "verified_added_road_m": 247.031,
   "old_tested_closed_preview_total_m": 1937.4,
-  "tested_closed_preview_total_m": 2175.731,
-  "still_unbuilt_m": 1657.276,
+  "tested_closed_preview_total_m": 2184.431,
+  "still_unbuilt_m": 1648.576,
   "still_unbuilt_inside_registered_holds_m": 663.157,
   "counted_rows": [
     {
@@ -402,6 +402,39 @@
       "geometry": "docs/breakwater-docks/qa/n06-j14-approach-native.json",
       "barrier_evidence": "docs/breakwater-docks/qa/n06-j14-approach-native.json",
       "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        41.5,
+        42
+      ],
+      "unique_new_m": 0.5,
+      "geometry": "docs/breakwater-docks/qa/n03-arm-reaches-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n03-arm-reaches-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        425.25,
+        429
+      ],
+      "unique_new_m": 3.75,
+      "geometry": "docs/breakwater-docks/qa/n03-arm-reaches-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n03-arm-reaches-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "R404",
+      "new_s_m": [
+        22.5,
+        26.95
+      ],
+      "unique_new_m": 4.45,
+      "geometry": "docs/breakwater-docks/qa/r404-freight-approach-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/r404-freight-approach-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
     }
   ],
   "junctions": [
@@ -514,8 +547,8 @@
     },
     {
       "road": "N03",
-      "tested_closed_preview_m": 314.0,
-      "unbuilt_m": 236.872,
+      "tested_closed_preview_m": 318.25,
+      "unbuilt_m": 232.622,
       "unbuilt_intervals_s_m": [
         [
           0.0,
@@ -523,7 +556,7 @@
         ],
         [
           39.0,
-          42.0
+          41.5
         ],
         [
           107.0,
@@ -555,7 +588,7 @@
         ],
         [
           394.25,
-          429.0
+          425.25
         ],
         [
           496.0,
@@ -952,11 +985,15 @@
     },
     {
       "road": "R404",
-      "tested_closed_preview_m": 0.0,
-      "unbuilt_m": 28.21,
+      "tested_closed_preview_m": 4.45,
+      "unbuilt_m": 23.76,
       "unbuilt_intervals_s_m": [
         [
           0.0,
+          22.5
+        ],
+        [
+          26.95,
           28.21
         ]
       ]

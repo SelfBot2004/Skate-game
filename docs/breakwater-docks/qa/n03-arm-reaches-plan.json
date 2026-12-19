@@ -1,0 +1,42 @@
+{
+  "status": "EXACT_CLOSED_N03_REACHES",
+  "new_hard_intervals_m": [
+    [
+      41.5,
+      42.0
+    ],
+    [
+      425.25,
+      429.0
+    ]
+  ],
+  "new_metres": 4.25,
+  "old_outside_stops_retained": 8,
+  "repositioned_start_caps": [
+    "N03Section01StartHold",
+    "N03Section05StartHold"
+  ],
+  "protected_footprints": 850,
+  "old_boundary_resampling_area_m2": 0.000311982,
+  "net_formation_m2": 53.154469,
+  "nearest_protected_m": {
+    "new_formation": {
+      "L-N03-02": 3.285277,
+      "J08": 4.062576,
+      "K3-14": 6.257385,
+      "L-N03-15": 6.599241,
+      "K7-03": 7.445042,
+      "N04": 8.564876
+    },
+    "N03Section01StartHold": {
+      "L-N03-02": 2.600559,
+      "K3-14": 6.421967
+    },
+    "N03Section05StartHold": {
+      "J08": 5.382478,
+      "K7-03": 7.568887,
+      "L-N03-15": 8.848472,
+      "N04": 9.884778
+    }
+  }
+}

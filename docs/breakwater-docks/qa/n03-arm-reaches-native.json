@@ -1,0 +1,31 @@
+{
+  "checks": 13961,
+  "errors": [],
+  "failure_count": 0,
+  "floor_rays": 368,
+  "maximum_floor_error_mm": 0.601802403767948,
+  "new_metres": 4.25,
+  "physical_caps": {
+    "closed": true,
+    "rays": 20,
+    "stops": 20
+  },
+  "protected_floor_columns": 12247,
+  "segments": [
+    {
+      "new_metres": 0.5,
+      "new_s_m": [
+        41.5,
+        42.0
+      ]
+    },
+    {
+      "new_metres": 3.75,
+      "new_s_m": [
+        425.25,
+        429.0
+      ]
+    }
+  ],
+  "unrelated_exact_colliders": 582
+}
