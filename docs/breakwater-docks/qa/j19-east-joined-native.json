@@ -1,0 +1,66 @@
+{
+    "checks": 1508,
+    "control_shapes": 1150,
+    "errors": [],
+    "floor_rays": 169,
+    "formed_area_m2": 286.191444554279,
+    "geometry_only": true,
+    "max_16mm_bracket_jump_mm": 0.0591278076171875,
+    "preserved_e05_far_feather_triangles": 336,
+    "preserved_terminal_caps": 3,
+    "unstacked_rays": 169,
+    "xz_profile": {
+        "-1.0": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0576972961425781
+        },
+        "-2.0": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0591278076171875
+        },
+        "-3.3": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0576972961425781
+        },
+        "-3.67": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0581741333007812
+        },
+        "-4.56": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0562667846679688
+        },
+        "-5.25": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0567436218261719
+        },
+        "0.0": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.00476837158203125
+        },
+        "1.0": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0581741333007812
+        },
+        "2.0": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0586509704589844
+        },
+        "3.3": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0581741333007812
+        },
+        "3.67": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0591278076171875
+        },
+        "4.56": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0576972961425781
+        },
+        "5.25": {
+            "depth_span_m": 0.016,
+            "height_jump_mm": 0.0581741333007812
+        }
+    }
+}

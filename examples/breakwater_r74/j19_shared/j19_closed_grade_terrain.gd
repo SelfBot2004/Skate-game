@@ -35,8 +35,14 @@ func _j19_fail(reason: String) -> void:
 	_j19_parts.clear()
 	_j19_cuts.clear()
 
+func _j19_data_path() -> String:
+	return J19_GRADE_DATA
+
+func _j19_accepted_portal_inset(_id: String, inset: float) -> bool:
+	return inset >= J19_MINIMUM_STANDOFF_M and inset <= 1.8
+
 func _j19_prepare() -> void:
-	var data := load_json(J19_GRADE_DATA)
+	var data := load_json(_j19_data_path())
 	if not data.get("regions") is Dictionary or not data.get("formation_xz") is Array or not data.get("portals") is Dictionary:
 		_j19_fail("missing bounded engineering input")
 		return
@@ -59,7 +65,11 @@ func _j19_prepare() -> void:
 		if not J19_DOMAIN.has_point(anchor) or not is_equal_approx(direction.length(),1.):
 			_j19_fail("portal direction or station invalid: "+id)
 			return
-		var at := anchor+preview_inset*direction
+		var portal_inset := float(p.get("inset_m",preview_inset))
+		if not _j19_accepted_portal_inset(id,portal_inset):
+			_j19_fail("unauthorised portal inset: "+id)
+			return
+		var at := anchor+portal_inset*direction
 		var preview: Array = p.get("preview_xz",[])
 		if preview.size()!=2 or at.distance_to(Vector2(preview[0],preview[1]))>.002:
 			_j19_fail("export preview plane differs from the audited stand-off: "+id)
@@ -68,7 +78,7 @@ func _j19_prepare() -> void:
 		var exported := p.duplicate(true)
 		exported["native_right_xz"] = p.get("native_right_xz",p.get("right_xz",[]))
 		exported["closed_pad_xz"] = [at.x,at.y]
-		exported["closed_pad_standoff_m"] = preview_inset
+		exported["closed_pad_standoff_m"] = portal_inset
 		j19_portals[id] = exported
 	var surface := []
 	for xz: Array in data.formation_xz:

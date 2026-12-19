@@ -3,6 +3,7 @@ extends "res://examples/breakwater_r74/network_holds/network_road_holds.gd"
 ## inherited barrier. The guard locations come from the accepted pad and verify
 ## native supporting ground prior to building any physical closure.
 const PORTAL_IDS := ["north", "south", "east"]
+@export var active_portal_ids: PackedStringArray = PackedStringArray(PORTAL_IDS)
 const GUARD_GROUP := "j19_pad_terminal_guard"
 
 func _ready() -> void:
@@ -22,9 +23,13 @@ func _install() -> void:
 	var ring: PackedVector2Array = pad.get("j19_formation_xz")
 	if ring.size() < 3:
 		return
+	var portals_to_close := active_portal_ids
+	if active_portal_ids.size() < PORTAL_IDS.size() and (pad.get("east_join_accepted") != true or pad.get("e05_west_installed") != true):
+		portals_to_close = PackedStringArray(PORTAL_IDS)
 	var specs: Array[Dictionary] = []
 	var space := get_world_3d().direct_space_state
-	for key: String in PORTAL_IDS:
+	for key: String in portals_to_close:
+		if key not in PORTAL_IDS: return
 		var spec := _portal_spec(key, portals.get(key, {}), ring, space)
 		if spec.is_empty():
 			push_error("J19 pad cap did not verify a full supported portal: " + key)
@@ -38,7 +43,7 @@ func _install() -> void:
 	native_prefix = "j19_pad"
 	for spec: Dictionary in specs:
 		_network_panel(spec)
-	closed_ready = installed.size() == PORTAL_IDS.size()
+	closed_ready = not portals_to_close.is_empty() and installed.size() == portals_to_close.size()
 
 func _portal_spec(key: String, record: Dictionary, ring: PackedVector2Array, space: PhysicsDirectSpaceState3D) -> Dictionary:
 	var raw_xz: Array = record.get("preview_xz", [])

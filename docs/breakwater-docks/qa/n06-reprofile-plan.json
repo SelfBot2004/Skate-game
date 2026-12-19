@@ -1,0 +1,225 @@
+{
+  "status": "PLAN_SCREEN_SEPARATE_NATIVE_CHECK_NO_ROUTE_OPENINGS",
+  "spans": [
+    {
+      "id": "N06CompactParallelService",
+      "road": "N06",
+      "start_m": 148.75,
+      "end_m": 163.5,
+      "section": "maintenance",
+      "survey_offset_m": -0.75,
+      "compact_formation_extra_m": 0.54,
+      "status": "QA_ONLY_NO_THROUGH_CONNECTION",
+      "hard_length_m": 14.75,
+      "formation_s_m": [
+        147.5,
+        164.75
+      ],
+      "formation_m2": 139.38,
+      "asphalt_width_m": 7,
+      "formation_width_m": 8.08,
+      "nearest_plan_reserves": [
+        {
+          "id": "K3-12",
+          "clearance_m": 0.46
+        },
+        {
+          "id": "K3-16",
+          "clearance_m": 0.46
+        },
+        {
+          "id": "L-N06-06",
+          "clearance_m": 0.595
+        },
+        {
+          "id": "ACC-B10",
+          "clearance_m": 1.21
+        },
+        {
+          "id": "PC14:1",
+          "clearance_m": 1.47729
+        }
+      ],
+      "nearest_cap_collar_reserves": [
+        [
+          {
+            "id": "K3-12",
+            "clearance_m": 0.41
+          },
+          {
+            "id": "K3-16",
+            "clearance_m": 0.41
+          },
+          {
+            "id": "ACC-B10",
+            "clearance_m": 1.16
+          }
+        ],
+        [
+          {
+            "id": "K3-12",
+            "clearance_m": 0.41
+          },
+          {
+            "id": "K3-16",
+            "clearance_m": 0.41
+          },
+          {
+            "id": "L-N06-06",
+            "clearance_m": 1.785
+          }
+        ]
+      ]
+    },
+    {
+      "id": "N06CompactEastOfLamp",
+      "road": "N06",
+      "start_m": 168.75,
+      "end_m": 176.75,
+      "section": "maintenance",
+      "survey_offset_m": -0.75,
+      "compact_formation_extra_m": 0.54,
+      "status": "QA_ONLY_NO_THROUGH_CONNECTION",
+      "hard_length_m": 8.0,
+      "formation_s_m": [
+        167.5,
+        178.0
+      ],
+      "formation_m2": 85.42104,
+      "asphalt_width_m": 7,
+      "formation_width_m": 8.08,
+      "nearest_plan_reserves": [
+        {
+          "id": "K3-12",
+          "clearance_m": 0.46
+        },
+        {
+          "id": "K3-16",
+          "clearance_m": 0.46857
+        },
+        {
+          "id": "PC15:1",
+          "clearance_m": 0.50845
+        },
+        {
+          "id": "L-N06-06",
+          "clearance_m": 0.855
+        }
+      ],
+      "nearest_cap_collar_reserves": [
+        [
+          {
+            "id": "K3-12",
+            "clearance_m": 0.41
+          },
+          {
+            "id": "K3-16",
+            "clearance_m": 0.63771
+          },
+          {
+            "id": "L-N06-06",
+            "clearance_m": 2.045
+          }
+        ],
+        [
+          {
+            "id": "K3-12",
+            "clearance_m": 0.49882
+          },
+          {
+            "id": "PC15:1",
+            "clearance_m": 1.26426
+          },
+          {
+            "id": "K3-16",
+            "clearance_m": 2.11304
+          }
+        ]
+      ]
+    }
+  ],
+  "new_hard_length_m": 22.75,
+  "blocked_nominal_surveys": {
+    "R405": [
+      {
+        "station_m": [
+          1,
+          8
+        ],
+        "blocked_full_asphalt": [
+          "J25",
+          "R401"
+        ]
+      },
+      {
+        "station_m": [
+          8,
+          18
+        ],
+        "blocked_full_asphalt": [
+          "R401",
+          "J25"
+        ]
+      },
+      {
+        "station_m": [
+          18,
+          22
+        ],
+        "blocked_full_asphalt": [
+          "R401"
+        ]
+      },
+      {
+        "station_m": [
+          26,
+          34
+        ],
+        "blocked_full_asphalt": [
+          "K5-07",
+          "PC45:1",
+          "X71-048"
+        ]
+      },
+      {
+        "station_m": [
+          38,
+          44
+        ],
+        "blocked_full_asphalt": [
+          "K5-06",
+          "PC44:1",
+          "PC45:1",
+          "X71-047"
+        ]
+      },
+      {
+        "station_m": [
+          46,
+          52
+        ],
+        "blocked_full_asphalt": [
+          "K5-06",
+          "PC44:1"
+        ]
+      }
+    ],
+    "N06": [
+      {
+        "station_m": [
+          164.75,
+          167.5
+        ],
+        "blocked_full_asphalt": [
+          "L-N06-06",
+          "K3-16"
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "Compact road edges are non-walkable service transitions, not new paths.",
+    "The protected K3-12 and K3-16 routes keep their full existing separation.",
+    "R405 requires a shared J25/R401 solution and PC44/PC45 crossing/access approval."
+  ]
+}

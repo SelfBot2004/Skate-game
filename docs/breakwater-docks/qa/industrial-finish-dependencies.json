@@ -1,0 +1,192 @@
+{
+  "status": "JOINT_CLOSURES_STILL_HELD",
+  "junctions": [
+    {
+      "junction": "J22",
+      "center_xz": [
+        -385,
+        -10
+      ],
+      "priority": [
+        "R401"
+      ],
+      "yielding": [
+        "R402"
+      ],
+      "status": "REGULATED_SURVEY_HOLDS_NO_NATIVE_JOIN",
+      "scope": [
+        {
+          "road": "R401",
+          "exact_missing_control_interval_m": [
+            98.75,
+            123.75
+          ],
+          "surveyed_junction_projection_m": 108.648274,
+          "surveyed_y_at_projection_m": 0.985811,
+          "distance_from_declared_junction_m": 0.0066505,
+          "candidate_raw_m": 25.0,
+          "held_chainage_m": 16.0
+        },
+        {
+          "road": "R402",
+          "exact_missing_control_interval_m": [
+            0,
+            19.25
+          ],
+          "surveyed_junction_projection_m": 0.0,
+          "surveyed_y_at_projection_m": 0.986,
+          "distance_from_declared_junction_m": 0.0,
+          "candidate_raw_m": 19.25,
+          "held_chainage_m": 0.0
+        }
+      ],
+      "shared_asphalt_overlap_m2": 25.618989,
+      "protected_footprint_hard_overlap": {
+        "W404": {
+          "R401_m2": 0.0,
+          "branch_m2": 17.741391
+        },
+        "K5-02": {
+          "R401_m2": 0.0,
+          "branch_m2": 24.818179
+        }
+      },
+      "paired_crossings": [
+        {
+          "id": "PC36",
+          "road": "R402",
+          "station_m": 7.097,
+          "preserves": [
+            "W404"
+          ]
+        },
+        {
+          "id": "PC40",
+          "road": "R402",
+          "station_m": 10.138,
+          "preserves": [
+            "K5-02"
+          ]
+        }
+      ],
+      "crossing_station_difference_m": 3.041,
+      "crossing_protection_shared_area_m2": 140.800656,
+      "sequencing": [
+        "Retain R401 north and south cap faces and the R402 outer cap; do not design straight-through J22 in isolation.",
+        "One drawing for the crown breaklines, PC36/PC40 walk and skate return grades and environmental runoff. Preserve both surveyed path endpoints.",
+        "Use lane-based inbound/outbound rigid freight swept proof, sightlines and hold controls. Prior van-only plan pass is insufficient.",
+        "Cut one native owner, preserve old portal elevations, and test continuous centre/edge floors plus retained outer gates before any release."
+      ]
+    },
+    {
+      "junction": "J25",
+      "center_xz": [
+        -382,
+        215
+      ],
+      "priority": [
+        "R401"
+      ],
+      "yielding": [
+        "R405"
+      ],
+      "status": "REGULATED_SURVEY_HOLDS_NO_NATIVE_JOIN",
+      "scope": [
+        {
+          "road": "R401",
+          "exact_missing_control_interval_m": [
+            318.75,
+            360
+          ],
+          "surveyed_junction_projection_m": 334.169949,
+          "surveyed_y_at_projection_m": 1.003,
+          "distance_from_declared_junction_m": 0.0287738,
+          "candidate_raw_m": 41.25,
+          "held_chainage_m": 16.0
+        },
+        {
+          "road": "R405",
+          "exact_missing_control_interval_m": [
+            0,
+            57.75
+          ],
+          "surveyed_junction_projection_m": 0.0,
+          "surveyed_y_at_projection_m": 1.003,
+          "distance_from_declared_junction_m": 0.0,
+          "candidate_raw_m": 57.75,
+          "held_chainage_m": 0.0
+        }
+      ],
+      "shared_asphalt_overlap_m2": 72.333128,
+      "protected_footprint_hard_overlap": {
+        "K5-06": {
+          "R401_m2": 0.0,
+          "branch_m2": 22.841784
+        },
+        "K5-07": {
+          "R401_m2": 0.0,
+          "branch_m2": 23.961507
+        },
+        "ENV-WT5-07": {
+          "R401_m2": 0.0,
+          "branch_m2": 0.0
+        }
+      },
+      "paired_crossings": [
+        {
+          "id": "PC44",
+          "road": "R405",
+          "station_m": 44.028,
+          "preserves": [
+            "K5-06"
+          ]
+        },
+        {
+          "id": "PC45",
+          "road": "R405",
+          "station_m": 33.269,
+          "preserves": [
+            "K5-07"
+          ]
+        }
+      ],
+      "crossing_station_difference_m": 10.759,
+      "crossing_protection_shared_area_m2": 25.532593,
+      "sequencing": [
+        "Treat R401/R405 hard-asphalt overlap as a shared entry corridor, not dual colliders. Keep R401 trunk widths and both old end caps until a separate fixture.",
+        "Solve station/curb/crown and grade for the shared entry with portal march. Use a discernible paired merge/turn layout before touching the repair terrace spur.",
+        "Fit PC45 and PC44 as two protected crossings on the shared R405 approach. Keep K5-06/K5-07 and WT5-07 access; no shorter corridor by clipping protection buffers.",
+        "Keep downstream PC46 and J24 separate. Run lane-based freight swept tests, native single-floor and protected controls, then strict stock rider passes before opening."
+      ]
+    }
+  ],
+  "invalid_nominal_curves": [
+    {
+      "road": "R401",
+      "hard_gap_s_m": [
+        408.0,
+        412.5
+      ],
+      "nominal_polygon_valid": {
+        "full_dual": false,
+        "maintenance": false,
+        "asphalt_only": true
+      },
+      "decision": "Re-survey signed arc radii and fit constant-width curve with exact old portals; do not fan or auto-merge self-intersecting offset ribbons."
+    },
+    {
+      "road": "R402",
+      "hard_gap_s_m": [
+        32.75,
+        40.25
+      ],
+      "nominal_polygon_valid": {
+        "full_dual": false,
+        "maintenance": false,
+        "asphalt_only": false
+      },
+      "decision": "Re-survey signed arc radii and fit constant-width curve with exact old portals; do not fan or auto-merge self-intersecting offset ribbons."
+    }
+  ],
+  "limits": "Hard polygons from Hermite station profile and registered cross section. These are raw work areas. No grading, traffic, native weld, or new mileage claim."
+}

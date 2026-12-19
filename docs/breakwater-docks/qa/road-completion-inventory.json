@@ -1,0 +1,4564 @@
+{
+  "baseline": "981841b3519d0d9db75962991bbecca7edf46a50",
+  "status": "FULL_SURVEY_INVENTORY_ALL_JUNCTIONS_AND_CROSSINGS_HELD",
+  "scope": "Station metres; merged bookkeeping intervals do not mean physically joined road or stock-rider approval; no standalone J17/J19 grade pad credited",
+  "totals": {
+    "survey_m": 3833.007,
+    "old_public_m": 1174.65,
+    "older_trial_delta_m": 40.5,
+    "heavy_delta_m": 584.75,
+    "followup_delta_m": 60.25,
+    "unique_tested_held_preview_m": 1860.15,
+    "still_missing_m": 1972.857,
+    "still_missing_inside_holds_m": 663.157,
+    "unbuilt_outside_chainage_holds_m": 1309.7
+  },
+  "route_count": 22,
+  "junctions_held": 25,
+  "crossings_held": 52,
+  "native_recent_ids": [
+    "EastExtraE01Verge",
+    "EastExtraE05WorkshopEast",
+    "NorthServiceN01S03700",
+    "NorthServiceN02S34750",
+    "NorthServiceN02S37800",
+    "NorthServiceN03S27775",
+    "ReserveN02Lower",
+    "ReserveR401Spur",
+    "ReserveR402Upper"
+  ],
+  "raw_unbuilt_opportunities_ranked": [
+    {
+      "road": "R405",
+      "candidate_raw_s_m": [
+        0.0,
+        57.75
+      ],
+      "raw_m": 57.75
+    },
+    {
+      "road": "N06",
+      "candidate_raw_s_m": [
+        142.0,
+        186.0
+      ],
+      "raw_m": 44.0
+    },
+    {
+      "road": "N08",
+      "candidate_raw_s_m": [
+        119.25,
+        159.0
+      ],
+      "raw_m": 39.75
+    },
+    {
+      "road": "E01",
+      "candidate_raw_s_m": [
+        58.394,
+        96.5
+      ],
+      "raw_m": 38.106
+    },
+    {
+      "road": "E04",
+      "candidate_raw_s_m": [
+        41.25,
+        76.5
+      ],
+      "raw_m": 35.25
+    },
+    {
+      "road": "N10",
+      "candidate_raw_s_m": [
+        0.0,
+        33.75
+      ],
+      "raw_m": 33.75
+    },
+    {
+      "road": "N06",
+      "candidate_raw_s_m": [
+        28.0,
+        61.497
+      ],
+      "raw_m": 33.497
+    },
+    {
+      "road": "E06",
+      "candidate_raw_s_m": [
+        36.5,
+        65.798
+      ],
+      "raw_m": 29.298
+    },
+    {
+      "road": "R404",
+      "candidate_raw_s_m": [
+        0.0,
+        28.21
+      ],
+      "raw_m": 28.21
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        524.482,
+        550.872
+      ],
+      "raw_m": 26.39
+    },
+    {
+      "road": "N05",
+      "candidate_raw_s_m": [
+        22.25,
+        47.75
+      ],
+      "raw_m": 25.5
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        355.25,
+        378.0
+      ],
+      "raw_m": 22.75
+    },
+    {
+      "road": "N05",
+      "candidate_raw_s_m": [
+        69.5,
+        92.25
+      ],
+      "raw_m": 22.75
+    },
+    {
+      "road": "N12",
+      "candidate_raw_s_m": [
+        63.0,
+        85.426
+      ],
+      "raw_m": 22.426
+    },
+    {
+      "road": "E04",
+      "candidate_raw_s_m": [
+        0.0,
+        20.5
+      ],
+      "raw_m": 20.5
+    },
+    {
+      "road": "N05",
+      "candidate_raw_s_m": [
+        101.0,
+        121.25
+      ],
+      "raw_m": 20.25
+    },
+    {
+      "road": "N04",
+      "candidate_raw_s_m": [
+        110.0,
+        129.77
+      ],
+      "raw_m": 19.77
+    },
+    {
+      "road": "R402",
+      "candidate_raw_s_m": [
+        0.0,
+        19.25
+      ],
+      "raw_m": 19.25
+    },
+    {
+      "road": "E05",
+      "candidate_raw_s_m": [
+        42.983,
+        62.21
+      ],
+      "raw_m": 19.227
+    },
+    {
+      "road": "E01",
+      "candidate_raw_s_m": [
+        0.0,
+        19.0
+      ],
+      "raw_m": 19.0
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        70.5,
+        89.25
+      ],
+      "raw_m": 18.75
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        342.169,
+        360.0
+      ],
+      "raw_m": 17.831
+    },
+    {
+      "road": "N12",
+      "candidate_raw_s_m": [
+        0.0,
+        16.75
+      ],
+      "raw_m": 16.75
+    },
+    {
+      "road": "N06",
+      "candidate_raw_s_m": [
+        65.497,
+        81.75
+      ],
+      "raw_m": 16.253
+    },
+    {
+      "road": "N07",
+      "candidate_raw_s_m": [
+        0.0,
+        16.25
+      ],
+      "raw_m": 16.25
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        384.0,
+        399.939
+      ],
+      "raw_m": 15.939
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        8.0,
+        21.001
+      ],
+      "raw_m": 13.001
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        286.75,
+        299.25
+      ],
+      "raw_m": 12.5
+    },
+    {
+      "road": "N11",
+      "candidate_raw_s_m": [
+        0.0,
+        12.5
+      ],
+      "raw_m": 12.5
+    },
+    {
+      "road": "N06",
+      "candidate_raw_s_m": [
+        12.0,
+        24.0
+      ],
+      "raw_m": 12.0
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        136.0,
+        147.621
+      ],
+      "raw_m": 11.621
+    },
+    {
+      "road": "E05",
+      "candidate_raw_s_m": [
+        170.5,
+        181.9
+      ],
+      "raw_m": 11.4
+    },
+    {
+      "road": "E05",
+      "candidate_raw_s_m": [
+        27.75,
+        38.983
+      ],
+      "raw_m": 11.233
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        496.0,
+        507.0
+      ],
+      "raw_m": 11.0
+    },
+    {
+      "road": "N05",
+      "candidate_raw_s_m": [
+        158.0,
+        169.0
+      ],
+      "raw_m": 11.0
+    },
+    {
+      "road": "N06",
+      "candidate_raw_s_m": [
+        127.0,
+        138.0
+      ],
+      "raw_m": 11.0
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        223.25,
+        234.25
+      ],
+      "raw_m": 11.0
+    },
+    {
+      "road": "E05",
+      "candidate_raw_s_m": [
+        66.21,
+        76.874
+      ],
+      "raw_m": 10.664
+    },
+    {
+      "road": "N08",
+      "candidate_raw_s_m": [
+        83.014,
+        93.5
+      ],
+      "raw_m": 10.486
+    },
+    {
+      "road": "N05",
+      "candidate_raw_s_m": [
+        177.0,
+        187.355
+      ],
+      "raw_m": 10.355
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        247.0,
+        257.022
+      ],
+      "raw_m": 10.022
+    },
+    {
+      "road": "N05",
+      "candidate_raw_s_m": [
+        0.0,
+        10.0
+      ],
+      "raw_m": 10.0
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        384.25,
+        394.01
+      ],
+      "raw_m": 9.76
+    },
+    {
+      "road": "E06",
+      "candidate_raw_s_m": [
+        0.0,
+        9.75
+      ],
+      "raw_m": 9.75
+    },
+    {
+      "road": "N01",
+      "candidate_raw_s_m": [
+        236.38,
+        246.0
+      ],
+      "raw_m": 9.62
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        511.0,
+        520.482
+      ],
+      "raw_m": 9.482
+    },
+    {
+      "road": "R403",
+      "candidate_raw_s_m": [
+        29.75,
+        39.153
+      ],
+      "raw_m": 9.403
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        38.75,
+        48.135
+      ],
+      "raw_m": 9.385
+    },
+    {
+      "road": "N04",
+      "candidate_raw_s_m": [
+        26.0,
+        35.0
+      ],
+      "raw_m": 9.0
+    },
+    {
+      "road": "N05",
+      "candidate_raw_s_m": [
+        139.0,
+        148.0
+      ],
+      "raw_m": 9.0
+    },
+    {
+      "road": "E02",
+      "candidate_raw_s_m": [
+        145.0,
+        153.68
+      ],
+      "raw_m": 8.68
+    },
+    {
+      "road": "E05",
+      "candidate_raw_s_m": [
+        104.75,
+        113.188
+      ],
+      "raw_m": 8.438
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        190.0,
+        198.0
+      ],
+      "raw_m": 8.0
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        280.0,
+        288.0
+      ],
+      "raw_m": 8.0
+    },
+    {
+      "road": "N01",
+      "candidate_raw_s_m": [
+        54.744,
+        62.615
+      ],
+      "raw_m": 7.871
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        52.135,
+        60.0
+      ],
+      "raw_m": 7.865
+    },
+    {
+      "road": "R402",
+      "candidate_raw_s_m": [
+        32.75,
+        40.25
+      ],
+      "raw_m": 7.5
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        157.514,
+        165.0
+      ],
+      "raw_m": 7.486
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        318.75,
+        326.169
+      ],
+      "raw_m": 7.419
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        178.644,
+        186.0
+      ],
+      "raw_m": 7.356
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        123.25,
+        130.519
+      ],
+      "raw_m": 7.269
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        116.648,
+        123.75
+      ],
+      "raw_m": 7.102
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        213.33,
+        220.25
+      ],
+      "raw_m": 6.92
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        21.187,
+        28.0
+      ],
+      "raw_m": 6.813
+    },
+    {
+      "road": "N08",
+      "candidate_raw_s_m": [
+        72.25,
+        79.014
+      ],
+      "raw_m": 6.764
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        271.0,
+        277.75
+      ],
+      "raw_m": 6.75
+    },
+    {
+      "road": "N12",
+      "candidate_raw_s_m": [
+        39.5,
+        46.25
+      ],
+      "raw_m": 6.75
+    },
+    {
+      "road": "N07",
+      "candidate_raw_s_m": [
+        72.0,
+        78.25
+      ],
+      "raw_m": 6.25
+    },
+    {
+      "road": "N01",
+      "candidate_raw_s_m": [
+        44.5,
+        50.744
+      ],
+      "raw_m": 6.244
+    },
+    {
+      "road": "R405",
+      "candidate_raw_s_m": [
+        67.75,
+        73.926
+      ],
+      "raw_m": 6.176
+    },
+    {
+      "road": "E02",
+      "candidate_raw_s_m": [
+        178.0,
+        184.152
+      ],
+      "raw_m": 6.152
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        203.25,
+        209.33
+      ],
+      "raw_m": 6.08
+    },
+    {
+      "road": "N06",
+      "candidate_raw_s_m": [
+        117.0,
+        123.0
+      ],
+      "raw_m": 6.0
+    },
+    {
+      "road": "E01",
+      "candidate_raw_s_m": [
+        140.25,
+        146.25
+      ],
+      "raw_m": 6.0
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        25.001,
+        31.0
+      ],
+      "raw_m": 5.999
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        261.022,
+        267.0
+      ],
+      "raw_m": 5.978
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        366.25,
+        372.169
+      ],
+      "raw_m": 5.919
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        202.0,
+        207.75
+      ],
+      "raw_m": 5.75
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        309.25,
+        315.0
+      ],
+      "raw_m": 5.75
+    },
+    {
+      "road": "N08",
+      "candidate_raw_s_m": [
+        12.429,
+        17.75
+      ],
+      "raw_m": 5.321
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        257.699,
+        263.0
+      ],
+      "raw_m": 5.301
+    },
+    {
+      "road": "E02",
+      "candidate_raw_s_m": [
+        17.0,
+        22.25
+      ],
+      "raw_m": 5.25
+    },
+    {
+      "road": "N04",
+      "candidate_raw_s_m": [
+        133.77,
+        139.0
+      ],
+      "raw_m": 5.23
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        423.939,
+        429.0
+      ],
+      "raw_m": 5.061
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        343.043,
+        348.0
+      ],
+      "raw_m": 4.957
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        250.894,
+        255.75
+      ],
+      "raw_m": 4.856
+    },
+    {
+      "road": "E05",
+      "candidate_raw_s_m": [
+        117.188,
+        122.0
+      ],
+      "raw_m": 4.812
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        253.5,
+        258.217
+      ],
+      "raw_m": 4.717
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        408.0,
+        412.5
+      ],
+      "raw_m": 4.5
+    },
+    {
+      "road": "E05",
+      "candidate_raw_s_m": [
+        8.0,
+        12.25
+      ],
+      "raw_m": 4.25
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        114.012,
+        118.0
+      ],
+      "raw_m": 3.988
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        132.0,
+        135.816
+      ],
+      "raw_m": 3.816
+    },
+    {
+      "road": "E01",
+      "candidate_raw_s_m": [
+        170.25,
+        173.973
+      ],
+      "raw_m": 3.723
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        176.5,
+        180.203
+      ],
+      "raw_m": 3.703
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        231.75,
+        234.894
+      ],
+      "raw_m": 3.144
+    },
+    {
+      "road": "N08",
+      "candidate_raw_s_m": [
+        163.0,
+        166.029
+      ],
+      "raw_m": 3.029
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        107.0,
+        110.012
+      ],
+      "raw_m": 3.012
+    },
+    {
+      "road": "N01",
+      "candidate_raw_s_m": [
+        0.0,
+        3.0
+      ],
+      "raw_m": 3.0
+    },
+    {
+      "road": "N01",
+      "candidate_raw_s_m": [
+        192.5,
+        195.5
+      ],
+      "raw_m": 3.0
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        16.75,
+        19.75
+      ],
+      "raw_m": 3.0
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        39.0,
+        42.0
+      ],
+      "raw_m": 3.0
+    },
+    {
+      "road": "E01",
+      "candidate_raw_s_m": [
+        151.25,
+        154.25
+      ],
+      "raw_m": 3.0
+    },
+    {
+      "road": "E05",
+      "candidate_raw_s_m": [
+        155.25,
+        158.25
+      ],
+      "raw_m": 3.0
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        268.25,
+        271.25
+      ],
+      "raw_m": 3.0
+    },
+    {
+      "road": "E02",
+      "candidate_raw_s_m": [
+        49.063,
+        52.0
+      ],
+      "raw_m": 2.937
+    },
+    {
+      "road": "N04",
+      "candidate_raw_s_m": [
+        165.0,
+        167.865
+      ],
+      "raw_m": 2.865
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        391.169,
+        394.0
+      ],
+      "raw_m": 2.831
+    },
+    {
+      "road": "E01",
+      "candidate_raw_s_m": [
+        49.4,
+        52.151
+      ],
+      "raw_m": 2.751
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        72.25,
+        75.0
+      ],
+      "raw_m": 2.75
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        217.25,
+        220.0
+      ],
+      "raw_m": 2.75
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        192.25,
+        195.0
+      ],
+      "raw_m": 2.75
+    },
+    {
+      "road": "N04",
+      "candidate_raw_s_m": [
+        65.0,
+        67.75
+      ],
+      "raw_m": 2.75
+    },
+    {
+      "road": "N04",
+      "candidate_raw_s_m": [
+        73.25,
+        76.0
+      ],
+      "raw_m": 2.75
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        239.0,
+        241.699
+      ],
+      "raw_m": 2.699
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        196.203,
+        198.75
+      ],
+      "raw_m": 2.547
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        345.0,
+        347.5
+      ],
+      "raw_m": 2.5
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        137.8,
+        140.25
+      ],
+      "raw_m": 2.45
+    },
+    {
+      "road": "N06",
+      "candidate_raw_s_m": [
+        108.303,
+        110.5
+      ],
+      "raw_m": 2.197
+    },
+    {
+      "road": "E02",
+      "candidate_raw_s_m": [
+        31.0,
+        33.063
+      ],
+      "raw_m": 2.063
+    },
+    {
+      "road": "N06",
+      "candidate_raw_s_m": [
+        90.25,
+        92.303
+      ],
+      "raw_m": 2.053
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        452.75,
+        454.8
+      ],
+      "raw_m": 2.05
+    },
+    {
+      "road": "N04",
+      "candidate_raw_s_m": [
+        14.999,
+        17.0
+      ],
+      "raw_m": 2.001
+    },
+    {
+      "road": "E02",
+      "candidate_raw_s_m": [
+        8.0,
+        10.0
+      ],
+      "raw_m": 2.0
+    },
+    {
+      "road": "R403",
+      "candidate_raw_s_m": [
+        8.0,
+        10.0
+      ],
+      "raw_m": 2.0
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        87.593,
+        89.5
+      ],
+      "raw_m": 1.907
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        98.75,
+        100.648
+      ],
+      "raw_m": 1.898
+    },
+    {
+      "road": "N01",
+      "candidate_raw_s_m": [
+        78.615,
+        80.5
+      ],
+      "raw_m": 1.885
+    },
+    {
+      "road": "R402",
+      "candidate_raw_s_m": [
+        44.75,
+        46.633
+      ],
+      "raw_m": 1.883
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        69.75,
+        71.593
+      ],
+      "raw_m": 1.843
+    },
+    {
+      "road": "E05",
+      "candidate_raw_s_m": [
+        95.945,
+        97.75
+      ],
+      "raw_m": 1.805
+    },
+    {
+      "road": "N02",
+      "candidate_raw_s_m": [
+        8.0,
+        9.75
+      ],
+      "raw_m": 1.75
+    },
+    {
+      "road": "N07",
+      "candidate_raw_s_m": [
+        101.5,
+        103.24
+      ],
+      "raw_m": 1.74
+    },
+    {
+      "road": "E04",
+      "candidate_raw_s_m": [
+        92.75,
+        94.449
+      ],
+      "raw_m": 1.699
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        151.816,
+        153.514
+      ],
+      "raw_m": 1.698
+    },
+    {
+      "road": "N01",
+      "candidate_raw_s_m": [
+        10.25,
+        11.673
+      ],
+      "raw_m": 1.423
+    },
+    {
+      "road": "N01",
+      "candidate_raw_s_m": [
+        211.0,
+        212.38
+      ],
+      "raw_m": 1.38
+    },
+    {
+      "road": "N01",
+      "candidate_raw_s_m": [
+        35.673,
+        37.0
+      ],
+      "raw_m": 1.327
+    },
+    {
+      "road": "E02",
+      "candidate_raw_s_m": [
+        169.68,
+        171.0
+      ],
+      "raw_m": 1.32
+    },
+    {
+      "road": "R401",
+      "candidate_raw_s_m": [
+        12.0,
+        13.25
+      ],
+      "raw_m": 1.25
+    },
+    {
+      "road": "E03",
+      "candidate_raw_s_m": [
+        15.999,
+        17.187
+      ],
+      "raw_m": 1.188
+    },
+    {
+      "road": "N04",
+      "candidate_raw_s_m": [
+        8.0,
+        8.637
+      ],
+      "raw_m": 0.637
+    },
+    {
+      "road": "N03",
+      "candidate_raw_s_m": [
+        319.0,
+        319.043
+      ],
+      "raw_m": 0.043
+    }
+  ],
+  "route_deficits": [
+    {
+      "road": "N01",
+      "road_class": "spine",
+      "survey_m": 258.294,
+      "old_public_m": 93.75,
+      "older_trial_delta_m": 18.25,
+      "heavy_delta_m": 22.75,
+      "followup_delta_m": 7.5,
+      "unique_tested_held_preview_m": 142.25,
+      "still_missing_m": 116.044,
+      "still_missing_inside_holds_m": 80.294,
+      "unbuilt_outside_chainage_holds_m": 35.75,
+      "merge_intervals_held_preview_s_m": [
+        [
+          3.0,
+          10.25
+        ],
+        [
+          37.0,
+          44.5
+        ],
+        [
+          80.5,
+          192.5
+        ],
+        [
+          195.5,
+          211.0
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            3.0
+          ],
+          "missing_m": 3.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              3.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            10.25,
+            37.0
+          ],
+          "missing_m": 26.75,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              11.673,
+              35.673
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              10.25,
+              11.673
+            ],
+            [
+              35.673,
+              37.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            44.5,
+            80.5
+          ],
+          "missing_m": 36.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              50.744,
+              54.744
+            ],
+            [
+              62.615,
+              78.615
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              44.5,
+              50.744
+            ],
+            [
+              54.744,
+              62.615
+            ],
+            [
+              78.615,
+              80.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            192.5,
+            195.5
+          ],
+          "missing_m": 3.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              192.5,
+              195.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            211.0,
+            258.294
+          ],
+          "missing_m": 47.294,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              212.38,
+              236.38
+            ],
+            [
+              246.0,
+              258.294
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              211.0,
+              212.38
+            ],
+            [
+              236.38,
+              246.0
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J01",
+          "nearest_station_m": 23.690297,
+          "profile_offset_m": 0.149775,
+          "opened": false
+        },
+        {
+          "id": "J02",
+          "nearest_station_m": 70.615,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J03",
+          "nearest_station_m": 224.414699,
+          "profile_offset_m": 0.218167,
+          "opened": false
+        },
+        {
+          "id": "J04",
+          "nearest_station_m": 258.294,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC10",
+        "PC38",
+        "PC43"
+      ]
+    },
+    {
+      "road": "N02",
+      "road_class": "spine",
+      "survey_m": 394.01,
+      "old_public_m": 154.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 62.0,
+      "followup_delta_m": 21.0,
+      "unique_tested_held_preview_m": 237.0,
+      "still_missing_m": 157.01,
+      "still_missing_inside_holds_m": 63.023,
+      "unbuilt_outside_chainage_holds_m": 93.987,
+      "merge_intervals_held_preview_s_m": [
+        [
+          9.75,
+          16.75
+        ],
+        [
+          19.75,
+          72.25
+        ],
+        [
+          75.0,
+          136.0
+        ],
+        [
+          207.75,
+          217.25
+        ],
+        [
+          220.0,
+          239.0
+        ],
+        [
+          263.0,
+          280.0
+        ],
+        [
+          288.0,
+          345.0
+        ],
+        [
+          347.5,
+          355.25
+        ],
+        [
+          378.0,
+          384.25
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            9.75
+          ],
+          "missing_m": 9.75,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              8.0,
+              9.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            16.75,
+            19.75
+          ],
+          "missing_m": 3.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              16.75,
+              19.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            72.25,
+            75.0
+          ],
+          "missing_m": 2.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              72.25,
+              75.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            136.0,
+            207.75
+          ],
+          "missing_m": 71.75,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              147.621,
+              178.644
+            ],
+            [
+              186.0,
+              190.0
+            ],
+            [
+              198.0,
+              202.0
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              136.0,
+              147.621
+            ],
+            [
+              178.644,
+              186.0
+            ],
+            [
+              190.0,
+              198.0
+            ],
+            [
+              202.0,
+              207.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            217.25,
+            220.0
+          ],
+          "missing_m": 2.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              217.25,
+              220.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            239.0,
+            263.0
+          ],
+          "missing_m": 24.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              241.699,
+              257.699
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              239.0,
+              241.699
+            ],
+            [
+              257.699,
+              263.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            280.0,
+            288.0
+          ],
+          "missing_m": 8.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              280.0,
+              288.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            345.0,
+            347.5
+          ],
+          "missing_m": 2.5,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              345.0,
+              347.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            355.25,
+            378.0
+          ],
+          "missing_m": 22.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              355.25,
+              378.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            384.25,
+            394.01
+          ],
+          "missing_m": 9.76,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              384.25,
+              394.01
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J04",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J05",
+          "nearest_station_m": 249.699222,
+          "profile_offset_m": 0.011257,
+          "opened": false
+        },
+        {
+          "id": "J06",
+          "nearest_station_m": 159.621681,
+          "profile_offset_m": 0.000456,
+          "opened": false
+        },
+        {
+          "id": "J07",
+          "nearest_station_m": 394.01,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J15",
+          "nearest_station_m": 166.644344,
+          "profile_offset_m": 0.178575,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC12",
+        "PC19",
+        "PC29",
+        "PC37"
+      ]
+    },
+    {
+      "road": "N03",
+      "road_class": "spine",
+      "survey_m": 550.872,
+      "old_public_m": 244.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 35.25,
+      "followup_delta_m": 9.0,
+      "unique_tested_held_preview_m": 288.25,
+      "still_missing_m": 262.622,
+      "still_missing_inside_holds_m": 104.0,
+      "unbuilt_outside_chainage_holds_m": 158.622,
+      "merge_intervals_held_preview_s_m": [
+        [
+          31.0,
+          39.0
+        ],
+        [
+          42.0,
+          107.0
+        ],
+        [
+          118.0,
+          132.0
+        ],
+        [
+          165.0,
+          192.25
+        ],
+        [
+          195.0,
+          247.0
+        ],
+        [
+          277.75,
+          286.75
+        ],
+        [
+          299.25,
+          309.25
+        ],
+        [
+          348.0,
+          384.0
+        ],
+        [
+          429.0,
+          496.0
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            31.0
+          ],
+          "missing_m": 31.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              8.0
+            ],
+            [
+              21.001,
+              25.001
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              8.0,
+              21.001
+            ],
+            [
+              25.001,
+              31.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            39.0,
+            42.0
+          ],
+          "missing_m": 3.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              39.0,
+              42.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            107.0,
+            118.0
+          ],
+          "missing_m": 11.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              110.012,
+              114.012
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              107.0,
+              110.012
+            ],
+            [
+              114.012,
+              118.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            132.0,
+            165.0
+          ],
+          "missing_m": 33.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              135.816,
+              151.816
+            ],
+            [
+              153.514,
+              157.514
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              132.0,
+              135.816
+            ],
+            [
+              151.816,
+              153.514
+            ],
+            [
+              157.514,
+              165.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            192.25,
+            195.0
+          ],
+          "missing_m": 2.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              192.25,
+              195.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            247.0,
+            277.75
+          ],
+          "missing_m": 30.75,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              257.022,
+              261.022
+            ],
+            [
+              267.0,
+              271.0
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              247.0,
+              257.022
+            ],
+            [
+              261.022,
+              267.0
+            ],
+            [
+              271.0,
+              277.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            286.75,
+            299.25
+          ],
+          "missing_m": 12.5,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              286.75,
+              299.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            309.25,
+            348.0
+          ],
+          "missing_m": 38.75,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              315.0,
+              319.0
+            ],
+            [
+              319.043,
+              343.043
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              309.25,
+              315.0
+            ],
+            [
+              319.0,
+              319.043
+            ],
+            [
+              343.043,
+              348.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            384.0,
+            429.0
+          ],
+          "missing_m": 45.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              399.939,
+              423.939
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              384.0,
+              399.939
+            ],
+            [
+              423.939,
+              429.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            496.0,
+            550.872
+          ],
+          "missing_m": 54.872,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              507.0,
+              511.0
+            ],
+            [
+              520.482,
+              524.482
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              496.0,
+              507.0
+            ],
+            [
+              511.0,
+              520.482
+            ],
+            [
+              524.482,
+              550.872
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J04",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J08",
+          "nearest_station_m": 411.930469,
+          "profile_offset_m": 0.301801,
+          "opened": false
+        },
+        {
+          "id": "J09",
+          "nearest_station_m": 331.042262,
+          "profile_offset_m": 0.08975,
+          "opened": false
+        },
+        {
+          "id": "J10",
+          "nearest_station_m": 143.832221,
+          "profile_offset_m": 0.236516,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC11",
+        "PC21",
+        "PC22",
+        "PC23",
+        "PC25",
+        "PC27",
+        "PC31",
+        "PC47"
+      ]
+    },
+    {
+      "road": "N04",
+      "road_class": "connector",
+      "survey_m": 179.865,
+      "old_public_m": 99.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 5.5,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 104.5,
+      "still_missing_m": 75.365,
+      "still_missing_inside_holds_m": 30.362,
+      "unbuilt_outside_chainage_holds_m": 45.003,
+      "merge_intervals_held_preview_s_m": [
+        [
+          17.0,
+          26.0
+        ],
+        [
+          35.0,
+          65.0
+        ],
+        [
+          67.75,
+          73.25
+        ],
+        [
+          76.0,
+          110.0
+        ],
+        [
+          139.0,
+          165.0
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            17.0
+          ],
+          "missing_m": 17.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              8.0
+            ],
+            [
+              8.637,
+              14.999
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              8.0,
+              8.637
+            ],
+            [
+              14.999,
+              17.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            26.0,
+            35.0
+          ],
+          "missing_m": 9.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              26.0,
+              35.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            65.0,
+            67.75
+          ],
+          "missing_m": 2.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              65.0,
+              67.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            73.25,
+            76.0
+          ],
+          "missing_m": 2.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              73.25,
+              76.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            110.0,
+            139.0
+          ],
+          "missing_m": 29.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              129.77,
+              133.77
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              110.0,
+              129.77
+            ],
+            [
+              133.77,
+              139.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            165.0,
+            179.865
+          ],
+          "missing_m": 14.865,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              167.865,
+              179.865
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              165.0,
+              167.865
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J05",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J08",
+          "nearest_station_m": 179.865,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC20",
+        "PC26",
+        "PC30"
+      ]
+    },
+    {
+      "road": "N05",
+      "road_class": "connector",
+      "survey_m": 187.355,
+      "old_public_m": 21.75,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 56.75,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 78.5,
+      "still_missing_m": 108.855,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 108.855,
+      "merge_intervals_held_preview_s_m": [
+        [
+          10.0,
+          22.25
+        ],
+        [
+          47.75,
+          69.5
+        ],
+        [
+          92.25,
+          101.0
+        ],
+        [
+          121.25,
+          139.0
+        ],
+        [
+          148.0,
+          158.0
+        ],
+        [
+          169.0,
+          177.0
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            10.0
+          ],
+          "missing_m": 10.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              10.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            22.25,
+            47.75
+          ],
+          "missing_m": 25.5,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              22.25,
+              47.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            69.5,
+            92.25
+          ],
+          "missing_m": 22.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              69.5,
+              92.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            101.0,
+            121.25
+          ],
+          "missing_m": 20.25,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              101.0,
+              121.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            139.0,
+            148.0
+          ],
+          "missing_m": 9.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              139.0,
+              148.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            158.0,
+            169.0
+          ],
+          "missing_m": 11.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              158.0,
+              169.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            177.0,
+            187.355
+          ],
+          "missing_m": 10.355,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              177.0,
+              187.355
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J02",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J11",
+          "nearest_station_m": 187.355,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J12",
+          "nearest_station_m": 79.627852,
+          "profile_offset_m": 4.8e-05,
+          "opened": false
+        },
+        {
+          "id": "J13",
+          "nearest_station_m": 111.139222,
+          "profile_offset_m": 0.000253,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC01",
+        "PC28",
+        "PC48"
+      ]
+    },
+    {
+      "road": "N06",
+      "road_class": "connector",
+      "survey_m": 201.357,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 15.0,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 15.0,
+      "still_missing_m": 186.357,
+      "still_missing_inside_holds_m": 59.357,
+      "unbuilt_outside_chainage_holds_m": 127.0,
+      "merge_intervals_held_preview_s_m": [
+        [
+          81.75,
+          90.25
+        ],
+        [
+          110.5,
+          117.0
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            81.75
+          ],
+          "missing_m": 81.75,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              12.0
+            ],
+            [
+              24.0,
+              28.0
+            ],
+            [
+              61.497,
+              65.497
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              12.0,
+              24.0
+            ],
+            [
+              28.0,
+              61.497
+            ],
+            [
+              65.497,
+              81.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            90.25,
+            110.5
+          ],
+          "missing_m": 20.25,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              92.303,
+              108.303
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              90.25,
+              92.303
+            ],
+            [
+              108.303,
+              110.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            117.0,
+            201.357
+          ],
+          "missing_m": 84.357,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              123.0,
+              127.0
+            ],
+            [
+              138.0,
+              142.0
+            ],
+            [
+              186.0,
+              201.357
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              117.0,
+              123.0
+            ],
+            [
+              127.0,
+              138.0
+            ],
+            [
+              142.0,
+              186.0
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J03",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J14",
+          "nearest_station_m": 100.302748,
+          "profile_offset_m": 0.013846,
+          "opened": false
+        },
+        {
+          "id": "J15",
+          "nearest_station_m": 201.357,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC08",
+        "PC09",
+        "PC13",
+        "PC14",
+        "PC15"
+      ]
+    },
+    {
+      "road": "N07",
+      "road_class": "connector",
+      "survey_m": 103.24,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 79.0,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 79.0,
+      "still_missing_m": 24.24,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 24.24,
+      "merge_intervals_held_preview_s_m": [
+        [
+          16.25,
+          72.0
+        ],
+        [
+          78.25,
+          101.5
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            16.25
+          ],
+          "missing_m": 16.25,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              16.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            72.0,
+            78.25
+          ],
+          "missing_m": 6.25,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              72.0,
+              78.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            101.5,
+            103.24
+          ],
+          "missing_m": 1.74,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              101.5,
+              103.24
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J14",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC07"
+      ]
+    },
+    {
+      "road": "N08",
+      "road_class": "connector",
+      "survey_m": 178.029,
+      "old_public_m": 49.25,
+      "older_trial_delta_m": 5.25,
+      "heavy_delta_m": 25.75,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 80.25,
+      "still_missing_m": 97.779,
+      "still_missing_inside_holds_m": 32.429,
+      "unbuilt_outside_chainage_holds_m": 65.35,
+      "merge_intervals_held_preview_s_m": [
+        [
+          17.75,
+          72.25
+        ],
+        [
+          93.5,
+          119.25
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            17.75
+          ],
+          "missing_m": 17.75,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              12.429
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              12.429,
+              17.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            72.25,
+            93.5
+          ],
+          "missing_m": 21.25,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              79.014,
+              83.014
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              72.25,
+              79.014
+            ],
+            [
+              83.014,
+              93.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            119.25,
+            178.029
+          ],
+          "missing_m": 58.779,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              159.0,
+              163.0
+            ],
+            [
+              166.029,
+              178.029
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              119.25,
+              159.0
+            ],
+            [
+              163.0,
+              166.029
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J06",
+          "nearest_station_m": 0.429174,
+          "profile_offset_m": 6.9e-05,
+          "opened": false
+        },
+        {
+          "id": "J09",
+          "nearest_station_m": 178.029,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC24",
+        "PC49"
+      ]
+    },
+    {
+      "road": "N10",
+      "road_class": "connector",
+      "survey_m": 33.75,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 0.0,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 0.0,
+      "still_missing_m": 33.75,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 33.75,
+      "merge_intervals_held_preview_s_m": [],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            33.75
+          ],
+          "missing_m": 33.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              33.75
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J12",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.02,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": []
+    },
+    {
+      "road": "N11",
+      "road_class": "connector",
+      "survey_m": 12.5,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 0.0,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 0.0,
+      "still_missing_m": 12.5,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 12.5,
+      "merge_intervals_held_preview_s_m": [],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            12.5
+          ],
+          "missing_m": 12.5,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              12.5
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J13",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.075,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC51"
+      ]
+    },
+    {
+      "road": "N12",
+      "road_class": "connector",
+      "survey_m": 85.426,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 39.5,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 39.5,
+      "still_missing_m": 45.926,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 45.926,
+      "merge_intervals_held_preview_s_m": [
+        [
+          16.75,
+          39.5
+        ],
+        [
+          46.25,
+          63.0
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            16.75
+          ],
+          "missing_m": 16.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              16.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            39.5,
+            46.25
+          ],
+          "missing_m": 6.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              39.5,
+              46.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            63.0,
+            85.426
+          ],
+          "missing_m": 22.426,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              63.0,
+              85.426
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J08",
+          "nearest_station_m": 85.426,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J09",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": []
+    },
+    {
+      "road": "E01",
+      "road_class": "spine",
+      "survey_m": 181.973,
+      "old_public_m": 46.4,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 43.75,
+      "followup_delta_m": 5.0,
+      "unique_tested_held_preview_m": 95.15,
+      "still_missing_m": 86.823,
+      "still_missing_inside_holds_m": 14.243,
+      "unbuilt_outside_chainage_holds_m": 72.58,
+      "merge_intervals_held_preview_s_m": [
+        [
+          19.0,
+          49.4
+        ],
+        [
+          96.5,
+          140.25
+        ],
+        [
+          146.25,
+          151.25
+        ],
+        [
+          154.25,
+          170.25
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            19.0
+          ],
+          "missing_m": 19.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              19.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            49.4,
+            96.5
+          ],
+          "missing_m": 47.1,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              52.151,
+              58.394
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              49.4,
+              52.151
+            ],
+            [
+              58.394,
+              96.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            140.25,
+            146.25
+          ],
+          "missing_m": 6.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              140.25,
+              146.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            151.25,
+            154.25
+          ],
+          "missing_m": 3.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              151.25,
+              154.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            170.25,
+            181.973
+          ],
+          "missing_m": 11.723,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              173.973,
+              181.973
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              170.25,
+              173.973
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J11",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J16",
+          "nearest_station_m": 181.973,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC02",
+        "PC06",
+        "PC32"
+      ]
+    },
+    {
+      "road": "E02",
+      "road_class": "connector",
+      "survey_m": 184.152,
+      "old_public_m": 76.0,
+      "older_trial_delta_m": 17.0,
+      "heavy_delta_m": 15.75,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 108.75,
+      "still_missing_m": 75.402,
+      "still_missing_inside_holds_m": 47.0,
+      "unbuilt_outside_chainage_holds_m": 28.402,
+      "merge_intervals_held_preview_s_m": [
+        [
+          10.0,
+          17.0
+        ],
+        [
+          22.25,
+          31.0
+        ],
+        [
+          52.0,
+          145.0
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            10.0
+          ],
+          "missing_m": 10.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              8.0,
+              10.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            17.0,
+            22.25
+          ],
+          "missing_m": 5.25,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              17.0,
+              22.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            31.0,
+            52.0
+          ],
+          "missing_m": 21.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              33.063,
+              49.063
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              31.0,
+              33.063
+            ],
+            [
+              49.063,
+              52.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            145.0,
+            184.152
+          ],
+          "missing_m": 39.152,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              153.68,
+              169.68
+            ],
+            [
+              171.0,
+              178.0
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              145.0,
+              153.68
+            ],
+            [
+              169.68,
+              171.0
+            ],
+            [
+              178.0,
+              184.152
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J07",
+          "nearest_station_m": 184.152,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J16",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J17",
+          "nearest_station_m": 41.010117,
+          "profile_offset_m": 0.380804,
+          "opened": false
+        },
+        {
+          "id": "J18",
+          "nearest_station_m": 161.678809,
+          "profile_offset_m": 0.069891,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC03",
+        "PC35"
+      ]
+    },
+    {
+      "road": "E03",
+      "road_class": "spine",
+      "survey_m": 266.217,
+      "old_public_m": 136.25,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 19.25,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 155.5,
+      "still_missing_m": 110.717,
+      "still_missing_inside_holds_m": 67.28,
+      "unbuilt_outside_chainage_holds_m": 43.437,
+      "merge_intervals_held_preview_s_m": [
+        [
+          28.0,
+          69.75
+        ],
+        [
+          89.5,
+          123.25
+        ],
+        [
+          140.25,
+          176.5
+        ],
+        [
+          198.75,
+          223.25
+        ],
+        [
+          234.25,
+          253.5
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            28.0
+          ],
+          "missing_m": 28.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              15.999
+            ],
+            [
+              17.187,
+              21.187
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              15.999,
+              17.187
+            ],
+            [
+              21.187,
+              28.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            69.75,
+            89.5
+          ],
+          "missing_m": 19.75,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              71.593,
+              87.593
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              69.75,
+              71.593
+            ],
+            [
+              87.593,
+              89.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            123.25,
+            140.25
+          ],
+          "missing_m": 17.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              130.519,
+              137.8
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              123.25,
+              130.519
+            ],
+            [
+              137.8,
+              140.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            176.5,
+            198.75
+          ],
+          "missing_m": 22.25,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              180.203,
+              196.203
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              176.5,
+              180.203
+            ],
+            [
+              196.203,
+              198.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            223.25,
+            234.25
+          ],
+          "missing_m": 11.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              223.25,
+              234.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            253.5,
+            266.217
+          ],
+          "missing_m": 12.717,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              258.217,
+              266.217
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              253.5,
+              258.217
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J15",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J17",
+          "nearest_station_m": 266.217,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J19",
+          "nearest_station_m": 79.594337,
+          "profile_offset_m": 0.037383,
+          "opened": false
+        },
+        {
+          "id": "J20",
+          "nearest_station_m": 188.208937,
+          "profile_offset_m": 0.216138,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC05",
+        "PC16",
+        "PC17",
+        "PC33"
+      ]
+    },
+    {
+      "road": "E04",
+      "road_class": "connector",
+      "survey_m": 94.449,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 37.0,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 37.0,
+      "still_missing_m": 57.449,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 57.449,
+      "merge_intervals_held_preview_s_m": [
+        [
+          20.5,
+          41.25
+        ],
+        [
+          76.5,
+          92.75
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            20.5
+          ],
+          "missing_m": 20.5,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              20.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            41.25,
+            76.5
+          ],
+          "missing_m": 35.25,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              41.25,
+              76.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            92.75,
+            94.449
+          ],
+          "missing_m": 1.699,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              92.75,
+              94.449
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J16",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": []
+    },
+    {
+      "road": "E05",
+      "road_class": "connector",
+      "survey_m": 189.9,
+      "old_public_m": 48.75,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 12.25,
+      "followup_delta_m": 7.0,
+      "unique_tested_held_preview_m": 68.0,
+      "still_missing_m": 121.9,
+      "still_missing_inside_holds_m": 47.071,
+      "unbuilt_outside_chainage_holds_m": 74.829,
+      "merge_intervals_held_preview_s_m": [
+        [
+          12.25,
+          27.75
+        ],
+        [
+          97.75,
+          104.75
+        ],
+        [
+          122.0,
+          155.25
+        ],
+        [
+          158.25,
+          170.5
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            12.25
+          ],
+          "missing_m": 12.25,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              8.0,
+              12.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            27.75,
+            97.75
+          ],
+          "missing_m": 70.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              38.983,
+              42.983
+            ],
+            [
+              62.21,
+              66.21
+            ],
+            [
+              76.874,
+              95.945
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              27.75,
+              38.983
+            ],
+            [
+              42.983,
+              62.21
+            ],
+            [
+              66.21,
+              76.874
+            ],
+            [
+              95.945,
+              97.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            104.75,
+            122.0
+          ],
+          "missing_m": 17.25,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              113.188,
+              117.188
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              104.75,
+              113.188
+            ],
+            [
+              117.188,
+              122.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            155.25,
+            158.25
+          ],
+          "missing_m": 3.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              155.25,
+              158.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            170.5,
+            189.9
+          ],
+          "missing_m": 19.4,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              181.9,
+              189.9
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              170.5,
+              181.9
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J18",
+          "nearest_station_m": 189.9,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J19",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J21",
+          "nearest_station_m": 87.960031,
+          "profile_offset_m": 0.444208,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC04",
+        "PC18",
+        "PC34",
+        "PC50"
+      ]
+    },
+    {
+      "road": "E06",
+      "road_class": "connector",
+      "survey_m": 65.798,
+      "old_public_m": 26.75,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 0.0,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 26.75,
+      "still_missing_m": 39.048,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 39.048,
+      "merge_intervals_held_preview_s_m": [
+        [
+          9.75,
+          36.5
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            9.75
+          ],
+          "missing_m": 9.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              9.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            36.5,
+            65.798
+          ],
+          "missing_m": 29.298,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              36.5,
+              65.798
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J20",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J21",
+          "nearest_station_m": 65.798,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": []
+    },
+    {
+      "road": "R401",
+      "road_class": "spine",
+      "survey_m": 462.8,
+      "old_public_m": 178.75,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 72.0,
+      "followup_delta_m": 6.25,
+      "unique_tested_held_preview_m": 257.0,
+      "still_missing_m": 205.8,
+      "still_missing_inside_holds_m": 95.0,
+      "unbuilt_outside_chainage_holds_m": 110.8,
+      "merge_intervals_held_preview_s_m": [
+        [
+          13.25,
+          38.75
+        ],
+        [
+          60.0,
+          70.5
+        ],
+        [
+          89.25,
+          98.75
+        ],
+        [
+          123.75,
+          203.25
+        ],
+        [
+          220.25,
+          231.75
+        ],
+        [
+          255.75,
+          268.25
+        ],
+        [
+          271.25,
+          318.75
+        ],
+        [
+          360.0,
+          366.25
+        ],
+        [
+          394.0,
+          408.0
+        ],
+        [
+          412.5,
+          452.75
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            13.25
+          ],
+          "missing_m": 13.25,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              12.0
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              12.0,
+              13.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            38.75,
+            60.0
+          ],
+          "missing_m": 21.25,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              48.135,
+              52.135
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              38.75,
+              48.135
+            ],
+            [
+              52.135,
+              60.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            70.5,
+            89.25
+          ],
+          "missing_m": 18.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              70.5,
+              89.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            98.75,
+            123.75
+          ],
+          "missing_m": 25.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              100.648,
+              116.648
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              98.75,
+              100.648
+            ],
+            [
+              116.648,
+              123.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            203.25,
+            220.25
+          ],
+          "missing_m": 17.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              209.33,
+              213.33
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              203.25,
+              209.33
+            ],
+            [
+              213.33,
+              220.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            231.75,
+            255.75
+          ],
+          "missing_m": 24.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              234.894,
+              250.894
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              231.75,
+              234.894
+            ],
+            [
+              250.894,
+              255.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            268.25,
+            271.25
+          ],
+          "missing_m": 3.0,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              268.25,
+              271.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            318.75,
+            360.0
+          ],
+          "missing_m": 41.25,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              326.169,
+              342.169
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              318.75,
+              326.169
+            ],
+            [
+              342.169,
+              360.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            366.25,
+            394.0
+          ],
+          "missing_m": 27.75,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              372.169,
+              391.169
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              366.25,
+              372.169
+            ],
+            [
+              391.169,
+              394.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            408.0,
+            412.5
+          ],
+          "missing_m": 4.5,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              408.0,
+              412.5
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            452.75,
+            462.8
+          ],
+          "missing_m": 10.05,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              454.8,
+              462.8
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              452.75,
+              454.8
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J01",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 3.94574,
+          "opened": false
+        },
+        {
+          "id": "J10",
+          "nearest_station_m": 462.8,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J22",
+          "nearest_station_m": 108.648274,
+          "profile_offset_m": 0.009454,
+          "opened": false
+        },
+        {
+          "id": "J23",
+          "nearest_station_m": 242.895915,
+          "profile_offset_m": 0.188525,
+          "opened": false
+        },
+        {
+          "id": "J24",
+          "nearest_station_m": 383.20325,
+          "profile_offset_m": 0.532253,
+          "opened": false
+        },
+        {
+          "id": "J25",
+          "nearest_station_m": 334.169949,
+          "profile_offset_m": 0.045055,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC39",
+        "PC41",
+        "PC46"
+      ]
+    },
+    {
+      "road": "R402",
+      "road_class": "connector",
+      "survey_m": 46.633,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 13.5,
+      "followup_delta_m": 4.5,
+      "unique_tested_held_preview_m": 18.0,
+      "still_missing_m": 28.633,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 28.633,
+      "merge_intervals_held_preview_s_m": [
+        [
+          19.25,
+          32.75
+        ],
+        [
+          40.25,
+          44.75
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            19.25
+          ],
+          "missing_m": 19.25,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              19.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            32.75,
+            40.25
+          ],
+          "missing_m": 7.5,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              32.75,
+              40.25
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            44.75,
+            46.633
+          ],
+          "missing_m": 1.883,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              44.75,
+              46.633
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J22",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC36",
+        "PC40"
+      ]
+    },
+    {
+      "road": "R403",
+      "road_class": "connector",
+      "survey_m": 54.251,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 19.75,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 19.75,
+      "still_missing_m": 34.501,
+      "still_missing_inside_holds_m": 23.098,
+      "unbuilt_outside_chainage_holds_m": 11.403,
+      "merge_intervals_held_preview_s_m": [
+        [
+          10.0,
+          29.75
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            10.0
+          ],
+          "missing_m": 10.0,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              8.0,
+              10.0
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            29.75,
+            54.251
+          ],
+          "missing_m": 24.501,
+          "classification": "discontinuous_hold_and_nonhold",
+          "currently_unbuilt_hold_parts_s_m": [
+            [
+              39.153,
+              54.251
+            ]
+          ],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              29.75,
+              39.153
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J03",
+          "nearest_station_m": 54.251,
+          "profile_offset_m": 0.0,
+          "opened": false
+        },
+        {
+          "id": "J23",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC42"
+      ]
+    },
+    {
+      "road": "R404",
+      "road_class": "connector",
+      "survey_m": 28.21,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 0.0,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 0.0,
+      "still_missing_m": 28.21,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 28.21,
+      "merge_intervals_held_preview_s_m": [],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            28.21
+          ],
+          "missing_m": 28.21,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              28.21
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J24",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC52"
+      ]
+    },
+    {
+      "road": "R405",
+      "road_class": "connector",
+      "survey_m": 73.926,
+      "old_public_m": 0.0,
+      "older_trial_delta_m": 0.0,
+      "heavy_delta_m": 10.0,
+      "followup_delta_m": 0.0,
+      "unique_tested_held_preview_m": 10.0,
+      "still_missing_m": 63.926,
+      "still_missing_inside_holds_m": 0.0,
+      "unbuilt_outside_chainage_holds_m": 63.926,
+      "merge_intervals_held_preview_s_m": [
+        [
+          57.75,
+          67.75
+        ]
+      ],
+      "unbuilt_intervals": [
+        {
+          "gap_s_m": [
+            0.0,
+            57.75
+          ],
+          "missing_m": 57.75,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              0.0,
+              57.75
+            ]
+          ]
+        },
+        {
+          "gap_s_m": [
+            67.75,
+            73.926
+          ],
+          "missing_m": 6.176,
+          "classification": "needs_independent_clearance",
+          "currently_unbuilt_hold_parts_s_m": [],
+          "outside_chainage_hold_parts_s_m": [
+            [
+              67.75,
+              73.926
+            ]
+          ]
+        }
+      ],
+      "held_junctions": [
+        {
+          "id": "J25",
+          "nearest_station_m": 0.0,
+          "profile_offset_m": 0.0,
+          "opened": false
+        }
+      ],
+      "planned_crossing_ids": [
+        "PC44",
+        "PC45"
+      ]
+    }
+  ],
+  "fresh_closed_geometry_candidates": {
+    "raw_variants": 0,
+    "metres_union": 0.0,
+    "simultaneous_greedy_m": 0,
+    "simultaneous_greedy_one_or_more_walk_m": 0,
+    "picks": [],
+    "picks_with_walk": [],
+    "primary_work": [
+      {
+        "road": "R405",
+        "raw_s_m": [
+          0.0,
+          57.75
+        ],
+        "raw_m": 57.75,
+        "main_reserve_ids_nearest_m": {
+          "R401": 14.935,
+          "K5-07": 8.961,
+          "K5-06": 8.961,
+          "J25": 8.463,
+          "PC44:1": 7.468,
+          "PC45:1": 4.481,
+          "HEAVY:R405RepairTerraceApproach": 1.991,
+          "clear_raw_cells": 1.494,
+          "HEAVY:ReserveR401Spur": 0.996
+        },
+        "major_overlapping_reserve_ids_m": {
+          "R401": 23.399,
+          "PC45:1": 17.922,
+          "PC44:1": 17.922,
+          "K5-06": 10.953,
+          "K5-07": 8.961
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N06",
+        "raw_s_m": [
+          142.0,
+          186.0
+        ],
+        "raw_m": 44.0,
+        "main_reserve_ids_nearest_m": {
+          "K3-16": 30.5,
+          "PC15:1": 8.5,
+          "clear_raw_cells": 4.5,
+          "invalid_curve": 0.5
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-16": 31.0,
+          "PC15:1": 8.5,
+          "PC14:1": 4.5,
+          "L-N06-06": 3.0,
+          "ACC-B10": 2.0
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N08",
+        "raw_s_m": [
+          119.25,
+          159.0
+        ],
+        "raw_m": 39.75,
+        "main_reserve_ids_nearest_m": {
+          "K3-22": 31.303,
+          "K3-23": 6.459,
+          "HEAVY:NorthN08S09350": 1.988
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-23": 38.259,
+          "K5-12": 38.259,
+          "K3-22": 33.291,
+          "PC24:1": 4.472,
+          "PC24:2": 4.472
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "E01",
+        "raw_s_m": [
+          58.394,
+          96.5
+        ],
+        "raw_m": 38.106,
+        "main_reserve_ids_nearest_m": {
+          "K3-04": 26.229,
+          "PC06:1": 3.959,
+          "ACC-B16": 1.98,
+          "ACC-B20": 1.98,
+          "HEAVY:E01Middle": 1.98,
+          "W6-B20": 1.485,
+          "K3-09": 0.495
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-04": 33.652,
+          "W6-B20": 9.403,
+          "PC06:1": 4.949,
+          "PC32:1": 2.969,
+          "W6-B16": 2.969
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "E04",
+        "raw_s_m": [
+          41.25,
+          76.5
+        ],
+        "raw_m": 35.25,
+        "main_reserve_ids_nearest_m": {
+          "K3-04": 19.363,
+          "K3-05": 8.937,
+          "HEAVY:E04Lower": 1.986,
+          "HEAVY:E04Upper": 1.986,
+          "W6-B18": 0.993,
+          "ACC-B18": 0.993,
+          "invalid_curve": 0.993
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-04": 21.349,
+          "K3-05": 10.923,
+          "W6-B18": 2.482,
+          "HEAVY:E04Lower": 1.986,
+          "ACC-B18": 1.986
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N10",
+        "raw_s_m": [
+          0.0,
+          33.75
+        ],
+        "raw_m": 33.75,
+        "main_reserve_ids_nearest_m": {
+          "P01": 25.312,
+          "J12": 8.437
+        },
+        "major_overlapping_reserve_ids_m": {
+          "W6-B02": 33.75,
+          "P01": 25.809,
+          "J12": 8.437,
+          "P01-44": 5.956,
+          "N05": 3.474
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N06",
+        "raw_s_m": [
+          28.0,
+          61.497
+        ],
+        "raw_m": 33.497,
+        "main_reserve_ids_nearest_m": {
+          "K3-12": 18.998,
+          "K3-13": 14.499
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-13": 33.497,
+          "K3-12": 20.498,
+          "PC08:1": 4.5,
+          "PC09:1": 4.5,
+          "L-N06-02": 3.0
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "E06",
+        "raw_s_m": [
+          36.5,
+          65.798
+        ],
+        "raw_m": 29.298,
+        "main_reserve_ids_nearest_m": {
+          "P72": 11.421,
+          "P72-D": 5.959,
+          "J21": 4.469,
+          "E05": 3.973,
+          "clear_raw_cells": 3.476
+        },
+        "major_overlapping_reserve_ids_m": {
+          "P72": 18.373,
+          "J21": 8.442,
+          "P72-D": 6.455,
+          "E05": 3.973
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "R404",
+        "raw_s_m": [
+          0.0,
+          28.21
+        ],
+        "raw_m": 28.21,
+        "main_reserve_ids_nearest_m": {
+          "J24": 8.414,
+          "K7-02": 6.929,
+          "PC52:1": 5.939,
+          "clear_raw_cells": 4.454,
+          "P06": 2.475
+        },
+        "major_overlapping_reserve_ids_m": {
+          "PC52:1": 15.837,
+          "J24": 8.414,
+          "K7-02": 7.919,
+          "R401": 4.454,
+          "X71-058": 2.969
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N03",
+        "raw_s_m": [
+          524.482,
+          550.872
+        ],
+        "raw_m": 26.39,
+        "main_reserve_ids_nearest_m": {
+          "K3-25": 19.419,
+          "PC31:1": 3.485,
+          "K7-03": 1.992,
+          "W3-07": 1.494
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-25": 19.917,
+          "W3-07": 15.436,
+          "PC31:1": 5.477,
+          "Y06": 3.983,
+          "K7-03": 3.485
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N05",
+        "raw_s_m": [
+          22.25,
+          47.75
+        ],
+        "raw_m": 25.5,
+        "main_reserve_ids_nearest_m": {
+          "K3-01": 11.5,
+          "PC01:1": 6.5,
+          "clear_raw_cells": 3.0,
+          "PC28:1": 2.5,
+          "HEAVY:N05CampusSouthEdge": 2.0
+        },
+        "major_overlapping_reserve_ids_m": {
+          "PC01:1": 18.0,
+          "PC28:1": 13.5,
+          "K3-01": 12.5,
+          "W3-01": 5.0,
+          "K5-01": 4.0
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N02",
+        "raw_s_m": [
+          355.25,
+          378.0
+        ],
+        "raw_m": 22.75,
+        "main_reserve_ids_nearest_m": {
+          "K3-20": 16.815,
+          "L-N02-13": 2.473,
+          "HEAVY:NorthServiceN02S34750": 1.978,
+          "HEAVY:NorthServiceN02S37800": 1.484
+        },
+        "major_overlapping_reserve_ids_m": {
+          "K3-20": 19.288,
+          "L-N02-13": 2.473,
+          "HEAVY:NorthServiceN02S34750": 1.978,
+          "HEAVY:NorthServiceN02S37800": 1.978
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N05",
+        "raw_s_m": [
+          69.5,
+          92.25
+        ],
+        "raw_m": 22.75,
+        "main_reserve_ids_nearest_m": {
+          "J12": 16.815,
+          "PC48:1": 2.967,
+          "clear_raw_cells": 1.484,
+          "HEAVY:N05CampusMidApproach": 1.484
+        },
+        "major_overlapping_reserve_ids_m": {
+          "J12": 17.31,
+          "PC48:1": 13.353,
+          "N10": 6.429,
+          "W6-B02": 4.451,
+          "X71-054": 2.967
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      },
+      {
+        "road": "N12",
+        "raw_s_m": [
+          63.0,
+          85.426
+        ],
+        "raw_m": 22.426,
+        "main_reserve_ids_nearest_m": {
+          "N03": 10.964,
+          "J08": 8.472,
+          "HEAVY:ConnectorN12S04625": 1.993,
+          "L-N03-14": 0.997
+        },
+        "major_overlapping_reserve_ids_m": {
+          "N03": 20.931,
+          "J08": 8.472,
+          "N04": 4.485,
+          "L-N03-14": 2.492,
+          "HEAVY:ConnectorN12S04625": 1.993
+        },
+        "note": "0.5m raw cells; no hard extent, neither site relocated nor route released"
+      }
+    ]
+  }
+}

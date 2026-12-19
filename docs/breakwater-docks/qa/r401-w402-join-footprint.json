@@ -1,0 +1,67 @@
+{
+  "status": "CLOSED_TRIAL_NATIVE_FOOTPRINT",
+  "guard_count": 1561,
+  "measured_new_hard_m": 3.0,
+  "native_cut_m2": 792.760539,
+  "native_polygon_quads": 199,
+  "road_near": [
+    {
+      "id": "W402",
+      "clearance_m": 0.425171
+    },
+    {
+      "id": "R74-link:CV05",
+      "clearance_m": 2.915208
+    },
+    {
+      "id": "L4-08",
+      "clearance_m": 3.19471
+    },
+    {
+      "id": "ENV-WT5-05",
+      "clearance_m": 3.433714
+    },
+    {
+      "id": "R74:WT5-05",
+      "clearance_m": 3.523665
+    },
+    {
+      "id": "J23",
+      "clearance_m": 3.608702
+    },
+    {
+      "id": "L4-07",
+      "clearance_m": 3.980743
+    }
+  ],
+  "cap_witnesses": [
+    {
+      "near": [
+        {
+          "id": "W402",
+          "clearance_m": 0.563798
+        }
+      ],
+      "nearest_m": 0.5637975193650572
+    },
+    {
+      "near": [
+        {
+          "id": "W402",
+          "clearance_m": 0.46109
+        },
+        {
+          "id": "L4-08",
+          "clearance_m": 3.268504
+        },
+        {
+          "id": "R74-link:CV05",
+          "clearance_m": 3.962163
+        }
+      ],
+      "nearest_m": 0.4610900878910229
+    }
+  ],
+  "land_edge_m": 113.859924,
+  "scope": "Standalone join includes two earlier preview pieces, not J23/J25. No strict stock or public release implied."
+}

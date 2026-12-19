@@ -1,0 +1,594 @@
+{
+  "status": "READ_ONLY_SUPPORT_DIAGNOSIS_NOT_ROUTE_APPROVAL",
+  "totals": {
+    "reported_floor_flags": 36,
+    "bracket_flags": 36,
+    "flag_with_wall": 2,
+    "flag_at_guard_first_contact": 2,
+    "flag_recovered_next_tick": 36,
+    "flag_with_no_slide_contacts": 34,
+    "flag_with_positive_incoming_y": 36,
+    "flag_with_exact_3mm": 36,
+    "flag_with_exact_6mm": 36,
+    "flag_with_same_floor_ray": 36,
+    "flag_with_all_four_same_wheel_rays": 36,
+    "control_count": 155,
+    "positive_control_incoming_y": 62
+  },
+  "notes": [
+    "Incoming world-Y is reconstructed from unchanged stock source and captured pre/post state.",
+    "For no-slide flag frames, exact measured post-Y is reported alongside as independent corroboration.",
+    "A same-pavement sweep does not waive a strict controller floor-state flag.",
+    "Godot normally skips floor snapping during rising velocity: https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html#class-characterbody3d-property-floor-snap-length"
+  ],
+  "cases": [
+    {
+      "name": "J19NorthPadHold offset 0.0",
+      "strict_driver_pass": false,
+      "reported_floor_flags": 11,
+      "bracket_flags": 11,
+      "relative_ticks_match": true,
+      "expected_road_owner": "J19PadCarriageway",
+      "guard_tick": 120,
+      "flag_ticks": [
+        45,
+        50,
+        53,
+        68,
+        77,
+        79,
+        96,
+        104,
+        106,
+        114,
+        120
+      ],
+      "flag_with_wall": 1,
+      "flag_at_guard_first_contact": 1,
+      "flag_recovered_next_tick": 11,
+      "no_slide_flag_post_y_mps": {
+        "min": 0.0001008,
+        "median": 0.0032018,
+        "max": 0.0062003
+      },
+      "no_slide_incoming_vs_post_y_max_mps": 0.0,
+      "flag_with_no_slide_contacts": 10,
+      "flag_with_positive_incoming_y": 11,
+      "flag_with_exact_3mm": 11,
+      "flag_with_exact_6mm": 11,
+      "flag_with_same_floor_ray": 11,
+      "flag_with_all_four_same_wheel_rays": 11,
+      "positive_flag_incoming_y_mps": {
+        "min": 0.0001008,
+        "median": 0.0036225,
+        "max": 0.0074791
+      },
+      "all_flag_incoming_y_mps": {
+        "min": 0.0001008,
+        "median": 0.0036225,
+        "max": 0.0074791
+      },
+      "3mm_same_flag_travel_mm": {
+        "min": 0.84375,
+        "median": 0.9726562,
+        "max": 1.1953125
+      },
+      "6mm_same_flag_travel_mm": {
+        "min": 0.8320312,
+        "median": 0.9726562,
+        "max": 1.1835938
+      },
+      "3mm_flag_normal_y": {
+        "min": 0.9999135,
+        "median": 0.9999742,
+        "max": 0.9999884
+      },
+      "control_count": 12,
+      "positive_control_incoming_y": 3,
+      "control_incoming_y_mps": {
+        "min": -0.0123169,
+        "median": -0.0028721,
+        "max": 0.0058984
+      },
+      "recoveries": 11,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "J19NorthPadHold offset 1.1",
+      "strict_driver_pass": true,
+      "reported_floor_flags": 0,
+      "bracket_flags": 0,
+      "relative_ticks_match": true,
+      "expected_road_owner": "J19PadCarriageway",
+      "guard_tick": 120,
+      "flag_ticks": [],
+      "flag_with_wall": 0,
+      "flag_at_guard_first_contact": 0,
+      "flag_recovered_next_tick": 0,
+      "no_slide_flag_post_y_mps": null,
+      "no_slide_incoming_vs_post_y_max_mps": null,
+      "flag_with_no_slide_contacts": 0,
+      "flag_with_positive_incoming_y": 0,
+      "flag_with_exact_3mm": 0,
+      "flag_with_exact_6mm": 0,
+      "flag_with_same_floor_ray": 0,
+      "flag_with_all_four_same_wheel_rays": 0,
+      "positive_flag_incoming_y_mps": null,
+      "all_flag_incoming_y_mps": null,
+      "3mm_same_flag_travel_mm": null,
+      "6mm_same_flag_travel_mm": null,
+      "3mm_flag_normal_y": null,
+      "control_count": 16,
+      "positive_control_incoming_y": 0,
+      "control_incoming_y_mps": {
+        "min": -0.0121246,
+        "median": -0.0101702,
+        "max": -0.005711
+      },
+      "recoveries": 0,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "J19SouthPadHold offset 0.0",
+      "strict_driver_pass": false,
+      "reported_floor_flags": 15,
+      "bracket_flags": 15,
+      "relative_ticks_match": true,
+      "expected_road_owner": "J19PadCarriageway",
+      "guard_tick": 120,
+      "flag_ticks": [
+        8,
+        17,
+        26,
+        35,
+        44,
+        48,
+        61,
+        70,
+        79,
+        83,
+        88,
+        97,
+        106,
+        115,
+        119
+      ],
+      "flag_with_wall": 0,
+      "flag_at_guard_first_contact": 0,
+      "flag_recovered_next_tick": 15,
+      "no_slide_flag_post_y_mps": {
+        "min": 0.0038949,
+        "median": 0.0071544,
+        "max": 0.0107133
+      },
+      "no_slide_incoming_vs_post_y_max_mps": 0.0,
+      "flag_with_no_slide_contacts": 15,
+      "flag_with_positive_incoming_y": 15,
+      "flag_with_exact_3mm": 15,
+      "flag_with_exact_6mm": 15,
+      "flag_with_same_floor_ray": 15,
+      "flag_with_all_four_same_wheel_rays": 15,
+      "positive_flag_incoming_y_mps": {
+        "min": 0.0038949,
+        "median": 0.0071544,
+        "max": 0.0107133
+      },
+      "all_flag_incoming_y_mps": {
+        "min": 0.0038949,
+        "median": 0.0071544,
+        "max": 0.0107133
+      },
+      "3mm_same_flag_travel_mm": {
+        "min": 0.8671875,
+        "median": 0.9140625,
+        "max": 0.984375
+      },
+      "6mm_same_flag_travel_mm": {
+        "min": 0.8671875,
+        "median": 0.9023438,
+        "max": 0.9726562
+      },
+      "3mm_flag_normal_y": {
+        "min": 0.9999169,
+        "median": 0.9999913,
+        "max": 0.9999995
+      },
+      "control_count": 11,
+      "positive_control_incoming_y": 8,
+      "control_incoming_y_mps": {
+        "min": -0.0028228,
+        "median": 0.005056,
+        "max": 0.0107352
+      },
+      "recoveries": 15,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "J19SouthPadHold offset 1.1",
+      "strict_driver_pass": true,
+      "reported_floor_flags": 0,
+      "bracket_flags": 0,
+      "relative_ticks_match": true,
+      "expected_road_owner": "J19PadCarriageway",
+      "guard_tick": 120,
+      "flag_ticks": [],
+      "flag_with_wall": 0,
+      "flag_at_guard_first_contact": 0,
+      "flag_recovered_next_tick": 0,
+      "no_slide_flag_post_y_mps": null,
+      "no_slide_incoming_vs_post_y_max_mps": null,
+      "flag_with_no_slide_contacts": 0,
+      "flag_with_positive_incoming_y": 0,
+      "flag_with_exact_3mm": 0,
+      "flag_with_exact_6mm": 0,
+      "flag_with_same_floor_ray": 0,
+      "flag_with_all_four_same_wheel_rays": 0,
+      "positive_flag_incoming_y_mps": null,
+      "all_flag_incoming_y_mps": null,
+      "3mm_same_flag_travel_mm": null,
+      "6mm_same_flag_travel_mm": null,
+      "3mm_flag_normal_y": null,
+      "control_count": 16,
+      "positive_control_incoming_y": 1,
+      "control_incoming_y_mps": {
+        "min": -0.0064824,
+        "median": -0.0033311,
+        "max": 0.0002359
+      },
+      "recoveries": 0,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "J19EastPadHold offset 0.0",
+      "strict_driver_pass": true,
+      "reported_floor_flags": 0,
+      "bracket_flags": 0,
+      "relative_ticks_match": true,
+      "expected_road_owner": "J19PadCarriageway",
+      "guard_tick": 120,
+      "flag_ticks": [],
+      "flag_with_wall": 0,
+      "flag_at_guard_first_contact": 0,
+      "flag_recovered_next_tick": 0,
+      "no_slide_flag_post_y_mps": null,
+      "no_slide_incoming_vs_post_y_max_mps": null,
+      "flag_with_no_slide_contacts": 0,
+      "flag_with_positive_incoming_y": 0,
+      "flag_with_exact_3mm": 0,
+      "flag_with_exact_6mm": 0,
+      "flag_with_same_floor_ray": 0,
+      "flag_with_all_four_same_wheel_rays": 0,
+      "positive_flag_incoming_y_mps": null,
+      "all_flag_incoming_y_mps": null,
+      "3mm_same_flag_travel_mm": null,
+      "6mm_same_flag_travel_mm": null,
+      "3mm_flag_normal_y": null,
+      "control_count": 16,
+      "positive_control_incoming_y": 0,
+      "control_incoming_y_mps": {
+        "min": -0.0126184,
+        "median": -0.0067339,
+        "max": -0.0028216
+      },
+      "recoveries": 0,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "R401SouthDual coast higher s 3.32 side +0.00",
+      "strict_driver_pass": false,
+      "reported_floor_flags": 6,
+      "bracket_flags": 6,
+      "relative_ticks_match": true,
+      "expected_road_owner": "R401SouthDualCarriageway",
+      "guard_tick": -1,
+      "flag_ticks": [
+        5,
+        7,
+        22,
+        41,
+        57,
+        60
+      ],
+      "flag_with_wall": 0,
+      "flag_at_guard_first_contact": 0,
+      "flag_recovered_next_tick": 6,
+      "no_slide_flag_post_y_mps": {
+        "min": 3.74e-05,
+        "median": 0.0008951,
+        "max": 0.0022402
+      },
+      "no_slide_incoming_vs_post_y_max_mps": 0.0,
+      "flag_with_no_slide_contacts": 6,
+      "flag_with_positive_incoming_y": 6,
+      "flag_with_exact_3mm": 6,
+      "flag_with_exact_6mm": 6,
+      "flag_with_same_floor_ray": 6,
+      "flag_with_all_four_same_wheel_rays": 6,
+      "positive_flag_incoming_y_mps": {
+        "min": 3.74e-05,
+        "median": 0.0008951,
+        "max": 0.0022402
+      },
+      "all_flag_incoming_y_mps": {
+        "min": 3.74e-05,
+        "median": 0.0008951,
+        "max": 0.0022402
+      },
+      "3mm_same_flag_travel_mm": {
+        "min": 0.84375,
+        "median": 0.8554687,
+        "max": 0.9492188
+      },
+      "6mm_same_flag_travel_mm": {
+        "min": 0.8320312,
+        "median": 0.8320312,
+        "max": 0.9375
+      },
+      "3mm_flag_normal_y": {
+        "min": 0.9999496,
+        "median": 0.99995,
+        "max": 0.99995
+      },
+      "control_count": 14,
+      "positive_control_incoming_y": 8,
+      "control_incoming_y_mps": {
+        "min": -0.0019612,
+        "median": 0.0003599,
+        "max": 0.0023816
+      },
+      "recoveries": 6,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "R401SouthDual held higher s 2.24 side +0.00",
+      "strict_driver_pass": false,
+      "reported_floor_flags": 1,
+      "bracket_flags": 1,
+      "relative_ticks_match": true,
+      "expected_road_owner": "R401SouthDualCarriageway",
+      "guard_tick": 108,
+      "flag_ticks": [
+        108
+      ],
+      "flag_with_wall": 1,
+      "flag_at_guard_first_contact": 1,
+      "flag_recovered_next_tick": 1,
+      "no_slide_flag_post_y_mps": null,
+      "no_slide_incoming_vs_post_y_max_mps": null,
+      "flag_with_no_slide_contacts": 0,
+      "flag_with_positive_incoming_y": 1,
+      "flag_with_exact_3mm": 1,
+      "flag_with_exact_6mm": 1,
+      "flag_with_same_floor_ray": 1,
+      "flag_with_all_four_same_wheel_rays": 1,
+      "positive_flag_incoming_y_mps": {
+        "min": 0.000425,
+        "median": 0.000425,
+        "max": 0.000425
+      },
+      "all_flag_incoming_y_mps": {
+        "min": 0.000425,
+        "median": 0.000425,
+        "max": 0.000425
+      },
+      "3mm_same_flag_travel_mm": {
+        "min": 1.2721336,
+        "median": 1.2721336,
+        "max": 1.2721336
+      },
+      "6mm_same_flag_travel_mm": {
+        "min": 1.2643915,
+        "median": 1.2643915,
+        "max": 1.2643915
+      },
+      "3mm_flag_normal_y": {
+        "min": 0.99995,
+        "median": 0.99995,
+        "max": 0.99995
+      },
+      "control_count": 14,
+      "positive_control_incoming_y": 14,
+      "control_incoming_y_mps": {
+        "min": 0.0003856,
+        "median": 0.0004302,
+        "max": 0.0004917
+      },
+      "recoveries": 1,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "R401SouthDual held lower s 2.24 side +0.00",
+      "strict_driver_pass": true,
+      "reported_floor_flags": 0,
+      "bracket_flags": 0,
+      "relative_ticks_match": true,
+      "expected_road_owner": "R401SouthDualCarriageway",
+      "guard_tick": 108,
+      "flag_ticks": [],
+      "flag_with_wall": 0,
+      "flag_at_guard_first_contact": 0,
+      "flag_recovered_next_tick": 0,
+      "no_slide_flag_post_y_mps": null,
+      "no_slide_incoming_vs_post_y_max_mps": null,
+      "flag_with_no_slide_contacts": 0,
+      "flag_with_positive_incoming_y": 0,
+      "flag_with_exact_3mm": 0,
+      "flag_with_exact_6mm": 0,
+      "flag_with_same_floor_ray": 0,
+      "flag_with_all_four_same_wheel_rays": 0,
+      "positive_flag_incoming_y_mps": null,
+      "all_flag_incoming_y_mps": null,
+      "3mm_same_flag_travel_mm": null,
+      "6mm_same_flag_travel_mm": null,
+      "3mm_flag_normal_y": null,
+      "control_count": 14,
+      "positive_control_incoming_y": 0,
+      "control_incoming_y_mps": {
+        "min": -0.0020331,
+        "median": -0.0017841,
+        "max": -0.0016453
+      },
+      "recoveries": 0,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "NorthN02S01975 held lower s 2.24 side +0.00",
+      "strict_driver_pass": false,
+      "reported_floor_flags": 2,
+      "bracket_flags": 2,
+      "relative_ticks_match": true,
+      "expected_road_owner": "NorthN02S01975Carriageway",
+      "guard_tick": 108,
+      "flag_ticks": [
+        7,
+        33
+      ],
+      "flag_with_wall": 0,
+      "flag_at_guard_first_contact": 0,
+      "flag_recovered_next_tick": 2,
+      "no_slide_flag_post_y_mps": {
+        "min": 0.0024664,
+        "median": 0.0027932,
+        "max": 0.0031199
+      },
+      "no_slide_incoming_vs_post_y_max_mps": 0.0,
+      "flag_with_no_slide_contacts": 2,
+      "flag_with_positive_incoming_y": 2,
+      "flag_with_exact_3mm": 2,
+      "flag_with_exact_6mm": 2,
+      "flag_with_same_floor_ray": 2,
+      "flag_with_all_four_same_wheel_rays": 2,
+      "positive_flag_incoming_y_mps": {
+        "min": 0.0024664,
+        "median": 0.0027932,
+        "max": 0.0031199
+      },
+      "all_flag_incoming_y_mps": {
+        "min": 0.0024664,
+        "median": 0.0027932,
+        "max": 0.0031199
+      },
+      "3mm_same_flag_travel_mm": {
+        "min": 0.84375,
+        "median": 0.8496094,
+        "max": 0.8554687
+      },
+      "6mm_same_flag_travel_mm": {
+        "min": 0.8320312,
+        "median": 0.8320312,
+        "max": 0.8320312
+      },
+      "3mm_flag_normal_y": {
+        "min": 0.9999493,
+        "median": 0.9999493,
+        "max": 0.9999494
+      },
+      "control_count": 13,
+      "positive_control_incoming_y": 13,
+      "control_incoming_y_mps": {
+        "min": 0.0022037,
+        "median": 0.0025167,
+        "max": 0.0029542
+      },
+      "recoveries": 2,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "NorthN02S01975 held higher s 2.24 side +0.00",
+      "strict_driver_pass": true,
+      "reported_floor_flags": 0,
+      "bracket_flags": 0,
+      "relative_ticks_match": true,
+      "expected_road_owner": "NorthN02S01975Carriageway",
+      "guard_tick": 108,
+      "flag_ticks": [],
+      "flag_with_wall": 0,
+      "flag_at_guard_first_contact": 0,
+      "flag_recovered_next_tick": 0,
+      "no_slide_flag_post_y_mps": null,
+      "no_slide_incoming_vs_post_y_max_mps": null,
+      "flag_with_no_slide_contacts": 0,
+      "flag_with_positive_incoming_y": 0,
+      "flag_with_exact_3mm": 0,
+      "flag_with_exact_6mm": 0,
+      "flag_with_same_floor_ray": 0,
+      "flag_with_all_four_same_wheel_rays": 0,
+      "positive_flag_incoming_y_mps": null,
+      "all_flag_incoming_y_mps": null,
+      "3mm_same_flag_travel_mm": null,
+      "6mm_same_flag_travel_mm": null,
+      "3mm_flag_normal_y": null,
+      "control_count": 14,
+      "positive_control_incoming_y": 0,
+      "control_incoming_y_mps": {
+        "min": -0.0032682,
+        "median": -0.0031514,
+        "max": -0.0030436
+      },
+      "recoveries": 0,
+      "stock_controller_rolling_contact_assigned": false
+    },
+    {
+      "name": "NorthN02S01975 coast lower s 3.32 side +0.00",
+      "strict_driver_pass": false,
+      "reported_floor_flags": 1,
+      "bracket_flags": 1,
+      "relative_ticks_match": true,
+      "expected_road_owner": "NorthN02S01975Carriageway",
+      "guard_tick": -1,
+      "flag_ticks": [
+        107
+      ],
+      "flag_with_wall": 0,
+      "flag_at_guard_first_contact": 0,
+      "flag_recovered_next_tick": 1,
+      "no_slide_flag_post_y_mps": {
+        "min": 0.0036766,
+        "median": 0.0036766,
+        "max": 0.0036766
+      },
+      "no_slide_incoming_vs_post_y_max_mps": 0.0,
+      "flag_with_no_slide_contacts": 1,
+      "flag_with_positive_incoming_y": 1,
+      "flag_with_exact_3mm": 1,
+      "flag_with_exact_6mm": 1,
+      "flag_with_same_floor_ray": 1,
+      "flag_with_all_four_same_wheel_rays": 1,
+      "positive_flag_incoming_y_mps": {
+        "min": 0.0036766,
+        "median": 0.0036766,
+        "max": 0.0036766
+      },
+      "all_flag_incoming_y_mps": {
+        "min": 0.0036766,
+        "median": 0.0036766,
+        "max": 0.0036766
+      },
+      "3mm_same_flag_travel_mm": {
+        "min": 0.8554687,
+        "median": 0.8554687,
+        "max": 0.8554687
+      },
+      "6mm_same_flag_travel_mm": {
+        "min": 0.8320312,
+        "median": 0.8320312,
+        "max": 0.8320312
+      },
+      "3mm_flag_normal_y": {
+        "min": 0.9999495,
+        "median": 0.9999495,
+        "max": 0.9999495
+      },
+      "control_count": 15,
+      "positive_control_incoming_y": 15,
+      "control_incoming_y_mps": {
+        "min": 0.0030865,
+        "median": 0.0037693,
+        "max": 0.003953
+      },
+      "recoveries": 1,
+      "stock_controller_rolling_contact_assigned": false
+    }
+  ],
+  "raw_json_sha256": "e528241952ae1b12f4c22a113ca89bca692655c2691258cec8a68a46cec7f8ff"
+}

@@ -1,0 +1,80 @@
+{
+  "accepted_spans": [
+    {
+      "road": "E01",
+      "new_s_m": [
+        68.5,
+        87.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e01-flush-trial-native.json",
+        "object": "geometry",
+        "proof_metres_field": "new_metres"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e01-flush-trial-native.json",
+        "object": "isolated_native_capsule_gate",
+        "pass_field": "closed",
+        "count_field": "sweeps"
+      }
+    },
+    {
+      "road": "N06",
+      "new_s_m": [
+        168.75,
+        176.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n06-reprofile-native.json",
+        "metres_field": "spans.N06CompactEastOfLamp.span_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n06-reprofile-caps.json"
+      }
+    },
+    {
+      "road": "N06",
+      "new_s_m": [
+        148.75,
+        163.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n06-reprofile-native.json",
+        "metres_field": "spans.N06CompactParallelService.span_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n06-reprofile-caps.json"
+      }
+    },
+    {
+      "road": "N08",
+      "new_s_m": [
+        119.25,
+        151.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n08-continuous-native.json",
+        "object": "floor",
+        "metres_field": "hard_added_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n08-continuous-native.json",
+        "object": "holds"
+      }
+    },
+    {
+      "road": "R401",
+      "new_s_m": [
+        268.25,
+        271.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/r401-w402-join-native.json",
+        "metres_field": "measured_new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/r401-w402-join-native.json"
+      }
+    }
+  ]
+}

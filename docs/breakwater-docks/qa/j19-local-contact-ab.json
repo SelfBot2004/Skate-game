@@ -1,0 +1,431 @@
+{
+  "status": "REJECTED_DIAGNOSTIC_ONLY_NO_DEFAULT_OR_PHYSICS_CHANGE",
+  "conditions": "Original Godot SkateRider with stock floor-state gate. Both fixture copies use latest held scene, original cap resources, no external edges/approach changes. No global physics changes.",
+  "baseline": {
+    "exact_stops": 9,
+    "floor_flags": 26,
+    "strict_pass": 7,
+    "total": 9,
+    "issues": [
+      "J19NorthPadHold 0.00 not strict",
+      "J19SouthPadHold 0.00 not strict"
+    ],
+    "cases": [
+      {
+        "cap": "J19NorthPadHold",
+        "lateral_m": -1.1,
+        "floor_flags": 0,
+        "wheel_misses": 0,
+        "wrong_owner_supports": 0,
+        "stop_margin_m": 0.490934
+      },
+      {
+        "cap": "J19NorthPadHold",
+        "lateral_m": 0.0,
+        "floor_flags": 11,
+        "wheel_misses": 0,
+        "wrong_owner_supports": 0,
+        "stop_margin_m": 0.490949
+      },
+      {
+        "cap": "J19NorthPadHold",
+        "lateral_m": 1.1,
+        "floor_flags": 0,
+        "wheel_misses": 0,
+        "wrong_owner_supports": 0,
+        "stop_margin_m": 0.490923
+      },
+      {
+        "cap": "J19SouthPadHold",
+        "lateral_m": -1.1,
+        "floor_flags": 0,
+        "wheel_misses": 0,
+        "wrong_owner_supports": 0,
+        "stop_margin_m": 0.490121
+      },
+      {
+        "cap": "J19SouthPadHold",
+        "lateral_m": 0.0,
+        "floor_flags": 15,
+        "wheel_misses": 0,
+        "wrong_owner_supports": 0,
+        "stop_margin_m": 0.490942
+      },
+      {
+        "cap": "J19SouthPadHold",
+        "lateral_m": 1.1,
+        "floor_flags": 0,
+        "wheel_misses": 0,
+        "wrong_owner_supports": 0,
+        "stop_margin_m": 0.48994
+      },
+      {
+        "cap": "J19EastPadHold",
+        "lateral_m": -1.1,
+        "floor_flags": 0,
+        "wheel_misses": 0,
+        "wrong_owner_supports": 0,
+        "stop_margin_m": 0.490927
+      },
+      {
+        "cap": "J19EastPadHold",
+        "lateral_m": 0.0,
+        "floor_flags": 0,
+        "wheel_misses": 0,
+        "wrong_owner_supports": 0,
+        "stop_margin_m": 0.489766
+      },
+      {
+        "cap": "J19EastPadHold",
+        "lateral_m": 1.1,
+        "floor_flags": 0,
+        "wheel_misses": 0,
+        "wrong_owner_supports": 0,
+        "stop_margin_m": 0.490931
+      }
+    ]
+  },
+  "experiments": [
+    {
+      "geometry": {
+        "change": "local Carriageway-only diagnostic; exact closed perimeter and all markers retained",
+        "variant": "opposite lattice diagonals",
+        "replaced_blocks": 1560,
+        "rejected_over_limit_blocks": 19,
+        "max_exact_surface_drift_mm": 0.7450950000000844,
+        "hard_drift_limit_mm": 0.75,
+        "edge_set_exact": true,
+        "boundary_edges": 533,
+        "baseline_triangles": 3929,
+        "candidate_triangles": 3929,
+        "original_sha256": "9becef24d3f6705ce6b72c193b1b38a7169d4a0712ad1f3fc672e77f152a2e5a",
+        "candidate_sha256": "425188aa23c7ae343aa49e8dff175903115f55e40613cb435e9d811c99953c3e"
+      },
+      "native": {
+        "exact_stops": 9,
+        "floor_flags": 20,
+        "strict_pass": 6,
+        "total": 9,
+        "issues": [
+          "J19NorthPadHold 0.00 not strict",
+          "J19SouthPadHold 0.00 not strict",
+          "J19SouthPadHold 1.10 not strict"
+        ],
+        "cases": [
+          {
+            "cap": "J19NorthPadHold",
+            "lateral_m": -1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490921
+          },
+          {
+            "cap": "J19NorthPadHold",
+            "lateral_m": 0.0,
+            "floor_flags": 8,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490959
+          },
+          {
+            "cap": "J19NorthPadHold",
+            "lateral_m": 1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.49093
+          },
+          {
+            "cap": "J19SouthPadHold",
+            "lateral_m": -1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.49025
+          },
+          {
+            "cap": "J19SouthPadHold",
+            "lateral_m": 0.0,
+            "floor_flags": 11,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490933
+          },
+          {
+            "cap": "J19SouthPadHold",
+            "lateral_m": 1.1,
+            "floor_flags": 1,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490251
+          },
+          {
+            "cap": "J19EastPadHold",
+            "lateral_m": -1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490939
+          },
+          {
+            "cap": "J19EastPadHold",
+            "lateral_m": 0.0,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.48918
+          },
+          {
+            "cap": "J19EastPadHold",
+            "lateral_m": 1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490923
+          }
+        ]
+      },
+      "why_rejected": "New strict failure on previously passing South +1.10m control; both centerlines still fail."
+    },
+    {
+      "geometry": {
+        "change": "local Carriageway-only diagnostic; exact closed perimeter and all markers retained",
+        "variant": "4x4 lattice grouped perimeter fan",
+        "replaced_blocks": 65,
+        "rejected_over_limit_blocks": 12,
+        "max_exact_surface_drift_mm": 0.6756400000000884,
+        "hard_drift_limit_mm": 0.75,
+        "edge_set_exact": true,
+        "boundary_edges": 533,
+        "baseline_triangles": 3929,
+        "candidate_triangles": 2889,
+        "original_sha256": "9becef24d3f6705ce6b72c193b1b38a7169d4a0712ad1f3fc672e77f152a2e5a",
+        "candidate_sha256": "f47bad4a2a95bfd11117259ee26a6d461c8f7c4bbca517a3f7ee1b1d89c383a8"
+      },
+      "native": {
+        "exact_stops": 9,
+        "floor_flags": 24,
+        "strict_pass": 7,
+        "total": 9,
+        "issues": [
+          "J19NorthPadHold 0.00 not strict",
+          "J19SouthPadHold 0.00 not strict"
+        ],
+        "cases": [
+          {
+            "cap": "J19NorthPadHold",
+            "lateral_m": -1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490929
+          },
+          {
+            "cap": "J19NorthPadHold",
+            "lateral_m": 0.0,
+            "floor_flags": 11,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490945
+          },
+          {
+            "cap": "J19NorthPadHold",
+            "lateral_m": 1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490918
+          },
+          {
+            "cap": "J19SouthPadHold",
+            "lateral_m": -1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.48948
+          },
+          {
+            "cap": "J19SouthPadHold",
+            "lateral_m": 0.0,
+            "floor_flags": 13,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490939
+          },
+          {
+            "cap": "J19SouthPadHold",
+            "lateral_m": 1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.48924
+          },
+          {
+            "cap": "J19EastPadHold",
+            "lateral_m": -1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490941
+          },
+          {
+            "cap": "J19EastPadHold",
+            "lateral_m": 0.0,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.489766
+          },
+          {
+            "cap": "J19EastPadHold",
+            "lateral_m": 1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490916
+          }
+        ]
+      },
+      "why_rejected": "Both centerlines still fail; strict pass count unchanged."
+    },
+    {
+      "geometry": {
+        "variant": "Physics-only Godot HeightMapShape3D; two exact full-cell rectangles, original visuals + collider owner unchanged.",
+        "detail": "Uniform 0.16m XYZ scale with y samples divided by scale; interpolation sampled from original 0.32m triangles at half-cell rows. Only original complete rectangular pairs removed; leave the rest of the concave mesh in place. Envelopes assessed over both possible diagonals.",
+        "regions": [
+          {
+            "id": "North",
+            "ix": -337,
+            "iz": 262,
+            "nx": 15,
+            "nz": 25,
+            "cell_width": 7,
+            "cell_depth": 12,
+            "projected_area_m2": 8.601600000000001,
+            "max_either_winding_mm": 0.6193224999999636
+          },
+          {
+            "id": "South",
+            "ix": -327,
+            "iz": 225,
+            "nx": 17,
+            "nz": 33,
+            "cell_width": 8,
+            "cell_depth": 16,
+            "projected_area_m2": 13.1072,
+            "max_either_winding_mm": 0.4605875000001092
+          }
+        ],
+        "removed_original_faces": 424,
+        "retained_original_faces": 3503,
+        "step_m": 0.16,
+        "source_sha256": "9becef24d3f6705ce6b72c193b1b38a7169d4a0712ad1f3fc672e77f152a2e5a",
+        "sample_grid_sha256": "764629c85623ffb4430588a97fe093bf1622209ab29bc97d2928f3133491a302"
+      },
+      "native": {
+        "exact_stops": 9,
+        "floor_flags": 25,
+        "strict_pass": 6,
+        "total": 9,
+        "issues": [
+          "J19NorthPadHold 0.00 not strict",
+          "J19SouthPadHold 0.00 not strict",
+          "J19SouthPadHold 1.10 not strict"
+        ],
+        "cases": [
+          {
+            "cap": "J19NorthPadHold",
+            "lateral_m": -1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490925
+          },
+          {
+            "cap": "J19NorthPadHold",
+            "lateral_m": 0.0,
+            "floor_flags": 10,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490931
+          },
+          {
+            "cap": "J19NorthPadHold",
+            "lateral_m": 1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.49093
+          },
+          {
+            "cap": "J19SouthPadHold",
+            "lateral_m": -1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.48991
+          },
+          {
+            "cap": "J19SouthPadHold",
+            "lateral_m": 0.0,
+            "floor_flags": 14,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490935
+          },
+          {
+            "cap": "J19SouthPadHold",
+            "lateral_m": 1.1,
+            "floor_flags": 1,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.48993
+          },
+          {
+            "cap": "J19EastPadHold",
+            "lateral_m": -1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490927
+          },
+          {
+            "cap": "J19EastPadHold",
+            "lateral_m": 0.0,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.489766
+          },
+          {
+            "cap": "J19EastPadHold",
+            "lateral_m": 1.1,
+            "floor_flags": 0,
+            "wheel_misses": 0,
+            "wrong_owner_supports": 0,
+            "stop_margin_m": 0.490935
+          }
+        ]
+      },
+      "why_rejected": "New strict failure on previously passing South +1.10m control; both centerlines still fail; 25 flags versus baseline 26."
+    }
+  ],
+  "baseline_support_diagnostic": {
+    "method": "Project recorded stock capsule locations onto original 3D export triangles; not a solver-contact tolerance or threshold change.",
+    "projected_capsule_bottom_gap_mm": [
+      0.9542403347482242,
+      1.3165686319317471
+    ],
+    "projected_edge_distance_in_xz_mm": [
+      0.32745361299646447,
+      71.78640056275694
+    ],
+    "projected_edge_distance_median_mm": 10.524585887469648,
+    "slope_pct": [
+      0.10630073513004858,
+      1.31543927469165
+    ],
+    "all_flags_on_exact_j19_body": 26
+  }
+}

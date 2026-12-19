@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/industrial_join/r401_w402_join_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/industrial_join/r401_w402_join_holds.gd" id="3"]
+[node name="BreakwaterR74R401W402JoinTrialQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_W402_THROUGH_TAPER_OUTER_CAPS_RETAINED"
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+[node name="R401CentralHolds" type="Node3D" parent="."]
+script = ExtResource("3")

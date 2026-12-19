@@ -1,0 +1,10 @@
+{
+  "approved_spans": 42,
+  "checks": 6301,
+  "failures": [],
+  "guards": 84,
+  "minimum_guard_inside_hard_end_m": 0.0277704781293869,
+  "physical_rays": 4368,
+  "status": "PHYSICAL_CLOSED_PREVIEW",
+  "swept_capsule_stops": 1848
+}

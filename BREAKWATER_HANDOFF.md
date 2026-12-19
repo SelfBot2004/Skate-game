@@ -117,6 +117,14 @@ add 60.25 m of distinct capped road in a separate fixture and a native
 closed J19 grade pad. J19 does not add credited road length or connect
 any existing approaches; the first road batch and default game stay intact.
 
+## Road-completion pass
+
+[Latest road completion QA](docs/breakwater-docks/qa/ROAD_NETWORK_COMPLETION_PASS.md)
+records 77.25 new native metres and a separate E05–J19 seam. Across optional
+closed fixtures, 1,937.40 m has passed geometry and closure verification
+and 1,895.607 m is still unbuilt. The 25 junction and 52 crossing holds in
+the main network remain. No default-scene or Android approval is implied.
+
 ## Continue here
 
 1. Stage only source-valid road sections against the ledger and surveyed reserves. R401 Central and E03 Central now have independent capped fixtures; neither is an accepted connection.

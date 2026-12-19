@@ -1,0 +1,197 @@
+{
+  "exact_guard_stops": 4,
+  "floor_flags": 2,
+  "held_trials": 4,
+  "issues": [
+    "N06CompactParallelService held lower s 2.24 side +0.00 [\"unexpected independently measured native floor losses\"]",
+    "N06CompactEastOfLamp held lower s 2.24 side +0.00 [\"unexpected independently measured native floor losses\"]"
+  ],
+  "span_count": 2,
+  "spans": [
+    {
+      "id": "N06CompactParallelService",
+      "trials": [
+        {
+          "all_tires_over_5mm": 0,
+          "cross_track_m": 0.015167236328125,
+          "end_s": 149.240951538086,
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ],
+          "exact_guard": true,
+          "floor_losses": 1,
+          "goal_reached": true,
+          "guard_contact": true,
+          "guard_tick": 108,
+          "kind": "held",
+          "last_xyz": [
+            -183.074035644531,
+            1.0555534362793,
+            131.265167236328
+          ],
+          "loss_trace": [
+            {
+              "capsule_sweep": {
+                "floor": "N06CompactParallelServiceCarriageway",
+                "normal_y": 0.999947190284729,
+                "sweep_mm": 3.0,
+                "travel_mm": 0.891147705260664
+              },
+              "side": 0.01513671875,
+              "station": 149.240921020508,
+              "support": "N06CompactParallelServiceCarriageway",
+              "tick": 108,
+              "xyz": [
+                -183.074066162109,
+                1.05567169189453,
+                131.26513671875
+              ]
+            }
+          ],
+          "name": "held lower s 2.24 side +0.00",
+          "off_body": [],
+          "pass": false,
+          "passed_target_m": 5.50907897949219,
+          "peak_mps": 2.23764085769653,
+          "side_contacts": [
+            "N06CompactParallelServiceStartHold"
+          ],
+          "speed_at_brake_mps": -1.0,
+          "start_s": 153.25,
+          "stop_margin_m": 0.490951538085938,
+          "stopped": true,
+          "wheel_ray_misses": 0,
+          "wheel_samples": 28,
+          "worst_nearest_tire_mm": 2.24032113328576
+        },
+        {
+          "all_tires_over_5mm": 0,
+          "cross_track_m": 0.00067138671875,
+          "end_s": 162.994705200195,
+          "errors": [],
+          "exact_guard": true,
+          "floor_losses": 0,
+          "goal_reached": true,
+          "guard_contact": true,
+          "guard_tick": 108,
+          "kind": "held",
+          "last_xyz": [
+            -169.320297241211,
+            1.02211844921112,
+            131.250640869141
+          ],
+          "loss_trace": [],
+          "name": "held higher s 2.24 side +0.00",
+          "off_body": [],
+          "pass": true,
+          "passed_target_m": 5.49470520019531,
+          "peak_mps": 2.23842573165894,
+          "side_contacts": [
+            "N06CompactParallelServiceEndHold"
+          ],
+          "speed_at_brake_mps": -1.0,
+          "start_s": 159.0,
+          "stop_margin_m": 0.505294799804688,
+          "stopped": true,
+          "wheel_ray_misses": 0,
+          "wheel_samples": 28,
+          "worst_nearest_tire_mm": 1.93902954924852
+        }
+      ]
+    },
+    {
+      "id": "N06CompactEastOfLamp",
+      "trials": [
+        {
+          "all_tires_over_5mm": 0,
+          "cross_track_m": 0.0002288818359375,
+          "end_s": 169.240951538086,
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ],
+          "exact_guard": true,
+          "floor_losses": 1,
+          "goal_reached": true,
+          "guard_contact": true,
+          "guard_tick": 108,
+          "kind": "held",
+          "last_xyz": [
+            -163.074035644531,
+            1.00590920448303,
+            131.250045776367
+          ],
+          "loss_trace": [
+            {
+              "capsule_sweep": {
+                "floor": "N06CompactEastOfLampCarriageway",
+                "normal_y": 0.999946594238281,
+                "sweep_mm": 3.0,
+                "travel_mm": 0.926284119486809
+              },
+              "side": 6.103515625e-05,
+              "station": 169.240921020508,
+              "support": "N06CompactEastOfLampCarriageway",
+              "tick": 108,
+              "xyz": [
+                -163.074066162109,
+                1.00596964359283,
+                131.250061035156
+              ]
+            }
+          ],
+          "name": "held lower s 2.24 side +0.00",
+          "off_body": [],
+          "pass": false,
+          "passed_target_m": 5.50907897949219,
+          "peak_mps": 2.23754262924194,
+          "side_contacts": [
+            "N06CompactEastOfLampStartHold"
+          ],
+          "speed_at_brake_mps": -1.0,
+          "start_s": 173.25,
+          "stop_margin_m": 0.490951538085938,
+          "stopped": true,
+          "wheel_ray_misses": 0,
+          "wheel_samples": 28,
+          "worst_nearest_tire_mm": 1.91446475218982
+        },
+        {
+          "all_tires_over_5mm": 0,
+          "cross_track_m": 0.0192914661020041,
+          "end_s": 176.269500732422,
+          "errors": [],
+          "exact_guard": true,
+          "floor_losses": 0,
+          "goal_reached": true,
+          "guard_contact": true,
+          "guard_tick": 107,
+          "kind": "held",
+          "last_xyz": [
+            -156.078506469727,
+            0.986000835895538,
+            131.176727294922
+          ],
+          "loss_trace": [],
+          "name": "held higher s 2.24 side +0.00",
+          "off_body": [],
+          "pass": true,
+          "passed_target_m": 5.51950073242188,
+          "peak_mps": 2.23845815658569,
+          "side_contacts": [
+            "N06CompactEastOfLampEndHold"
+          ],
+          "speed_at_brake_mps": -1.0,
+          "start_s": 172.25,
+          "stop_margin_m": 0.480499267578125,
+          "stopped": true,
+          "wheel_ray_misses": 0,
+          "wheel_samples": 27,
+          "worst_nearest_tire_mm": 2.25477060303092
+        }
+      ]
+    }
+  ],
+  "stock_controller": true,
+  "strict_pass": 2,
+  "trial_count": 4
+}

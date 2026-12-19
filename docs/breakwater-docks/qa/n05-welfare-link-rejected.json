@@ -1,0 +1,39 @@
+{
+  "status": "NOT_PUBLISHED_NOT_COUNTED",
+  "blocker": "Extra macro floor appeared on one previously empty protected W6-B03 witness despite clear plan footprint.",
+  "native": {
+    "additive_m": 9.0,
+    "all_candidate_caps": 84,
+    "candidate_union_m": 654.0,
+    "checks": 15395,
+    "error_examples": [
+      [
+        "protected old floor",
+        "W6-B03",
+        "(-182.0, -38.0)",
+        [],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883600234985352
+        ]
+      ]
+    ],
+    "failures": 1,
+    "max_protected_drift_mm": 0.0057220458984375,
+    "max_road_error_mm": 0.0247871398926236,
+    "merged_hard_interval_m": 36.75,
+    "native_pavement_rays": 925,
+    "outer_guards": [
+      "N05CampusVergeStartHold",
+      "N05StoresApproachEndHold"
+    ],
+    "prior_union_m": 645.0,
+    "protected_columns": 13147,
+    "removed_only_in_trial": [
+      "N05CampusVergeEndHold",
+      "N05StoresApproachStartHold"
+    ],
+    "scope": "closed continuous surface; no served building, default road or device acceptance",
+    "unchanged_colliders": 1309
+  }
+}

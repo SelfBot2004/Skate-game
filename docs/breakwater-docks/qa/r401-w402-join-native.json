@@ -1,0 +1,16 @@
+{
+    "cap_rays": 20,
+    "checks": 14152,
+    "closed_caps": 2,
+    "errors": [],
+    "full_test_fixture_hard_m": [
+        255.75,
+        318.75
+    ],
+    "max_floor_error_mm": 0.271491146087599,
+    "measured_new_hard_m": 3.0,
+    "native_carriageway_columns": 3960,
+    "protected_floor_columns": 1584,
+    "protected_shape_count": 640,
+    "release_status": "GEOMETRY_ONLY_ISOLATED_PREVIEW_NO_THROUGH_ROUTE_OR_FOOTWAY"
+}

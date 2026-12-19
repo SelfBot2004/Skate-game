@@ -1,0 +1,24 @@
+{
+  "spans": [
+    {
+      "id": "N06CompactParallelService",
+      "road": "N06",
+      "start_m": 148.75,
+      "end_m": 163.5,
+      "section": "maintenance",
+      "survey_offset_m": -0.75,
+      "compact_formation_extra_m": 0.54,
+      "status": "QA_ONLY_NO_THROUGH_CONNECTION"
+    },
+    {
+      "id": "N06CompactEastOfLamp",
+      "road": "N06",
+      "start_m": 168.75,
+      "end_m": 176.75,
+      "section": "maintenance",
+      "survey_offset_m": -0.75,
+      "compact_formation_extra_m": 0.54,
+      "status": "QA_ONLY_NO_THROUGH_CONNECTION"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "state": "CLOSED_NO_PORTAL_TIE",
+  "road": "N08",
+  "hard_length_m": 29.25,
+  "new_hard_m": 29.25,
+  "previous_replacement_m": 0.0,
+  "hard_span_m": [
+    122.25,
+    151.5
+  ],
+  "formation_s_m": [
+    121.0,
+    152.75
+  ],
+  "aligned_arc_m": 29.272872,
+  "width_m": 7.0,
+  "west_footway_m": 1.8,
+  "east_maintenance_shoulder_m": 0.18,
+  "gap_to_prior_formation_m": 0.5,
+  "untied_endpoints_m": [
+    121.0,
+    152.75
+  ],
+  "max_survey_grade_percent": 0.16,
+  "curve": {
+    "max_heading_deflection_deg": 2e-05,
+    "min_local_radius_m": 84.43291
+  },
+  "intact_stock_raster_cells": 24,
+  "screened_shapes": 849,
+  "minimum_clearance_m": 0.427653,
+  "nearest_m": {
+    "K3-23": 0.427653,
+    "K5-12": 0.427653,
+    "K3-22": 0.427653,
+    "H07": 2.138816,
+    "Y03": 2.138816,
+    "PC24:1": 2.249464,
+    "PC24:2": 2.249464,
+    "PC24:3": 2.249464
+  },
+  "crossing_buffer_m": 6.0,
+  "junction_buffer_m": 8.0,
+  "unshifted_intersections": [
+    "K3-22",
+    "K3-23",
+    "K5-12"
+  ],
+  "lamp": {
+    "old_pos": [
+      -157,
+      283.99
+    ],
+    "new_pos": [
+      -158.925,
+      283.99
+    ],
+    "old_overlap_m2": 1.325192,
+    "new_road_clearance_m": 0.425,
+    "new_other_clearances_m": {
+      "H07": 0.425,
+      "Y03": 0.425
+    }
+  }
+}

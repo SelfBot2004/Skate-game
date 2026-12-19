@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/j19_shared/BreakwaterJ19ClosedGradeQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j19_connection/j19_east_join_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j19_connection/j19_east_far_hold.gd" id="3"]
+
+[node name="BreakwaterJ19EastJoinQA" instance=ExtResource("1")]
+metadata/status = "OPT_IN_CLOSED_J19_E05_SINGLE_PORTAL_TIE_IN"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="E05WestHolds" parent="."]
+script = ExtResource("3")
+route = "E05"
+native_prefix = "e05_west"
+approved_spans = Array[Vector2]([Vector2(12.25, 27.75)])
+approved_cut_half = 6.11
+
+[node name="J19PadHolds" parent="."]
+active_portal_ids = PackedStringArray("north","south")

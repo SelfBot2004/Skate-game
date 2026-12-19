@@ -1,0 +1,69 @@
+{
+  "asphalt_low_min_scan_step_m": 0.25,
+  "asphalt_strict_interior_deepest_local_minimum": [],
+  "asphalt_strict_interior_minimum_samples": 0,
+  "custom_pad_area_m2": 286.191446,
+  "east_inward_old_taper_removed_only_m": [
+    11.0,
+    12.25
+  ],
+  "east_portal_retained_mesh_curve_max_delta_mm": 0.00037026,
+  "east_portal_retained_section_offsets_m": [
+    -6.11,
+    -5.46,
+    -3.66,
+    -3.529,
+    -3.5,
+    -1.85,
+    -0.24,
+    0.0,
+    0.24,
+    1.85,
+    3.5,
+    3.529,
+    3.66,
+    5.46,
+    6.11
+  ],
+  "max_macro_boundary_sample_mm": 0.0,
+  "nearest_protected_m": {
+    "ACC-B23": 22.772272,
+    "B23": 16.5679,
+    "ENV-CV26": 10.991741,
+    "ENV-RT18": 7.642872,
+    "K3-08": 11.240214,
+    "K3-10": 1.551163,
+    "K3-18": 21.701683,
+    "LB11": 25.758601,
+    "P75-W": 24.734378,
+    "W3-09": 11.739995
+  },
+  "original_native_profile_fit_mm": 3.573e-06,
+  "preview_portal_inset_m": 1.3,
+  "reference_untrimmed_asphalt_m2": 201.576121,
+  "region_areas_m2": {
+    "Carriageway": 183.376121,
+    "Feather": 23.4964896,
+    "LeftFootway": 72.3913513,
+    "LeftKerb": 5.6659089,
+    "LeftKerbToe": 1.2615751
+  },
+  "region_max_triangle_grade_pct": {
+    "Carriageway": 3.29527,
+    "Feather": 85.870779,
+    "LeftFootway": 4.376868,
+    "LeftKerb": 2.609664,
+    "LeftKerbToe": 896.750644
+  },
+  "region_triangle_counts": {
+    "Carriageway": 4131,
+    "Feather": 1108,
+    "LeftFootway": 2224,
+    "LeftKerb": 874,
+    "LeftKerbToe": 780
+  },
+  "source_grid_step_m": 0.32,
+  "status": "GEOMETRY_CANDIDATE_ONLY_NO_NATIVE_OR_DRAINAGE_APPROVAL",
+  "triangle_sha256": "01d02aae7459ba43b49af6eb4cc55f291c4842779dbc8c256cd980832ebfe7bb",
+  "welded_material_interface_nodes": 1476
+}

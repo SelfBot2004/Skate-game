@@ -1,0 +1,36 @@
+{
+  "spans": [
+    {
+      "id": "N08WestShiftApproach",
+      "road": "N08",
+      "start_m": 93.5,
+      "end_m": 151.5,
+      "section": "left"
+    }
+  ],
+  "west_shift_m": 0.74,
+  "lamp": {
+    "id": "L-N08-05",
+    "old_xz": [
+      -157,
+      283.99
+    ],
+    "local_xz": [
+      -158.925,
+      283.99
+    ],
+    "radius_m": 0.65
+  },
+  "state": "CLOSED_TWO_OUTER_CAPS_NO_JUNCTION_OPENING",
+  "taper_s_m": [
+    104,
+    119
+  ],
+  "displaced_legacy_span": {
+    "id": "NorthN08S09350",
+    "road": "N08",
+    "start_m": 93.5,
+    "end_m": 119.25,
+    "section": "left"
+  }
+}

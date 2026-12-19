@@ -10,11 +10,13 @@ from osgeo import ogr
 from j17_preflight import get, polygon
 from j17_turn_screen import add, dot
 from j19_mini_preflight import box, union
-from j19_shared_grade import SOURCE, WITNESS, TARGET, fit_portals, launch_profiles, plane, field
+from j19_shared_grade import SOURCE, WITNESS, TARGET, fit_portals, launch_profiles, plane, field, lerp, nominal_crown
 from junction_crossing_dependencies import plan_shapes
 
 SURFACE=Path("examples/breakwater_r74/j19_shared/j19-surface.json")
 QA=Path("docs/breakwater-docks/qa/j19-surface-export.json")
+EAST_SURFACE=Path("examples/breakwater_r74/j19_connection/j19-east-joined-surface.json")
+EAST_QA=Path("docs/breakwater-docks/qa/j19-east-joined-export.json")
 PORTAL_INSET=1.30
 GRID=.32
 TOL=1e-9
@@ -131,7 +133,7 @@ def derivative(a,b,c):
     return 100.*math.hypot((ry*ez-dz*s_y)/det,(dx*s_y-ry*ex)/det)
 
 
-def export():
+def export(east_join=False):
     prior=json.loads(SOURCE.read_text())
     witnesses=json.loads(WITNESS.read_text())
     settings=json.loads(TARGET.read_text())["preferred"]
@@ -142,9 +144,9 @@ def export():
     z_asphalt=field(launch_profiles(native),plane(native),8.)
     j=next(q["point_xz"] for q in get("R7_2_Traffic_and_Detail_Register.json")["junctions"] if q["id"]=="J19")
     keep,trim=None,None
-    for p,t,*_ in native.values():
+    for name,(p,t,*_) in native.items():
         domain=box(p,t,0.,100.,100.)
-        inset=box(p,t,PORTAL_INSET,100.,100.)
+        inset=box(p,t,0. if east_join and name=="east" else PORTAL_INSET,100.,100.)
         keep=domain if keep is None else keep.Intersection(domain)
         trim=inset if trim is None else trim.Intersection(inset)
     core=union(box(p,t,0.,math.dist(p,j)+2.,3.5) for p,t,*_ in native.values()).Intersection(keep)
@@ -184,7 +186,7 @@ def export():
         a,b,c,d=(walk_node(ix,iz),walk_node(ix+1,iz),walk_node(ix+1,iz+1),walk_node(ix,iz+1))
         return (a+(b-a)*x+(c-b)*zz) if x>=zz else (a+(c-d)*x+(d-a)*zz)
 
-    def z(p):
+    def isolated_z(p):
         # Do not interpolate the entire profile over the steep designed
         # 29mm kerb toe; the visible asphalt crown remains its own layer.
         if full.Contains(pnt(p)):return z_asphalt(p)
@@ -197,17 +199,42 @@ def export():
         t=t*t*(3.-2.*t)
         return (1.-t)*walk+t*macro_height(base,p)
 
+    east_p,east_t,east_n,east_h,east_d=native["east"]
+    old_offsets=[-6.11,-5.46,-3.66,-3.529,-3.50,-1.85,-.24,0.,.24,1.85,3.50,3.529,3.66,5.46,6.11]
+    def old_analytic(u):
+        w=abs(u)
+        floor=east_h[0.]-nominal_crown(3.5)
+        if w<=3.5:return east_h[0.]-nominal_crown(w)
+        if w<=3.529:return floor+.12*(w-3.5)/.029
+        if w<=3.66:return floor+.12
+        if w<=5.46:return floor+.12+.015*(w-3.66)
+        return macro_height(base,add(east_p,east_n,u))
+    old_ys=[old_analytic(u) for u in old_offsets]
+    def z(p):
+        source=isolated_z(p)
+        if not east_join:return source
+        rel=add(p,east_p,-1.)
+        d=max(0.,dot(rel,east_t))
+        if d>=1.3:return source
+        u=max(-6.11,min(6.11,dot(rel,east_n)))
+        measured=lerp(old_offsets,old_ys,u)+d*lerp(sorted(east_d),[east_d[v] for v in sorted(east_d)],u)
+        t=d/1.3
+        blend=t*t*(3.-2.*t)
+        return (1.-blend)*measured+blend*source
+
     portal_rows={}
     for name,(p,t,n,h,signed) in native.items():
-        preview=add(p,t,PORTAL_INSET)
+        inset=0. if east_join and name=="east" else PORTAL_INSET
+        preview=add(p,t,inset)
         row=prior["native_portals"][name]
         portal_rows[name]=dict(xz=p,preview_xz=preview,inward_xz=t,right_xz=n,
                                road=row["road"],chainage_m=row["chainage"],
-                               old_caps_chainage_m=row["native_caps"],inset_m=PORTAL_INSET,
+                               old_caps_chainage_m=row["native_caps"],inset_m=inset,
                                asphalt_half_m=3.5,formation_half_m=6.11,
                                height_samples=[{"u_m":u,"original_y_m":h[u],"inward_slope":signed[u],
                                                 "preview_y_m":round(z(add(preview,n,u)),8)}
                                                for u in sorted(h)])
+        if east_join and name=="east":pins.extend(add(preview,n,u) for u in old_offsets)
         pins.extend(add(preview,n,u) for u in [-6.11,-5.46,-5.45,-4.56,-3.67,-3.66,-3.529,-3.5,-3.45,
                                               -1.75,0.,1.75,3.45,3.5,3.529,3.66,3.67,4.56,5.45,5.46,6.11])
     sections={}
@@ -265,7 +292,7 @@ def export():
                 if dz>1e-5:bowls.append((round(dz*1000.,6),point))
     seam_rows=[(p,t,n,h,s) for p,t,n,h,s in native.values()]
     seam=max(abs(z_asphalt(add(p,n,u))-h[u]) for p,t,n,h,s in seam_rows for u in h if abs(u)<=3.45)
-    surface=dict(status="CLOSED_J19_SHARED_GRADE_PAD_ONLY",preview_inset_m=PORTAL_INSET,
+    surface=dict(status="CLOSED_J19_E05_SINGLE_PORTAL_JOIN" if east_join else "CLOSED_J19_SHARED_GRADE_PAD_ONLY",preview_inset_m=PORTAL_INSET,
                  winding="X_Z_CCW_GODOT_CLOCKWISE_TOP",formation_xz=macro_boundary,portals=portal_rows,
                  regions=regions)
     proof=dict(status="GEOMETRY_CANDIDATE_ONLY_NO_NATIVE_OR_DRAINAGE_APPROVAL",
@@ -284,15 +311,20 @@ def export():
                asphalt_strict_interior_deepest_local_minimum=sorted(bowls,reverse=True)[:5],
                asphalt_low_min_scan_step_m=step,
                triangle_sha256=raw_hash.hexdigest())
+    if east_join:
+        proof["east_portal_retained_mesh_curve_max_delta_mm"]=round(1000*max(abs(z(add(east_p,east_n,u))-y) for u,y in zip(old_offsets,old_ys)),8)
+        proof["east_portal_retained_section_offsets_m"]=old_offsets
+        proof["east_inward_old_taper_removed_only_m"]=[11.,12.25]
     return surface,proof
 
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--verify",action="store_true")
+    p.add_argument("--east-join",action="store_true")
     a=p.parse_args()
-    s,d=export()
-    data=[(SURFACE,json.dumps(s,separators=(",",":"))+"\n"),(QA,json.dumps(d,indent=2,sort_keys=True)+"\n")]
+    s,d=export(a.east_join)
+    data=[((EAST_SURFACE if a.east_join else SURFACE),json.dumps(s,separators=(",",":"))+"\n"),((EAST_QA if a.east_join else QA),json.dumps(d,indent=2,sort_keys=True)+"\n")]
     if a.verify:
         for f,payload in data:
             if f.read_text()!=payload:raise SystemExit(f"J19 shared surface evidence changed: {f}")
