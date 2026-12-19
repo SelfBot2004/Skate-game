@@ -2,6 +2,27 @@
 
 This branch contains the complete recovered Checkpoint 22 source and subsequent closed road infills. It is a continuation point for development, not a release. The separate `development` branch has two newer isolated hero-ramp prototypes; they are not part of this recovered test baseline.
 
+## Current closed road build-outs
+
+These Godot fixtures show the newest measured carriageway changes. Open
+each independently; do not layer whole fixtures on top of one another.
+
+| Opt-in fixture | New surveyed asphalt | What is connected in that preview |
+| --- | ---: | --- |
+| [N01 north](examples/breakwater_r74/n01_north_join/README.md) | 3.00 m | 130.50 m freight spine; original outer stops |
+| [N02 early](examples/breakwater_r74/n02_early_join/README.md) | 3.00 m | 62.50 m lower N02 |
+| [N02 Lamp 12](examples/breakwater_r74/n02_lamp12_join/README.md) | 2.50 m | 67.25 m upper N02; tapered verge |
+| [N03 compact approaches](examples/breakwater_r74/n03_compact_batch/README.md) | 23.00 m | Three separate full-width capped sections |
+| [E04 P71](examples/breakwater_r74/e04_p71_approach/README.md) | 5.00 m | 25.75 m E04, stopped before the driveway |
+| [E05 east](examples/breakwater_r74/e05_east_reach/README.md) | 10.00 m | 55.50 m E05, with E02/J18/PC50 held |
+| [E06 P72 entrance](examples/breakwater_r74/e06_p72_shared_grade/README.md) | 4.25 m | 46 m of closed geometry, including 6 m of separately recorded shared-grade pad |
+| [R401 P74 entrance](examples/breakwater_r74/p74_held_access/README.md) | 12.75 m | Separate carriageway and flush driveway throat, all three ends closed |
+
+The [J25 alternate inbound pad](examples/breakwater_r74/j25_inbound/README.md)
+adds a 2.25 m approach inside an independently reviewed shared-pad
+fixture. It is not included in the unique full-width road totals or an
+approved route through J25. No APK or playable map change is implied.
+
 ## Latest road and junction trials
 
 See [connected road and junction previews](docs/breakwater-docks/qa/ROAD_JUNCTION_LINK_PASS.md)

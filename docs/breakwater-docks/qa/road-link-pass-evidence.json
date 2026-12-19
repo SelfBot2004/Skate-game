@@ -314,6 +314,54 @@
         "file": "docs/breakwater-docks/qa/e04-p71-approach-native.json",
         "object": "native"
       }
+    },
+    {
+      "road": "N01",
+      "new_s_m": [
+        192.5,
+        195.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n01-north-join-native.json",
+        "object": "native",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n01-north-join-native.json",
+        "object": "native"
+      }
+    },
+    {
+      "road": "E06",
+      "new_s_m": [
+        45.5,
+        47.0
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e06-p72-shared-grade-native.json",
+        "object": "native",
+        "proof_chainage_field": "exact_footprint_audit.road_only_candidate_stations_m.0"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e06-p72-shared-grade-native.json",
+        "object": "native"
+      }
+    },
+    {
+      "road": "E06",
+      "new_s_m": [
+        53.0,
+        55.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e06-p72-shared-grade-native.json",
+        "object": "native",
+        "proof_chainage_field": "exact_footprint_audit.road_only_candidate_stations_m.1"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e06-p72-shared-grade-native.json",
+        "object": "native"
+      }
     }
   ],
   "junctions": [
@@ -359,6 +407,12 @@
       "native": "n08-j06-held-native.json",
       "native_object": "terrain_regression",
       "new_road_metres": 4
+    },
+    {
+      "id": "J25",
+      "scope": "Opt-in shared pad approach revised 2.254451m toward R401. No outside connection; measure separately from full-width unique paved road.",
+      "native": "j25-inbound-native.json",
+      "new_road_metres": 0
     }
   ]
 }

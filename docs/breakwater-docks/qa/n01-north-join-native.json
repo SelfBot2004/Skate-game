@@ -1,0 +1,58 @@
+{
+  "base": "6c2f965",
+  "entry": "res://examples/breakwater_r74/n01_north_join/N01NorthJoinQA.tscn",
+  "independent_plan": {
+    "checked_reserves": 850,
+    "footprint_sha256": "bc2c590cafb2cca8f3f9dbbd6185b806f6c7b3c52078fbbc16544f04da003ed6",
+    "minimum_clearance_gate_m": 0.4,
+    "passes": true,
+    "regions": {
+      "new_join": {
+        "accepted": true,
+        "area_m2": 30.730638,
+        "count": 15,
+        "nearest_m": {
+          "L-N01-07": 1.020723
+        }
+      },
+      "reprofiled_approach": {
+        "accepted": true,
+        "area_m2": 45.424123,
+        "count": 12,
+        "nearest_m": {
+          "L-N01-07": 2.80191
+        }
+      },
+      "retained_north_approach": {
+        "accepted": true,
+        "area_m2": 179.26337,
+        "count": 54,
+        "nearest_m": {
+          "J03": 4.1332,
+          "L-N01-07": 1.192455
+        }
+      }
+    },
+    "status": "N01_REAL_JOIN_AND_REPROFILE_FOOTPRINT_ONLY"
+  },
+  "native": {
+    "checks": 5693,
+    "continuous_hard_m": 130.5,
+    "continuous_hard_s_m": [
+      80.5,
+      211.0
+    ],
+    "failure_count": 0,
+    "failures": [],
+    "floor_support_samples": 2808,
+    "max_floor_error_mm": 0.587821006774902,
+    "new_hard_m": 3.0,
+    "new_hard_s_m": [
+      192.5,
+      195.5
+    ],
+    "outer_approach_control_samples": 45,
+    "outside_cap_rays": 20
+  },
+  "status": "CAPPED_NATIVE_N01_NORTH_JOIN_NO_PROTECTED_OPENINGS"
+}

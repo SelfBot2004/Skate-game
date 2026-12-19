@@ -2,13 +2,13 @@
   "scope": "Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",
   "roads": {
     "count": 22,
-    "screened_preview_m": 2060.9,
-    "outstanding_m": 1772.107,
+    "screened_preview_m": 2068.15,
+    "outstanding_m": 1764.857,
     "by_road": [
       {
         "road": "N01",
-        "tested_closed_preview_m": 142.25,
-        "unbuilt_m": 116.044,
+        "tested_closed_preview_m": 145.25,
+        "unbuilt_m": 113.044,
         "unbuilt_intervals_s_m": [
           [
             0.0,
@@ -21,10 +21,6 @@
           [
             44.5,
             80.5
-          ],
-          [
-            192.5,
-            195.5
           ],
           [
             211.0,
@@ -411,15 +407,19 @@
       },
       {
         "road": "E06",
-        "tested_closed_preview_m": 35.75,
-        "unbuilt_m": 30.048,
+        "tested_closed_preview_m": 40.0,
+        "unbuilt_m": 25.798,
         "unbuilt_intervals_s_m": [
           [
             0.0,
             9.75
           ],
           [
-            45.5,
+            47.0,
+            53.0
+          ],
+          [
+            55.75,
             65.798
           ]
         ]
@@ -1576,7 +1576,7 @@
           "R401",
           "R405"
         ],
-        "closed_preview": "Shared R401 and R405 asphalt throat inside capped proof only; PC44/PC45 are held",
+        "closed_preview": "Opt-in shared pad approach revised 2.254451m toward R401. No outside connection; measure separately from full-width unique paved road.",
         "ordinary_access": "held"
       }
     ]

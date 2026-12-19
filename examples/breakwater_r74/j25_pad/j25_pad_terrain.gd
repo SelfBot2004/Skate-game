@@ -3,6 +3,8 @@ extends "res://examples/breakwater_r74/road_batch/multi_road_batch_terrain.gd"
 const INPUT := "res://examples/breakwater_r74/j25_pad/j25-surface.json"
 const DOMAIN := Rect2(-395.,203.99,22.,31.02)
 const FINISH := preload("res://examples/breakwater_r74/streets/n02_art/N02AsphaltFinish.tres")
+@export var junction_surface_path := INPUT
+@export var junction_surface_domain := DOMAIN
 var j25_parts := {}
 var j25_cut_cells := {}
 var j25_examined := false
@@ -19,13 +21,13 @@ func _ready() -> void:
 	j25_pad_ready=true
 
 func _prepare_j25()->void:
-	var d:=load_json(INPUT)
+	var d:=load_json(junction_surface_path)
 	if d.get("regions",{}).size()!=5 or d.get("formation_xz",[]).size()<3 or d.get("terminals",[]).size()!=2:
 		return
 	var boundary:=PackedVector2Array()
 	for xy:Array in d.formation_xz:
 		var p:=Vector2(xy[0],xy[1])
-		if not p.is_finite() or not DOMAIN.has_point(p):return
+		if not p.is_finite() or not junction_surface_domain.has_point(p):return
 		boundary.append(p)
 	var tris:=Geometry2D.triangulate_polygon(boundary)
 	if tris.size()<3:return
@@ -41,7 +43,7 @@ func _prepare_j25()->void:
 			for j:int in 3:
 				var a:Array=buf[k+j]
 				var p:=Vector3(a[0],a[1],a[2])
-				if not p.is_finite() or not DOMAIN.has_point(Vector2(p.x,p.z)) or p.y < .5 or p.y > 1.5:return
+				if not p.is_finite() or not junction_surface_domain.has_point(Vector2(p.x,p.z)) or p.y < .5 or p.y > 1.5:return
 				tri.append(p)
 			var a:Vector3=tri[0]
 			var b:Vector3=tri[1]
@@ -83,7 +85,7 @@ func cut_additional(polys:Array,cell:Rect2)->Array:
 	if not j25_examined:
 		j25_examined=true
 		_prepare_j25()
-	if j25_cut_cells.is_empty() or not DOMAIN.intersects(cell,true):return out
+	if j25_cut_cells.is_empty() or not junction_surface_domain.intersects(cell,true):return out
 	var key:=Vector2i(((cell.position-Vector2(grid.x_origin,grid.z_origin))/float(grid.step)).round())
 	for cut:Dictionary in j25_cut_cells.get(key,[]):
 		var next:=[]

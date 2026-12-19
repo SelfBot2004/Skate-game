@@ -1,0 +1,122 @@
+{
+  "status": "OPT_IN_HELD_SHARED_GRADE_NATIVE_QA",
+  "fixture": "res://examples/breakwater_r74/e06_p72_shared_grade/E06P72SharedGradeQA.tscn",
+  "ordinary_new_hard_m": 4.25,
+  "separate_protected_pad_m": 6.0,
+  "closed_pavement_geometry_m": 46.0,
+  "native": {
+    "actual_outside_parking_rays": 22,
+    "apron_native_edge_join_delta_mm": 2.57492065447451e-05,
+    "bidirectional_cap_capsule_checks": 30,
+    "bidirectional_cap_ray_checks": 30,
+    "checks": 3305,
+    "failure_count": 0,
+    "failures": [],
+    "max_floor_delta_mm": 1.41230225563049,
+    "native_apron_grade_rays": 222,
+    "native_drive_cross_grade_max_pct": 0.135845163715369,
+    "native_floor_rays": 2510,
+    "no_duplicate_ground_rays": 251,
+    "ordinary_new_protected_clear_m": 4.25,
+    "outside_parking_floor_delta_mm": 0.000119209289550781,
+    "overall_continuous_hard_geometry_m": 46.0,
+    "protected_shared_pad_m": 6.0
+  },
+  "exact_footprint_audit": {
+    "status": "OPT_IN_HELD_SHARED_GRADE_NO_DRIVEWAY_RELEASE",
+    "road_only_candidate_stations_m": [
+      [
+        45.5,
+        47.0
+      ],
+      [
+        53.0,
+        55.75
+      ]
+    ],
+    "protected_shared_grade_only_stations_m": [
+      47.0,
+      53.0
+    ],
+    "protected_reservations": 775,
+    "ordinary": {
+      "ordinary_lower": {
+        "closest": "P72-D",
+        "minimum_clearance_m": 0.526478,
+        "nearest_m": {
+          "P72-D": 0.526478,
+          "P72": 1.139681,
+          "P72-01": 7.139681,
+          "P72-02": 7.139752,
+          "P72-03": 7.27705,
+          "P72-04": 8.093297,
+          "P72-05": 9.515642,
+          "J21": 10.823503,
+          "existing-asset:E06_RetreatLamp": 12.018004,
+          "P72-REAR": 12.139681
+        },
+        "passes": true
+      },
+      "ordinary_upper": {
+        "closest": "P72-D",
+        "minimum_clearance_m": 0.499848,
+        "nearest_m": {
+          "P72-D": 0.499848,
+          "P72": 1.090376,
+          "J21": 2.050625,
+          "E05": 6.548555,
+          "P72-05": 7.090376,
+          "P72-04": 7.09048,
+          "P72-03": 7.454161,
+          "P72-02": 8.562365,
+          "P72-01": 10.176624,
+          "P72-W": 11.725705
+        },
+        "passes": true
+      }
+    },
+    "other_full_formation_reserves": {
+      "closest": "J20",
+      "minimum_clearance_m": 0.501223,
+      "nearest_m": {
+        "J20": 0.501223,
+        "existing-asset:E06_VergeChannel": 0.745797,
+        "J21": 0.800534,
+        "existing-asset:E06_ServiceLitterBin": 0.922651,
+        "existing-asset:E06_RetreatLamp": 0.947911,
+        "existing-asset:E06_InspectionCover": 1.065633,
+        "existing-asset:E06_WestLitterBin": 1.091146,
+        "existing-asset:E06_ApproachLamp": 1.122833,
+        "WST14": 3.542102,
+        "P72-01": 3.624974
+      },
+      "passes": true
+    },
+    "cap_reservations_excluding_only_the_intentionally_held_driveway": {
+      "closest": "P72",
+      "minimum_clearance_m": 0.597462,
+      "nearest_m": {
+        "P72": 0.597462,
+        "J20": 1.821402,
+        "J21": 2.120623,
+        "existing-asset:E06_ApproachLamp": 3.823231,
+        "E03": 5.193954,
+        "P72-04": 6.597462,
+        "P72-03": 6.599483,
+        "P72-02": 6.602503,
+        "E05": 6.618547,
+        "P72-05": 6.648659
+      },
+      "passes": true
+    },
+    "named_shared_interface": {
+      "native_parking_setback_m": 0.024977,
+      "parking_intersection_m2": 0.0,
+      "driveway_reserved_intersection_in_held_pad_m2": 28.422759,
+      "driveway_reserved_intersection_outside_held_pad_m2": 0.0,
+      "passes": true
+    },
+    "passes": true
+  },
+  "scope": "Pad proof not counted as normal road. Original parking retained and mouth physically blocked at cap. No driveway/junction release, rider/device/default changes."
+}

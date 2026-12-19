@@ -1,0 +1,62 @@
+{
+  "state": "HELD_J25_PAD_INBOUND_EXTENSION_NO_SWEEP_RELEASE",
+  "projected_formation_m2": 353.191395,
+  "region_projected_m2": {
+    "Carriageway": 296.151007,
+    "KerbToe": 2.099118,
+    "Kerb": 9.337554,
+    "ServiceShoulder": 12.443875,
+    "Feather": 33.159841
+  },
+  "areas_in_world_z": [
+    201.75,
+    235.0
+  ],
+  "hard_s_m": {
+    "R401": [
+      322.143304,
+      352.919
+    ],
+    "R405": [
+      0.0,
+      19.65729
+    ]
+  },
+  "double_count_note": "Route chainages share one central surface; area is union, not additive asphalt",
+  "plan_clearance_m": {
+    "Public:R401:271.25": 0.605612,
+    "PC45:1": 0.962481,
+    "W402": 1.28859,
+    "K5-07": 3.806004,
+    "Batch:ReserveR401Spur": 4.581,
+    "L4-09": 4.87
+  },
+  "priority_route": "R401",
+  "branch_route": "R405",
+  "terminals": [
+    {
+      "id": "Inbound122",
+      "z": 203.14,
+      "left_x": -387.31110620169295,
+      "right_x": -378.23614063890574
+    },
+    {
+      "id": "PairedThroat",
+      "z": 233.61,
+      "left_x": -392.11803826198735,
+      "right_x": -377.47200000000004
+    }
+  ],
+  "existing_pc44_pc45_buffers_m": 6.0,
+  "negative_control": "Continuing R405 to s26 enters PC45 buffer",
+  "R401_new_hard_m": 2.254451,
+  "R405_new_hard_m": 0.0,
+  "added_road_hard_area_m2": 15.536034,
+  "old_inbound_shell_replaced": {
+    "id": "Inbound122",
+    "z": 205.39,
+    "left_x": -387.1645742112097,
+    "right_x": -378.0895494257604
+  },
+  "unchanged_region_triangles_from_world_z": 205.78
+}

@@ -1,0 +1,12 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/e06_p72_approach/E06P72ApproachQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e06_p72_shared_grade/e06_p72_shared_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e06_p72_shared_grade/e06_p72_shared_holds.gd" id="3"]
+
+[node name="E06P72SharedGradeQA" instance=ExtResource("1")]
+metadata/status = "OPT_IN_SHARED_GRADE_P72_DRIVEWAY_STILL_PHYSICALLY_HELD"
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+[node name="P72ApproachFarHold" parent="."]
+script = ExtResource("3")

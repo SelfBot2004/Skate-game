@@ -1,10 +1,10 @@
 {
   "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
   "scope": "Native closed-test mileage across distinct optional fixtures; not a single open network.",
-  "verified_added_road_m": 123.5,
+  "verified_added_road_m": 130.75,
   "old_tested_closed_preview_total_m": 1937.4,
-  "tested_closed_preview_total_m": 2060.9,
-  "still_unbuilt_m": 1772.107,
+  "tested_closed_preview_total_m": 2068.15,
+  "still_unbuilt_m": 1764.857,
   "still_unbuilt_inside_registered_holds_m": 663.157,
   "counted_rows": [
     {
@@ -226,6 +226,39 @@
       "geometry": "docs/breakwater-docks/qa/e04-p71-approach-native.json",
       "barrier_evidence": "docs/breakwater-docks/qa/e04-p71-approach-native.json",
       "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N01",
+      "new_s_m": [
+        192.5,
+        195.5
+      ],
+      "unique_new_m": 3.0,
+      "geometry": "docs/breakwater-docks/qa/n01-north-join-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n01-north-join-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "E06",
+      "new_s_m": [
+        45.5,
+        47.0
+      ],
+      "unique_new_m": 1.5,
+      "geometry": "docs/breakwater-docks/qa/e06-p72-shared-grade-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/e06-p72-shared-grade-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "E06",
+      "new_s_m": [
+        53.0,
+        55.75
+      ],
+      "unique_new_m": 2.75,
+      "geometry": "docs/breakwater-docks/qa/e06-p72-shared-grade-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/e06-p72-shared-grade-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
     }
   ],
   "junctions": [
@@ -271,13 +304,19 @@
       "native": "n08-j06-held-native.json",
       "native_object": "terrain_regression",
       "new_road_metres": 4
+    },
+    {
+      "id": "J25",
+      "scope": "Opt-in shared pad approach revised 2.254451m toward R401. No outside connection; measure separately from full-width unique paved road.",
+      "native": "j25-inbound-native.json",
+      "new_road_metres": 0
     }
   ],
   "remaining_by_road": [
     {
       "road": "N01",
-      "tested_closed_preview_m": 142.25,
-      "unbuilt_m": 116.044,
+      "tested_closed_preview_m": 145.25,
+      "unbuilt_m": 113.044,
       "unbuilt_intervals_s_m": [
         [
           0.0,
@@ -290,10 +329,6 @@
         [
           44.5,
           80.5
-        ],
-        [
-          192.5,
-          195.5
         ],
         [
           211.0,
@@ -680,15 +715,19 @@
     },
     {
       "road": "E06",
-      "tested_closed_preview_m": 35.75,
-      "unbuilt_m": 30.048,
+      "tested_closed_preview_m": 40.0,
+      "unbuilt_m": 25.798,
       "unbuilt_intervals_s_m": [
         [
           0.0,
           9.75
         ],
         [
-          45.5,
+          47.0,
+          53.0
+        ],
+        [
+          55.75,
           65.798
         ]
       ]

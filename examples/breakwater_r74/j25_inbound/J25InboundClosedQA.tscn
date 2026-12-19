@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/j25_pad/J25ClosedSharedPadQA.tscn" id="base"]
+
+[node name="J25InboundClosedQA" instance=ExtResource("base")]
+metadata/status = "J25_INBOUND_GRADE_EXTENSION_OUTER_CLOSURES_RETAINED"
+
+[node name="R74Terrain" parent="." index="4"]
+junction_surface_path = "res://examples/breakwater_r74/j25_inbound/j25-inbound-surface.json"
+junction_surface_domain = Rect2(-395,201.74,22,33.27)
