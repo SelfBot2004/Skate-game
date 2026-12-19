@@ -1,0 +1,24 @@
+{
+  "godot": "4.8.stable",
+  "kernel": {
+    "error": "",
+    "faces": 296,
+    "ok": true,
+    "pieces": 8
+  },
+  "native": {
+    "checks": 1198,
+    "collision_signatures": 1318,
+    "error_count": 0,
+    "errors": [],
+    "max_lift_mm": 5.1160454750061,
+    "min_lift_mm": 3.53294610977173,
+    "native_support_rays": 592,
+    "new_roads_m": 0,
+    "opened_roads": 0,
+    "pieces": 8,
+    "protected_controls": 130
+  },
+  "source_base": "def4b777a910862044318d820458bb0f4108687e",
+  "status": "PASS_CLOSED_RENDER_ONLY_N06_DETAIL"
+}

@@ -1,0 +1,98 @@
+{
+  "status": "CLOSED_STANDALONE_SOURCE_QA",
+  "base_public": "def4b77",
+  "fixture": "res://examples/breakwater_r74/e02_lower_join/EastClosedRoadLinksQA.tscn",
+  "new_hard_m": 5.25,
+  "continuous_e02_hard_m": 21.0,
+  "shared_scene_preserves_e01_m": 73.75,
+  "native": {
+    "barrier_capsules": 20,
+    "barrier_rays": 20,
+    "checks": 4208,
+    "failure_count": 0,
+    "failures": [],
+    "floor_rays": 3756,
+    "joined_hard_m": 21.0,
+    "joined_hard_s_m": [
+      10.0,
+      31.0
+    ],
+    "max_floor_delta_mm": 0.310555100440979,
+    "new_hard_m": 5.25,
+    "new_hard_s_m": [
+      17.0,
+      22.25
+    ],
+    "no_duplicate_ground_rays": 313
+  },
+  "exact_ogr": {
+    "status": "CLOSED_NATIVE_LINK_ONLY",
+    "new_hard_s_m": [
+      17.0,
+      22.25
+    ],
+    "joined_hard_s_m": [
+      10.0,
+      31.0
+    ],
+    "protected_footprints": 773,
+    "checks": {
+      "new_gap": {
+        "area_m2": 61.815562,
+        "minimum_clearance_m": 8.999492,
+        "closest": "J16",
+        "closest_m": {
+          "J16": 8.999492,
+          "W6-B22": 10.544683,
+          "J17": 10.853697,
+          "WST12": 11.040573,
+          "E04": 11.887439,
+          "P71-D": 12.44075,
+          "E01": 13.349523,
+          "B22": 14.262472,
+          "ENV-RT13": 14.746117,
+          "RT13-actual": 14.836075
+        },
+        "passes": true
+      },
+      "full_formation": {
+        "area_m2": 257.697054,
+        "minimum_clearance_m": 0.750037,
+        "closest": "J16",
+        "closest_m": {
+          "J16": 0.750037,
+          "J17": 0.812921,
+          "W6-B22": 3.095454,
+          "E04": 4.216151,
+          "E01": 5.103249,
+          "E03": 5.314107,
+          "P71-D": 5.322286,
+          "WST12": 5.880987,
+          "B22": 6.587441,
+          "P71": 11.216151
+        },
+        "passes": true
+      },
+      "far_panels": {
+        "area_m2": 3.902397,
+        "minimum_clearance_m": 2.070006,
+        "closest": "J16",
+        "closest_m": {
+          "J16": 2.070006,
+          "J17": 2.132679,
+          "W6-B22": 3.607417,
+          "E04": 5.490927,
+          "WST12": 6.334628,
+          "P71-D": 6.407123,
+          "E01": 6.423359,
+          "E03": 6.633855,
+          "B22": 7.325,
+          "ENV-RT13": 11.812939
+        },
+        "passes": true
+      }
+    },
+    "passes": true
+  },
+  "limits": "Source-only geometry, collision and terminal stops. No stock-rider, default build, mobile, junction, crossing or traffic approval."
+}

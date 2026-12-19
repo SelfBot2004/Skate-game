@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n06_reprofile/BreakwaterN06ReprofileQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n06_surface_detail/n06_surface_detail.gd" id="details"]
+
+[node name="BreakwaterN06SurfaceDetailQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_N06_COMPACT_MAINTENANCE_ART_ALL_EXISTING_HOLDS"
+
+[node name="N06SurfaceDetail" type="Node3D" parent="." index="9"]
+script = ExtResource("details")

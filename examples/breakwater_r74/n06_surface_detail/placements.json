@@ -1,0 +1,14 @@
+{
+  "road":"N06",
+  "profile_offset_m":-0.75,
+  "marks":[
+    {"span":"N06CompactParallelService","start":154,"end":156},
+    {"span":"N06CompactParallelService","start":160,"end":162},
+    {"span":"N06CompactEastOfLamp","start":172,"end":174}
+  ],
+  "repairs":[
+    {"id":"WarehouseWheelTrackInfill","span":"N06CompactParallelService","kind":"rough_patch","s":151.8,"u":-2.43,"ds":0.76,"du":0.52},
+    {"id":"SealedServiceEdgeCracks","span":"N06CompactParallelService","kind":"branch_tarseal","s":158.2,"u":2.98,"ds":0.83,"du":0.42},
+    {"id":"RepairedDampSpotEast","span":"N06CompactEastOfLamp","kind":"rough_patch","s":174.95,"u":-1.7,"ds":0.52,"du":0.34}
+  ]
+}

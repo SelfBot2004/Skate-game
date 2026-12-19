@@ -38,6 +38,13 @@ adds three surveyed centre dashes and thirteen concrete joints. The
 1,112-check native pass preserved the existing road and all collision.
 These are visual details only and add no road or footway metres.
 
+The [N06 service-road finish](../../../examples/breakwater_r74/n06_surface_detail/README.md)
+adds three surveyed centre dashes, two asphalt fills and branching crack
+seal. Native support and collision preservation passed all 1,198 checks.
+The [expanded N08 rider matrix](N08_HELD_STOCK_MATRIX.md) passed all 24
+physical stops but only 44/60 strict trials. Before any playable merge,
+investigate the same-asphalt support flags that precede the planned brake point.
+
 ## Run the next pass
 
 1. Fetch and verify the current `breakwater-road-handoff` branch. Read

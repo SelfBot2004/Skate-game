@@ -15,6 +15,7 @@ All junction and crossing reservations remain protected in the ordinary map.
 | [E01 customs frontage](../../../examples/breakwater_r74/e01_customs_join/README.md) | 6.00 m | Joined two existing stretches into 54.75 m of continuous closed road. 2,219 native checks, 44 physical barrier stops, original outer panels and actual footways preserved. |
 | [N08 J06-side approach](../../../examples/breakwater_r74/n08_j06/README.md) | 4.00 m | Extends the separate southern N08 preview to 58.50 m with a tapered maintenance apron at the fixed lamp. 6,210 native comparisons and 44 cap stops passed; J06 and J15 stay held. |
 | [E01 linked east quay](../../../examples/breakwater_r74/e01_quay_join/README.md) | 3.00 m | Combined the Customs join and the former east gap into a single 73.75 m continuous closed route. Whole scene passed 3,651 checks; original far barriers passed 40 bidirectional ray and capsule tests. |
+| [E02 lower dock link](../../../examples/breakwater_r74/e02_lower_join/README.md) | 5.25 m | Joined s10–31 into 21 m of continuous E02 beside the protected J16 and J17 footprints, preserving the 73.75 m E01 trial in the same east scene. 4,208 native checks, 313 duplicate-floor exclusions and 40 outer cap ray/sweep checks. |
 
 The [chainage ledger](road-link-pass-progress.json) excludes reprofiled
 overlaps, half-width surfaces and shared junction grade pads. N04 stock tests

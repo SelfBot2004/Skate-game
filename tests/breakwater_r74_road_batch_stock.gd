@@ -61,19 +61,20 @@ func run() -> void:
 			stations.append(s)
 			route_xz.append(xz(center(s)))
 		var span_results: Array[Dictionary] = []
-		for dir: float in [-1., 1.]:
-			var result := await ride(dir, 2.24, 0., "held")
-			var expected := span_id + ("StartHold" if dir < 0. else "EndHold")
-			var exact: bool = bool(result.get("guard_contact", false)) and expected in result.get("side_contacts", [])
-			result["exact_guard"] = exact
-			if not exact:
-				result.errors.append("did not contact this span's expected guard")
-				result.pass = false
-			held += 1
-			stopped += int(exact and result.get("stopped", false))
+		for case: Dictionary in trial_cases(east_s - west_s):
+			var dir:float=case.dir
+			var kind:String=case.kind
+			var result:=await ride(dir,case.speed,case.side,kind)
+			if kind=="held":
+				var expected := span_id + ("StartHold" if dir < 0. else "EndHold")
+				var exact: bool = bool(result.get("guard_contact", false)) and expected in result.get("side_contacts", [])
+				result["exact_guard"] = exact
+				if not exact:
+					result.errors.append("did not contact this span's expected guard")
+					result.pass = false
+				held += 1
+				stopped += int(exact and result.get("stopped", false))
 			span_results.append(result)
-			if east_s - west_s >= 15.8:
-				span_results.append(await ride(dir, 3.32, 0., "coast"))
 		for result: Dictionary in span_results:
 			trials += 1
 			strict += int(result.pass)
@@ -91,3 +92,12 @@ func at(s: float, u: float) -> Vector3:
 	var v := center(s)
 	var normal: Vector2 = terrain.batch_right_at(span_id, clampf(s, west_s, east_s))
 	return v + Vector3(normal.x * u, 0., normal.y * u)
+
+
+func trial_cases(length_m:float)->Array[Dictionary]:
+	var result:Array[Dictionary]=[]
+	for dir:float in [-1.,1.]:
+		result.append({"dir":dir,"speed":2.24,"side":0.,"kind":"held"})
+		if length_m>=15.8:
+			result.append({"dir":dir,"speed":3.32,"side":0.,"kind":"coast"})
+	return result

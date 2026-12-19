@@ -115,6 +115,22 @@
         "file": "docs/breakwater-docks/qa/e01-quay-join-native.json",
         "object": "original_far_caps_exact_native"
       }
+    },
+    {
+      "road": "E02",
+      "new_s_m": [
+        17.0,
+        22.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e02-lower-join-native.json",
+        "object": "native",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e02-lower-join-native.json",
+        "object": "native"
+      }
     }
   ],
   "junctions": [
