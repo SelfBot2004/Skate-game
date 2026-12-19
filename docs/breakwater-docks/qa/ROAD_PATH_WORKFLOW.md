@@ -15,6 +15,12 @@ The exact projected clearance passed, with minimum 0.486 m to K5-02.
 Total credited in separate closed footway fixtures is now **268.523 m**.
 This is not continuous route access and adds no road centreline mileage.
 
+The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)
+adds a recessed-style gully, duct cover, irregular pothole fill and utility
+trench repair on the existing unmarked road. All 2,230 native geometry and
+preservation checks passed, with no new collision, new road mileage or
+change to the existing crossing holds.
+
 ## Run the next pass
 
 1. Fetch and verify the current `breakwater-road-handoff` branch. Read
@@ -52,6 +58,16 @@ This is not continuous route access and adds no road centreline mileage.
    report a grouped test-backed milestone, a material change to the plan,
    or a blocker that rules out further progress. Stop on user pause or
    verified completion.
+
+## Keep each pass moving
+
+Use the footprint/export check as the first gate. Run small native
+geometry/cap scenes on survivors and reserve the full district replay for
+the final mounted candidate. Reuse an unchanged asset import in the same
+checkout and preserve its exact source revision. Avoid parallel copies of
+the same large baseline load. A failed check belongs in the evidence,
+not in the accepted metre totals. Prefer adjoining tests that can make
+one continuous preview of a district to three isolated showcase pieces.
 
 ## Acceptance and counting
 

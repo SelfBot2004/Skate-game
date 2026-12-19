@@ -1,0 +1,56 @@
+{
+  "added_road_m": 0,
+  "checks": 2230,
+  "error_count": 0,
+  "errors": [],
+  "features": [
+    {
+      "id": "UtilityTrenchRepair",
+      "native_rays": 48,
+      "world_xyz": [
+        -405.640289306641,
+        0.966291964054108,
+        -4.06716728210449
+      ]
+    },
+    {
+      "id": "KerbsideGully",
+      "native_rays": 96,
+      "world_xyz": [
+        -410.741149902344,
+        0.937962055206299,
+        -7.35931491851807
+      ]
+    },
+    {
+      "id": "TelecomDuctCover",
+      "native_rays": 208,
+      "world_xyz": [
+        -411.641265869141,
+        1.06290400028229,
+        -8.04857921600342
+      ]
+    },
+    {
+      "id": "PotholeInfill",
+      "native_rays": 80,
+      "world_xyz": [
+        -413.581726074219,
+        0.979084014892578,
+        -4.09252071380615
+      ]
+    }
+  ],
+  "gate": "tests/r402_surface_details_gate.gd",
+  "godot": "4.8.stable",
+  "max_visual_relief_mm": 8.00049304962158,
+  "mesh_count": 42,
+  "min_visual_relief_mm": 3.49301099777222,
+  "native_support_rays": 432,
+  "new_collision_shapes": 0,
+  "protected_columns": 120,
+  "retained_collision_signatures": 1318,
+  "roads_opened": 0,
+  "source_base": "a9cb544c46e974b62e2093cf9c2d0bd59bc88347",
+  "status": "PASS_VISUAL_SUPPORT_AND_COLLISION_PRESERVATION"
+}
