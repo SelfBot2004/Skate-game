@@ -67,7 +67,7 @@ def poses(a, b, radius):
             + pose_line(end, add(q, v, -LEAD), add((0., 0.), v, -1))[1:])
 
 
-def screen_kerbs_and_turns():
+def plan_inputs():
     source, geo = screen()
     g = {f['properties']['id']: ogr.CreateGeometryFromJson(json.dumps(f['geometry']))
          for f in geo['features']}
@@ -75,6 +75,7 @@ def screen_kerbs_and_turns():
     profiles = get('Breakwater_Docks_R7_1_Terrain_and_Levels.json')['road_profiles']
     arms = {}
     keep = None
+    portals = {}
     for label, road, direction in [('south', 'E02', 1), ('north', 'E02', -1), ('west', 'E03', 1)]:
         data = source['arms'][road]
         s = data['hold_m'][0 if direction == 1 else 1]
@@ -82,15 +83,26 @@ def screen_kerbs_and_turns():
         p = at(st, s)[:2]
         d = unit(add(at(st, s+direction*.25)[:2], p, -1.))
         arms[label] = (p, d, data['width_m']/2)
+        portals[label] = {'xz': p, 'inward_xz': d, 'half_width_m': arms[label][2],
+                          'road': road, 'chainage_m': s, 'datum_y_m': at(st, s)[2]}
         clip = polygon([add(add(p, d, x), left(d), z) for x,z in
                         [(0,-100), (100,-100), (100,100), (0,100)]])
         keep = clip if keep is None else keep.Intersection(clip)
+    return core, works, g, arms, keep, portals
+
+
+def fillet_pavement(core, keep, radius):
+    return core.Buffer(radius, 48).Buffer(-radius, 48).Union(core).Intersection(keep)
+
+
+def screen_kerbs_and_turns():
+    core, works, g, arms, keep, _ = plan_inputs()
     # Only near the junction. Explicitly exclude the three terminal faces
     # via the same half-planes; these are not across-road kerbs or reopened exits.
     variants = []
     layouts = {}
     for radius in (2., 4., 6.):
-        pavement = core.Buffer(radius, 48).Buffer(-radius, 48).Union(core).Intersection(keep)
+        pavement = fillet_pavement(core, keep, radius)
         kerb = pavement.Buffer(KERB, 48).Intersection(keep).Difference(pavement)
         paved_loss = core.Difference(pavement).GetArea()
         work_over = pavement.Union(kerb).Difference(works).GetArea()

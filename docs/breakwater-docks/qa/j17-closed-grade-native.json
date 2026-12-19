@@ -1,0 +1,13 @@
+{
+    "closed": true,
+    "counts": {
+        "cap_capsule": 51,
+        "cap_ray": 51,
+        "floor": 14066,
+        "outside_floor": 10369,
+        "portal_datum": 3
+    },
+    "failures": [],
+    "max_floor_error_m": 5.86016828227898e-05,
+    "mesh_triangle_area_m2": 140.631636647624
+}

@@ -148,3 +148,27 @@ branch-turn trial.
 Next test a single graded surface with the 2 m plan fillet and fixed
 portal elevations, then add physical caps and native grade, weld, wheel
 support and barrier tests. Do not open the junction or any adjoining route.
+
+#### J17 closed grade fixture
+
+`examples/breakwater_r74/j17_qa/ClosedJ17GradeQA.tscn` builds one continuous
+asphalt mesh and matching collision directly from the 2 m plan fillet.
+It uses three surveyed centreline portal heights and one plane (0.592%
+fall), plus three physical temporary hold caps. It owns no live terrain
+or routes. The plane matches the three centre datums, not the road's
+end crossfall or tangent gradients; the kerb ribbon remains plan-only.
+
+Native Godot 4.8 checks: 14,066 inside floor hits, 10,369 outside-floor
+exclusions, 51 cap rays and 51 capsule sweeps, all passing. Maximum floor
+height error was 0.059 mm; triangle area matched the generated outline
+within 0.001 m². Two runs emitted identical results.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/j17_grade_fixture.py --verify
+godot --headless --disable-render-loop --path . -s tests/breakwater_r74_j17_grade.gd
+```
+
+This fixture is not a playable road. Next compare the crossfall/grade at
+each portal against its source profile, build a graded kerb/transition
+inside the fixed reserves, and test wheel contact on isolated approaches.
+Freight remains unapproved and every hold stays in place.
