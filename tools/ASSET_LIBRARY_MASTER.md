@@ -1,0 +1,20 @@
+# SkateLab asset library master
+Proposed inventory, not acquired or implemented assets. Reconcile against existing map and asset inventory before creating duplicates. Free commercial-compatible assets only; prefer CC0, record attribution and redistribution rights. No branded copies or unlicensed scans. Modular source geometry, stable IDs, consistent scale, pivots, materials, LOD and collision.
+
+## Inventory
+Roads: asphalt variants, repairs, kerbs, dropped kerbs, tactile paving, markings, crossings, drains, manholes, signals, signs, bollards, parking bays/meters/stops, roadworks, utility cabinets, lighting, bus stops, bike racks.
+Skate architecture: rails round/square/kinked/curved, ledges, hubbas, stairs, banks, planters, benches, retaining walls, loading docks, manual pads, wallrides, parapets, coping, drainage channels. Dedicated skate: quarter/half/vert pipes, bowls, full pipes, snake runs, cradles, funboxes, pyramids, kickers, spines, hips, pump tracks, mega ramps, landings, modular platforms.
+Buildings: modular facades, doors, windows, shopfronts, shutters, balconies, awnings, roof equipment, fire escapes, service yards, parking garages, warehouses, selected interiors, lifts/stairs where purposeful, bridges, tunnels, underpasses, retaining structures.
+Street life: bins, litter, pallets, crates, barriers, vending machines, benches, shelters, post boxes, utility covers, signs, fences, gates, cafe furniture, bike racks, construction equipment, scaffolding, skips.
+Nature: trees by species/age, shrubs, hedges, grasses, weeds, flowers, rocks, soil, roots, leaf litter, water edges, seasonal variants only if justified.
+Vehicles: original generic cars, vans, buses, trucks, bicycles, parked variants, wheels/lights/doors as separate where animated. Pedestrians: modular bodies, clothing, footwear, hair, accessories, rigs, LODs and animation sets.
+Skater: decks, trucks, wheels, bearings visual representation, grip tape, clothing, shoes, protective gear, board wear variants; separate physics parameters from cosmetics.
+Interactive: portable ramps, rails, benches, pallets, barriers, cones, platforms, crates, breakable selected props with intact/damaged variants; placement bounds, mass, sleep, reset and persistence metadata.
+Materials/decals: concrete, asphalt, brick, stone, metal, wood, glass, rubber, painted lines, cracks, patches, stains, graffiti original art, rust, moss, tire marks, wetness. Shared trim sheets, atlases, PBR and mipmaps.
+Audio: wheel roll by surface/speed, pop, landing, grind, slide, impacts, bail, footsteps, traffic, signals, wind, rain, birds, interiors, district ambience, UI; original or licensed recordings, seamless loops and variants.
+VFX: dust, sparks, splash, rain, debris, skid marks, impact particles, optional exhaust; pooled and scalable.
+UI: original icons, map symbols, controls, HUD, trick labels, markers, editor handles, replay controls, accessibility assets, fonts with redistribution rights.
+Technical: collision meshes, grind metadata, navigation links, occluders, district HLOD proxies, impostors, spawn markers, audio zones, reflection/light probes where supported, streaming bounds, stunt approach/landing volumes, test fixtures.
+
+## Production gates
+Inventory existing assets and classify required/optional, district usage and reuse. Prioritize skate-critical architecture, road completeness, material library, then street life and characters; avoid scope creep. For each asset record ID, source URL, author, license, hash, dimensions, variants, dependencies, texture/material budgets, LODs, collision type, surface ID, interaction metadata and test status. Validate glTF import, UVs, normals, texel density, silhouette, collision and Android cost. Preserve approved stunt geometry. Use authored collision for skate contacts; visual LOD independent. Batch repeated props spatially, use shared materials, avoid unnecessary unique textures. Evaluate Poly Haven and ambientCG CC0, Sketchfab only with individually verified downloadable commercial-compatible license; do not assume all free downloads qualify. No actual assets acquired by this document.
