@@ -1,10 +1,10 @@
 {
   "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
   "scope": "Native closed-test mileage across distinct optional fixtures; not a single open network.",
-  "verified_added_road_m": 251.531,
+  "verified_added_road_m": 257.771,
   "old_tested_closed_preview_total_m": 1937.4,
-  "tested_closed_preview_total_m": 2188.931,
-  "still_unbuilt_m": 1644.076,
+  "tested_closed_preview_total_m": 2195.171,
+  "still_unbuilt_m": 1637.836,
   "still_unbuilt_inside_registered_holds_m": 663.157,
   "counted_rows": [
     {
@@ -457,6 +457,50 @@
       "geometry": "docs/breakwater-docks/qa/n05-shed-link-native.json",
       "barrier_evidence": "docs/breakwater-docks/qa/n05-shed-link-native.json",
       "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        39,
+        41.5
+      ],
+      "unique_new_m": 2.5,
+      "geometry": "docs/breakwater-docks/qa/n03-early-link-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n03-early-link-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N07",
+      "new_s_m": [
+        15.75,
+        16.25
+      ],
+      "unique_new_m": 0.5,
+      "geometry": "docs/breakwater-docks/qa/n07-endcaps-length-proof.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n07-endcaps-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N07",
+      "new_s_m": [
+        101.5,
+        101.99
+      ],
+      "unique_new_m": 0.49,
+      "geometry": "docs/breakwater-docks/qa/n07-endcaps-length-proof.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n07-endcaps-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N05",
+      "new_s_m": [
+        158,
+        160.75
+      ],
+      "unique_new_m": 2.75,
+      "geometry": "docs/breakwater-docks/qa/n05-stores-join-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n05-stores-join-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
     }
   ],
   "junctions": [
@@ -514,6 +558,12 @@
       "scope": "Shared pad to R401 spur: 7.081m new R401 beyond previous pad, prior works screen still closes passage and R405 length is unchanged.",
       "native": "j25-spur-join-native.json",
       "new_road_metres": 7.081
+    },
+    {
+      "id": "J24",
+      "scope": "Isolated R401/R404 shared-grade pad; 3 physical closures, W402 and both crossing holds remain protected",
+      "native": "j24-pad-native.json",
+      "new_road_metres": 0
     }
   ],
   "remaining_by_road": [
@@ -569,16 +619,12 @@
     },
     {
       "road": "N03",
-      "tested_closed_preview_m": 318.25,
-      "unbuilt_m": 232.622,
+      "tested_closed_preview_m": 320.75,
+      "unbuilt_m": 230.122,
       "unbuilt_intervals_s_m": [
         [
           0.0,
           31.0
-        ],
-        [
-          39.0,
-          41.5
         ],
         [
           107.0,
@@ -655,8 +701,8 @@
     },
     {
       "road": "N05",
-      "tested_closed_preview_m": 86.75,
-      "unbuilt_m": 100.605,
+      "tested_closed_preview_m": 89.5,
+      "unbuilt_m": 97.855,
       "unbuilt_intervals_s_m": [
         [
           0.0,
@@ -677,10 +723,6 @@
         [
           139.0,
           148.0
-        ],
-        [
-          158.0,
-          160.75
         ],
         [
           177.0,
@@ -717,15 +759,15 @@
     },
     {
       "road": "N07",
-      "tested_closed_preview_m": 85.25,
-      "unbuilt_m": 17.99,
+      "tested_closed_preview_m": 86.24,
+      "unbuilt_m": 17.0,
       "unbuilt_intervals_s_m": [
         [
           0.0,
-          16.25
+          15.75
         ],
         [
-          101.5,
+          101.99,
           103.24
         ]
       ]

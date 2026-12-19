@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/n04_va_y04/held_grade.gd" id="1"]
+
+[node name="N04VAY04HeldGradeQA" type="Node3D"]
+script = ExtResource("1")
+
+[node name="ReviewCamera" type="Camera3D" parent="."]
+position = Vector3(-76, 19, 214.3)
+rotation_degrees = Vector3(-90, 0, 0)
+projection = 1
+size = 16.0
+current = true
+
+[node name="ReviewSun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-52, -40, 0)
+shadow_enabled = true

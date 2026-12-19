@@ -1,0 +1,52 @@
+{
+  "status": "CLOSED_J24_GRADE_THROAT_PC46_PC52_HELD",
+  "road_ledger_add_m": 0,
+  "scope": "Limited R401/R404 shared grade; clipped west, not a full-width road or accessibility/turning acceptance",
+  "projected_formation_m2": 67.836639,
+  "region_projected_m2": {
+    "Carriageway": 60.026656,
+    "KerbToe": 0.299039,
+    "Kerb": 1.330076,
+    "ServiceShoulder": 1.772034,
+    "Feather": 4.408833
+  },
+  "cap_specs": [
+    {
+      "id": "South",
+      "axis": "x",
+      "fixed": 262.64,
+      "lo": -385.14500000000004,
+      "hi": -378.0374383004565
+    },
+    {
+      "id": "North",
+      "axis": "x",
+      "fixed": 270.51,
+      "lo": -385.14500000000004,
+      "hi": -375.3868765978708
+    },
+    {
+      "id": "Freight",
+      "axis": "z",
+      "fixed": -384.90000000000003,
+      "lo": 262.35499999999996,
+      "hi": 270.795
+    }
+  ],
+  "protected_geometry_count": 922,
+  "nearest_m": {
+    "BatchFormation:R401J24North": 0.563381,
+    "W402": 0.733665,
+    "PC52:1": 0.739197,
+    "PC46:1": 1.4,
+    "L4-10": 2.76928,
+    "K7-02": 4.850034
+  },
+  "hold_exclusions": [
+    "Own junction J24 only; no other protected buffer waived"
+  ],
+  "negative_controls": [
+    "Further north intersects existing R401J24North",
+    "Further west intersects PC52"
+  ]
+}

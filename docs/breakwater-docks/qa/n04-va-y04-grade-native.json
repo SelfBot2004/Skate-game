@@ -1,0 +1,13 @@
+{
+  "bidirectional_cap_rays": 30,
+  "checks": 11203,
+  "collision_triangles": 1212,
+  "driveway_source_edge_points": 135,
+  "errors": [],
+  "max_grade_delta_mm": 0.00095367431640625,
+  "max_old_source_edge_error_mm": 0.00762945273891091,
+  "one_surface_paired_probes": 3636,
+  "road_source_edge_points": 14,
+  "scope": "Standalone exact asphalt and cap kernel: no world integration, retained-gate approval, vehicle swept path or route credit.",
+  "two_sided_grade_contacts": 108
+}

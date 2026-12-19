@@ -184,6 +184,26 @@ layouts can describe the same stretch and must not be summed. Short gaps
 between existing caps and shared grades at loading entrances still need
 site-specific design: this command is not a splice, crossing or native gate.
 
+### Shared entrance design studies (not metre credit)
+
+The [N04 / VA-Y04 grade specimen](../../../examples/breakwater_r74/n04_va_y04/README.md)
+uses one collision surface to match both existing 7 m road edges and the
+6 m gate corridor. The isolated native proof does not integrate into the
+district: the west footway still needs a lamp bypass and a flush crossing
+at the driveway. Keep the original gate closed and preserve the separate
+older native cuts until a whole-world single-owner join is verified.
+
+At J21 the independent E05 and E06 foundations overlap by about 50 m²,
+even though the crown levels agree within 1.8 mm. The W3-10 footway
+continues outside the PC34 crossing; keep that longitudinal route rather
+than widening independent carriages through it. The
+[J21 preflight](j21-shared-grade-preflight.json) and
+[single-owner plan partition](j21-joint-owner-proof.json) separate the
+carriageway, crossing and protected footway before any future native
+junction prototype. Re-run with `tools/breakwater_qa/j21_shared_grade_preflight.py`
+and `tools/breakwater_qa/j21_joint_owner_proof.py` under `/usr/bin/python3`.
+Neither proof adds asphalt to the verified ledger or opens a route.
+
 ## Acceptance and counting
 
 - **Roads:** count unique, newly tested full-hard surveyed chainage. Keep

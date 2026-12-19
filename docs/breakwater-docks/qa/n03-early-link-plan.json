@@ -1,0 +1,33 @@
+{
+  "status": "EXACT_CLOSED_N03_EARLY_JOIN",
+  "new_s_m": [
+    39.0,
+    41.5
+  ],
+  "new_metres": 2.5,
+  "combined_hard_s_m": [
+    31.0,
+    107.0
+  ],
+  "combined_metres": 76.0,
+  "new_relative_to_arm_formation_m2": 130.811999,
+  "previous_arm_resampling_sliver_m2": 0.000393839,
+  "protected_footprints": 850,
+  "nearest_protected_m": {
+    "reconstructed_formation": {
+      "PC11:1": 0.7496,
+      "K3-14": 2.137858,
+      "L-N03-02": 3.617045,
+      "X71-011": 5.900335,
+      "H02": 7.751007,
+      "R74-link:T38": 8.20091
+    },
+    "outline_s31_outer_cap": {
+      "PC11:1": 1.994264,
+      "K3-14": 3.049402,
+      "X71-011": 7.221316,
+      "H02": 8.416718,
+      "R74-link:T38": 9.619424
+    }
+  }
+}

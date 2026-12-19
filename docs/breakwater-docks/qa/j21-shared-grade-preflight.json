@@ -1,0 +1,61 @@
+{
+  "status": "PLAN_ONLY_HELD_J21_AND_PC34_NOT_AUTHORIZED_FOR_MESH",
+  "J21": {
+    "point_xz": [
+      -20,
+      84
+    ],
+    "E05_nearest_s_m": 87.9517,
+    "E05_offset_m": 0.329717,
+    "E05_crown_datum_m": 0.443229,
+    "E06_crown_datum_m": 0.445,
+    "crown_datum_delta_mm": 1.771,
+    "E05_hold_screen_span_m": [
+      76.874,
+      95.945
+    ],
+    "E06_current_held_end_s_m": 55.75,
+    "E06_unbuilt_to_junction_m": 10.048
+  },
+  "PC34": {
+    "crossing_s_E05_m": 78.874,
+    "distance_centre_to_J21_m": 9.070832,
+    "crossing_centreline_m": 8.162841,
+    "W3_10_centreline_height_m": 0.44606,
+    "E05_crown_height_m": 0.44645,
+    "longitudinal_W3_10_overlap_outside_PC34_buffer_m2": 6.60263,
+    "footway_outer_W3_10_overlap_outside_PC34_buffer_m2": 1.866193,
+    "asphalt_W3_10_overlap_outside_PC34_buffer_m2": 0.0
+  },
+  "independent_formation_area_overlaps_m2": {
+    "raw_J21_E05_E06_overlap": 49.693317,
+    "returned_J21_E05_E06_overlap": 49.751368,
+    "E05_with_other_holds": {
+      "W3-10": 39.133597,
+      "PC34:1": 103.714459,
+      "P72": 0.0,
+      "P72-W": 0.0,
+      "P72-D": 0.0,
+      "X71-037": 2.266156
+    },
+    "E06_with_other_holds": {
+      "W3-10": 0.0,
+      "PC34:1": 0.157005,
+      "P72": 0.0,
+      "P72-W": 0.0,
+      "P72-D": 0.0,
+      "X71-037": 0.0
+    }
+  },
+  "C2_E06_return": {
+    "local_offset_m": 0.55,
+    "transition_s_m": [
+      55.75,
+      65.798
+    ],
+    "max_added_heading_deflection_deg": 5.85945,
+    "P72_area_overlap_m2": 0.0,
+    "P72_minimum_clearance_m": 1.061045
+  },
+  "next_design": "One E05/E06/PC34 formation owner. Preserve the P72 park/gate. Fit W3-10 as an explicit horizontally separated corridor or shared same-grade pedestrian-priority path with dropped kerbs; no independent weld. Verify actual return, visibility, clearance, drainage, swept paths and all closures before mount."
+}

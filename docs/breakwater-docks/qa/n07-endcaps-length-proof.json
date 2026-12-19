@@ -1,0 +1,21 @@
+{
+  "native_evidence": "docs/breakwater-docks/qa/n07-endcaps-native.json",
+  "toward_pc07": {
+    "checks": 538,
+    "errors": [],
+    "new_metres": 0.5,
+    "new_hard_s_m": [
+      15.75,
+      16.25
+    ]
+  },
+  "toward_survey_limit": {
+    "checks": 538,
+    "errors": [],
+    "new_metres": 0.49,
+    "new_hard_s_m": [
+      101.5,
+      101.99
+    ]
+  }
+}

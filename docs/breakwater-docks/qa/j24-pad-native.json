@@ -1,0 +1,9 @@
+{
+  "cap_rays": 102,
+  "checks": 1302,
+  "failures": [],
+  "hard_surface_rays": 596,
+  "max_interior_grade_delta_mm": 0.000596046447753906,
+  "protected_floor_rays": 3,
+  "road_ledger_add_m": 0
+}

@@ -1,0 +1,27 @@
+{
+  "baseline": "13c2532",
+  "godot": "4.8.stable",
+  "scope": "Opt-in closed fixture; no stock-rider, Android, visual or route-opening approval.",
+  "altered_existing_interval_upper_bound_s_m": [
+    152.75,
+    162.5
+  ],
+  "asphalt_rays": 1386,
+  "caps_after": 82,
+  "checks": 5424,
+  "closed_hard_m": 29.0,
+  "errors": [],
+  "exact_outer_cap_rays": 20,
+  "exact_reserve_witnesses": 3538,
+  "kerb_rays": 462,
+  "max_pedestrian_drift_mm": 0.00238418579101562,
+  "max_profile_delta_mm": 0.644962215423539,
+  "new_m": 2.75,
+  "new_s_m": [
+    158.0,
+    160.75
+  ],
+  "other_shapes_exact": 1297,
+  "protected_pedestrian_witnesses": 3538,
+  "untouched_hard_vertices": 1944
+}

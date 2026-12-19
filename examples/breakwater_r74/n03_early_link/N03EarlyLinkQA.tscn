@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n03_arm_reaches/N03ArmReachesQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n03_early_link/terrain.gd" id="surface"]
+
+[node name="N03EarlyLinkQA" instance=ExtResource("base")]
+metadata/status = "QA_ONLY_N03_EARLY_JOIN_NO_JUNCTION_OR_CROSSING_OPEN"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("surface")
+
+[node name="NetworkRoadHolds" parent="."]
+approved_spans = Array[Vector2]([Vector2(31, 107), Vector2(118, 132), Vector2(195, 247), Vector2(348, 384), Vector2(425.25, 496)])

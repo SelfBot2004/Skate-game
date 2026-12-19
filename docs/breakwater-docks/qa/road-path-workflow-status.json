@@ -2,8 +2,8 @@
   "scope": "Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",
   "roads": {
     "count": 22,
-    "screened_preview_m": 2188.931,
-    "outstanding_m": 1644.076,
+    "screened_preview_m": 2195.171,
+    "outstanding_m": 1637.836,
     "by_road": [
       {
         "road": "N01",
@@ -57,16 +57,12 @@
       },
       {
         "road": "N03",
-        "tested_closed_preview_m": 318.25,
-        "unbuilt_m": 232.622,
+        "tested_closed_preview_m": 320.75,
+        "unbuilt_m": 230.122,
         "unbuilt_intervals_s_m": [
           [
             0.0,
             31.0
-          ],
-          [
-            39.0,
-            41.5
           ],
           [
             107.0,
@@ -143,8 +139,8 @@
       },
       {
         "road": "N05",
-        "tested_closed_preview_m": 86.75,
-        "unbuilt_m": 100.605,
+        "tested_closed_preview_m": 89.5,
+        "unbuilt_m": 97.855,
         "unbuilt_intervals_s_m": [
           [
             0.0,
@@ -165,10 +161,6 @@
           [
             139.0,
             148.0
-          ],
-          [
-            158.0,
-            160.75
           ],
           [
             177.0,
@@ -205,15 +197,15 @@
       },
       {
         "road": "N07",
-        "tested_closed_preview_m": 85.25,
-        "unbuilt_m": 17.99,
+        "tested_closed_preview_m": 86.24,
+        "unbuilt_m": 17.0,
         "unbuilt_intervals_s_m": [
           [
             0.0,
-            16.25
+            15.75
           ],
           [
-            101.5,
+            101.99,
             103.24
           ]
         ]
@@ -1330,7 +1322,7 @@
   },
   "junctions": {
     "count": 25,
-    "closed_preview_evidence_count": 7,
+    "closed_preview_evidence_count": 8,
     "by_site": [
       {
         "id": "J01",
@@ -1551,7 +1543,7 @@
           "R401",
           "R404"
         ],
-        "closed_preview": null,
+        "closed_preview": "Isolated R401/R404 shared-grade pad; 3 physical closures, W402 and both crossing holds remain protected",
         "ordinary_access": "held"
       },
       {

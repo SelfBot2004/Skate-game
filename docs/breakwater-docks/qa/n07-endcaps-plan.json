@@ -1,0 +1,60 @@
+{
+  "scope": "Exact native closed N07 tips; no pathway authorization or gameplay change.",
+  "native_hard_additions_s_m": [
+    [
+      15.75,
+      16.25
+    ],
+    [
+      101.5,
+      101.99
+    ]
+  ],
+  "native_increment_m": 0.99,
+  "stations_closed": true,
+  "footprint_guards_count": 850,
+  "buffered_crossing": "PC07:1",
+  "buffered_junction": "J14",
+  "constrained_features": {
+    "formation": {
+      "area_m2": 724.160996,
+      "nearest_m": {
+        "W6-B05": 0.469952,
+        "PC07:1": 0.499809,
+        "ACC-B05": 0.96995,
+        "W3-02": 0.973281,
+        "ENV-FT07": 1.175904,
+        "R74:FT07": 1.265903,
+        "K3-13": 1.41507,
+        "K3-02": 1.88663,
+        "K5-10": 1.900368,
+        "R74-link:FT07": 2.762643,
+        "R74-link:T23": 3.719363,
+        "ENV-T23": 3.862072,
+        "R74:T23": 3.952072,
+        "K3-12": 4.749756
+      }
+    },
+    "pc07_terminal": {
+      "area_m2": 1.396749,
+      "nearest_m": {
+        "PC07:1": 1.812205,
+        "K3-13": 2.37114,
+        "R74-link:FT07": 2.718423,
+        "ENV-FT07": 3.625622,
+        "R74:FT07": 3.71555
+      }
+    },
+    "south_terminal": {
+      "area_m2": 1.717194,
+      "nearest_m": {
+        "W3-02": 1.717598,
+        "K3-02": 3.000654,
+        "K5-10": 3.217532,
+        "ENV-T23": 4.016177,
+        "R74:T23": 4.10611,
+        "R74-link:T23": 4.281208
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n05_shed_link/N05ShedLinkQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n05_stores_join/terrain.gd" id="2"]
+
+[node name="N05StoresJoinQA" instance=ExtResource("1")]
+metadata/status = "OPT_IN_N05_STORES_LINK_RETAINS_OUTER_BARRIERS"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")

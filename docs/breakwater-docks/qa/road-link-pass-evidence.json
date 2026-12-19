@@ -634,6 +634,67 @@
       "barriers": {
         "file": "docs/breakwater-docks/qa/n05-shed-link-native.json"
       }
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        39,
+        41.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n03-early-link-native.json",
+        "proof_chainage_field": "segments.0.new_s_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n03-early-link-native.json",
+        "object": "physical_caps",
+        "pass_field": "closed",
+        "count_field": "stops"
+      }
+    },
+    {
+      "road": "N07",
+      "new_s_m": [
+        15.75,
+        16.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n07-endcaps-length-proof.json",
+        "object": "toward_pc07",
+        "metres_field": "new_metres"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n07-endcaps-native.json"
+      }
+    },
+    {
+      "road": "N07",
+      "new_s_m": [
+        101.5,
+        101.99
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n07-endcaps-length-proof.json",
+        "object": "toward_survey_limit",
+        "metres_field": "new_metres"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n07-endcaps-native.json"
+      }
+    },
+    {
+      "road": "N05",
+      "new_s_m": [
+        158,
+        160.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n05-stores-join-native.json",
+        "proof_chainage_field": "new_s_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n05-stores-join-native.json"
+      }
     }
   ],
   "junctions": [
@@ -691,6 +752,12 @@
       "scope": "Shared pad to R401 spur: 7.081m new R401 beyond previous pad, prior works screen still closes passage and R405 length is unchanged.",
       "native": "j25-spur-join-native.json",
       "new_road_metres": 7.081
+    },
+    {
+      "id": "J24",
+      "scope": "Isolated R401/R404 shared-grade pad; 3 physical closures, W402 and both crossing holds remain protected",
+      "native": "j24-pad-native.json",
+      "new_road_metres": 0
     }
   ]
 }

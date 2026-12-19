@@ -17,10 +17,13 @@ each independently; do not layer whole fixtures on top of one another.
 | [N03 compact approaches](examples/breakwater_r74/n03_compact_batch/README.md) | 23.00 m | Three separate full-width capped sections |
 | [N03 P03 west](examples/breakwater_r74/n03_p03_west_join/README.md) | 2.75 m | 18.75 m closed approach; stock ground-state flags still fail strict approval |
 | [N03 guarded arms](examples/breakwater_r74/n03_arm_reaches/README.md) | 4.25 m | Two full-width extensions; original through closures retained |
+| [N03 early link](examples/breakwater_r74/n03_early_link/README.md) | 2.50 m | 76.00 m continuous closed section; original end barriers and PC11 reserve retain their protection |
 | [N04 basin approach](examples/breakwater_r74/district_extra_roads/README.md) | 9.00 m | Independent capped approach, no repeat credit for older west pavement |
 | [N05 shed link](examples/breakwater_r74/n05_shed_link/README.md) | 2.75 m | 16.25 m continuous closed road; the W6-B04 route and ACC-B04 entrance floors are unchanged |
+| [N05 stores link](examples/breakwater_r74/n05_stores_join/README.md) | 2.75 m | 29.00 m continuous closed section; B03 and B04 footways and thresholds remain protected |
 | [N06 J14 approach](examples/breakwater_r74/n06_j14_approach/README.md) | 4.25 m | 12.75 m continuous capped approach; J14 and K3-13 held |
 | [N07 B05](examples/breakwater_r74/n07_b05_link/README.md) | 6.25 m | 85.25 m capped road; B05 pedestrian access and PC07 held |
+| [N07 terminal trims](examples/breakwater_r74/n07_endcaps/README.md) | 0.99 m | Extends the existing closed road at both ends; PC07 and B05 protected |
 | [N10 staff parking](examples/breakwater_r74/n10_parking_approach/README.md) | 19.00 m | New capped access; parking bays, aisle and footway preserved |
 | [N12 west](examples/breakwater_r74/n12_west_approach/README.md) | 5.50 m | 28.25 m capped N12 with a compact verge |
 | [E02 held extension](examples/breakwater_r74/e02_held_extension/README.md) | 1.75 m | 94.75 m continuous capped freight approach; E05 and WST15 clear |
@@ -38,6 +41,13 @@ The [J25 alternate inbound pad](examples/breakwater_r74/j25_inbound/README.md)
 adds a 2.25 m approach inside an independently reviewed shared-pad
 fixture. It is not included in the unique full-width road totals or an
 approved route through J25. No APK or playable map change is implied.
+
+The [J24 isolated pad](examples/breakwater_r74/j24_pad/README.md) has three
+physical closures. It preserves W402 and both crossing reserves; it is not
+a through connection and contributes no road metres. The [N04 / VA-Y04
+grade specimen](examples/breakwater_r74/n04_va_y04/README.md) matches
+existing pavement edges in a standalone native kernel; it is not co-mounted
+with the full district, and proves no new walking or driving route.
 
 ## Latest road and junction trials
 

@@ -1,0 +1,60 @@
+{
+  "status": "HELD_NATIVE_ASPHALT_KERNEL_ONLY",
+  "no_road_credit": true,
+  "measured_full_widths_m": {
+    "N04": 7.0,
+    "VA-Y04": 6.0
+  },
+  "new_hard_s_m": [
+    [
+      65.0,
+      67.75
+    ],
+    [
+      73.25,
+      76.0
+    ]
+  ],
+  "checked_reserves": 850,
+  "exact_triangle_count": 1212,
+  "exact_asphalt_m2": 90.4469507363527,
+  "branch_mouth_s_m": [
+    67.24589992489842,
+    73.29694458564194
+  ],
+  "projected_triangle_max_grade_pct": [
+    5.08611573348974,
+    0.8870609263692637
+  ],
+  "n04_negative_half_crown_unchanged": true,
+  "max_va_source_portal_gap_m": 6.38378239159465e-16,
+  "guarded_caps_with_pavement_clearances_m": {
+    "L-N04-03": 1.039476964235867,
+    "Y05": 4.748491330975057,
+    "WST05": 5.4420659238271085,
+    "Y04": 8.450499575876322,
+    "ENV-T47": 9.188152463436781,
+    "R74:T47": 9.278147206501522
+  },
+  "clearances_m": {
+    "L-N04-03": 1.074756807423389,
+    "Y05": 4.789947509765597,
+    "WST05": 5.4420659238271085,
+    "Y04": 8.450499575876322,
+    "ENV-T47": 9.188152463436781,
+    "R74:T47": 9.278147206501522
+  },
+  "retained_walk_clearances_m": {
+    "W3-06": 11.998491330975057,
+    "K3-26": 16.498491330975057
+  },
+  "existing_va_gate_unmodified": true,
+  "footway_and_swept_paths_unvalidated": true,
+  "portal_levels_m": {
+    "N04_s65_midline": 0.194000005722046,
+    "N04_s76_midline": 0.175200000405312,
+    "VA_Y04_retained_edge_north": 0.22992528139729496,
+    "VA_Y04_retained_edge_south": 0.21812773564279953,
+    "VA_Y04_surveyed_gate_center": 0.27179999999999993
+  }
+}
