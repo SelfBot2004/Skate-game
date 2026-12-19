@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74E05WestRecoveredQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e05_west_reach/e05_west_reach_terrain.gd" id="2"]
+[node name="E05WestGuardedReachQA" instance=ExtResource("1")]
+metadata/status = "CLOSED_E05_WEST_GUARDED_REACH_J19_PC18_RT18_HELD"
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+[node name="E05WestHolds" parent="."]
+approved_spans = Array[Vector2]([Vector2(10, 31)])

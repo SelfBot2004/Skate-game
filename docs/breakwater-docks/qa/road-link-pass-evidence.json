@@ -516,6 +516,34 @@
         "file": "docs/breakwater-docks/qa/district-extra-roads-native.json",
         "object": "native"
       }
+    },
+    {
+      "road": "E05",
+      "new_s_m": [
+        10,
+        12.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e05-west-guarded-reach-native.json",
+        "metres_field": "new_lower_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e05-west-guarded-reach-native.json"
+      }
+    },
+    {
+      "road": "E05",
+      "new_s_m": [
+        27.75,
+        31
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e05-west-guarded-reach-native.json",
+        "metres_field": "new_upper_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e05-west-guarded-reach-native.json"
+      }
     }
   ],
   "junctions": [

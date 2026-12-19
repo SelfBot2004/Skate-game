@@ -22,6 +22,7 @@ each independently; do not layer whole fixtures on top of one another.
 | [N12 west](examples/breakwater_r74/n12_west_approach/README.md) | 5.50 m | 28.25 m capped N12 with a compact verge |
 | [E04 P71](examples/breakwater_r74/e04_p71_approach/README.md) | 5.00 m | 25.75 m E04, stopped before the driveway |
 | [E04 service bend](examples/breakwater_r74/e04_service_join/README.md) | 35.25 m survey chainage | 77.25 m continuous survey coverage; actual new centreline about 31 m |
+| [E05 west approach](examples/breakwater_r74/e05_west_reach/README.md) | 5.50 m | 21.00 m continuous closed road with both footways; J19 and PC18 held |
 | [E05 east](examples/breakwater_r74/e05_east_reach/README.md) | 10.00 m | 55.50 m E05, with E02/J18/PC50 held |
 | [E06 P72 entrance](examples/breakwater_r74/e06_p72_shared_grade/README.md) | 4.25 m | 46 m of closed geometry, including 6 m of separately recorded shared-grade pad |
 | [R401 P74 entrance](examples/breakwater_r74/p74_held_access/README.md) | 12.75 m | Separate carriageway and flush driveway throat, all three ends closed |

@@ -1,0 +1,26 @@
+{
+  "cap_rays": 20,
+  "cap_sweeps": 20,
+  "checks": 2383,
+  "closed_hard_m": 21.0,
+  "failure_count": 0,
+  "failures": [],
+  "floor_rays": 2123,
+  "max_floor_delta_mm": 0.487744808197021,
+  "new_hard_m": 5.5,
+  "new_lower_hard_m": 2.25,
+  "new_lower_s_m": [
+    10.0,
+    12.25
+  ],
+  "new_upper_hard_m": 3.25,
+  "new_upper_s_m": [
+    27.75,
+    31.0
+  ],
+  "old_stop_clearances": 20,
+  "retained_old_hard_vertices": 4032,
+  "sole_rays": 193,
+  "base": "ff940d1c8746ec239a72f15ca7c24a047a91d713",
+  "scope": "opt-in closed E05 road preview; no stock rider or Android approval"
+}
