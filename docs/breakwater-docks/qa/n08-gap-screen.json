@@ -1,0 +1,145 @@
+{
+  "status": "PLAN_ONLY_BOTH_N08_FIXTURES_REMAIN_CAPPED",
+  "hard_gap_s": [
+    42.25,
+    47.5
+  ],
+  "hard_gap_m": 5.25,
+  "asphalt_width_m": 7.0,
+  "clear_footway_width_m": 1.8,
+  "formation_half_m": 6.11,
+  "east_lamp_reserve_radius_m": 0.65,
+  "minimum_reserve_clearance_m": 0.4,
+  "reserve_count": 850,
+  "step_m": 0.025,
+  "plan_screen": {
+    "road_max_heading_deflection_deg": 10.0,
+    "road_min_local_radius_m": 10.0,
+    "walk_max_heading_deflection_deg": 25.0,
+    "walk_min_local_radius_m": 4.0
+  },
+  "full_width_cases": {
+    "as_surveyed": {
+      "nearest_m": {
+        "L-N08-02": 0.0,
+        "H03": 4.8881,
+        "B07": 10.89,
+        "PROP09": 15.07244,
+        "Y04": 18.1452,
+        "ENV-T28": 26.08405,
+        "T28-real": 26.17404
+      },
+      "below_clearance": [
+        "L-N08-02"
+      ],
+      "lamp_overlap_m2": 0.804746,
+      "max_heading_deflection_deg": 0.0,
+      "min_local_radius_m": 906.45657,
+      "portals_s": [
+        42.25,
+        47.5
+      ],
+      "max_signed_offset_m": 0.0,
+      "drain_to_east_asphalt_edge_m": 0.25,
+      "fits_plan_alignment_screen": false
+    },
+    "offset_between_fixed_portals": {
+      "invalid_footprint": "Offset boundaries self-intersect or have no area",
+      "max_heading_deflection_deg": 38.1337,
+      "min_local_radius_m": 0.9558,
+      "portals_s": [
+        42.25,
+        47.5
+      ],
+      "max_signed_offset_m": -1.2,
+      "drain_to_east_asphalt_edge_m": 0.31348,
+      "fits_plan_alignment_screen": false
+    },
+    "long_road_reprofile": {
+      "nearest_m": {
+        "L-N08-02": 0.44,
+        "H03": 3.69,
+        "B07": 10.66976,
+        "Y04": 10.89001,
+        "PROP09": 11.1553,
+        "ENV-T28": 11.78134,
+        "T28-real": 11.87124
+      },
+      "below_clearance": [],
+      "lamp_overlap_m2": 0.0,
+      "max_heading_deflection_deg": 6.91172,
+      "min_local_radius_m": 40.10279,
+      "portals_s": [
+        28.0,
+        62.0
+      ],
+      "max_signed_offset_m": -1.2,
+      "drain_to_east_asphalt_edge_m": 0.95,
+      "fits_plan_alignment_screen": true
+    }
+  },
+  "hard_surface_only_without_feather_diagnostic": {
+    "nearest_m": {
+      "L-N08-02": 0.0,
+      "H03": 5.5381,
+      "B07": 11.54,
+      "PROP09": 15.56451,
+      "Y04": 18.54259,
+      "ENV-T28": 26.16382,
+      "T28-real": 26.25376
+    },
+    "below_clearance": [
+      "L-N08-02"
+    ],
+    "lamp_overlap_m2": 0.053625
+  },
+  "east_walk_detours": {
+    "3.55": {
+      "nearest_m": {
+        "L-N08-02": 0.0,
+        "L-N08-01": 3.34867,
+        "L-N08-03": 3.354,
+        "ENV-T28": 3.74047,
+        "T28-real": 3.83043,
+        "PC49:1": 4.014,
+        "Y08": 4.06006
+      },
+      "below_clearance": [
+        "L-N08-02"
+      ],
+      "lamp_overlap_m2": 0.040227,
+      "max_heading_deflection_deg": 13.7092,
+      "min_local_radius_m": 31.0083,
+      "portals_s": [
+        19.0,
+        71.0
+      ],
+      "maximum_added_walk_offset_m": 3.55,
+      "drain_to_east_asphalt_edge_m": 0.25,
+      "fits_plan_alignment_screen": false
+    },
+    "4.15": {
+      "nearest_m": {
+        "L-N08-02": 0.51,
+        "L-N08-01": 3.34867,
+        "L-N08-03": 3.354,
+        "ENV-T28": 3.74047,
+        "T28-real": 3.83043,
+        "PC49:1": 4.014,
+        "Y08": 4.06006
+      },
+      "below_clearance": [],
+      "lamp_overlap_m2": 0.0,
+      "max_heading_deflection_deg": 15.95951,
+      "min_local_radius_m": 26.67815,
+      "portals_s": [
+        19.0,
+        71.0
+      ],
+      "maximum_added_walk_offset_m": 4.15,
+      "drain_to_east_asphalt_edge_m": 0.25,
+      "fits_plan_alignment_screen": true
+    }
+  },
+  "limits": "Fictional game-map plan distances only. The 2D detour screen does not resolve grading, drainage, collision, terrain ownership, actual cap envelopes, riding or route opening. The long options alter parts of both capped fixtures if pursued."
+}

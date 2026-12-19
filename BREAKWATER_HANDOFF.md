@@ -382,6 +382,33 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   r401_central_terminal_guard 47.75 69.5 2.75 --unbraked-hold --trace-contact-inputs
 ```
 
+### N08 link between the two capped stretches (planning only)
+
+The [gap screen](docs/breakwater-docks/qa/n08-gap-screen.json) compares
+several layouts for s42.25–47.50 without modifying either scene. The
+surveyed full-width join overlaps lamp L-N08-02 by 0.805 m², and the
+hard surface still overlaps by 0.054 m² even without the outer tie-in.
+Shifting the whole road inside just 5.25 m makes the offsets cross
+themselves. A longer road shift fits on paper, but takes the fixed drain
+from 0.25 m to 0.95 m from the east asphalt edge.
+
+**Preferred candidate:** leave the road, kerb and west footway on
+survey; bend the east footway behind the lamp as a separate 1.8 m clear
+walk with its own outer tie-in. A 3.55 m offset still intersects the
+lamp reserve. The 4.15 m option with smooth transitions over s19–71
+clears it by 0.51 m, compared with the unchanged 0.40 m planning gate.
+It leaves the drain setback at 0.25 m and keeps the road alignment
+intact. This requires rebuilding portions of both east footways in a
+future opt-in fixture. Next check surveyed levels and walking crossfall,
+the gutter/drain geometry, and a single terrain collision owner with
+safe temporary closures; this screen adds no native geometry or metres.
+Both road caps and all junction/crossing holds remain.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/n08_gap_screen.py --verify
+/usr/bin/python3 tools/breakwater_qa/test_n08_gap_screen.py
+```
+
 ### N08 lower south-central link (separate fixture)
 
 **24.50 m** at s17.75–42.25, with 7.0 m asphalt and two 1.8 m footways
