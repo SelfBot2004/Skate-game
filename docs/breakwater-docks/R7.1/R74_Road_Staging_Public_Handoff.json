@@ -195,6 +195,14 @@
       ],
       "status": "isolated_native_preview",
       "evidence": "docs/breakwater-docks/qa/r401-north-native.json"
+    },
+    {
+      "s_m": [
+        412.5,
+        452.75
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/r401-far-native.json"
     }
   ],
   "E03": [

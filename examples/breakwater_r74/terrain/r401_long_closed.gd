@@ -20,6 +20,12 @@ func _ready() -> void:
 		stats.erase("r401_central_closed_span_m")
 		stats[_closed_stat_key()] = _closed_span().y-_closed_span().x
 
+func _covered_by_marking_sections(sections:Array,lo:float,hi:float) -> bool:
+	for sec:Dictionary in sections:
+		if sec.type!="hold" and float(sec.from_m)<lo and float(sec.to_m)>hi:
+			return true
+	return false
+
 func _r401_central_prepare() -> bool:
 	if r401_central_spans != [_closed_span()] or not is_equal_approx(n02_half_width_m,3.65) or not is_equal_approx(n02_cut_half_m,6.26):
 		return false
@@ -52,8 +58,7 @@ func _r401_central_prepare() -> bool:
 			var overlaps := float(sec.from_m)<_closed_span().y+N02_CAP_M and float(sec.to_m)>_closed_span().x-N02_CAP_M
 			if overlaps and sec.type=="hold":
 				return false
-			if sec.type!="hold" and float(sec.from_m)<_closed_span().x-N02_CAP_M and float(sec.to_m)>_closed_span().y+N02_CAP_M:
-				safe_interval = true
+		safe_interval = _covered_by_marking_sections(rec.sections,_closed_span().x-N02_CAP_M,_closed_span().y+N02_CAP_M)
 	var crossing_witness := false
 	for rec:Dictionary in traffic.get("physical_crossing_candidates",[]):
 		if rec.road!="R401":

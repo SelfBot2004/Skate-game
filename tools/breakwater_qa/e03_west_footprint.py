@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit the actual surveyed E03, E05, N08 and N01 Godot triangle and terminal footprints."""
+"""Audit the actual surveyed E03, E05, N08 and N01/R401 Godot triangle and terminal footprints."""
 import argparse
 import json
 from pathlib import Path
@@ -21,7 +21,9 @@ def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=N
     assert all(g.IsValid() and not g.IsEmpty() for g in (formation, asphalt, caps))
     assert formation.GetGeometryName() == "POLYGON"
     assert len(shapes["caps"]) == 2
-    if n01_south:
+    if route == "R401":
+        assert 532 < formation.GetArea() < 540 and 291 < asphalt.GetArea() < 296
+    elif n01_south:
         assert route == "N01" and 300 < formation.GetArea() < 308 and 156 < asphalt.GetArea() < 162
     elif route == "N01" and previous_n01 is not None:
         assert 338 < formation.GetArea() < 345 and 178 < asphalt.GetArea() < 184
@@ -58,7 +60,7 @@ def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=N
                   caps=len(shapes["caps"]), protected_footprints=len(ordered),
                   nearest_m={key: distance for distance, key in ordered[:12]},
                   below_040m=[key for distance, key in ordered if distance < .40])
-    if route == "N01":
+    if route in {"N01", "R401"}:
         result["crossing_junction_clearances_m"] = {key: distance for distance, key in ordered
                                                     if key.startswith("PC") or key.startswith("J")}
     if previous_n01 is not None:
@@ -84,6 +86,7 @@ def main():
     fixture.add_argument("--n01-north", type=Path, metavar="PRIOR_N01_FOOTPRINT",
                          help="Audit N01 North and its separation from the first native N01 fixture")
     fixture.add_argument("--n01-south", type=Path, metavar="PRIOR_N01_FOOTPRINT")
+    fixture.add_argument("--r401-far", action="store_true")
     args = parser.parse_args()
 
     def load(name):
@@ -95,7 +98,7 @@ def main():
         load("R7_2_Traffic_and_Detail_Register.json"),
         load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid,
         route=("N01" if args.n01_freight or args.n01_north or args.n01_south else "N08" if args.n08_south
-               else "E05" if args.e05_east else "E03"),
+               else "E05" if args.e05_east else "R401" if args.r401_far else "E03"),
         previous_n01=json.loads((args.n01_north or args.n01_south).read_text())
         if args.n01_north or args.n01_south else None, n01_south=args.n01_south is not None))
 

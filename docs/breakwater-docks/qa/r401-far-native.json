@@ -1,0 +1,86 @@
+{
+  "road": "R401",
+  "hard_s_m": [
+    412.5,
+    452.75
+  ],
+  "formation_s_m": [
+    411.25,
+    454.0
+  ],
+  "asphalt_width_m": 7.3,
+  "footway_widths_m": [
+    1.8,
+    1.8
+  ],
+  "status": "isolated_native_preview",
+  "native": {
+    "bidirectional_cap_rays": 36,
+    "checks": 28741,
+    "exterior_columns": 8071,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 6420,
+    "last": [],
+    "max_exterior_drift_mm": 0.00858306884765625,
+    "max_floor_delta_mm": 1.29243429056691,
+    "r401_seams": {
+      "delta_mm": 0.0,
+      "shared_vertices": 720
+    },
+    "retained_shapes": 640
+  },
+  "footprints": {
+    "formation_m2": 535.8898525154158,
+    "asphalt_m2": 294.1338939517747,
+    "caps": 2,
+    "protected_footprints": 776,
+    "nearest_m": {
+      "J10": 0.8011703356008619,
+      "L-N03-05": 1.1823415558031445,
+      "N03": 3.9378782187434105,
+      "ENV-CV03": 6.286346011462838,
+      "CV03-actual": 6.37623942217195,
+      "L4-10": 11.018688646485067,
+      "W402": 12.49967334402479,
+      "J24": 14.444958676866804,
+      "K3-21": 14.490221062267603,
+      "CV03-access": 14.817391759825894,
+      "X71-021": 15.578204585262535,
+      "H08": 18.505031889278307
+    },
+    "below_040m": [],
+    "crossing_junction_clearances_m": {
+      "J10": 0.8011703356008619,
+      "J24": 14.444958676866804,
+      "PC46-0": 21.940420744417,
+      "J25": 59.15232601187479,
+      "J23": 149.03012425098444,
+      "PC41-0": 181.83213457543067,
+      "J22": 282.9494806560815,
+      "PC39-0": 340.0823416801683,
+      "J01": 346.7628829357998
+    }
+  },
+  "rejected_initial_candidate": {
+    "hard_s_m": [
+      412.5,
+      453.5
+    ],
+    "j10_clearance_m": 0.051099605355744766,
+    "min_required_m": 0.4
+  },
+  "r401_north_fixture_regression": {
+    "bidirectional_cap_rays": 36,
+    "checks": 30921,
+    "exterior_columns": 7740,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 7500,
+    "last": [],
+    "max_exterior_drift_mm": 0.00238418579101562,
+    "max_floor_delta_mm": 1.29234595506733,
+    "retained_shapes": 640
+  },
+  "stock_rider": "see r401-far-stock.json; no through access"
+}

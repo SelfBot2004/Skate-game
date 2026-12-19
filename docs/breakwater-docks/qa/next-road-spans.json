@@ -308,6 +308,24 @@
           250.894
         ]
       ]
+    },
+    {
+      "road": "R401",
+      "chainage_m": [
+        318.75,
+        412.5
+      ],
+      "length_m": 93.75,
+      "register_holds": [
+        [
+          326.169,
+          342.169
+        ],
+        [
+          372.169,
+          391.169
+        ]
+      ]
     }
   ],
   "limits": "Sampled authored-or-survey profile widths. Independent plan reservations only: no native cut/collider, kerb, traffic, public opening, ride or drainage acceptance. Left/right are geometric plus/minus offsets in rising chainage; competing windows can overlap; not additive. Unspecified point anchors, in-game collision, parcel overlays and detailed drainage still require site checks.",
@@ -315,8 +333,6 @@
     {"road":"N02","layout":"left_walk","hard_s_m":[17.75,72.25],"hard_length_m":54.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N02-01","clearance_m":0.8475},{"id":"L-N02-03","clearance_m":0.8511},{"id":"L-N02-02","clearance_m":1.0165}],"formation_m2":612.99},
     {"road":"E01","layout":"left_walk","hard_s_m":[96.25,140.5],"hard_length_m":44.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"K3-04","clearance_m":0.4107},{"id":"W6-B17","clearance_m":0.8536},{"id":"ACC-B17","clearance_m":0.854}],"formation_m2":497.021},
     {"road":"N07","layout":"left_walk","hard_s_m":[30.25,72.0],"hard_length_m":41.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"ENV-FT07","clearance_m":0.5941},{"id":"R74:FT07","clearance_m":0.684},{"id":"W6-B05","clearance_m":0.7752}],"formation_m2":417.412},
-    {"road":"R401","layout":"dual_walk","hard_s_m":[412.5,453.5],"hard_length_m":41.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N03-05","clearance_m":0.7951},{"id":"N03","clearance_m":3.1999}],"formation_m2":545.294},
-    {"road":"R401","layout":"right_walk","hard_s_m":[412.5,453.5],"hard_length_m":41.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N03-05","clearance_m":0.7951},{"id":"N03","clearance_m":3.1999}],"formation_m2":463.903},
     {"road":"N02","layout":"right_walk","hard_s_m":[9.25,42.25],"hard_length_m":33.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N02-02","clearance_m":0.8537},{"id":"L-N02-01","clearance_m":1.0187},{"id":"K3-13","clearance_m":2.7296}],"formation_m2":377.307},
     {"road":"E06","layout":"right_walk","hard_s_m":[6.25,38.5],"hard_length_m":32.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"E03","clearance_m":0.4601},{"id":"P72","clearance_m":0.6038}],"formation_m2":307.976},
     {"road":"E06","layout":"dual_walk","hard_s_m":[6.25,36.5],"hard_length_m":30.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"E03","clearance_m":0.4601},{"id":"P72","clearance_m":0.5156},{"id":"P72-01","clearance_m":3.3698}],"formation_m2":350.582},
@@ -361,6 +377,7 @@
     {"road":"N05","layout":"right_walk","hard_s_m":[5.75,22.0],"hard_length_m":16.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"N01","clearance_m":0.85},{"id":"LB01","clearance_m":0.95},{"id":"L-N05-01","clearance_m":1.02}],"formation_m2":167.625},
     {"road":"N05","layout":"left_walk","hard_s_m":[87.25,103.0],"hard_length_m":15.75,"asphalt_width_m":5.5,"near_reserves":[{"id":"W6-B02","clearance_m":0.7729},{"id":"L-N05-04","clearance_m":0.79},{"id":"X71-054","clearance_m":1.0206}],"formation_m2":163.124},
     {"road":"N07","layout":"right_walk","hard_s_m":[11.75,27.5],"hard_length_m":15.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"K3-13","clearance_m":0.4198},{"id":"K3-12","clearance_m":0.75},{"id":"ENV-FT07","clearance_m":1.1759}],"formation_m2":171.979},
+    {"road":"R401","layout":"left_walk","hard_s_m":[394.0,408.75],"hard_length_m":14.75,"asphalt_width_m":7.3,"near_reserves":[{"id":"W402","clearance_m":0.5908},{"id":"L4-10","clearance_m":1.1312}],"formation_m2":186.608},
     {"road":"R401","layout":"left_walk","hard_s_m":[255.75,270.0],"hard_length_m":14.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"W402","clearance_m":0.4637}],"formation_m2":179.893},
     {"road":"N02","layout":"right_walk","hard_s_m":[204.75,218.75],"hard_length_m":14.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"K3-19","clearance_m":0.5193},{"id":"W3-05","clearance_m":1.4263},{"id":"X71-019","clearance_m":2.6509}],"formation_m2":177.214},
     {"road":"R401","layout":"left_walk","hard_s_m":[56.5,70.5],"hard_length_m":14.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"K5-02","clearance_m":0.4673},{"id":"K5-01","clearance_m":0.7048},{"id":"P74","clearance_m":1.1583}],"formation_m2":177.536},

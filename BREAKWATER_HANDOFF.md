@@ -12,7 +12,7 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 1,039.65 m in 31 documented spans across 10 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 1,079.90 m in 32 documented spans across 10 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
@@ -114,6 +114,34 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   res://examples/breakwater_r74/BreakwaterR74R401NorthClosedQA.tscn \
   r401_central_center_at r401_central_right_at R401CentralCarriageway/Collision \
   r401_central_terminal_guard 271.25 318.75 3.65 --unbraked-hold
+```
+
+### R401 terminal approach (separate fixture)
+
+**40.25 m** of capped road at s412.50–452.75, with a 7.3 m carriageway
+and two 1.8 m footways. The planned 41 m version left only 0.051 m
+outside the J10 buffer, so the terminal end was pulled back 0.75 m.
+The built footprint is now 0.801 m outside that buffer.
+The junction is still closed. The boundary between 1008 and 1004 is a
+marking transition, not permission to cross a hold.
+
+[Geometry and reserve checks](docs/breakwater-docks/qa/r401-far-native.json):
+28,741 native checks, 720 exact shared
+vertices and 776 protected footprints. R401 North's
+native results repeated exactly. [Stock rider](docs/breakwater-docks/qa/r401-far-stock.json):
+**26/48** strict; all 30 stops passed, with no unexpected
+side hits or missed wheel rays. The span stays capped; no Android acceptance.
+
+```sh
+R401_NATIVE_FOOTPRINT=/tmp/r401-far.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . -s tests/r401_central_recovered_gate.gd -- --far
+/usr/bin/python3 tools/breakwater_qa/e03_west_footprint.py \
+  /tmp/r401-far.json docs/breakwater-docks/R7.1 --r401-far
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74R401FarClosedQA.tscn \
+  r401_central_center_at r401_central_right_at R401CentralCarriageway/Collision \
+  r401_central_terminal_guard 412.5 452.75 3.65 --unbraked-hold
 ```
 
 ### N01 west freight spine (separate fixture)
