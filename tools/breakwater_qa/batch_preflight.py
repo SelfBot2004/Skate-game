@@ -11,6 +11,8 @@ ALLOWED = ("examples/breakwater_r74/", "docs/breakwater-docks/qa/",
            "tests/", "tools/breakwater_qa/")
 ALLOWED_FILE = {"BREAKWATER_HANDOFF.md"}
 SIDECARS = (".uid", ".import", ".tmp", ".pyc", ".bak")
+EVIDENCE_ROOTS = ("docs/breakwater-docks", "examples/breakwater_r74", "tools/breakwater_qa")
+EVIDENCE_SUFFIXES = {".json", ".py"}
 SCENE_RESOURCES = re.compile(r'\bpath="res://([^"]+)"')
 ROAD_CHECKS = [
     ("road ledger", ("tools/breakwater_qa/road_link_pass_progress.py","--verify")),
@@ -33,6 +35,21 @@ def scene_issues(scene, content, indexed):
     return [f"{scene}: not in Git index: res://{name}"
             for name in sorted(set(SCENE_RESOURCES.findall(content)))
             if name not in indexed]
+
+def evidence_issues(present, indexed, modified):
+    """Ensure the live ledger inputs match the audited revision."""
+    problems=[]
+    for name in sorted(present):
+        if name not in indexed:
+            problems.append(f"untracked ledger input (not in screened revision): {name}")
+    for name in sorted(modified):
+        if name.endswith(tuple(EVIDENCE_SUFFIXES)) and any(
+            name.startswith(root + "/") for root in EVIDENCE_ROOTS
+        ):
+            problems.append(f"ledger input differs from screened revision: {name}")
+    return problems
+
+
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -60,14 +77,11 @@ def main():
         if name in modified: problems.append(f"working copy differs from screened revision: {name}")
         if status in {"A","M"} and name.endswith(".tscn"):
             problems.extend(scene_issues(name,git("show",selector+name),indexed))
-    # Fixed ledger paths matter even when the batch only adds a visual scene.
-    ledger_files=("docs/breakwater-docks/qa/footway-pass-summary.json",
-                  "docs/breakwater-docks/qa/road-link-pass-evidence.json",
-                  "docs/breakwater-docks/qa/road-link-pass-progress.json",
-                  "docs/breakwater-docks/qa/road-path-workflow-status.json")
-    for path in ledger_files:
-        if path in modified and path not in {name for _,name in entries}:
-            problems.append(f"unstaged ledger source differs: {path}")
+    # Ledger verifiers read dependency files from the working directory.
+    # Permit generated editor/cache sidecars, not alternate Python/JSON inputs.
+    present={p.as_posix() for root in EVIDENCE_ROOTS for p in Path(root).rglob("*")
+             if p.suffix in EVIDENCE_SUFFIXES and p.is_file()}
+    problems.extend(evidence_issues(present,indexed,modified))
     if problems:
         raise SystemExit("\n".join(problems))
     for label,argv in ROAD_CHECKS:

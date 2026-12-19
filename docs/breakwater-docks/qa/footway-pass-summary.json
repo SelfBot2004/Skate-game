@@ -526,9 +526,33 @@
           "credited_m": 7.75
         }
       ]
+    },
+    {
+      "path_ids": [
+        "K7-02"
+      ],
+      "native_report": "k702-walk-length-proof.json",
+      "added_footway_m": 60.0,
+      "clear_width_m": [
+        3.5
+      ],
+      "metres_field": "new_walk_hard_m",
+      "check_field": "checks",
+      "error_field": "failures",
+      "coverage_intervals": [
+        {
+          "path": "K7-02",
+          "axis": "plan_chainage",
+          "limits_m": [
+            164.0,
+            224.0
+          ],
+          "credited_m": 60.0
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 626.522557,
+  "total_new_footway_m": 686.522557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

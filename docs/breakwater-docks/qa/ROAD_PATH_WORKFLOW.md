@@ -47,7 +47,11 @@ passing. All four stretches remain separately capped.
 The [ACC-B20 annex approach](../../../examples/breakwater_r74/acc_b20_walk/README.md)
 adds 7.75 m of 2 m-wide hard footway in a separate closed scene. All 679
 native checks passed, with the B20 threshold and nearby W6-B20 protected.
-Total credited in separate closed footway fixtures is now **626.523 m**,
+The [K7-02 southwest promenade](../../../examples/breakwater_r74/k702_promenade/README.md)
+adds 60 m of continuous 3.50 m-wide path between its two construction
+screens. All 17,729 native checks passed. The physical cut remains
+6 m inside the mapped shoreline edge.
+Total credited in separate closed footway fixtures is now **686.523 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)
@@ -97,6 +101,12 @@ marks the closed route and its far stop. Native replay preserved all 1,286
 inherited colliders, added none, and verified six clear approach views and
 both directional rays into the far barrier. It does not change stock rider
 controls, route geometry or publication scope.
+
+## East playtest priority
+
+Use the [east playtest handoff](EAST_PLAYTEST_HANDOFF.md) for compatible scene
+ancestry, exact coast-to-quay route boundaries, and the remaining stock
+rider acceptance gates. The ordinary game/APK is unchanged.
 
 ## Run the next pass
 
@@ -155,7 +165,8 @@ Before publishing, stage only the intended files and run
 `/usr/bin/python3 tools/breakwater_qa/batch_preflight.py` from the repo root.
 One source-only check covers scope, staged scene dependencies and all
 three evidence ledgers. It flags unindexed assets and accidental editor
-sidecars before a full Godot load or a GitHub handoff. It does **not**
+sidecars before a full Godot load or a GitHub handoff. It also refuses
+untracked or locally modified Python/JSON ledger inputs. It does **not**
 certify native collision or rider behavior. Use `--check-head` for an
 already committed change in a checkout that includes its parent.
 

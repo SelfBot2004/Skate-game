@@ -1,0 +1,18 @@
+{
+  "checks": 17729,
+  "failures": [],
+  "new_walk_hard_m": 60.0,
+  "footprint": "k702-walk-clearance.json",
+  "native": "k702-walk-native.json",
+  "intervals": [
+    {
+      "path": "K7-02",
+      "axis": "plan_chainage",
+      "limits_m": [
+        164.0,
+        224.0
+      ],
+      "credited_m": 60.0
+    }
+  ]
+}

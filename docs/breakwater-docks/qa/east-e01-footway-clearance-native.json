@@ -1,0 +1,25 @@
+{
+  "body_capsule_clearance_samples": 1053,
+  "checks": 6687,
+  "collision_column_samples": 1755,
+  "entry": "res://examples/breakwater_r74/e02_lower_join/EastClosedRoadLinksQA.tscn",
+  "failure_count": 0,
+  "failures": [],
+  "footway_stations_spacing_m": 0.2,
+  "geometry_or_route_modified": false,
+  "human_capsule_m": {
+    "height": 1.85000002384186,
+    "lift": 0.025,
+    "radius": 0.300000011920929
+  },
+  "max_crossfall_pct": 1.50092804070675,
+  "max_floor_error_mm": 1.08712911605835,
+  "max_grade_pct": 4.7393960445325,
+  "retained_cap_rays": 20,
+  "stations_m": [
+    98.0,
+    168.0
+  ],
+  "status": "ACTIVE_EAST_HOST_FOOTWAY_ENVELOPE_ONLY",
+  "tested_base": "4898654"
+}
