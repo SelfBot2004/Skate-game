@@ -1,0 +1,52 @@
+{
+  "road": "R401",
+  "hard_s_m": [
+    123.75,
+    203.25
+  ],
+  "formation_s_m": [
+    122.5,
+    204.5
+  ],
+  "status": "isolated_native_preview",
+  "native": {
+    "bidirectional_cap_rays": 36,
+    "checks": 46070,
+    "exterior_columns": 8489,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 12300,
+    "last": [],
+    "max_exterior_drift_mm": 0.00286102294921875,
+    "max_floor_delta_mm": 1.36242408035758,
+    "retained_shapes": 640
+  },
+  "footprints": {
+    "formation_m2": 1026.499138502235,
+    "asphalt_m2": 580.262536427284,
+    "cap_m2": 4.543229894014381,
+    "caps": 2,
+    "protected_footprints": 256,
+    "nearest_m": {
+      "W404": 0.4254760742189774,
+      "PC41-0": 0.563118607847368,
+      "K5-02": 2.9254760742189774,
+      "K5-03": 4.610076904296903,
+      "K5-04": 5.159980311393091,
+      "J22": 5.852011570453678,
+      "WT5-03-access": 6.009443964830048,
+      "WT5-03": 7.2713644438777925,
+      "Y42": 9.843146316498554,
+      "T7-02": 17.294655255670254,
+      "T7-02-access": 21.54629792006562,
+      "T7-01": 22.829622533583493
+    },
+    "overlap": []
+  },
+  "rejected_predecessor": {
+    "end_s_m": 203.75,
+    "PC41_buffer_clearance_m": 0.0813992,
+    "required_m": 0.4
+  },
+  "stock_rider": "pending"
+}

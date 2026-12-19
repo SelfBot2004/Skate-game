@@ -12,7 +12,7 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 707.15 m in 22 documented spans across 8 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 786.65 m in 23 documented spans across 8 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
@@ -23,9 +23,49 @@ The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.
 3. Run stock-rider acceptance before claiming a span is ride-ready. Design and validate junctions and crossings separately; leave them closed until then.
 4. Keep the default game and Android release unchanged. Commit the test and evidence with each meaningful pass. Use checked-in notices for asset provenance; don't add restricted downloads or unpublished source references.
 
+### Whole-map build shortlist
+
+The [public shortlist](docs/breakwater-docks/qa/next-road-spans.json) screens
+all 22 roads with both full-width path layouts and narrower shoulder
+alternatives. It preserves the register holds and excludes current ledger
+spans. Multiple options can describe the same metres; do not total them.
+N04's s26–35 gap conflicts with loading yard Y05 and s65–76 conflicts with
+lamp L-N04-03 at full formation width. N02's s280–288 full-width plan
+conflicts with L-N02-10. The E02 s79–96 full-width offset self-intersects;
+it needs a purpose-designed throat, not a fill across the existing caps.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/next_road_spans.py --verify
+```
+
+The plan shortlist treats crossings as ribbons only. A native candidate
+must model the wider exclusion and prove the actual collision footprint.
+
 ### R401 Central (separate fixture)
 
 An additional 11.5 m of full-width carriageway and two footways is staged in a separate capped QA scene. This does not add an open connection or change the three-road preview. The Godot gate passed 14,922 checks; neither stock-rider nor phone acceptance has been run. See [R401 fixture notes](examples/breakwater_r74/R401_CENTRAL_RECOVERED_QA.md).
+
+### R401 long approach (separate fixture)
+
+**79.5 m** of new capped 7.3 m-wide carriageway with two 1.8 m paths,
+hard s123.75–203.25, with formation s122.5–204.5. It has its own optional
+QA scene and uses the same single terrain owner as the other closed
+fixtures. It does not join R401 Central across PC41.
+
+The [native result](docs/breakwater-docks/qa/r401-long-native.json) records
+46,070 successful checks, 12,300 floor samples, 36 cap ray hits and
+640 retained collision shapes. Actual formation and cap footprints
+miss all 256 audited reservations; closest is W404 at 0.425 m. The first
+endpoint left only 0.081 m to the six-metre PC41 exclusion, so the built
+candidate ends 0.50 m earlier and now leaves 0.563 m. No stock-rider
+or Android approval is implied by the geometry pass.
+
+```sh
+R401_NATIVE_FOOTPRINT=/tmp/r401-long.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . --script res://tests/r401_central_recovered_gate.gd -- --long
+/usr/bin/python3 tools/breakwater_qa/r401_central_recovered_footprint.py \
+  /tmp/r401-long.json docs/breakwater-docks/R7.1 --long
+```
 
 ### E03 Central (separate fixture)
 

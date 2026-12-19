@@ -1,0 +1,344 @@
+{
+  "status": "PLAN_SHORTLIST_ONLY_ALL_ROUTES_HELD",
+  "minimum_screen_clearance_m": 0.4,
+  "formation_weld_allowance_m": 1.25,
+  "screened_features": 851,
+  "roads": 22,
+  "registered_junctions": 25,
+  "registered_crossings": 52,
+  "ledger_gap_diagnostics": [
+    {
+      "road": "N02",
+      "chainage_m": [
+        136,
+        220
+      ],
+      "length_m": 84,
+      "register_holds": [
+        [
+          147.621,
+          178.644
+        ],
+        [
+          186,
+          190
+        ],
+        [
+          198,
+          202
+        ]
+      ]
+    },
+    {
+      "road": "N02",
+      "chainage_m": [
+        239,
+        263
+      ],
+      "length_m": 24,
+      "register_holds": [
+        [
+          241.699,
+          257.699
+        ]
+      ]
+    },
+    {
+      "road": "N02",
+      "chainage_m": [
+        280,
+        288
+      ],
+      "length_m": 8,
+      "register_holds": [],
+      "dual_walk_conflicts": [
+        "L-N02-10"
+      ]
+    },
+    {
+      "road": "N03",
+      "chainage_m": [
+        107,
+        118
+      ],
+      "length_m": 11,
+      "register_holds": [
+        [
+          110.012,
+          114.012
+        ]
+      ]
+    },
+    {
+      "road": "N03",
+      "chainage_m": [
+        132,
+        195
+      ],
+      "length_m": 63,
+      "register_holds": [
+        [
+          135.816,
+          151.816
+        ],
+        [
+          153.514,
+          157.514
+        ]
+      ]
+    },
+    {
+      "road": "N03",
+      "chainage_m": [
+        247,
+        299.25
+      ],
+      "length_m": 52.25,
+      "register_holds": [
+        [
+          257.022,
+          261.022
+        ],
+        [
+          267,
+          271
+        ]
+      ]
+    },
+    {
+      "road": "N03",
+      "chainage_m": [
+        309.25,
+        348
+      ],
+      "length_m": 38.75,
+      "register_holds": [
+        [
+          315,
+          319
+        ],
+        [
+          319.043,
+          343.043
+        ]
+      ]
+    },
+    {
+      "road": "N03",
+      "chainage_m": [
+        384,
+        429
+      ],
+      "length_m": 45,
+      "register_holds": [
+        [
+          399.939,
+          423.939
+        ]
+      ]
+    },
+    {
+      "road": "N04",
+      "chainage_m": [
+        26,
+        35
+      ],
+      "length_m": 9,
+      "register_holds": [],
+      "dual_walk_conflicts": [
+        "Y05"
+      ]
+    },
+    {
+      "road": "N04",
+      "chainage_m": [
+        65,
+        76
+      ],
+      "length_m": 11,
+      "register_holds": [],
+      "dual_walk_conflicts": [
+        "L-N04-03"
+      ]
+    },
+    {
+      "road": "N04",
+      "chainage_m": [
+        110,
+        139
+      ],
+      "length_m": 29,
+      "register_holds": [
+        [
+          129.77,
+          133.77
+        ]
+      ]
+    },
+    {
+      "road": "E01",
+      "chainage_m": [
+        49.4,
+        154.25
+      ],
+      "length_m": 104.85,
+      "register_holds": [
+        [
+          52.151,
+          58.394
+        ]
+      ]
+    },
+    {
+      "road": "E02",
+      "chainage_m": [
+        79,
+        96
+      ],
+      "length_m": 17,
+      "register_holds": [],
+      "dual_walk_conflicts": [
+        "INVALID_SECTION"
+      ]
+    },
+    {
+      "road": "E03",
+      "chainage_m": [
+        176.5,
+        198.75
+      ],
+      "length_m": 22.25,
+      "register_holds": [
+        [
+          180.203,
+          196.203
+        ]
+      ]
+    },
+    {
+      "road": "R401",
+      "chainage_m": [
+        203.25,
+        220.25
+      ],
+      "length_m": 17.0,
+      "register_holds": [
+        [
+          209.33,
+          213.33
+        ]
+      ]
+    }
+  ],
+  "limits": "Sampled authored-or-survey profile widths. Independent plan reservations only: no native cut/collider, kerb, traffic, public opening, ride or drainage acceptance. Left/right are geometric plus/minus offsets in rising chainage; competing windows can overlap; not additive. Unspecified point anchors, in-game collision, parcel overlays and detailed drainage still require site checks.",
+  "candidate_windows": [
+    {"road":"R401","layout":"left_walk","hard_s_m":[255.75,324.75],"hard_length_m":69.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"W402","clearance_m":0.4637},{"id":"ENV-WT5-05","clearance_m":3.4337},{"id":"R74:WT5-05","clearance_m":3.5237}],"formation_m2":769.272},
+    {"road":"E05","layout":"right_walk","hard_s_m":[118.5,174.5],"hard_length_m":56.0,"asphalt_width_m":7.0,"near_reserves":[{"id":"B09","clearance_m":0.6625},{"id":"E02","clearance_m":0.7625},{"id":"W6-B24","clearance_m":0.9628}],"formation_m2":611.092},
+    {"road":"N01","layout":"left_walk","hard_s_m":[136.5,192.5],"hard_length_m":56.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-05","clearance_m":0.5162},{"id":"L-N01-07","clearance_m":0.9511},{"id":"L-N01-06","clearance_m":1.0166}],"formation_m2":628.643},
+    {"road":"N01","layout":"right_walk","hard_s_m":[107.5,162.0],"hard_length_m":54.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-04","clearance_m":0.6334},{"id":"L-N01-05","clearance_m":0.7546},{"id":"L-N01-06","clearance_m":0.7889}],"formation_m2":614.454},
+    {"road":"N02","layout":"left_walk","hard_s_m":[17.75,72.25],"hard_length_m":54.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N02-01","clearance_m":0.8475},{"id":"L-N02-03","clearance_m":0.8511},{"id":"L-N02-02","clearance_m":1.0165}],"formation_m2":612.99},
+    {"road":"N08","layout":"left_walk","hard_s_m":[17.75,72.25],"hard_length_m":54.5,"asphalt_width_m":7.0,"near_reserves":[{"id":"L-N08-01","clearance_m":0.8489},{"id":"L-N08-03","clearance_m":0.854},{"id":"L-N08-02","clearance_m":1.02}],"formation_m2":595.335},
+    {"road":"N01","layout":"left_walk","hard_s_m":[80.0,129.25],"hard_length_m":49.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-05","clearance_m":0.7708},{"id":"L-N01-04","clearance_m":1.0179},{"id":"L-N01-03","clearance_m":3.1928}],"formation_m2":557.275},
+    {"road":"R401","layout":"dual_walk","hard_s_m":[271.25,318.75],"hard_length_m":47.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"W402","clearance_m":0.4252},{"id":"R74-link:CV05","clearance_m":2.9152},{"id":"L4-08","clearance_m":3.1947}],"formation_m2":625.849},
+    {"road":"R401","layout":"right_walk","hard_s_m":[271.25,318.75],"hard_length_m":47.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"W402","clearance_m":0.4252},{"id":"R74-link:CV05","clearance_m":2.9152},{"id":"L4-08","clearance_m":3.1947}],"formation_m2":535.4},
+    {"road":"E03","layout":"left_walk","hard_s_m":[25.5,70.25],"hard_length_m":44.75,"asphalt_width_m":7.0,"near_reserves":[{"id":"ENV-CV14","clearance_m":0.5725},{"id":"R74:CV14","clearance_m":0.6625},{"id":"R74-link:CV14","clearance_m":2.2192}],"formation_m2":495.966},
+    {"road":"E01","layout":"left_walk","hard_s_m":[96.25,140.5],"hard_length_m":44.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"K3-04","clearance_m":0.4107},{"id":"W6-B17","clearance_m":0.8536},{"id":"ACC-B17","clearance_m":0.854}],"formation_m2":497.021},
+    {"road":"N01","layout":"right_walk","hard_s_m":[167.75,211.0],"hard_length_m":43.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-06","clearance_m":0.8569},{"id":"L-N01-07","clearance_m":1.0202}],"formation_m2":489.52},
+    {"road":"E03","layout":"dual_walk","hard_s_m":[28.0,70.25],"hard_length_m":42.25,"asphalt_width_m":7.0,"near_reserves":[{"id":"ENV-CV14","clearance_m":0.5793},{"id":"R74:CV14","clearance_m":0.6693},{"id":"ENV-CV26","clearance_m":2.5097}],"formation_m2":546.567},
+    {"road":"E03","layout":"right_walk","hard_s_m":[28.0,70.25],"hard_length_m":42.25,"asphalt_width_m":7.0,"near_reserves":[{"id":"ENV-CV14","clearance_m":0.5793},{"id":"R74:CV14","clearance_m":0.6693},{"id":"K3-10","clearance_m":3.2368}],"formation_m2":464.226},
+    {"road":"N07","layout":"left_walk","hard_s_m":[30.25,72.0],"hard_length_m":41.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"ENV-FT07","clearance_m":0.5941},{"id":"R74:FT07","clearance_m":0.684},{"id":"W6-B05","clearance_m":0.7752}],"formation_m2":417.412},
+    {"road":"R401","layout":"dual_walk","hard_s_m":[412.5,453.5],"hard_length_m":41.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N03-05","clearance_m":0.7951},{"id":"N03","clearance_m":3.1999}],"formation_m2":545.294},
+    {"road":"R401","layout":"right_walk","hard_s_m":[412.5,453.5],"hard_length_m":41.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N03-05","clearance_m":0.7951},{"id":"N03","clearance_m":3.1999}],"formation_m2":463.903},
+    {"road":"E03","layout":"dual_walk","hard_s_m":[89.0,129.25],"hard_length_m":40.25,"asphalt_width_m":7.0,"near_reserves":[{"id":"W3-09","clearance_m":0.6078},{"id":"X71-036","clearance_m":1.1811},{"id":"K3-08","clearance_m":1.631}],"formation_m2":520.454},
+    {"road":"E03","layout":"left_walk","hard_s_m":[89.0,129.25],"hard_length_m":40.25,"asphalt_width_m":7.0,"near_reserves":[{"id":"W3-09","clearance_m":0.6078},{"id":"X71-036","clearance_m":1.1811},{"id":"K3-08","clearance_m":1.631}],"formation_m2":438.952},
+    {"road":"E03","layout":"right_walk","hard_s_m":[89.0,129.25],"hard_length_m":40.25,"asphalt_width_m":7.0,"near_reserves":[{"id":"W3-09","clearance_m":0.6078},{"id":"X71-036","clearance_m":1.1811},{"id":"PC33:1","clearance_m":1.7948}],"formation_m2":450.334},
+    {"road":"E05","layout":"dual_walk","hard_s_m":[118.5,155.25],"hard_length_m":36.75,"asphalt_width_m":7.0,"near_reserves":[{"id":"B09","clearance_m":0.4535},{"id":"W6-B24","clearance_m":0.9628},{"id":"X71-056","clearance_m":1.2065}],"formation_m2":479.705},
+    {"road":"E05","layout":"left_walk","hard_s_m":[118.5,155.25],"hard_length_m":36.75,"asphalt_width_m":7.0,"near_reserves":[{"id":"B09","clearance_m":0.4535},{"id":"W6-B24","clearance_m":0.9628},{"id":"X71-056","clearance_m":1.2065}],"formation_m2":410.934},
+    {"road":"N02","layout":"right_walk","hard_s_m":[9.25,42.25],"hard_length_m":33.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N02-02","clearance_m":0.8537},{"id":"L-N02-01","clearance_m":1.0187},{"id":"K3-13","clearance_m":2.7296}],"formation_m2":377.307},
+    {"road":"E06","layout":"right_walk","hard_s_m":[6.25,38.5],"hard_length_m":32.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"E03","clearance_m":0.4601},{"id":"P72","clearance_m":0.6038}],"formation_m2":307.976},
+    {"road":"E06","layout":"dual_walk","hard_s_m":[6.25,36.5],"hard_length_m":30.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"E03","clearance_m":0.4601},{"id":"P72","clearance_m":0.5156},{"id":"P72-01","clearance_m":3.3698}],"formation_m2":350.582},
+    {"road":"E06","layout":"left_walk","hard_s_m":[6.25,36.5],"hard_length_m":30.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"P72","clearance_m":0.5156},{"id":"E03","clearance_m":0.7786},{"id":"P72-01","clearance_m":3.3698}],"formation_m2":296.02},
+    {"road":"N03","layout":"left_walk","hard_s_m":[162.5,192.75],"hard_length_m":30.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N03-07","clearance_m":0.8713},{"id":"K3-21","clearance_m":0.9706},{"id":"L-N03-06","clearance_m":1.0218}],"formation_m2":355.448},
+    {"road":"N08","layout":"right_walk","hard_s_m":[47.5,77.75],"hard_length_m":30.25,"asphalt_width_m":7.0,"near_reserves":[{"id":"L-N08-02","clearance_m":0.596},{"id":"ACC-B14","clearance_m":0.6563},{"id":"W6-B14","clearance_m":0.6568}],"formation_m2":341.91},
+    {"road":"R401","layout":"dual_walk","hard_s_m":[13.25,42.75],"hard_length_m":29.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"K5-01","clearance_m":1.0356},{"id":"L4-01","clearance_m":1.7575},{"id":"PC39:1","clearance_m":2.6621}],"formation_m2":399.998},
+    {"road":"R401","layout":"right_walk","hard_s_m":[13.25,42.75],"hard_length_m":29.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"K5-01","clearance_m":1.0356},{"id":"L4-01","clearance_m":1.7575},{"id":"PC39:1","clearance_m":2.6621}],"formation_m2":337.001},
+    {"road":"N08","layout":"right_walk","hard_s_m":[13.75,42.25],"hard_length_m":28.5,"asphalt_width_m":7.0,"near_reserves":[{"id":"L-N08-02","clearance_m":0.8596},{"id":"L-N08-01","clearance_m":1.0155},{"id":"Y08","clearance_m":3.2499}],"formation_m2":323.371},
+    {"road":"N05","layout":"right_walk","hard_s_m":[47.75,75.0],"hard_length_m":27.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"L-N05-02","clearance_m":0.8483},{"id":"N10","clearance_m":0.8794},{"id":"L-N05-03","clearance_m":1.0173}],"formation_m2":266.4},
+    {"road":"N05","layout":"left_walk","hard_s_m":[45.75,72.0],"hard_length_m":26.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"K3-01","clearance_m":0.6252},{"id":"L-N05-02","clearance_m":1.0181},{"id":"L-N05-03","clearance_m":1.0753}],"formation_m2":256.621},
+    {"road":"N02","layout":"right_walk","hard_s_m":[47.75,73.75],"hard_length_m":26.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N06-03","clearance_m":0.825},{"id":"L-N02-02","clearance_m":0.8448},{"id":"N06","clearance_m":0.9986}],"formation_m2":307.593},
+    {"road":"N08","layout":"left_walk","hard_s_m":[93.5,119.25],"hard_length_m":25.75,"asphalt_width_m":7.0,"near_reserves":[{"id":"K3-23","clearance_m":0.4787},{"id":"K5-12","clearance_m":0.4787},{"id":"W6-B14","clearance_m":0.67}],"formation_m2":294.93},
+    {"road":"N01","layout":"dual_walk","hard_s_m":[136.5,162.0],"hard_length_m":25.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-05","clearance_m":0.5162},{"id":"L-N01-06","clearance_m":0.7889}],"formation_m2":350.713},
+    {"road":"N01","layout":"dual_walk","hard_s_m":[167.75,192.5],"hard_length_m":24.75,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-06","clearance_m":0.8569},{"id":"L-N01-07","clearance_m":0.9511}],"formation_m2":341.276},
+    {"road":"N08","layout":"dual_walk","hard_s_m":[47.5,72.25],"hard_length_m":24.75,"asphalt_width_m":7.0,"near_reserves":[{"id":"L-N08-02","clearance_m":0.596},{"id":"L-N08-03","clearance_m":0.854},{"id":"ENV-T28","clearance_m":2.8}],"formation_m2":332.995},
+    {"road":"N02","layout":"dual_walk","hard_s_m":[17.75,42.25],"hard_length_m":24.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N02-01","clearance_m":0.8475},{"id":"L-N02-02","clearance_m":0.8537},{"id":"K3-13","clearance_m":2.7397}],"formation_m2":337.255},
+    {"road":"N02","layout":"dual_walk","hard_s_m":[47.75,72.25],"hard_length_m":24.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N06-03","clearance_m":0.825},{"id":"L-N02-02","clearance_m":0.8448},{"id":"L-N02-03","clearance_m":0.8511}],"formation_m2":337.861},
+    {"road":"N08","layout":"dual_walk","hard_s_m":[17.75,42.25],"hard_length_m":24.5,"asphalt_width_m":7.0,"near_reserves":[{"id":"L-N08-01","clearance_m":0.8489},{"id":"L-N08-02","clearance_m":0.8596},{"id":"Y08","clearance_m":1.9523}],"formation_m2":329.938},
+    {"road":"N05","layout":"dual_walk","hard_s_m":[47.75,72.0],"hard_length_m":24.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"L-N05-02","clearance_m":0.8483},{"id":"L-N05-03","clearance_m":1.0753},{"id":"K3-01","clearance_m":2.1527}],"formation_m2":286.758},
+    {"road":"N07","layout":"left_walk","hard_s_m":[78.25,101.75],"hard_length_m":23.5,"asphalt_width_m":6.0,"near_reserves":[{"id":"W6-B05","clearance_m":0.9547},{"id":"ACC-B05","clearance_m":1.0565},{"id":"W3-02","clearance_m":1.1158}],"formation_m2":244.001},
+    {"road":"E03","layout":"right_walk","hard_s_m":[234.0,256.75],"hard_length_m":22.75,"asphalt_width_m":7.0,"near_reserves":[{"id":"W6-B21","clearance_m":0.691},{"id":"E02","clearance_m":0.7473},{"id":"ENV-RT13","clearance_m":1.3295}],"formation_m2":263.401},
+    {"road":"N12","layout":"left_walk","hard_s_m":[16.75,39.5],"hard_length_m":22.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"L-N03-12","clearance_m":0.7378},{"id":"W6-B08","clearance_m":0.8554},{"id":"ACC-B08","clearance_m":1.0667}],"formation_m2":230.929},
+    {"road":"N01","layout":"dual_walk","hard_s_m":[80.0,102.25],"hard_length_m":22.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-04","clearance_m":0.8528},{"id":"L-N01-03","clearance_m":3.1928}],"formation_m2":309.179},
+    {"road":"N01","layout":"right_walk","hard_s_m":[80.0,102.25],"hard_length_m":22.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-04","clearance_m":0.8528},{"id":"L-N01-03","clearance_m":3.5013}],"formation_m2":262.496},
+    {"road":"R403","layout":"left_walk","hard_s_m":[9.25,31.25],"hard_length_m":22.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"K5-03","clearance_m":0.5391},{"id":"W402","clearance_m":1.095},{"id":"L4-06","clearance_m":3.6661}],"formation_m2":263.937},
+    {"road":"E03","layout":"dual_walk","hard_s_m":[234.0,255.75],"hard_length_m":21.75,"asphalt_width_m":7.0,"near_reserves":[{"id":"E02","clearance_m":0.5823},{"id":"W6-B21","clearance_m":0.691},{"id":"ENV-RT13","clearance_m":1.3295}],"formation_m2":296.331},
+    {"road":"E03","layout":"left_walk","hard_s_m":[234.0,255.75],"hard_length_m":21.75,"asphalt_width_m":7.0,"near_reserves":[{"id":"E02","clearance_m":0.5823},{"id":"W6-B21","clearance_m":0.691},{"id":"ACC-B21","clearance_m":1.4234}],"formation_m2":253.37},
+    {"road":"N01","layout":"dual_walk","hard_s_m":[107.5,129.25],"hard_length_m":21.75,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-04","clearance_m":0.6334},{"id":"L-N01-05","clearance_m":0.7708}],"formation_m2":303.492},
+    {"road":"E04","layout":"left_walk","hard_s_m":[20.25,41.5],"hard_length_m":21.25,"asphalt_width_m":6.0,"near_reserves":[{"id":"P71","clearance_m":0.435},{"id":"W6-B18","clearance_m":1.0237},{"id":"ACC-B18","clearance_m":1.345}],"formation_m2":222.824},
+    {"road":"N03","layout":"dual_walk","hard_s_m":[168.0,188.25],"hard_length_m":20.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N03-06","clearance_m":1.1011}],"formation_m2":285.278},
+    {"road":"N03","layout":"right_walk","hard_s_m":[168.0,188.25],"hard_length_m":20.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N03-06","clearance_m":1.1011}],"formation_m2":243.392},
+    {"road":"E04","layout":"dual_walk","hard_s_m":[20.75,40.5],"hard_length_m":19.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"K3-04","clearance_m":0.6522},{"id":"P71","clearance_m":0.9004},{"id":"W6-B18","clearance_m":2.1837}],"formation_m2":249.678},
+    {"road":"E04","layout":"right_walk","hard_s_m":[20.75,40.5],"hard_length_m":19.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"K3-04","clearance_m":0.6522},{"id":"P71","clearance_m":0.9004},{"id":"W6-B18","clearance_m":2.1837}],"formation_m2":211.058},
+    {"road":"R403","layout":"dual_walk","hard_s_m":[9.25,28.5],"hard_length_m":19.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"K5-03","clearance_m":0.4372},{"id":"W402","clearance_m":1.095},{"id":"L4-06","clearance_m":1.9375}],"formation_m2":272.277},
+    {"road":"R403","layout":"right_walk","hard_s_m":[9.25,28.5],"hard_length_m":19.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"K5-03","clearance_m":0.4372},{"id":"W402","clearance_m":1.4073},{"id":"L4-06","clearance_m":1.9375}],"formation_m2":232.65},
+    {"road":"R402","layout":"left_walk","hard_s_m":[14.75,32.75],"hard_length_m":18.0,"asphalt_width_m":7.0,"near_reserves":[{"id":"K5-02","clearance_m":0.8507},{"id":"W401","clearance_m":0.9175},{"id":"PC40:1","clearance_m":2.2725}],"formation_m2":218.293},
+    {"road":"R402","layout":"dual_walk","hard_s_m":[14.75,32.25],"hard_length_m":17.5,"asphalt_width_m":7.0,"near_reserves":[{"id":"K5-02","clearance_m":0.5532},{"id":"W401","clearance_m":0.9175},{"id":"PC40:1","clearance_m":2.2725}],"formation_m2":246.049},
+    {"road":"R402","layout":"right_walk","hard_s_m":[14.75,32.25],"hard_length_m":17.5,"asphalt_width_m":7.0,"near_reserves":[{"id":"K5-02","clearance_m":0.5532},{"id":"PC40:1","clearance_m":2.2725},{"id":"X71-043","clearance_m":2.5156}],"formation_m2":207.932},
+    {"road":"E04","layout":"left_walk","hard_s_m":[76.25,93.0],"hard_length_m":16.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"K3-05","clearance_m":0.4677}],"formation_m2":181.165},
+    {"road":"N05","layout":"left_walk","hard_s_m":[115.75,132.5],"hard_length_m":16.75,"asphalt_width_m":5.5,"near_reserves":[{"id":"L-N05-05","clearance_m":0.5984},{"id":"N11","clearance_m":0.8642},{"id":"W6-P04","clearance_m":1.5792}],"formation_m2":172.11},
+    {"road":"N12","layout":"right_walk","hard_s_m":[46.25,63.0],"hard_length_m":16.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"N03","clearance_m":0.5879},{"id":"W6-B08","clearance_m":0.7892},{"id":"ACC-B08","clearance_m":1.2865}],"formation_m2":184.36},
+    {"road":"N05","layout":"right_walk","hard_s_m":[5.75,22.0],"hard_length_m":16.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"N01","clearance_m":0.85},{"id":"LB01","clearance_m":0.95},{"id":"L-N05-01","clearance_m":1.02}],"formation_m2":167.625},
+    {"road":"N05","layout":"left_walk","hard_s_m":[87.25,103.0],"hard_length_m":15.75,"asphalt_width_m":5.5,"near_reserves":[{"id":"W6-B02","clearance_m":0.7729},{"id":"L-N05-04","clearance_m":0.79},{"id":"X71-054","clearance_m":1.0206}],"formation_m2":163.124},
+    {"road":"N07","layout":"right_walk","hard_s_m":[11.75,27.5],"hard_length_m":15.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"K3-13","clearance_m":0.4198},{"id":"K3-12","clearance_m":0.75},{"id":"ENV-FT07","clearance_m":1.1759}],"formation_m2":171.979},
+    {"road":"N02","layout":"right_walk","hard_s_m":[204.75,218.75],"hard_length_m":14.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"K3-19","clearance_m":0.5193},{"id":"W3-05","clearance_m":1.4263},{"id":"X71-019","clearance_m":2.6509}],"formation_m2":177.214},
+    {"road":"R401","layout":"left_walk","hard_s_m":[56.5,70.5],"hard_length_m":14.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"K5-02","clearance_m":0.4673},{"id":"K5-01","clearance_m":0.7048},{"id":"P74","clearance_m":1.1583}],"formation_m2":177.536},
+    {"road":"N01","layout":"dual_walk","hard_s_m":[197.25,211.0],"hard_length_m":13.75,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-07","clearance_m":0.8313}],"formation_m2":203.495},
+    {"road":"N01","layout":"left_walk","hard_s_m":[197.25,211.0],"hard_length_m":13.75,"asphalt_width_m":7.3,"near_reserves":[{"id":"L-N01-07","clearance_m":0.8313}],"formation_m2":174.943},
+    {"road":"N03","layout":"left_walk","hard_s_m":[27.0,40.75],"hard_length_m":13.75,"asphalt_width_m":7.3,"near_reserves":[{"id":"K3-14","clearance_m":0.9176},{"id":"X71-011","clearance_m":1.8996},{"id":"PC11:1","clearance_m":2.2491}],"formation_m2":176.859},
+    {"road":"N12","layout":"dual_walk","hard_s_m":[46.25,59.5],"hard_length_m":13.25,"asphalt_width_m":6.0,"near_reserves":[{"id":"N03","clearance_m":0.5092},{"id":"W6-B08","clearance_m":0.7892},{"id":"ACC-B08","clearance_m":1.2865}],"formation_m2":176.78},
+    {"road":"N12","layout":"left_walk","hard_s_m":[46.25,59.5],"hard_length_m":13.25,"asphalt_width_m":6.0,"near_reserves":[{"id":"N03","clearance_m":0.5092},{"id":"W6-B08","clearance_m":0.7976},{"id":"ACC-B08","clearance_m":1.3856}],"formation_m2":146.15},
+    {"road":"E05","layout":"left_walk","hard_s_m":[164.25,177.0],"hard_length_m":12.75,"asphalt_width_m":7.0,"near_reserves":[{"id":"E02","clearance_m":0.5198},{"id":"B09","clearance_m":0.802}],"formation_m2":157.899},
+    {"road":"N05","layout":"left_walk","hard_s_m":[169.25,181.5],"hard_length_m":12.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"W6-B04","clearance_m":0.4637},{"id":"E01","clearance_m":0.9553},{"id":"PROP04","clearance_m":1.6653}],"formation_m2":131.868},
+    {"road":"N03","layout":"dual_walk","hard_s_m":[29.0,40.75],"hard_length_m":11.75,"asphalt_width_m":7.3,"near_reserves":[{"id":"K3-14","clearance_m":0.8476},{"id":"L-N03-02","clearance_m":2.4082},{"id":"X71-011","clearance_m":3.9}],"formation_m2":177.716},
+    {"road":"N03","layout":"right_walk","hard_s_m":[29.0,40.75],"hard_length_m":11.75,"asphalt_width_m":7.3,"near_reserves":[{"id":"K3-14","clearance_m":0.8476},{"id":"L-N03-02","clearance_m":2.4082},{"id":"X71-011","clearance_m":3.9}],"formation_m2":149.523},
+    {"road":"N05","layout":"right_walk","hard_s_m":[127.25,139.0],"hard_length_m":11.75,"asphalt_width_m":5.5,"near_reserves":[{"id":"W6-P04","clearance_m":0.4718},{"id":"W6-B03","clearance_m":0.7845},{"id":"ACC-B03","clearance_m":0.8056}],"formation_m2":127.39},
+    {"road":"N01","layout":"left_walk","hard_s_m":[37.0,48.5],"hard_length_m":11.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"K5-01","clearance_m":0.6902},{"id":"L-N01-02","clearance_m":1.0253},{"id":"X71-041","clearance_m":2.1255}],"formation_m2":150.627},
+    {"road":"R401","layout":"dual_walk","hard_s_m":[57.5,69.0],"hard_length_m":11.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"K5-02","clearance_m":0.7061},{"id":"P74","clearance_m":0.7185},{"id":"K5-01","clearance_m":0.7599}],"formation_m2":175.273},
+    {"road":"R401","layout":"right_walk","hard_s_m":[57.5,69.0],"hard_length_m":11.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"P74","clearance_m":0.7185},{"id":"K5-01","clearance_m":0.7599},{"id":"K5-02","clearance_m":2.4643}],"formation_m2":150.039},
+    {"road":"N05","layout":"left_walk","hard_s_m":[147.75,158.5],"hard_length_m":10.75,"asphalt_width_m":5.5,"near_reserves":[{"id":"W6-B03","clearance_m":0.4068},{"id":"W6-B04","clearance_m":0.5607},{"id":"ACC-B04","clearance_m":0.5618}],"formation_m2":117.974},
+    {"road":"R405","layout":"right_walk","hard_s_m":[57.25,68.0],"hard_length_m":10.75,"asphalt_width_m":6.0,"near_reserves":[{"id":"ENV-WT5-07","clearance_m":0.484},{"id":"R74:WT5-07","clearance_m":0.574},{"id":"Y44","clearance_m":0.676}],"formation_m2":125.08},
+    {"road":"N06","layout":"left_walk","hard_s_m":[109.75,120.25],"hard_length_m":10.5,"asphalt_width_m":7.0,"near_reserves":[{"id":"K3-16","clearance_m":0.7934},{"id":"N02","clearance_m":0.9054},{"id":"K3-12","clearance_m":1.378}],"formation_m2":135.714},
+    {"road":"N07","layout":"dual_walk","hard_s_m":[89.75,100.25],"hard_length_m":10.5,"asphalt_width_m":6.0,"near_reserves":[{"id":"K3-13","clearance_m":0.5143},{"id":"W3-02","clearance_m":0.576},{"id":"K3-02","clearance_m":2.4895}],"formation_m2":145.873},
+    {"road":"N07","layout":"right_walk","hard_s_m":[89.75,100.25],"hard_length_m":10.5,"asphalt_width_m":6.0,"near_reserves":[{"id":"K3-13","clearance_m":0.5143},{"id":"W3-02","clearance_m":0.576},{"id":"K3-02","clearance_m":2.4895}],"formation_m2":122.607},
+    {"road":"E05","layout":"dual_walk","hard_s_m":[164.25,174.5],"hard_length_m":10.25,"asphalt_width_m":7.0,"near_reserves":[{"id":"E02","clearance_m":0.7625},{"id":"B09","clearance_m":0.802}],"formation_m2":155.775},
+    {"road":"E05","layout":"right_walk","hard_s_m":[97.25,107.5],"hard_length_m":10.25,"asphalt_width_m":7.0,"near_reserves":[{"id":"W6-B24","clearance_m":0.5139},{"id":"W3-10","clearance_m":0.6989},{"id":"PC50:1","clearance_m":3.5488}],"formation_m2":133.332},
+    {"road":"N05","layout":"left_walk","hard_s_m":[17.75,28.0],"hard_length_m":10.25,"asphalt_width_m":5.5,"near_reserves":[{"id":"K5-01","clearance_m":0.5898},{"id":"LB01","clearance_m":0.62},{"id":"L-N05-01","clearance_m":0.85}],"formation_m2":113.985},
+    {"road":"R405","layout":"dual_walk","hard_s_m":[57.75,68.0],"hard_length_m":10.25,"asphalt_width_m":6.0,"near_reserves":[{"id":"K5-06","clearance_m":0.5894},{"id":"Y44","clearance_m":0.676},{"id":"ENV-WT5-07","clearance_m":0.984}],"formation_m2":143.055},
+    {"road":"R405","layout":"left_walk","hard_s_m":[57.75,68.0],"hard_length_m":10.25,"asphalt_width_m":6.0,"near_reserves":[{"id":"K5-06","clearance_m":0.5894},{"id":"Y44","clearance_m":0.676},{"id":"ENV-WT5-07","clearance_m":1.8956}],"formation_m2":120.36},
+    {"road":"E02","layout":"right_walk","hard_s_m":[21.75,31.75],"hard_length_m":10.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"W6-B22","clearance_m":2.9426}],"formation_m2":136.357},
+    {"road":"R401","layout":"left_walk","hard_s_m":[89.25,99.25],"hard_length_m":10.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"W401","clearance_m":0.5531},{"id":"W404","clearance_m":0.5531},{"id":"K5-02","clearance_m":0.8222}],"formation_m2":134.252},
+    {"road":"E02","layout":"dual_walk","hard_s_m":[22.25,31.75],"hard_length_m":9.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"W6-B22","clearance_m":2.9426}],"formation_m2":150.952},
+    {"road":"E02","layout":"left_walk","hard_s_m":[22.25,31.75],"hard_length_m":9.5,"asphalt_width_m":7.3,"near_reserves":[],"formation_m2":128.668},
+    {"road":"R401","layout":"dual_walk","hard_s_m":[89.75,99.25],"hard_length_m":9.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"W401","clearance_m":0.5531},{"id":"W404","clearance_m":0.5531},{"id":"K5-02","clearance_m":0.8507}],"formation_m2":150.244},
+    {"road":"R401","layout":"right_walk","hard_s_m":[89.75,99.25],"hard_length_m":9.5,"asphalt_width_m":7.3,"near_reserves":[{"id":"P74","clearance_m":0.9004},{"id":"W401","clearance_m":1.5425},{"id":"W404","clearance_m":1.5425}],"formation_m2":128.885},
+    {"road":"E02","layout":"right_walk","hard_s_m":[9.25,18.5],"hard_length_m":9.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"E04","clearance_m":3.4836}],"formation_m2":128.614},
+    {"road":"N06","layout":"left_walk","hard_s_m":[81.75,91.0],"hard_length_m":9.25,"asphalt_width_m":7.0,"near_reserves":[{"id":"K3-13","clearance_m":0.5921},{"id":"N02","clearance_m":1.2901},{"id":"K3-12","clearance_m":1.4501}],"formation_m2":122.67},
+    {"road":"N01","layout":"dual_walk","hard_s_m":[1.25,10.25],"hard_length_m":9.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"W6-GATE","clearance_m":0.499},{"id":"ACC-B01","clearance_m":1.6405},{"id":"W6-B01","clearance_m":1.6414}],"formation_m2":143.981},
+    {"road":"N01","layout":"left_walk","hard_s_m":[1.25,10.25],"hard_length_m":9.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"W6-B01","clearance_m":1.7236},{"id":"ACC-B01","clearance_m":1.7245},{"id":"W6-GATE","clearance_m":2.1069}],"formation_m2":123.511},
+    {"road":"N01","layout":"right_walk","hard_s_m":[1.25,10.25],"hard_length_m":9.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"W6-GATE","clearance_m":0.499},{"id":"ACC-B01","clearance_m":1.6405},{"id":"W6-B01","clearance_m":1.6414}],"formation_m2":123.511},
+    {"road":"R401","layout":"left_walk","hard_s_m":[361.5,370.25],"hard_length_m":8.75,"asphalt_width_m":7.3,"near_reserves":[{"id":"R405","clearance_m":0.5983},{"id":"K5-08","clearance_m":0.919},{"id":"X71-049","clearance_m":1.819}],"formation_m2":120.825},
+    {"road":"N04","layout":"right_walk","hard_s_m":[66.25,74.75],"hard_length_m":8.5,"asphalt_width_m":7.0,"near_reserves":[{"id":"L-N04-03","clearance_m":1.0177},{"id":"Y05","clearance_m":2.1847}],"formation_m2":114.05},
+    {"road":"E02","layout":"dual_walk","hard_s_m":[9.25,17.5],"hard_length_m":8.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"E04","clearance_m":3.4836},{"id":"WST12","clearance_m":3.9685}],"formation_m2":135.106},
+    {"road":"E02","layout":"left_walk","hard_s_m":[9.25,17.5],"hard_length_m":8.25,"asphalt_width_m":7.3,"near_reserves":[{"id":"E04","clearance_m":3.8625},{"id":"WST12","clearance_m":3.9685}],"formation_m2":115.235},
+    {"road":"E02","layout":"right_walk","hard_s_m":[86.75,94.75],"hard_length_m":8.0,"asphalt_width_m":7.3,"near_reserves":[{"id":"WST15","clearance_m":0.5988}],"formation_m2":111.8}
+  ]
+}

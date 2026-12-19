@@ -166,6 +166,14 @@
   "R401": [
     {
       "s_m": [
+        123.75,
+        203.25
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/r401-long-native.json"
+    },
+    {
+      "s_m": [
         220.25,
         231.75
       ],

@@ -1,6 +1,8 @@
 extends SceneTree
 const OLD="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn"
 const NEW="res://examples/breakwater_r74/BreakwaterR74R401CentralRecoveredQA.tscn"
+const LONG="res://examples/breakwater_r74/BreakwaterR74R401LongClosedQA.tscn"
+var long_pass := OS.get_cmdline_user_args().has("--long")
 var errs:Array=[]
 var checks:=0
 func _initialize()->void:run.call_deferred()
@@ -36,7 +38,7 @@ func run()->void:
  var before:=protected()
  var old_shapes:=shape_locks(prev)
  prev.free()
- var w:Node3D=load(NEW).instantiate()
+ var w:Node3D=load(LONG if long_pass else NEW).instantiate()
  root.add_child(w)
  for i in 8:await physics_frame
  var t:Node=w.get_node("R74Terrain")
@@ -73,8 +75,9 @@ func run()->void:
   var actual:Array=new_shapes.get(key,[])
   ck(actual.size()==3 and actual[0].is_equal_approx(expected[0]) and actual[1]==expected[1] and actual[2]==expected[2],["old body",key,expected,actual])
  var max_floor:=0.
- for i in range(141):
-  var s:=219.01+.0998*i
+ var floor_steps := 820 if long_pass else 141
+ for i in range(floor_steps):
+  var s:=122.51+.09997*i if long_pass else 219.01+.0998*i
   for u:float in [-6.20,-5.72,-5.48,-4.11,-3.59,-1.81,-.21,0.,.21,1.81,3.59,4.11,5.48,5.72,6.20]:
    var p:Vector2=t._r401_central_xz(s,u)
    var y:float=t.r401_central_surface_y(s,u)
@@ -89,7 +92,7 @@ func run()->void:
     ck(d<.0041,["grade",s,u,d])
     var other:=ray(Vector3(p.x,y+.025,p.y),Vector3(p.x,-4,p.y),[h.rid])
     ck(other.is_empty(),["underlay",s,u,str(other.collider.name) if not other.is_empty() else ""])
- for pair:Vector2 in [Vector2(220.41,1.),Vector2(231.59,-1.)]:
+ for pair:Vector2 in ([Vector2(123.91,1.),Vector2(203.09,-1.)] if long_pass else [Vector2(220.41,1.),Vector2(231.59,-1.)]):
   var n:Vector2=t.r401_central_right_at(pair.x)
   var q:=Vector3(-n.y,0,n.x)
   for u:float in [-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5]:
@@ -122,5 +125,5 @@ func run()->void:
   ck(f!=null,"opened native footprint output")
   if f!=null:f.store_string(JSON.stringify(footprint))
  ck(outside>=7000,"adequate exterior coverage")
- print(JSON.stringify({"checks":checks,"fail":errs.size(),"first":errs.slice(0,5),"last":errs.slice(-12),"max_exterior_drift_mm":1000.*max_old,"max_floor_delta_mm":1000.*max_floor,"retained_shapes":old_shapes.size(),"exterior_columns":outside,"floor_rays":141*15,"bidirectional_cap_rays":36}))
+ print(JSON.stringify({"checks":checks,"fail":errs.size(),"first":errs.slice(0,5),"last":errs.slice(-12),"max_exterior_drift_mm":1000.*max_old,"max_floor_delta_mm":1000.*max_floor,"retained_shapes":old_shapes.size(),"exterior_columns":outside,"floor_rays":floor_steps*15,"bidirectional_cap_rays":36}))
  quit(int(not errs.is_empty()))
