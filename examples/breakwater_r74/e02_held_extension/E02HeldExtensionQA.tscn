@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N02EastQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e02_held_extension/e02_held_extension_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/network_holds/network_road_holds.gd" id="3"]
+
+[node name="BreakwaterR74E02HeldExtensionQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_E02_EXTENSION_RETAIN_E05_AND_J18"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="E02OuterHolds" type="Node3D" parent="."]
+script = ExtResource("3")
+route = "E02"
+native_prefix = "e02"
+approved_spans = Array[Vector2]([Vector2(52.,146.75)])

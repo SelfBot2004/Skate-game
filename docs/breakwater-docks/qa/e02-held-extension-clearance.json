@@ -1,0 +1,32 @@
+{
+  "formation_m2": 1201.042041155622,
+  "asphalt_m2": 682.0408556497564,
+  "caps": 2,
+  "minimum_clearances_m": {
+    "E05": 0.49614,
+    "E03": 1.038615,
+    "WST15": 1.26715,
+    "ENV-RT15": 1.534352,
+    "RT15-actual": 1.624352,
+    "J17": 1.68764,
+    "B24": 3.472181,
+    "ENV-RT24": 4.673539,
+    "RT24-actual": 4.763539,
+    "RT15-access": 5.049811,
+    "W6-B22": 5.525776,
+    "J18": 5.683491
+  },
+  "audited_footprints": 773,
+  "below_040m": [],
+  "passes": true,
+  "hard_span_s_m": [
+    52,
+    146.75
+  ],
+  "added_s_m": [
+    145,
+    146.75
+  ],
+  "added_road_m": 1.75,
+  "closed": true
+}

@@ -22,6 +22,7 @@ each independently; do not layer whole fixtures on top of one another.
 | [N07 B05](examples/breakwater_r74/n07_b05_link/README.md) | 6.25 m | 85.25 m capped road; B05 pedestrian access and PC07 held |
 | [N10 staff parking](examples/breakwater_r74/n10_parking_approach/README.md) | 19.00 m | New capped access; parking bays, aisle and footway preserved |
 | [N12 west](examples/breakwater_r74/n12_west_approach/README.md) | 5.50 m | 28.25 m capped N12 with a compact verge |
+| [E02 held extension](examples/breakwater_r74/e02_held_extension/README.md) | 1.75 m | 94.75 m continuous capped freight approach; E05 and WST15 clear |
 | [E04 P71](examples/breakwater_r74/e04_p71_approach/README.md) | 5.00 m | 25.75 m E04, stopped before the driveway |
 | [E04 service bend](examples/breakwater_r74/e04_service_join/README.md) | 35.25 m survey chainage | 77.25 m continuous survey coverage; actual new centreline about 31 m |
 | [E05 west approach](examples/breakwater_r74/e05_west_reach/README.md) | 5.50 m | 21.00 m continuous closed road with both footways; J19 and PC18 held |

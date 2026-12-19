@@ -606,6 +606,20 @@
       "barriers": {
         "file": "docs/breakwater-docks/qa/r404-freight-approach-native.json"
       }
+    },
+    {
+      "road": "E02",
+      "new_s_m": [
+        145,
+        146.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e02-held-extension-native.json",
+        "proof_chainage_field": "added_s_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e02-held-extension-native.json"
+      }
     }
   ],
   "junctions": [

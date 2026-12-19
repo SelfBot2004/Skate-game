@@ -1,0 +1,16 @@
+{
+    "added_s_m": [
+        145.0,
+        146.75
+    ],
+    "checks": 44507,
+    "failures": 0,
+    "first": [],
+    "floor_rays": 14595,
+    "max_floor_delta_mm": 1.74697035619904,
+    "new_hard_m": 1.75,
+    "retained_old_hard_vertices": 23184,
+    "retained_shapes": 531,
+    "stop_capsule_sweeps": 20,
+    "wst15_drift_mm": 0.0
+}
