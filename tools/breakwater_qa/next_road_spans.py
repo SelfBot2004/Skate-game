@@ -103,7 +103,7 @@ def registered_buffers(traffic):
     return result
 
 
-def screen(ledger_override=None, layouts=None, min_length=MIN_LENGTH):
+def screen(ledger_override=None, layouts=None, min_length=MIN_LENGTH, preview_exclusions=None):
     traffic = get("R7_2_Traffic_and_Detail_Register.json")
     plan = get("Breakwater_Docks_Masterplan_R7_1.json")
     overlay = get("R7_4_Integration_and_Stunt_Register.json")
@@ -138,6 +138,7 @@ def screen(ledger_override=None, layouts=None, min_length=MIN_LENGTH):
         stage = sorted(row["s_m"] for row in ledger.get(id,[]))
         holds = [(x["from_m"],x["to_m"]) for x in road["sections"] if x["type"]=="hold"]
         station_limit = (profile[0][0], min(profile[-1][0],road["length_m"]))
+        preview_holds = (preview_exclusions or {}).get(id, [])
         # Diagnose all sufficiently large interspan gaps, including those
         # excluded by chainage holds. This is not a splice/ownership pass.
         for (_,a),(b,_) in zip(stage,stage[1:]):
@@ -152,7 +153,7 @@ def screen(ledger_override=None, layouts=None, min_length=MIN_LENGTH):
             bridge.append(item)
 
         for layout,(extra_left,extra_right) in (LAYOUTS if layouts is None else layouts).items():
-            for a,b in intervals_complement(station_limit, holds+stage):
+            for a,b in intervals_complement(station_limit, holds+stage+preview_holds):
                 if b-a < min_length + 2*CAP:
                     continue
                 n = math.ceil((b-a)/STEP)

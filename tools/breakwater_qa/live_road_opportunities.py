@@ -25,6 +25,26 @@ def current_stage(base, latest):
         ledger[id]=[{"s_m":[nom(a),nom(b)]} for a,b in union(staged)]
     return ledger
 
+def shared_preview_exclusions(qa):
+    """Measured verified preview occupancy; exclude from independent cuts, not the road ledger."""
+    def load(name):
+        return json.loads((qa/name).read_text())
+    j22 = load("j22-east-grade-plan.json")
+    j25 = load("j25-spur-join-plan.json")
+    p72 = load("e06-p72-shared-grade-native.json")
+    def interval(pair):
+        a,b = pair
+        if not 0 <= a < b:
+            raise ValueError(f"Invalid secondary preview interval: {pair}")
+        return [a,b]
+    return {
+        "R401": [interval(j22["formation_chainages_m"]),
+                 interval(j25["hard_s_m"]["R401"])],
+        "R405": [interval(j25["hard_s_m"]["R405"])],
+        "E06": [interval(p72["exact_footprint_audit"]["protected_shared_grade_only_stations_m"])],
+    }
+
+
 def calculate(min_length):
     base,_=work_index()
     latest=json.loads((QA/"road-link-pass-progress.json").read_text())
@@ -32,10 +52,13 @@ def calculate(min_length):
     # The no-walk option keeps full carriageway width; it is never a claim
     # that omitted walks are optional or a reason to pave over any walkway.
     options={**LAYOUTS,"both_maintenance":(.83,.83)}
-    result=screen(ledger_override=ledger,layouts=options,min_length=min_length)
+    excluded=shared_preview_exclusions(QA)
+    result=screen(ledger_override=ledger,layouts=options,min_length=min_length,preview_exclusions=excluded)
+    result["uncredited_shared_preview_exclusions"]=excluded
     result["minimum_new_hard_length_m"]=min_length
     result["status"]="CURRENT_LEDGER_PLAN_OPPORTUNITIES_ONLY"
     result["referenced_closed_road_m"]=latest["tested_closed_preview_total_m"]
+    result["shared_preview_caveat"]="Verified shared/partial previews exclude independent cuts over the same chainage. They do not create new full-width ledger metres or close a design gap; a deliberate one-owner joined redesign still needs separate QA."
     result["road_only_design_caveat"]="Both-maintenance retains surveyed asphalt width while protecting all mapped footway and access footprints; no footway delivered by those rows. Retain reservations, check native occupancy and full end barriers before any build or ledger credit."
     return result
 

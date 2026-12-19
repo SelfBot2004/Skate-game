@@ -173,7 +173,11 @@ already committed change in a checkout that includes its parent.
 For a fresh list of independent full-asphalt opportunities, run
 `/usr/bin/python3 tools/breakwater_qa/live_road_opportunities.py`.
 It reads the latest tested road ledger rather than re-suggesting already
-built stretches. The length threshold is adjustable; alternative shoulder
+built stretches. Known shared or partial previews at J22, J25 and P72
+also exclude independent cuts over occupied stations without counting
+those areas as new road. This avoids proposing a second terrain cut
+through a real work screen or shared grade; a coordinated redesign can
+still be tested separately. The length threshold is adjustable; alternative shoulder
 layouts can describe the same stretch and must not be summed. Short gaps
 between existing caps and shared grades at loading entrances still need
 site-specific design: this command is not a splice, crossing or native gate.
