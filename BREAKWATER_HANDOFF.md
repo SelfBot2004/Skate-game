@@ -222,3 +222,29 @@ grade solve, not an additive crown blend.
 godot --headless --editor --import --path . --quit
 godot --headless --disable-render-loop --path . -s tests/breakwater_r74_j17_north_alignment.gd
 ```
+
+#### J17 constrained grade experiment
+
+A single analytic field reproduced all three portal crowns and inward
+gradients, then fitted the interior with smooth basis functions that
+vanish to first order at the portal faces. The cheaper interior-only
+fit appeared to pass its optimisation grid but still hit 4.42% on an
+independent dense grid. Adding edge constraints made the failure explicit:
+the final field reached 4.62% on the dense interior check, above the
+unchanged 4% prototype cutoff. Neither candidate was installed.
+
+A straight in-pad chord between fixed north and west portal heights
+implies at least 2.286% somewhere along that chord. That is a lower
+bound, not a proof that a 4% solution exists or is impossible. The
+global basis is not a good candidate for further tuning without a
+different treatment of the northwest corner. Next try a locally
+refined constrained surface or move on to other held-road work; keep
+the same portal data, alignment, test threshold and caps.
+
+```sh
+OPENBLAS_NUM_THREADS=1 /usr/bin/python3 tools/breakwater_qa/j17_grade_solve.py --verify
+```
+
+The recorded comparison used NumPy 2.2.4 and SciPy 1.15.3 (HiGHS).
+An optional `--interior-only` run illustrates why the boundary checks
+are needed. This was an analytic test only; no changes to the Godot pad.
