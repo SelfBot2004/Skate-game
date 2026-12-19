@@ -1,0 +1,36 @@
+{
+  "assertions": 13079,
+  "failure_count": 0,
+  "failures": [],
+  "lanes": {
+    "Pass3FreightFacade": {
+      "active_collision_shapes": 20,
+      "visible_mesh_instances": 250
+    },
+    "Pass3Marine": {
+      "active_collision_shapes": 0,
+      "visible_mesh_instances": 17
+    },
+    "Pass3Plant": {
+      "active_collision_shapes": 19,
+      "visible_mesh_instances": 23
+    },
+    "Pass3Street": {
+      "active_collision_shapes": 8,
+      "visible_mesh_instances": 16
+    },
+    "Pass3Vert": {
+      "active_collision_shapes": 3,
+      "visible_mesh_instances": 95
+    },
+    "Pass3Welfare": {
+      "active_collision_shapes": 7,
+      "visible_mesh_instances": 17
+    }
+  },
+  "max_floor_drift_mm": 0.0,
+  "new_collision_shapes": 57,
+  "reserved_access_probe_columns": 747,
+  "retained_collision_shapes": 787,
+  "road_probe_columns": 11525
+}

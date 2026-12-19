@@ -395,6 +395,105 @@
         "docs/breakwater-docks/qa/e06-service-verge-native.json"
       ],
       "note": "Two pedestrian lamps outside actual pavement and caps"
+    },
+    {
+      "id": "A096",
+      "anchor": "B05/B06 freight fa\u00e7ades",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/freight-facade-footprints.json"
+      ],
+      "note": "154 gutter sections form four continuous eave runs"
+    },
+    {
+      "id": "A097",
+      "anchor": "B05/B06 freight fa\u00e7ades",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/freight-facade-footprints.json"
+      ],
+      "note": "76 fitted gutter brackets"
+    },
+    {
+      "id": "A098",
+      "anchor": "B05/B06 freight fa\u00e7ades",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/freight-facade-footprints.json"
+      ],
+      "note": "Eight downpipes along the walls, out of K5-10"
+    },
+    {
+      "id": "A105",
+      "anchor": "B05/B06 freight fa\u00e7ades",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/freight-facade-footprints.json"
+      ],
+      "note": "Twelve closed roller shutters; independent staff entrances retained"
+    },
+    {
+      "id": "A287",
+      "anchor": "B11/B12 marine service walls",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/marine-utility-facades.json"
+      ],
+      "note": "Three unpowered wall luminaires with native attachment witnesses"
+    },
+    {
+      "id": "A288",
+      "anchor": "B11/B12 marine service walls",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/marine-utility-facades.json"
+      ],
+      "note": "Four visual floodlights on the water-side utility apron"
+    },
+    {
+      "id": "A287",
+      "anchor": "B17 to B20 existing street frontage",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/warehouse-wall-lights-native.json"
+      ],
+      "note": "Eight unpowered fixtures; minimum 3.04m measured headroom"
+    },
+    {
+      "id": "A117",
+      "anchor": "B03/B04/B15 welfare service walls",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/occupied-welfare-assets.json"
+      ],
+      "note": "Three wall light assemblies and preview downward/outward light; no doors or route opened"
+    },
+    {
+      "id": "A177",
+      "anchor": "B27 north utility apron",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/b27-pipe-plant-native.json"
+      ],
+      "note": "Five pipe spools presented on two supported plant skids; supplemental utility assembly, no operability"
+    },
+    {
+      "id": "A258",
+      "anchor": "H02 independent bounded halfpipe trial",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/h02-vert-trial-native.json"
+      ],
+      "note": "Pack 20 flat-bottom halfpipe; bounded 5.8m trial, not the full surveyed H02 design"
+    },
+    {
+      "id": "A280",
+      "anchor": "H02 independent bounded halfpipe trial",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/h02-vert-trial-native.json"
+      ],
+      "note": "Dedicated ride collision measured separately with all 20 contained stock trials"
     }
   ]
 }

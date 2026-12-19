@@ -1,0 +1,40 @@
+{
+  "status": "CLOSED_PLAN_ENVELOPE_ONLY",
+  "parcel_xz_m": [
+    -309,
+    166,
+    -269,
+    232
+  ],
+  "trial_xz_m": [
+    -304,
+    191,
+    -274,
+    207
+  ],
+  "frame_blender_sizes_m": [
+    24.93,
+    12.05,
+    6.0191
+  ],
+  "nearest_reserves_m": {
+    "K3-14": 6.75,
+    "H01": 11.0,
+    "L-N03-02": 16.990164,
+    "PC11:0": 19.023112,
+    "N03": 20.111645,
+    "T38-link": 24.937906,
+    "ENV-T38": 25.41,
+    "T38": 25.5,
+    "ENV-T39": 26.01,
+    "T39": 26.1,
+    "X71-011": 27.297209,
+    "T39-link": 27.604616,
+    "K5-14": 27.661647,
+    "ENV-FT11": 29.173304,
+    "FT11": 29.263268
+  },
+  "minimum_clearance_m": 0.4,
+  "reserves_checked": 850,
+  "note": "No public venue access, approach, or replacement of planned H02 8 m by 24 m halfpipe."
+}

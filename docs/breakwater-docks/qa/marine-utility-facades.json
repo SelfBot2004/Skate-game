@@ -1,0 +1,236 @@
+{
+  "native": {
+    "bounds": {
+      "B11PumpNorthAirconEast": {
+        "face": "north",
+        "host": "B11",
+        "lower_xyz": [
+          -0.529012620449066,
+          2.32019519805908,
+          294.630218505859
+        ],
+        "rear_delta_mm": 4.974365234375,
+        "upper_xyz": [
+          0.270978152751923,
+          3.2466983795166,
+          295.004974365234
+        ],
+        "wall_z_m": 295.0
+      },
+      "B11PumpNorthAirconWest": {
+        "face": "north",
+        "host": "B11",
+        "lower_xyz": [
+          -16.6090126037598,
+          2.32019519805908,
+          294.630218505859
+        ],
+        "rear_delta_mm": 4.974365234375,
+        "upper_xyz": [
+          -15.8090229034424,
+          3.2466983795166,
+          295.004974365234
+        ],
+        "wall_z_m": 295.0
+      },
+      "B11PumpNorthFloodEast": {
+        "face": "north",
+        "host": "B11",
+        "lower_xyz": [
+          4.66331100463867,
+          3.62709879875183,
+          294.715637207031
+        ],
+        "rear_delta_mm": 2.01416015625,
+        "upper_xyz": [
+          4.9366888999939,
+          3.83016157150269,
+          295.002014160156
+        ],
+        "wall_z_m": 295.0
+      },
+      "B11PumpNorthFloodWest": {
+        "face": "north",
+        "host": "B11",
+        "lower_xyz": [
+          -19.2366905212402,
+          3.62709879875183,
+          294.715637207031
+        ],
+        "rear_delta_mm": 2.01416015625,
+        "upper_xyz": [
+          -18.9633121490479,
+          3.83016157150269,
+          295.002014160156
+        ],
+        "wall_z_m": 295.0
+      },
+      "B11StaffDoorSecurity": {
+        "face": "south",
+        "host": "B11",
+        "lower_xyz": [
+          -7.16196823120117,
+          2.67066216468811,
+          308.994812011719
+        ],
+        "rear_delta_mm": -5.18798828125,
+        "upper_xyz": [
+          -6.83882331848145,
+          3.20163893699646,
+          309.412048339844
+        ],
+        "wall_z_m": 309.0
+      },
+      "B12SouthWingSecurity": {
+        "face": "south",
+        "host": "B12",
+        "lower_xyz": [
+          50.1380310058594,
+          2.68066215515137,
+          308.994812011719
+        ],
+        "rear_delta_mm": -5.18798828125,
+        "upper_xyz": [
+          50.4611740112305,
+          3.21163892745972,
+          309.412048339844
+        ],
+        "wall_z_m": 309.0
+      },
+      "B12StaffDoorSecurity": {
+        "face": "south",
+        "host": "B12",
+        "lower_xyz": [
+          37.3380317687988,
+          2.68066215515137,
+          308.994812011719
+        ],
+        "rear_delta_mm": -5.18798828125,
+        "upper_xyz": [
+          37.6611747741699,
+          3.21163892745972,
+          309.412048339844
+        ],
+        "wall_z_m": 309.0
+      },
+      "B12StoresNorthAircon": {
+        "face": "north",
+        "host": "B12",
+        "lower_xyz": [
+          48.2909889221191,
+          2.3401951789856,
+          294.630218505859
+        ],
+        "rear_delta_mm": 4.974365234375,
+        "upper_xyz": [
+          49.0909805297852,
+          3.26669836044312,
+          295.004974365234
+        ],
+        "wall_z_m": 295.0
+      },
+      "B12StoresNorthFloodEast": {
+        "face": "north",
+        "host": "B12",
+        "lower_xyz": [
+          51.0633125305176,
+          3.15709900856018,
+          294.715637207031
+        ],
+        "rear_delta_mm": 2.01416015625,
+        "upper_xyz": [
+          51.3366889953613,
+          3.36016178131104,
+          295.002014160156
+        ],
+        "wall_z_m": 295.0
+      },
+      "B12StoresNorthFloodWest": {
+        "face": "north",
+        "host": "B12",
+        "lower_xyz": [
+          23.2633094787598,
+          3.13709902763367,
+          294.715637207031
+        ],
+        "rear_delta_mm": 2.01416015625,
+        "upper_xyz": [
+          23.5366878509521,
+          3.34016180038452,
+          295.002014160156
+        ],
+        "wall_z_m": 295.0
+      }
+    },
+    "checks": 900,
+    "errors": [],
+    "installed_premade_meshes": 10,
+    "old_bodies": 786,
+    "triangles": 28219,
+    "unchanged_staff_controls": 50
+  },
+  "audited_reserves": 486,
+  "native_clearances": {
+    "B11PumpNorthAirconEast": {
+      "nearest_unrelated_reserve": "ACC-B11",
+      "clearance_m": 14.41951,
+      "underside_y_m": 2.3202,
+      "intentional_overhead_host_access": null
+    },
+    "B11PumpNorthAirconWest": {
+      "nearest_unrelated_reserve": "ACC-B11",
+      "clearance_m": 15.53701,
+      "underside_y_m": 2.3202,
+      "intentional_overhead_host_access": null
+    },
+    "B11PumpNorthFloodEast": {
+      "nearest_unrelated_reserve": "ACC-B11",
+      "clearance_m": 17.22025,
+      "underside_y_m": 3.6271,
+      "intentional_overhead_host_access": null
+    },
+    "B11PumpNorthFloodWest": {
+      "nearest_unrelated_reserve": "H04",
+      "clearance_m": 15.71564,
+      "underside_y_m": 3.6271,
+      "intentional_overhead_host_access": null
+    },
+    "B11StaffDoorSecurity": {
+      "nearest_unrelated_reserve": "K3-25",
+      "clearance_m": 6.33795,
+      "underside_y_m": 2.67066,
+      "intentional_overhead_host_access": "ACC-B11"
+    },
+    "B12SouthWingSecurity": {
+      "nearest_unrelated_reserve": "N03",
+      "clearance_m": 7.64443,
+      "underside_y_m": 2.68066,
+      "intentional_overhead_host_access": null
+    },
+    "B12StaffDoorSecurity": {
+      "nearest_unrelated_reserve": "W3-07",
+      "clearance_m": 6.83795,
+      "underside_y_m": 2.68066,
+      "intentional_overhead_host_access": "ACC-B12"
+    },
+    "B12StoresNorthAircon": {
+      "nearest_unrelated_reserve": "WST16",
+      "clearance_m": 7.97137,
+      "underside_y_m": 2.3402,
+      "intentional_overhead_host_access": null
+    },
+    "B12StoresNorthFloodEast": {
+      "nearest_unrelated_reserve": "WST16",
+      "clearance_m": 5.75057,
+      "underside_y_m": 3.1571,
+      "intentional_overhead_host_access": null
+    },
+    "B12StoresNorthFloodWest": {
+      "nearest_unrelated_reserve": "ACC-B12",
+      "clearance_m": 18.77164,
+      "underside_y_m": 3.1371,
+      "intentional_overhead_host_access": null
+    }
+  },
+  "limit": "Two fixtures above their own held staff door are deliberately overhead and have no collision. No operating lights or public access."
+}

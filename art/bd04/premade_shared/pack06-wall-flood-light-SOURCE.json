@@ -1,0 +1,73 @@
+{
+  "asset": "flood_lights",
+  "type": "models",
+  "source": "https://polyhaven.com/a/flood_lights",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 60,
+    "materials": 2,
+    "textures": 7
+  },
+  "files": [
+    {
+      "path": "models/flood_lights/flood_lights_4k.gltf",
+      "bytes": 110737,
+      "sha256": "606a91191eba80b026b6e22a4f6645baeeb084f99a711cd2e8823c1377902b55",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/flood_lights/flood_lights_4k.gltf"
+    },
+    {
+      "path": "models/flood_lights/textures/flood_lights_emissive_4k.jpg",
+      "bytes": 273774,
+      "sha256": "dfba6402c3fde138ecc0b94b52f101ace560ae10a50ae930d578878bb5471cbb",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/flood_lights/flood_lights_emissive_4k.jpg"
+    },
+    {
+      "path": "models/flood_lights/textures/flood_lights_nor_gl_4k.jpg",
+      "bytes": 9943178,
+      "sha256": "bd2bed00d2bf0e2f1c45565d513cf34c448cd7115f9334cc11ff98f62845bba8",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/flood_lights/flood_lights_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/flood_lights/textures/flood_lights_diff_4k.jpg",
+      "bytes": 9059453,
+      "sha256": "d25d8d9c70d5535d36fe5141492948b7a3f333aafad68a5ecf856a1a69d37349",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/flood_lights/flood_lights_diff_4k.jpg"
+    },
+    {
+      "path": "models/flood_lights/textures/flood_lights_arm_4k.jpg",
+      "bytes": 10290717,
+      "sha256": "1402b96bbe751cbd40542db51cba4fbc3a6ed6d97b7c0ef761111a9222813cc6",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/flood_lights/flood_lights_arm_4k.jpg"
+    },
+    {
+      "path": "models/flood_lights/textures/flood_lights_glass_nor_gl_4k.jpg",
+      "bytes": 7010466,
+      "sha256": "9ae3506b40bc74178755aabf1c0ab653122e8560b9e561509f8f981c06a4660f",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/flood_lights/flood_lights_glass_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/flood_lights/textures/flood_lights_glass_diff_4k.jpg",
+      "bytes": 3728998,
+      "sha256": "69bdc0dc70c26667a36d17d18d54b8fca1a34bad4a9a1682d37cc8a041e2f3e5",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/flood_lights/flood_lights_glass_diff_4k.jpg"
+    },
+    {
+      "path": "models/flood_lights/textures/flood_lights_glass_arm_4k.jpg",
+      "bytes": 5202842,
+      "sha256": "f52f9338a06426ba0944d81b5413ac2075827d5348feb4df34e0c2b6bba52479",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/flood_lights/flood_lights_glass_arm_4k.jpg"
+    },
+    {
+      "path": "models/flood_lights/flood_lights.bin",
+      "bytes": 2743872,
+      "sha256": "91a47bc265472ac1464216f2a62800bdda99c905ec46e1cfafb7510395351b69",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/flood_lights/flood_lights.bin"
+    }
+  ]
+}

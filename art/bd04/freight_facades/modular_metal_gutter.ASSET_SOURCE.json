@@ -1,0 +1,60 @@
+{
+  "asset": "modular_metal_gutter",
+  "type": "models",
+  "source": "https://polyhaven.com/a/modular_metal_gutter",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "Maxim Domnin": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 12,
+    "materials": 2,
+    "textures": 6
+  },
+  "files": [
+    {
+      "path": "models/modular_metal_gutter/modular_metal_gutter_4k.gltf",
+      "bytes": 20545,
+      "sha256": "4faa6b7ce5e222a0bda4fac6e0960be2163aa156d352164a5e4aec224855c86e",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/modular_metal_gutter/modular_metal_gutter_4k.gltf"
+    },
+    {
+      "path": "models/modular_metal_gutter/textures/modular_metal_gutter_arm_4k.jpg",
+      "bytes": 8013337,
+      "sha256": "1c27a38bf28d63fe45a16ed74d2c7906d3d5b456cfc226fff4d2fbfe19e1d056",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_metal_gutter/modular_metal_gutter_arm_4k.jpg"
+    },
+    {
+      "path": "models/modular_metal_gutter/textures/modular_metal_gutter_diff_4k.jpg",
+      "bytes": 6615370,
+      "sha256": "3fa24214d20953481de7e909aeacd0ccd75c4f11d110f7eb13c289e1af6013c4",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_metal_gutter/modular_metal_gutter_diff_4k.jpg"
+    },
+    {
+      "path": "models/modular_metal_gutter/textures/modular_metal_gutter_nor_gl_4k.jpg",
+      "bytes": 6327107,
+      "sha256": "7832fa3ade67e76dd030ec9b311d26248267723bd61f5f58e663e8c02bbad517",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_metal_gutter/modular_metal_gutter_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/modular_metal_gutter/modular_metal_gutter.bin",
+      "bytes": 469948,
+      "sha256": "f0b31f937f4295182e0b0920c43d1f925d411461aa53a85d125c1c770d2eca05",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/modular_metal_gutter/modular_metal_gutter.bin"
+    }
+  ],
+  "derived": {
+    "file": "modular_metal_gutter_facade_512.glb",
+    "bytes": 716056,
+    "sha256": "2d1270a0e3330597ca158abb0aee45ba6839a023e547e49f87a1f304f554861e",
+    "selected_mesh_nodes": [
+      "modular_metal_gutter",
+      "modular_metal_gutter_gutter_bracing",
+      "modular_metal_gutter_section"
+    ],
+    "changes": "Selected clean product/needed modules; kept mesh geometry and original UVs. Removed display offsets; original texture maps downsized to 512px, embedded as JPEG. Geometry is unchanged, not a remesh."
+  }
+}

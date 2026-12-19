@@ -1,0 +1,35 @@
+{
+  "errors": [],
+  "tested_caps": 14,
+  "total_imported_spools": 5,
+  "units": [
+    {
+      "footing_vertices": 8,
+      "footprint_xz": [
+        -50.060001373291,
+        112.639999389648,
+        -47.3400001525879,
+        113.899993896484
+      ],
+      "id": "MainTransferManifold",
+      "native_supports": 9,
+      "relief_mm": 14.6560668945312,
+      "source_spools": 3
+    },
+    {
+      "footing_vertices": 8,
+      "footprint_xz": [
+        -44.7199974060059,
+        113.23999786377,
+        -42.9799995422363,
+        114.26000213623
+      ],
+      "id": "SamplingIsolationSkid",
+      "native_supports": 9,
+      "relief_mm": 10.4241371154785,
+      "source_spools": 2
+    }
+  ],
+  "untouched_caps": true,
+  "untouched_route_columns": 3672
+}

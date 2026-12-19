@@ -1,0 +1,25 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadePass2QA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/freight_facades/FreightFacadeDressing.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/marine_utilities/MarineUtilityFacadeDressing.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/occupied_welfare/OccupiedWelfareEquipment.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/plant_b27/B27PipePlant.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/vert_precinct/H02VertTrial.tscn" id="6"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/street_utilities/WarehouseWallLights.tscn" id="7"]
+
+[node name="BreakwaterR74PremadePass3QA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_FACADES_PLANT_VERT_CLOSURES_UNCHANGED"
+
+[node name="Pass3FreightFacade" parent="." instance=ExtResource("2")]
+
+[node name="Pass3Marine" parent="." instance=ExtResource("3")]
+
+[node name="Pass3Welfare" parent="." instance=ExtResource("4")]
+
+[node name="Pass3Plant" parent="." instance=ExtResource("5")]
+
+[node name="Pass3Vert" parent="." instance=ExtResource("6")]
+
+[node name="Pass3Street" parent="." instance=ExtResource("7")]

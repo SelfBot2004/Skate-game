@@ -1,0 +1,113 @@
+{
+  "asset": "modular_industrial_pipes_01",
+  "type": "models",
+  "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "Jorge Camacho": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 8,
+    "materials": 2,
+    "textures": 6
+  },
+  "files": [
+    {
+      "path": "models/modular_industrial_pipes_01/modular_industrial_pipes_01_4k.gltf",
+      "bytes": 15014,
+      "sha256": "b3270697acee777f868afe1f3e9e5612b28d9a1de0990fdc6217835728787038",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/modular_industrial_pipes_01/modular_industrial_pipes_01_4k.gltf"
+    },
+    {
+      "path": "models/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group02_arm_4k.jpg",
+      "bytes": 12170693,
+      "sha256": "924577720cfa1903869c065303ead09abd23328dccfbea26ae8acb9a17add92c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_industrial_pipes_01/modular_industrial_pipes_01_group02_arm_4k.jpg"
+    },
+    {
+      "path": "models/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group01_arm_4k.jpg",
+      "bytes": 11989107,
+      "sha256": "3de821f112fb5eef85f04906b13000857f647b1b98a4fcf6f09e7a2bfc9d28db",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_industrial_pipes_01/modular_industrial_pipes_01_group01_arm_4k.jpg"
+    },
+    {
+      "path": "models/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group02_diff_4k.jpg",
+      "bytes": 7356538,
+      "sha256": "4b9fa59b0088b984302b1beb174ebb87e969e50423ada50c09801770345725d7",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_industrial_pipes_01/modular_industrial_pipes_01_group02_diff_4k.jpg"
+    },
+    {
+      "path": "models/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group01_nor_gl_4k.jpg",
+      "bytes": 11040544,
+      "sha256": "9649ceae7a99a083c107e8a09b67064e834b94a9beac090716f10930f3486515",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_industrial_pipes_01/modular_industrial_pipes_01_group01_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/modular_industrial_pipes_01/modular_industrial_pipes_01.bin",
+      "bytes": 515160,
+      "sha256": "2e11e1a7dabd56b1e158364f48b0b388bf316fcab61a01274740db75dbafa448",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_industrial_pipes_01/modular_industrial_pipes_01.bin"
+    },
+    {
+      "path": "models/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group01_diff_4k.jpg",
+      "bytes": 7116280,
+      "sha256": "421ef8fd345caa824422700d26b355a71049b280f647e65be2225d071c11e0bd",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_industrial_pipes_01/modular_industrial_pipes_01_group01_diff_4k.jpg"
+    },
+    {
+      "path": "models/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group02_nor_gl_4k.jpg",
+      "bytes": 10774523,
+      "sha256": "39e0e1be3d9fadd1fbe2fe724ce2c090946170fedc44d896fbf3beed3b602e27",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_industrial_pipes_01/modular_industrial_pipes_01_group02_nor_gl_4k.jpg"
+    }
+  ],
+  "runtime": {
+    "file": "industrial-pipe-spools-view.glb",
+    "bytes": 474992,
+    "sha256": "3e68dc6aef5d17403c8741703eef4efd08a555adc3a9767e05e6d0014e0a6444",
+    "archive": "Breakwater_Docks_Acquired_05_Architectural_Systems_4K.zip",
+    "triangles": 1248,
+    "conversion": "Only the pipe01 and pipe02 straight, flanged spools and the group01 material from the source atlas layout. Source vertex/UV/index streams unchanged. Each node recentered to its own origin for modular placement. Embedded normal, diffuse and ARM downgraded to 768px maximum using Lanczos, JPEG quality 83 with original channel layout.",
+    "textures": [
+      {
+        "file": "textures/modular_industrial_pipes_01_group01_nor_gl_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "bytes": 111974
+      },
+      {
+        "file": "textures/modular_industrial_pipes_01_group01_diff_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "bytes": 103942
+      },
+      {
+        "file": "textures/modular_industrial_pipes_01_group01_arm_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "bytes": 195811
+      }
+    ]
+  }
+}

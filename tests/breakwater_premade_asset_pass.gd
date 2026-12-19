@@ -115,9 +115,14 @@ func run() -> void:
 	var candidate := ""
 	var baseline := ""
 	var mounts := PackedStringArray()
+	var visual_mounts := PackedStringArray()
 	for value: String in paths:
 		if value.begins_with("--against="):
 			baseline=value.trim_prefix("--against=")
+		elif value.begins_with("--visual-mount="):
+			var name := value.trim_prefix("--visual-mount=")
+			visual_mounts.append(name)
+			mounts.append(name)
 		elif value.begins_with("--mount="):
 			mounts.append(value.trim_prefix("--mount="))
 		elif value.begins_with("res://"):
@@ -126,6 +131,13 @@ func run() -> void:
 		push_error("Batch usage: scene.tscn --against=baseline.tscn --mount=DirectChild repeated")
 		quit(2)
 		return
+	var declared := {}
+	for name: String in mounts:
+		if not name.is_valid_identifier() or declared.has(name):
+			push_error("Invalid or repeated preview mount: "+name)
+			quit(2)
+			return
+		declared[name] = true
 	var custom := not baseline.is_empty()
 	var east_only := not candidate.is_empty() and not custom
 	var names: Array = Array(mounts) if custom else ["EastRoadFurniture"] if east_only else LANES
@@ -193,7 +205,10 @@ func run() -> void:
 		for path: String in current:
 			if path.begins_with(key+"/") and not current[path][2]:
 				bodies+=1
-		check(meshes>0 and bodies>0,["nonempty native lane",key,meshes,bodies])
+		# Noninteractive fittings and contextual lighting are intentionally
+		# visual-only. Require both visual geometry and no surprising colliders.
+		var expected := bodies==0 if visual_mounts.has(key) else bodies>0
+		check(meshes>0 and expected,["nonempty native lane",key,meshes,bodies])
 		results[key]={"visible_mesh_instances":meshes,"active_collision_shapes":bodies}
 	print("PREMADE_ASSET_PASS ",JSON.stringify({"assertions":checks,"failure_count":errors.size(),"failures":errors.slice(0,25),
 		"lanes":results,"retained_collision_shapes":original.size(),"new_collision_shapes":current.size()-original.size(),

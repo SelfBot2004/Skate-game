@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadePass2QA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/plant_b27/B27PipePlant.tscn" id="2"]
+
+[node name="B27PipePlantQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_B27_INSPECTION_PLANT_ALL_CAPS_RETAINED"
+
+[node name="B27PipePlant" parent="." instance=ExtResource("2")]

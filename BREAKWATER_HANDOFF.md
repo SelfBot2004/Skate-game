@@ -96,6 +96,10 @@ staging. Its district and two separate verge previews keep the original
 roads, crossings, and barriers in place. The 315-type checklist records
 plan coverage without equating a preview with a released feature.
 
+The [third asset pass](docs/breakwater-docks/qa/PREMADE_ASSET_PASS_3.md)
+adds loading-shed facades, marine and welfare fixtures, B27 plant and a
+closed H02 halfpipe prototype. All prior routes and holds stay unchanged.
+
 ## Continue here
 
 1. Stage only source-valid road sections against the ledger and surveyed reserves. R401 Central and E03 Central now have independent capped fixtures; neither is an accepted connection.

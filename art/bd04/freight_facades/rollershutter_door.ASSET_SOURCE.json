@@ -1,0 +1,64 @@
+{
+  "asset": "rollershutter_door",
+  "type": "models",
+  "source": "https://polyhaven.com/a/rollershutter_door",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "MP": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 2,
+    "materials": 2,
+    "textures": 6
+  },
+  "files": [
+    {
+      "path": "models/rollershutter_door/rollershutter_door_4k.gltf",
+      "bytes": 5378,
+      "sha256": "b8050fd1affa8e3a14a35350452ba20f2a74d8ed3e6e3fd40e3eb1d62ce63701",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/rollershutter_door/rollershutter_door_4k.gltf"
+    },
+    {
+      "path": "models/rollershutter_door/rollershutter_door.bin",
+      "bytes": 46192,
+      "sha256": "155cd44e199d4edd19769503c7ed22b0b4007869166d0193a7e2d5e3134dc38d",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rollershutter_door/rollershutter_door.bin"
+    },
+    {
+      "path": "models/rollershutter_door/textures/rollershutter_door_arm_4k.jpg",
+      "bytes": 8231924,
+      "sha256": "d4388025f273a06ef96b3e7d3f70bece11cba8431c71b9193e2cc8c2152f452f",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rollershutter_door/rollershutter_door_arm_4k.jpg"
+    },
+    {
+      "path": "models/rollershutter_door/textures/rollershutter_door_nor_gl_4k.jpg",
+      "bytes": 5698994,
+      "sha256": "5e24ce36c87709b543c206fdb725276257cdabd84257bb4fc7a6897c88a5d9a9",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rollershutter_door/rollershutter_door_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/rollershutter_door/textures/rollershutter_door_graffiti_diff_4k.jpg",
+      "bytes": 9410054,
+      "sha256": "7811b89f1326fa7bcb50da6edb0c9669e5d955b43c0c4c0cf7b962bc9dfea6f7",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rollershutter_door/rollershutter_door_graffiti_diff_4k.jpg"
+    },
+    {
+      "path": "models/rollershutter_door/textures/rollershutter_door_diff_4k.jpg",
+      "bytes": 8798251,
+      "sha256": "4920fed9fbbbcb72c5472062f78758ba6128f01ef213210d3e2f8c2b1f121e14",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rollershutter_door/rollershutter_door_diff_4k.jpg"
+    }
+  ],
+  "derived": {
+    "file": "rollershutter_door_facade_512.glb",
+    "bytes": 229604,
+    "sha256": "a7a75832fd0be06c6bc5fe104dbbaee4933782c72f187199c0b45b214b87667b",
+    "selected_mesh_nodes": [
+      "rollershutter_door"
+    ],
+    "changes": "Selected clean product/needed modules; kept mesh geometry and original UVs. Removed display offsets; original texture maps downsized to 512px, embedded as JPEG. Geometry is unchanged, not a remesh."
+  }
+}

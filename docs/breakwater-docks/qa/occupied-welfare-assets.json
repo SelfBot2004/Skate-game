@@ -1,0 +1,181 @@
+{
+  "status": "OPT_IN_WELFARE_FACADES_NO_NEW_ACCESS",
+  "protected_footprints": 851,
+  "min_required_m": 0.4,
+  "native": {
+    "assemblies": {
+      "DriverDispatchCondenser": {
+        "bounds_xz": [
+          -185.399993896484,
+          -57.4147872924805,
+          -184.600006103516,
+          -56.9855003356934
+        ],
+        "face": "north",
+        "ground_clearance_y_m": 2.00399994850159,
+        "host": "B04",
+        "max_mount_plane_error_m": 0.0,
+        "source": "res://art/bd04/premade_shared/exterior-aircon-unit-lod.glb"
+      },
+      "DriverForecourtWallLight": {
+        "bounds_xz": [
+          -168.161575317383,
+          -42.0144996643066,
+          -167.838424682617,
+          -41.5427780151367
+        ],
+        "face": "south",
+        "ground_clearance_y_m": 2.88960027694702,
+        "host": "B04",
+        "max_mount_plane_error_m": 0.0,
+        "source": "res://art/bd04/premade_shared/security-light-lod.glb"
+      },
+      "InductionApproachWallLight": {
+        "bounds_xz": [
+          -168.161575317383,
+          6.98550033569336,
+          -167.838424682617,
+          7.4572229385376
+        ],
+        "face": "south",
+        "ground_clearance_y_m": 3.17801880836487,
+        "host": "B15",
+        "max_mount_plane_error_m": 0.0,
+        "source": "res://art/bd04/premade_shared/security-light-lod.glb"
+      },
+      "InductionClassroomCondenser": {
+        "bounds_xz": [
+          -193.414779663086,
+          -11.399995803833,
+          -192.985504150391,
+          -10.600004196167
+        ],
+        "face": "west",
+        "ground_clearance_y_m": 2.28089690208435,
+        "host": "B15",
+        "max_mount_plane_error_m": 0.0,
+        "source": "res://art/bd04/premade_shared/exterior-aircon-unit-lod.glb"
+      },
+      "StaffCanteenCondenser": {
+        "bounds_xz": [
+          -153.014495849609,
+          -84.3999938964844,
+          -152.585220336914,
+          -83.6000061035156
+        ],
+        "face": "east",
+        "ground_clearance_y_m": 2.52160930633545,
+        "host": "B03",
+        "max_mount_plane_error_m": 0.0,
+        "source": "res://art/bd04/premade_shared/exterior-aircon-unit-lod.glb"
+      },
+      "StaffChangingCondenser": {
+        "bounds_xz": [
+          -153.014495849609,
+          -78.8999938964844,
+          -152.585220336914,
+          -78.1000061035156
+        ],
+        "face": "east",
+        "ground_clearance_y_m": 2.51420950889587,
+        "host": "B03",
+        "max_mount_plane_error_m": 0.0,
+        "source": "res://art/bd04/premade_shared/exterior-aircon-unit-lod.glb"
+      },
+      "StaffServiceWallLight": {
+        "bounds_xz": [
+          -153.014495849609,
+          -72.1615753173828,
+          -152.542770385742,
+          -71.8384246826172
+        ],
+        "face": "east",
+        "ground_clearance_y_m": 3.44538497924805,
+        "host": "B03",
+        "max_mount_plane_error_m": 0.0,
+        "source": "res://art/bd04/premade_shared/security-light-lod.glb"
+      }
+    },
+    "checks": 60,
+    "errors": [],
+    "imports": {
+      "res://art/bd04/premade_shared/exterior-aircon-unit-lod.glb": 4,
+      "res://art/bd04/premade_shared/security-light-lod.glb": 3
+    },
+    "light_count": 3,
+    "preserved_collision_shapes": 463
+  },
+  "installed_footprints": {
+    "DriverDispatchCondenser": {
+      "host": "B04",
+      "nearest": {
+        "ENV-T04": 3.99521,
+        "T04-actual": 4.08521,
+        "P05": 7.60001,
+        "ACC-B03": 8.08797,
+        "B03": 8.58521
+      }
+    },
+    "DriverForecourtWallLight": {
+      "host": "B04",
+      "nearest": {
+        "W6-B03": 2.54278,
+        "W6-B04": 4.54278,
+        "ACC-B04": 5.83843,
+        "N05": 7.87432,
+        "PROP04": 9.63301
+      }
+    },
+    "InductionApproachWallLight": {
+      "host": "B15",
+      "nearest": {
+        "ACC-B15": 5.33842,
+        "T13-access": 7.28315,
+        "ENV-T13": 7.89864,
+        "T13-actual": 7.98856,
+        "ENV-T14": 12.86977
+      }
+    },
+    "InductionClassroomCondenser": {
+      "host": "B15",
+      "nearest": {
+        "Y07": 7.58522,
+        "L-N05-05": 18.23954,
+        "N05": 18.94286,
+        "ENV-T07": 23.66472,
+        "T07-actual": 23.75472
+      }
+    },
+    "StaffCanteenCondenser": {
+      "host": "B03",
+      "nearest": {
+        "ENV-FT04": 23.21518,
+        "FT04-actual": 23.30513,
+        "ENV-T05": 24.75736,
+        "T05-actual": 24.84726,
+        "B04": 27.50196
+      }
+    },
+    "StaffChangingCondenser": {
+      "host": "B03",
+      "nearest": {
+        "ENV-FT04": 17.7784,
+        "FT04-actual": 17.86837,
+        "ENV-T05": 19.33167,
+        "T05-actual": 19.42167,
+        "B04": 22.22628
+      }
+    },
+    "StaffServiceWallLight": {
+      "host": "B03",
+      "nearest": {
+        "ENV-FT04": 11.64965,
+        "FT04-actual": 11.73961,
+        "ENV-T05": 13.22932,
+        "T05-actual": 13.3193,
+        "B04": 16.40049
+      }
+    }
+  },
+  "limits": "Mounted equipment/plate bounds only, excluding only the exact host wall parcel. Native rays do not verify GPU lighting, A15 performance, safety compliance or live route access."
+}

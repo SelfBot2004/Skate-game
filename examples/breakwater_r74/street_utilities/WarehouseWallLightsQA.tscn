@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadePass2QA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/street_utilities/WarehouseWallLights.tscn" id="2"]
+
+[node name="WarehouseWallLightsQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_WALL_LIGHTS_ON_PASS2_ALL_HOLDS_RETAINED"
+
+[node name="WarehouseWallLights" parent="." instance=ExtResource("2")]

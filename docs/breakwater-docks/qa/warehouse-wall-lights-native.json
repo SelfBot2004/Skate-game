@@ -1,0 +1,311 @@
+{
+  "status": "OPT_IN_ILLUSTRATIVE_LIGHT_FITTINGS_NO_ROUTE_OR_POWER_CHANGE",
+  "native": {
+    "access_columns": 747,
+    "assets": [
+      {
+        "face": "south",
+        "ground_clearance_m": 3.60002303123474,
+        "host": "B17",
+        "id": "B17_Port",
+        "key": "A287",
+        "model_bounds": [
+          -11.1619682312012,
+          -61.005184173584,
+          -10.8388233184814,
+          -60.5879592895508
+        ],
+        "overhang_m": 0.413,
+        "plate_drift_mm": 0.0,
+        "unpowered": true,
+        "visible_meshes": 2
+      },
+      {
+        "face": "south",
+        "ground_clearance_m": 3.66382241249084,
+        "host": "B17",
+        "id": "B17_Starboard",
+        "key": "A287",
+        "model_bounds": [
+          3.83803176879883,
+          -61.005184173584,
+          4.16117668151855,
+          -60.5879592895508
+        ],
+        "overhang_m": 0.413,
+        "plate_drift_mm": 0.0,
+        "unpowered": true,
+        "visible_meshes": 2
+      },
+      {
+        "face": "south",
+        "ground_clearance_m": 3.03997397422791,
+        "host": "B18",
+        "id": "B18_Port",
+        "key": "A287",
+        "model_bounds": [
+          59.3380317687988,
+          -58.005184173584,
+          59.6611747741699,
+          -57.5879592895508
+        ],
+        "overhang_m": 0.413,
+        "plate_drift_mm": 0.0,
+        "unpowered": true,
+        "visible_meshes": 2
+      },
+      {
+        "face": "south",
+        "ground_clearance_m": 3.07496213912964,
+        "host": "B18",
+        "id": "B18_Starboard",
+        "key": "A287",
+        "model_bounds": [
+          68.3380279541016,
+          -58.005184173584,
+          68.6611785888672,
+          -57.5879592895508
+        ],
+        "overhang_m": 0.413,
+        "plate_drift_mm": 0.0,
+        "unpowered": true,
+        "visible_meshes": 2
+      },
+      {
+        "face": "east",
+        "ground_clearance_m": 3.50996613502502,
+        "host": "B19",
+        "id": "B19_Port",
+        "key": "A287",
+        "model_bounds": [
+          -101.005180358887,
+          13.3388233184814,
+          -100.587959289551,
+          13.6619682312012
+        ],
+        "overhang_m": 0.413,
+        "plate_drift_mm": 4.1686428343523e-11,
+        "unpowered": true,
+        "visible_meshes": 2
+      },
+      {
+        "face": "east",
+        "ground_clearance_m": 3.49737787246704,
+        "host": "B19",
+        "id": "B19_Starboard",
+        "key": "A287",
+        "model_bounds": [
+          -101.005180358887,
+          1.33882355690002,
+          -100.587959289551,
+          1.66196823120117
+        ],
+        "overhang_m": 0.413,
+        "plate_drift_mm": 0.0,
+        "unpowered": true,
+        "visible_meshes": 2
+      },
+      {
+        "face": "north",
+        "ground_clearance_m": 3.14027833938599,
+        "host": "B20",
+        "id": "B20_Port",
+        "key": "A287",
+        "model_bounds": [
+          -53.1611747741699,
+          -28.4120388031006,
+          -52.8380317687988,
+          -27.994815826416
+        ],
+        "overhang_m": 0.413,
+        "plate_drift_mm": 0.0,
+        "unpowered": true,
+        "visible_meshes": 2
+      },
+      {
+        "face": "north",
+        "ground_clearance_m": 3.10976600646973,
+        "host": "B20",
+        "id": "B20_Starboard",
+        "key": "A287",
+        "model_bounds": [
+          -62.1611747741699,
+          -28.4120388031006,
+          -61.8380317687988,
+          -27.994815826416
+        ],
+        "overhang_m": 0.413,
+        "plate_drift_mm": 3.33491426748184e-10,
+        "unpowered": true,
+        "visible_meshes": 2
+      }
+    ],
+    "checks": 13167,
+    "errors": [],
+    "failed": 0,
+    "max_floor_delta_mm": 0.0,
+    "new_collision_shapes": 8,
+    "retained_shapes": 787,
+    "road_columns": 11525,
+    "status": "fitted",
+    "wall_plate_rays": 72
+  },
+  "footprints_checked": 891,
+  "recorded_road_owners": [
+    "_basin_cuts",
+    "_closed_cuts",
+    "_e01_east_cuts",
+    "_e02_cuts",
+    "_e05_west_cuts",
+    "_n02_east_cuts",
+    "_p75_road_cuts"
+  ],
+  "physical_hold_polygons": 34,
+  "laid_out_assets": [
+    {
+      "id": "B17_Port",
+      "host": "B17",
+      "plate_in_host_plan_mm2": 1675.239,
+      "nearest": {
+        "K3-04": 3.837959,
+        "ACC-B17": 5.831289,
+        "W6-B17": 6.625589,
+        "RT04-access": 10.088053
+      },
+      "nearest_native": {
+        "native_e01_east_cuts": 18.289605,
+        "native:E01EastHolds:E01Section01StartHold": 19.455528,
+        "native:E01EastHolds:E01Section01EndHold": 35.73438
+      },
+      "minimum_other_reservation_m": 3.837959,
+      "pass_layout": true
+    },
+    {
+      "id": "B17_Starboard",
+      "host": "B17",
+      "plate_in_host_plan_mm2": 1675.239,
+      "nearest": {
+        "K3-04": 3.837959,
+        "ACC-B17": 6.338409,
+        "ENV-RT04": 9.197959,
+        "RT04-built": 9.287959
+      },
+      "nearest_native": {
+        "native_e01_east_cuts": 13.12413,
+        "native:E01EastHolds:E01Section01StartHold": 13.379675,
+        "native:E01EastHolds:E01Section01EndHold": 24.875916
+      },
+      "minimum_other_reservation_m": 3.837959,
+      "pass_layout": true
+    },
+    {
+      "id": "B18_Port",
+      "host": "B18",
+      "plate_in_host_plan_mm2": 1675.229,
+      "nearest": {
+        "K3-04": 0.837959,
+        "ACC-B18": 3.338826,
+        "W6-B18": 5.432462,
+        "E04": 8.233506
+      },
+      "nearest_native": {
+        "native_e01_east_cuts": 43.376365,
+        "native:E01EastHolds:E01Section01EndHold": 44.13293,
+        "native:E01EastHolds:E01Section01StartHold": 56.835574
+      },
+      "minimum_other_reservation_m": 0.837959,
+      "pass_layout": true
+    },
+    {
+      "id": "B18_Starboard",
+      "host": "B18",
+      "plate_in_host_plan_mm2": 1675.269,
+      "nearest": {
+        "K3-04": 2.422925,
+        "ACC-B18": 3.17332,
+        "W6-B18": 3.901417,
+        "ENV-RT06": 5.796413
+      },
+      "nearest_native": {
+        "native_e01_east_cuts": 51.697546,
+        "native:E01EastHolds:E01Section01EndHold": 52.527951,
+        "native:E01EastHolds:E01Section01StartHold": 65.703601
+      },
+      "minimum_other_reservation_m": 2.422925,
+      "pass_layout": true
+    },
+    {
+      "id": "B19_Port",
+      "host": "B19",
+      "plate_in_host_plan_mm2": 1674.007,
+      "nearest": {
+        "LB08": 3.800743,
+        "K3-10": 4.620628,
+        "ACC-B19": 4.839244,
+        "K3-08": 11.337959
+      },
+      "nearest_native": {
+        "native_e05_west_cuts": 65.174506,
+        "native:E05WestHolds:E05Section01StartHold": 65.771807,
+        "native:E05WestHolds:E05Section01EndHold": 74.712733
+      },
+      "minimum_other_reservation_m": 3.800743,
+      "pass_layout": true
+    },
+    {
+      "id": "B19_Starboard",
+      "host": "B19",
+      "plate_in_host_plan_mm2": 1674.005,
+      "nearest": {
+        "ENV-RT09": 2.426768,
+        "RT09-built": 2.516742,
+        "ACC-B19": 4.037424,
+        "W3-08": 7.700865
+      },
+      "nearest_native": {
+        "native_e05_west_cuts": 77.096648,
+        "native:E05WestHolds:E05Section01StartHold": 77.669612,
+        "native:E05WestHolds:E05Section01EndHold": 86.179402
+      },
+      "minimum_other_reservation_m": 2.426768,
+      "pass_layout": true
+    },
+    {
+      "id": "B20_Port",
+      "host": "B20",
+      "plate_in_host_plan_mm2": 1675.229,
+      "nearest": {
+        "ACC-B20": 3.339403,
+        "W6-B20": 11.384516,
+        "E01": 13.178964,
+        "WST11": 13.182715
+      },
+      "nearest_native": {
+        "native_e01_east_cuts": 51.427954,
+        "native:E01EastHolds:E01Section01StartHold": 52.589701,
+        "native:E01EastHolds:E01Section01EndHold": 65.313057
+      },
+      "minimum_other_reservation_m": 3.339403,
+      "pass_layout": true
+    },
+    {
+      "id": "B20_Starboard",
+      "host": "B20",
+      "plate_in_host_plan_mm2": 1675.229,
+      "nearest": {
+        "ACC-B20": 3.210983,
+        "W6-B20": 8.587961,
+        "E01": 11.937961,
+        "K3-04": 20.024792
+      },
+      "nearest_native": {
+        "native_e01_east_cuts": 60.350358,
+        "native:E01EastHolds:E01Section01StartHold": 61.52449,
+        "native:E01EastHolds:E01Section01EndHold": 74.312327
+      },
+      "minimum_other_reservation_m": 3.210983,
+      "pass_layout": true
+    }
+  ],
+  "passes": true
+}

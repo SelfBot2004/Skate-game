@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/occupied_welfare/occupied_welfare_equipment.gd" id="kit"]
+[node name="OccupiedWelfareEquipment" type="Node3D"]
+script = ExtResource("kit")

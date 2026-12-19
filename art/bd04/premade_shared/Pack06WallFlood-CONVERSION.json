@@ -1,0 +1,21 @@
+{
+  "pack06-wall-flood-light": {
+    "source": "https://polyhaven.com/a/flood_lights",
+    "selected_source_nodes": [
+      61,
+      62
+    ],
+    "preserved_meshes": 2,
+    "textures": [
+      "textures/flood_lights_arm_4k.jpg",
+      "textures/flood_lights_diff_4k.jpg",
+      "textures/flood_lights_emissive_4k.jpg",
+      "textures/flood_lights_glass_arm_4k.jpg",
+      "textures/flood_lights_glass_diff_4k.jpg",
+      "textures/flood_lights_glass_nor_gl_4k.jpg",
+      "textures/flood_lights_nor_gl_4k.jpg"
+    ],
+    "sha256": "419a202e60f68c9cf161c16e64b78a933e54444a79ca8d32ff75738d07703ae0",
+    "bytes": 442396
+  }
+}

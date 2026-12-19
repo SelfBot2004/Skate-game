@@ -1,0 +1,24 @@
+{
+  "status": "NATIVE_FACADE_PROJECTION_ONLY_NO_ACCESS_OR_DRAINAGE_APPROVAL",
+  "counts": {
+    "A105": 12,
+    "A096": 154,
+    "A097": 76,
+    "A098": 8
+  },
+  "total_native_piece_instances": 250,
+  "hosts": {
+    "B05": {
+      "count": 120,
+      "nearest_other_m": 2.087699,
+      "nearest_other_id": "K3-13"
+    },
+    "B06": {
+      "count": 130,
+      "nearest_other_m": 0.559323,
+      "nearest_other_id": "K5-10"
+    }
+  },
+  "K5_10_high_eaves_only_count": 15,
+  "K5_10_min_native_ground_clearance_m": 9.367316
+}
