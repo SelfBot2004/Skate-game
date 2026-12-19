@@ -1,0 +1,163 @@
+{
+  "status": "HEIGHT_SCREEN_ONLY_JUNCTION_HELD",
+  "xz_weld_approved": false,
+  "sampled_points": 21958,
+  "base_formation": {
+    "south": {
+      "authored_centre_xz_error_m": 5.32e-05,
+      "max_cross_section_xz_error_m": 0.0001255,
+      "heading_error_deg": 0.0014977,
+      "surveyed_centre_height_delta_m": 0.0,
+      "plane_over_source_edge_m": [
+        0.0490065,
+        0.0921935
+      ],
+      "plane_inward_grade_pct": -0.0105858,
+      "authored_inward_grade_pct": 0.0
+    },
+    "north": {
+      "authored_centre_xz_error_m": 0.0069674,
+      "max_cross_section_xz_error_m": 0.0486454,
+      "heading_error_deg": 0.7311186,
+      "surveyed_centre_height_delta_m": 0.0,
+      "plane_over_source_edge_m": [
+        0.0900872,
+        0.0511128
+      ],
+      "plane_inward_grade_pct": -0.2550704,
+      "authored_inward_grade_pct": -0.259173
+    },
+    "west": {
+      "authored_centre_xz_error_m": 3.29e-05,
+      "max_cross_section_xz_error_m": 6.76e-05,
+      "heading_error_deg": 0.0005776,
+      "surveyed_centre_height_delta_m": 0.0,
+      "plane_over_source_edge_m": [
+        0.0706319,
+        0.0645681
+      ],
+      "plane_inward_grade_pct": -0.585321,
+      "authored_inward_grade_pct": -0.5600905
+    }
+  },
+  "trials": [
+    {
+      "scheme": "additive",
+      "collar_length_m": 2.0,
+      "max_sampled_slope_pct": 10.7545127,
+      "steepest_xz_m": [
+        35.693,
+        12.911
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0069122,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "additive",
+      "collar_length_m": 3.0,
+      "max_sampled_slope_pct": 12.7974132,
+      "steepest_xz_m": [
+        35.693,
+        12.911
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0030724,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "additive",
+      "collar_length_m": 4.0,
+      "max_sampled_slope_pct": 14.5417569,
+      "steepest_xz_m": [
+        35.853,
+        12.351
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0017283,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "additive",
+      "collar_length_m": 5.0,
+      "max_sampled_slope_pct": 15.6639669,
+      "steepest_xz_m": [
+        35.853,
+        12.351
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0011062,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 3.0,
+      "max_sampled_slope_pct": 6.0577787,
+      "steepest_xz_m": [
+        37.533,
+        1.071
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0074333,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 4.0,
+      "max_sampled_slope_pct": 4.6216614,
+      "steepest_xz_m": [
+        37.533,
+        1.471
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0088636,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 5.0,
+      "max_sampled_slope_pct": 4.3700299,
+      "steepest_xz_m": [
+        35.613,
+        12.751
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.009713,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 6.0,
+      "max_sampled_slope_pct": 4.374793,
+      "steepest_xz_m": [
+        35.613,
+        12.751
+      ],
+      "peak_concurrent_collars": 2,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0102755,
+      "passes_height_screen": false
+    },
+    {
+      "scheme": "normalized",
+      "collar_length_m": 8.0,
+      "max_sampled_slope_pct": 4.4072718,
+      "steepest_xz_m": [
+        35.533,
+        12.671
+      ],
+      "peak_concurrent_collars": 3,
+      "max_portal_vertical_error_m": 0.0,
+      "max_portal_inward_grade_error_pct": 0.0109746,
+      "passes_height_screen": false
+    }
+  ],
+  "scope": "Sampled analytic height on existing outline. Vertical checks at equal relative offsets, not same X/Z; no mesh seam, kerb grade, wheel, drainage, or route approval."
+}

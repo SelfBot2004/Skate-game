@@ -172,3 +172,28 @@ This fixture is not a playable road. Next compare the crossfall/grade at
 each portal against its source profile, build a graded kerb/transition
 inside the fixed reserves, and test wheel contact on isolated approaches.
 Freight remains unapproved and every hold stays in place.
+
+#### J17 portal weld screen
+
+Do not join the planar QA pad directly to E02 or E03. Evaluating the same
+Hermite centreline, linear heights and eased 2% crown as the approach
+generators shows the plane is 49–92 mm above the crowned road edges.
+The north portal also misses the authored E02 cross-section by up to
+48.65 mm in plan, despite agreeing at the surveyed centre height.
+
+The height-only screen reproduced that mismatch and screened four
+additive and five normalized crown blends at 21,958 interior points
+each. Normalizing overlapping influence helped, but the best tested
+candidate (5 m normalized blend) still peaks at 4.37%, above the 4%
+prototype screen. No transition, kerb, or road opening was installed.
+The evidence records the coordinates of each steepest sample.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/j17_portal_fit.py --verify
+```
+
+Next align the north portal with the authored Hermite cross-section and
+re-run the core/work/reserve/swept-path checks. Use exact portal heights
+and gradients as constraints in a single interior solve and inspect
+the recorded steep spots; do not weld the existing plane or relax the
+threshold based on these trials alone.
