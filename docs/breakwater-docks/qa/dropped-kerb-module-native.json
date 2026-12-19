@@ -1,0 +1,18 @@
+{
+  "checks": 3151,
+  "dimensions_m": {
+    "depth": 1.8,
+    "each_taper": 1.2,
+    "kerb_upstand": 0.125,
+    "lower_throat": 1.5,
+    "max_length": 5.4,
+    "stud_physical_height": 0.0,
+    "stud_visual_height": 0.005,
+    "throat_lip": 0.008
+  },
+  "failures": [],
+  "max_native_height_error_mm": 0.276664136815818,
+  "native_profile_columns": 918,
+  "scope": "Module only; isolated native fixture, no route open or accessibility certification.",
+  "tactile_instances": 190
+}

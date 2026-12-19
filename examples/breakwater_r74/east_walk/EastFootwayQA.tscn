@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/east_grade_trial/ClosedE01FlushTrialQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/east_walk/east_walk_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/east_walk/east_walk_holds.gd" id="3"]
+
+[node name="EastFootwayQA" instance=ExtResource("1")]
+metadata/status = "CAPPED_EAST_PAVEMENT_PROTOTYPE_NO_JUNCTIONS_OPEN"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="EastFootwayHolds" type="Node3D" parent="."]
+script = ExtResource("3")

@@ -1,0 +1,52 @@
+{
+  "E03_held_arms_retained": 2,
+  "asphalt_or_caps_modified": false,
+  "candidate_station_m": 40.983,
+  "candidate_x_z": [
+    -66.1,
+    91
+  ],
+  "designated_crossing_candidate": "PC18",
+  "distance_beyond_held_end_m": 13.393,
+  "distance_from_splice_portal_m": 28.733,
+  "east_portal_station_m": 12.25,
+  "existing_far_cap_station_m": 27.59,
+  "gap_crossing_candidate_to_retained_formation_m": 11.983,
+  "native": {
+    "asphalt_source_sha256": "ed6a1dcc1e03b6501f0b5cd59ea419c9b790be2b4faf483563993272bb7d0d19",
+    "assertions": 1191,
+    "bidirectional_walk_rays": 12,
+    "errors": [],
+    "failure_count": 0,
+    "footway_floor_rays": 462,
+    "kerb_pairs": 42,
+    "pedestrian_clearance_capsules": 210,
+    "sides": {
+      "negative": {
+        "kerb_upstand_max_mm": 119.245529174805,
+        "kerb_upstand_min_mm": 118.589401245117,
+        "max_crossfall_percent_sampled": 1.5408992767334,
+        "max_longitudinal_percent_sampled": 1.27013524373372,
+        "nominal_width_m": 1.8,
+        "seam_16mm_height_delta_mm": 0.0591278076171875,
+        "supported_lateral_core_m": 1.76
+      },
+      "positive": {
+        "kerb_upstand_max_mm": 119.341850280762,
+        "kerb_upstand_min_mm": 118.575096130371,
+        "max_crossfall_percent_sampled": 1.54304504394532,
+        "max_longitudinal_percent_sampled": 1.15029017130534,
+        "nominal_width_m": 1.8,
+        "seam_16mm_height_delta_mm": 0.0596046447753906,
+        "supported_lateral_core_m": 1.76
+      }
+    },
+    "single_support_rays": 462,
+    "status": "NATIVE_WALKWAY_SEAM_QA_ONLY_NO_CROSSING"
+  },
+  "retained_feather_end_station_m": 29.0,
+  "retained_hard_end_station_m": 27.75,
+  "review_limit": "Geometric/renderless physics proof only. Clearance capsules are fixed-position samples, not a mobility/accessibility certification, human inputs, rider test or released pedestrian access.",
+  "status": "E05_J19_BOTH_FOOTWAYS_NATIVE_ONLY_NO_TACTILES_OR_CROSSING",
+  "tactile_reason": "The seam is ordinary continuous footway on two sides. No crossing is designated within the bounded available approach."
+}

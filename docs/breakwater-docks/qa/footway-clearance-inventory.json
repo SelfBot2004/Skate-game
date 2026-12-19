@@ -1,0 +1,2084 @@
+{
+  "scope": "Overlaps from authored plan only; not built or released metres. Intersecting pedestrian routes may intentionally share a floor. Path length can overlap.",
+  "path_count": 62,
+  "hold_count": 77,
+  "total_survey_m_raw": 2379.689,
+  "paths_with_dependencies": {
+    "buildings": 27,
+    "hold": 31,
+    "parking_access": 1,
+    "paths": 58,
+    "roads": 16,
+    "skate_routes": 41
+  },
+  "paths": [
+    {
+      "id": "ACC-B01",
+      "label": "Security gatehouse entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 6.692,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B01",
+          "kind": "buildings",
+          "overlap_m2": 1.5692
+        },
+        {
+          "id": "W6-GATE",
+          "kind": "paths",
+          "overlap_m2": 4.4291
+        },
+        {
+          "id": "W6-B01",
+          "kind": "paths",
+          "overlap_m2": 3.6734
+        }
+      ]
+    },
+    {
+      "id": "ACC-B02",
+      "label": "Port administration entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 8.296,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B02",
+          "kind": "buildings",
+          "overlap_m2": 1.6897
+        },
+        {
+          "id": "W6-B02",
+          "kind": "paths",
+          "overlap_m2": 3.2751
+        }
+      ]
+    },
+    {
+      "id": "ACC-B03",
+      "label": "Staff welfare centre entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 39.613,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B03",
+          "kind": "buildings",
+          "overlap_m2": 10.2714
+        },
+        {
+          "id": "W6-B03",
+          "kind": "paths",
+          "overlap_m2": 4.5848
+        }
+      ]
+    },
+    {
+      "id": "ACC-B04",
+      "label": "Driver welfare / dispatch entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 6.13,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B04",
+          "kind": "buildings",
+          "overlap_m2": 1.5685
+        },
+        {
+          "id": "W6-B03",
+          "kind": "paths",
+          "overlap_m2": 4.0211
+        },
+        {
+          "id": "W6-B04",
+          "kind": "paths",
+          "overlap_m2": 3.4947
+        }
+      ]
+    },
+    {
+      "id": "ACC-B05",
+      "label": "Transit shed A entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 6.5,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B05",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "W6-B05",
+          "kind": "paths",
+          "overlap_m2": 6.1365
+        },
+        {
+          "id": "K3-13",
+          "kind": "skate_routes",
+          "overlap_m2": 7.0
+        }
+      ]
+    },
+    {
+      "id": "ACC-B06",
+      "label": "Warehouse B entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 8.0,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B06",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "W3-03",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "K5-10",
+          "kind": "skate_routes",
+          "overlap_m2": 7.0
+        }
+      ]
+    },
+    {
+      "id": "ACC-B07",
+      "label": "Maintenance workshop entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 11.0,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B07",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "PC19",
+          "kind": "hold",
+          "overlap_m2": 6.3993
+        },
+        {
+          "id": "W3-05",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "K3-19",
+          "kind": "skate_routes",
+          "overlap_m2": 0.794
+        }
+      ]
+    },
+    {
+      "id": "ACC-B08",
+      "label": "Engineering stores entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 6.5,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B08",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "W6-B08",
+          "kind": "paths",
+          "overlap_m2": 4.393
+        }
+      ]
+    },
+    {
+      "id": "ACC-B09",
+      "label": "Harbour control annex entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 3.5,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B09",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "W3-10",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        }
+      ]
+    },
+    {
+      "id": "ACC-B10",
+      "label": "Weighbridge office entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 21.5,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B10",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "PC37",
+          "kind": "hold",
+          "overlap_m2": 39.2538
+        },
+        {
+          "id": "N02",
+          "kind": "roads",
+          "overlap_m2": 14.8333
+        },
+        {
+          "id": "K3-16",
+          "kind": "skate_routes",
+          "overlap_m2": 5.0683
+        }
+      ]
+    },
+    {
+      "id": "ACC-B11",
+      "label": "Power and pump house entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 8.5,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B11",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "W3-07",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "K3-25",
+          "kind": "skate_routes",
+          "overlap_m2": 5.0683
+        }
+      ]
+    },
+    {
+      "id": "ACC-B12",
+      "label": "Marine stores entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 8.5,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B12",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "PC31",
+          "kind": "hold",
+          "overlap_m2": 9.6776
+        },
+        {
+          "id": "W3-07",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        }
+      ]
+    },
+    {
+      "id": "ACC-B13",
+      "label": "Retired transit annex entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 7.425,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B13",
+          "kind": "buildings",
+          "overlap_m2": 1.6762
+        },
+        {
+          "id": "W3-01",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        }
+      ]
+    },
+    {
+      "id": "ACC-B14",
+      "label": "Freight office cabin entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 31.0,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B14",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "PC49",
+          "kind": "hold",
+          "overlap_m2": 10.4658
+        },
+        {
+          "id": "W6-B14",
+          "kind": "paths",
+          "overlap_m2": 3.1411
+        }
+      ]
+    },
+    {
+      "id": "ACC-B15",
+      "label": "Staff training annex entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 18.0,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B15",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "W3-02",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "K3-02",
+          "kind": "skate_routes",
+          "overlap_m2": 5.0683
+        }
+      ]
+    },
+    {
+      "id": "ACC-B16",
+      "label": "Customs and freight records office entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 15.85,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B16",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "W6-B16",
+          "kind": "paths",
+          "overlap_m2": 4.4532
+        },
+        {
+          "id": "K3-04",
+          "kind": "skate_routes",
+          "overlap_m2": 6.7103
+        }
+      ]
+    },
+    {
+      "id": "ACC-B17",
+      "label": "Quay transit warehouse C entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 12.088,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B17",
+          "kind": "buildings",
+          "overlap_m2": 1.5743
+        },
+        {
+          "id": "W6-B17",
+          "kind": "paths",
+          "overlap_m2": 9.2375
+        },
+        {
+          "id": "K3-04",
+          "kind": "skate_routes",
+          "overlap_m2": 7.3792
+        }
+      ]
+    },
+    {
+      "id": "ACC-B18",
+      "label": "Marine workshop and stores entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 5.699,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B18",
+          "kind": "buildings",
+          "overlap_m2": 1.5697
+        },
+        {
+          "id": "W6-B18",
+          "kind": "paths",
+          "overlap_m2": 6.133
+        },
+        {
+          "id": "K3-04",
+          "kind": "skate_routes",
+          "overlap_m2": 7.542
+        }
+      ]
+    },
+    {
+      "id": "ACC-B19",
+      "label": "West distribution shed entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 12.075,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B19",
+          "kind": "buildings",
+          "overlap_m2": 1.5868
+        },
+        {
+          "id": "W3-08",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "K3-09",
+          "kind": "skate_routes",
+          "overlap_m2": 0.0204
+        }
+      ]
+    },
+    {
+      "id": "ACC-B20",
+      "label": "Cargo handling annex entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 11.376,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B20",
+          "kind": "buildings",
+          "overlap_m2": 1.5692
+        },
+        {
+          "id": "W6-B20",
+          "kind": "paths",
+          "overlap_m2": 3.6052
+        }
+      ]
+    },
+    {
+      "id": "ACC-B21",
+      "label": "Freight canteen / rest building entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 9.702,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B21",
+          "kind": "buildings",
+          "overlap_m2": 1.5722
+        },
+        {
+          "id": "W6-B21",
+          "kind": "paths",
+          "overlap_m2": 3.1857
+        }
+      ]
+    },
+    {
+      "id": "ACC-B22",
+      "label": "East quay transit shed entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 7.345,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B22",
+          "kind": "buildings",
+          "overlap_m2": 1.5743
+        },
+        {
+          "id": "J17",
+          "kind": "hold",
+          "overlap_m2": 6.291
+        },
+        {
+          "id": "W6-B22",
+          "kind": "paths",
+          "overlap_m2": 6.5728
+        }
+      ]
+    },
+    {
+      "id": "ACC-B23",
+      "label": "Engineering training shed entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 2.0,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B23",
+          "kind": "buildings",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "W3-09",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "K3-08",
+          "kind": "skate_routes",
+          "overlap_m2": 5.0683
+        }
+      ]
+    },
+    {
+      "id": "ACC-B24",
+      "label": "Port operations workshop entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 16.393,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B24",
+          "kind": "buildings",
+          "overlap_m2": 1.58
+        },
+        {
+          "id": "PC50",
+          "kind": "hold",
+          "overlap_m2": 10.5049
+        },
+        {
+          "id": "W6-B24",
+          "kind": "paths",
+          "overlap_m2": 3.137
+        }
+      ]
+    },
+    {
+      "id": "ACC-B25",
+      "label": "Rail freight stores entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 19.235,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B25",
+          "kind": "buildings",
+          "overlap_m2": 4.029
+        },
+        {
+          "id": "W401",
+          "kind": "paths",
+          "overlap_m2": 3.8519
+        }
+      ]
+    },
+    {
+      "id": "ACC-B26",
+      "label": "Historic hydraulic pump house entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 3.162,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B26",
+          "kind": "buildings",
+          "overlap_m2": 1.5743
+        },
+        {
+          "id": "W403",
+          "kind": "paths",
+          "overlap_m2": 3.7648
+        }
+      ]
+    },
+    {
+      "id": "ACC-B27",
+      "label": "Marine waste reception store entrance corridor",
+      "status_in_plan": "proposed",
+      "survey_m": 1.789,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "B27",
+          "kind": "buildings",
+          "overlap_m2": 1.571
+        },
+        {
+          "id": "PC04",
+          "kind": "hold",
+          "overlap_m2": 6.7141
+        },
+        {
+          "id": "W6-B27",
+          "kind": "paths",
+          "overlap_m2": 3.1369
+        },
+        {
+          "id": "K3-07",
+          "kind": "skate_routes",
+          "overlap_m2": 0.0451
+        }
+      ]
+    },
+    {
+      "id": "W3-01",
+      "label": "Public path corridor: gate to campus",
+      "status_in_plan": "proposed",
+      "survey_m": 97.634,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC28",
+          "kind": "hold",
+          "overlap_m2": 36.935
+        },
+        {
+          "id": "PC01",
+          "kind": "hold",
+          "overlap_m2": 36.7374
+        },
+        {
+          "id": "W3-02",
+          "kind": "paths",
+          "overlap_m2": 5.014
+        },
+        {
+          "id": "ACC-B13",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "N05",
+          "kind": "roads",
+          "overlap_m2": 14.0424
+        },
+        {
+          "id": "K3-01",
+          "kind": "skate_routes",
+          "overlap_m2": 109.1594
+        },
+        {
+          "id": "K5-10",
+          "kind": "skate_routes",
+          "overlap_m2": 8.596
+        },
+        {
+          "id": "K5-09",
+          "kind": "skate_routes",
+          "overlap_m2": 7.234
+        },
+        {
+          "id": "K3-02",
+          "kind": "skate_routes",
+          "overlap_m2": 6.5858
+        },
+        {
+          "id": "K5-01",
+          "kind": "skate_routes",
+          "overlap_m2": 6.4449
+        },
+        {
+          "id": "K3-13",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        }
+      ]
+    },
+    {
+      "id": "W3-02",
+      "label": "Public path corridor: campus to welfare",
+      "status_in_plan": "proposed",
+      "survey_m": 98.107,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "W3-03",
+          "kind": "paths",
+          "overlap_m2": 6.8352
+        },
+        {
+          "id": "W3-01",
+          "kind": "paths",
+          "overlap_m2": 5.014
+        },
+        {
+          "id": "ACC-B15",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "K3-02",
+          "kind": "skate_routes",
+          "overlap_m2": 232.8626
+        },
+        {
+          "id": "K5-10",
+          "kind": "skate_routes",
+          "overlap_m2": 49.8968
+        },
+        {
+          "id": "K3-13",
+          "kind": "skate_routes",
+          "overlap_m2": 7.704
+        },
+        {
+          "id": "K3-11",
+          "kind": "skate_routes",
+          "overlap_m2": 7.017
+        },
+        {
+          "id": "K3-01",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        },
+        {
+          "id": "K3-03",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        },
+        {
+          "id": "K5-09",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        }
+      ]
+    },
+    {
+      "id": "W3-03",
+      "label": "Public path corridor: welfare to warehouse",
+      "status_in_plan": "proposed",
+      "survey_m": 98.68,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "W3-02",
+          "kind": "paths",
+          "overlap_m2": 6.8352
+        },
+        {
+          "id": "W3-04",
+          "kind": "paths",
+          "overlap_m2": 4.9033
+        },
+        {
+          "id": "ACC-B06",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "K5-10",
+          "kind": "skate_routes",
+          "overlap_m2": 69.5313
+        },
+        {
+          "id": "K3-11",
+          "kind": "skate_routes",
+          "overlap_m2": 24.4665
+        },
+        {
+          "id": "K3-02",
+          "kind": "skate_routes",
+          "overlap_m2": 7.017
+        },
+        {
+          "id": "K3-10",
+          "kind": "skate_routes",
+          "overlap_m2": 7.017
+        },
+        {
+          "id": "K3-12",
+          "kind": "skate_routes",
+          "overlap_m2": 6.6929
+        },
+        {
+          "id": "K3-03",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        },
+        {
+          "id": "K3-17",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        }
+      ]
+    },
+    {
+      "id": "W3-04",
+      "label": "Public path corridor: warehouse to cross",
+      "status_in_plan": "proposed",
+      "survey_m": 33.234,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC17",
+          "kind": "hold",
+          "overlap_m2": 47.3568
+        },
+        {
+          "id": "PC16",
+          "kind": "hold",
+          "overlap_m2": 28.0267
+        },
+        {
+          "id": "PC29",
+          "kind": "hold",
+          "overlap_m2": 14.997
+        },
+        {
+          "id": "W3-05",
+          "kind": "paths",
+          "overlap_m2": 7.0929
+        },
+        {
+          "id": "W3-03",
+          "kind": "paths",
+          "overlap_m2": 4.9033
+        },
+        {
+          "id": "E03",
+          "kind": "roads",
+          "overlap_m2": 17.5873
+        },
+        {
+          "id": "K3-17",
+          "kind": "skate_routes",
+          "overlap_m2": 84.7079
+        },
+        {
+          "id": "K3-16",
+          "kind": "skate_routes",
+          "overlap_m2": 12.21
+        },
+        {
+          "id": "K3-19",
+          "kind": "skate_routes",
+          "overlap_m2": 6.8545
+        },
+        {
+          "id": "K3-18",
+          "kind": "skate_routes",
+          "overlap_m2": 6.7656
+        },
+        {
+          "id": "K3-10",
+          "kind": "skate_routes",
+          "overlap_m2": 6.6197
+        },
+        {
+          "id": "K3-12",
+          "kind": "skate_routes",
+          "overlap_m2": 6.4401
+        },
+        {
+          "id": "K3-11",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        },
+        {
+          "id": "K5-10",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        }
+      ]
+    },
+    {
+      "id": "W3-05",
+      "label": "Public path corridor: cross to basin",
+      "status_in_plan": "proposed",
+      "survey_m": 78.634,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC30",
+          "kind": "hold",
+          "overlap_m2": 47.7122
+        },
+        {
+          "id": "PC29",
+          "kind": "hold",
+          "overlap_m2": 46.9139
+        },
+        {
+          "id": "PC20",
+          "kind": "hold",
+          "overlap_m2": 46.7063
+        },
+        {
+          "id": "PC19",
+          "kind": "hold",
+          "overlap_m2": 24.4293
+        },
+        {
+          "id": "W3-04",
+          "kind": "paths",
+          "overlap_m2": 7.0929
+        },
+        {
+          "id": "W3-06",
+          "kind": "paths",
+          "overlap_m2": 6.8352
+        },
+        {
+          "id": "ACC-B07",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "N02",
+          "kind": "roads",
+          "overlap_m2": 18.25
+        },
+        {
+          "id": "N04",
+          "kind": "roads",
+          "overlap_m2": 17.5005
+        },
+        {
+          "id": "K3-19",
+          "kind": "skate_routes",
+          "overlap_m2": 123.1
+        },
+        {
+          "id": "K3-16",
+          "kind": "skate_routes",
+          "overlap_m2": 7.4491
+        },
+        {
+          "id": "K3-26",
+          "kind": "skate_routes",
+          "overlap_m2": 7.3253
+        },
+        {
+          "id": "K3-17",
+          "kind": "skate_routes",
+          "overlap_m2": 6.4613
+        },
+        {
+          "id": "K3-18",
+          "kind": "skate_routes",
+          "overlap_m2": 6.4151
+        },
+        {
+          "id": "K3-20",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        },
+        {
+          "id": "K3-27",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        }
+      ]
+    },
+    {
+      "id": "W3-06",
+      "label": "Public path corridor: basin to ship_out",
+      "status_in_plan": "proposed",
+      "survey_m": 149.271,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC30",
+          "kind": "hold",
+          "overlap_m2": 18.137
+        },
+        {
+          "id": "PC20",
+          "kind": "hold",
+          "overlap_m2": 13.4881
+        },
+        {
+          "id": "PC26",
+          "kind": "hold",
+          "overlap_m2": 4.978
+        },
+        {
+          "id": "W3-05",
+          "kind": "paths",
+          "overlap_m2": 6.8352
+        },
+        {
+          "id": "W3-07",
+          "kind": "paths",
+          "overlap_m2": 4.9033
+        },
+        {
+          "id": "K3-26",
+          "kind": "skate_routes",
+          "overlap_m2": 16.7171
+        },
+        {
+          "id": "K3-24",
+          "kind": "skate_routes",
+          "overlap_m2": 11.6371
+        },
+        {
+          "id": "K3-27",
+          "kind": "skate_routes",
+          "overlap_m2": 6.5889
+        },
+        {
+          "id": "K3-20",
+          "kind": "skate_routes",
+          "overlap_m2": 6.4989
+        },
+        {
+          "id": "K3-19",
+          "kind": "skate_routes",
+          "overlap_m2": 6.4834
+        }
+      ]
+    },
+    {
+      "id": "W3-07",
+      "label": "Public path corridor: ship_out to south_quay",
+      "status_in_plan": "proposed",
+      "survey_m": 145.48,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC31",
+          "kind": "hold",
+          "overlap_m2": 52.8342
+        },
+        {
+          "id": "PC27",
+          "kind": "hold",
+          "overlap_m2": 23.444
+        },
+        {
+          "id": "W3-06",
+          "kind": "paths",
+          "overlap_m2": 4.9033
+        },
+        {
+          "id": "ACC-B11",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "ACC-B12",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "N03",
+          "kind": "roads",
+          "overlap_m2": 19.7215
+        },
+        {
+          "id": "K3-25",
+          "kind": "skate_routes",
+          "overlap_m2": 243.6541
+        },
+        {
+          "id": "K7-03",
+          "kind": "skate_routes",
+          "overlap_m2": 7.9669
+        }
+      ]
+    },
+    {
+      "id": "W3-08",
+      "label": "Public path corridor: east_n to east_c",
+      "status_in_plan": "proposed",
+      "survey_m": 63.396,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC06",
+          "kind": "hold",
+          "overlap_m2": 52.1945
+        },
+        {
+          "id": "PC32",
+          "kind": "hold",
+          "overlap_m2": 51.6221
+        },
+        {
+          "id": "W3-09",
+          "kind": "paths",
+          "overlap_m2": 4.9079
+        },
+        {
+          "id": "ACC-B19",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "W6-B20",
+          "kind": "paths",
+          "overlap_m2": 0.1125
+        },
+        {
+          "id": "E01",
+          "kind": "roads",
+          "overlap_m2": 19.2728
+        },
+        {
+          "id": "K3-09",
+          "kind": "skate_routes",
+          "overlap_m2": 57.3699
+        },
+        {
+          "id": "K3-04",
+          "kind": "skate_routes",
+          "overlap_m2": 12.1911
+        },
+        {
+          "id": "K3-10",
+          "kind": "skate_routes",
+          "overlap_m2": 6.4352
+        },
+        {
+          "id": "K3-03",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        },
+        {
+          "id": "K3-08",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        }
+      ]
+    },
+    {
+      "id": "W3-09",
+      "label": "Public path corridor: east_c to east_s",
+      "status_in_plan": "proposed",
+      "survey_m": 90.467,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC05",
+          "kind": "hold",
+          "overlap_m2": 50.6883
+        },
+        {
+          "id": "PC33",
+          "kind": "hold",
+          "overlap_m2": 48.8971
+        },
+        {
+          "id": "PC18",
+          "kind": "hold",
+          "overlap_m2": 4.0007
+        },
+        {
+          "id": "W3-08",
+          "kind": "paths",
+          "overlap_m2": 4.9079
+        },
+        {
+          "id": "W3-10",
+          "kind": "paths",
+          "overlap_m2": 4.9079
+        },
+        {
+          "id": "ACC-B23",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "W6-B21",
+          "kind": "paths",
+          "overlap_m2": 3.0683
+        },
+        {
+          "id": "E03",
+          "kind": "roads",
+          "overlap_m2": 18.2427
+        },
+        {
+          "id": "K3-08",
+          "kind": "skate_routes",
+          "overlap_m2": 176.8108
+        },
+        {
+          "id": "K3-10",
+          "kind": "skate_routes",
+          "overlap_m2": 9.4538
+        },
+        {
+          "id": "K3-18",
+          "kind": "skate_routes",
+          "overlap_m2": 7.017
+        },
+        {
+          "id": "K3-07",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        },
+        {
+          "id": "K3-09",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        }
+      ]
+    },
+    {
+      "id": "W3-10",
+      "label": "Public path corridor: east_s to quay_s",
+      "status_in_plan": "proposed",
+      "survey_m": 168.07,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC03",
+          "kind": "hold",
+          "overlap_m2": 52.0421
+        },
+        {
+          "id": "PC34",
+          "kind": "hold",
+          "overlap_m2": 51.3912
+        },
+        {
+          "id": "PC35",
+          "kind": "hold",
+          "overlap_m2": 46.3431
+        },
+        {
+          "id": "J21",
+          "kind": "hold",
+          "overlap_m2": 25.9376
+        },
+        {
+          "id": "PC04",
+          "kind": "hold",
+          "overlap_m2": 22.4368
+        },
+        {
+          "id": "PC50",
+          "kind": "hold",
+          "overlap_m2": 7.3189
+        },
+        {
+          "id": "J07",
+          "kind": "hold",
+          "overlap_m2": 5.9861
+        },
+        {
+          "id": "PC18",
+          "kind": "hold",
+          "overlap_m2": 1.4024
+        },
+        {
+          "id": "P72-W",
+          "kind": "parking_access",
+          "overlap_m2": 1.5683
+        },
+        {
+          "id": "W3-09",
+          "kind": "paths",
+          "overlap_m2": 4.9079
+        },
+        {
+          "id": "ACC-B09",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "W6-B24",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "E05",
+          "kind": "roads",
+          "overlap_m2": 20.4254
+        },
+        {
+          "id": "E02",
+          "kind": "roads",
+          "overlap_m2": 18.25
+        },
+        {
+          "id": "K3-07",
+          "kind": "skate_routes",
+          "overlap_m2": 33.4267
+        },
+        {
+          "id": "K3-20",
+          "kind": "skate_routes",
+          "overlap_m2": 8.8781
+        },
+        {
+          "id": "K3-06",
+          "kind": "skate_routes",
+          "overlap_m2": 6.6753
+        },
+        {
+          "id": "K3-08",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        },
+        {
+          "id": "K3-18",
+          "kind": "skate_routes",
+          "overlap_m2": 6.414
+        }
+      ]
+    },
+    {
+      "id": "W401",
+      "label": "Rail terminal protected staff path",
+      "status_in_plan": "proposed",
+      "survey_m": 47.295,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC40",
+          "kind": "hold",
+          "overlap_m2": 20.0922
+        },
+        {
+          "id": "PC36",
+          "kind": "hold",
+          "overlap_m2": 14.1864
+        },
+        {
+          "id": "J22",
+          "kind": "hold",
+          "overlap_m2": 0.0085
+        },
+        {
+          "id": "W404",
+          "kind": "paths",
+          "overlap_m2": 5.2381
+        },
+        {
+          "id": "ACC-B25",
+          "kind": "paths",
+          "overlap_m2": 3.8519
+        },
+        {
+          "id": "K5-02",
+          "kind": "skate_routes",
+          "overlap_m2": 8.75
+        },
+        {
+          "id": "K7-04",
+          "kind": "skate_routes",
+          "overlap_m2": 8.0874
+        }
+      ]
+    },
+    {
+      "id": "W402",
+      "label": "Western repair district footway",
+      "status_in_plan": "proposed",
+      "survey_m": 152.525,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC46",
+          "kind": "hold",
+          "overlap_m2": 20.1794
+        },
+        {
+          "id": "J25",
+          "kind": "hold",
+          "overlap_m2": 16.8111
+        },
+        {
+          "id": "J24",
+          "kind": "hold",
+          "overlap_m2": 7.2503
+        },
+        {
+          "id": "J23",
+          "kind": "hold",
+          "overlap_m2": 2.9525
+        },
+        {
+          "id": "K5-08",
+          "kind": "skate_routes",
+          "overlap_m2": 8.7514
+        }
+      ]
+    },
+    {
+      "id": "W403",
+      "label": "Marine heritage viewing access",
+      "status_in_plan": "proposed",
+      "survey_m": 37.0,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "W404",
+          "kind": "paths",
+          "overlap_m2": 37.7381
+        },
+        {
+          "id": "ACC-B26",
+          "kind": "paths",
+          "overlap_m2": 3.7648
+        }
+      ]
+    },
+    {
+      "id": "W404",
+      "label": "Rail/repair district pedestrian connection",
+      "status_in_plan": "proposed",
+      "survey_m": 202.0,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "PC36",
+          "kind": "hold",
+          "overlap_m2": 44.1235
+        },
+        {
+          "id": "PC40",
+          "kind": "hold",
+          "overlap_m2": 42.8497
+        },
+        {
+          "id": "J22",
+          "kind": "hold",
+          "overlap_m2": 17.185
+        },
+        {
+          "id": "PC41",
+          "kind": "hold",
+          "overlap_m2": 3.4298
+        },
+        {
+          "id": "W403",
+          "kind": "paths",
+          "overlap_m2": 37.7381
+        },
+        {
+          "id": "W401",
+          "kind": "paths",
+          "overlap_m2": 5.2381
+        },
+        {
+          "id": "R402",
+          "kind": "roads",
+          "overlap_m2": 17.7414
+        },
+        {
+          "id": "K5-02",
+          "kind": "skate_routes",
+          "overlap_m2": 10.4085
+        },
+        {
+          "id": "K5-03",
+          "kind": "skate_routes",
+          "overlap_m2": 1.0179
+        },
+        {
+          "id": "K5-04",
+          "kind": "skate_routes",
+          "overlap_m2": 0.8026
+        }
+      ]
+    },
+    {
+      "id": "W6-B01",
+      "label": "B01 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 42.736,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "J01",
+          "kind": "hold",
+          "overlap_m2": 25.4298
+        },
+        {
+          "id": "PC38",
+          "kind": "hold",
+          "overlap_m2": 5.9694
+        },
+        {
+          "id": "W6-GATE",
+          "kind": "paths",
+          "overlap_m2": 6.4907
+        },
+        {
+          "id": "ACC-B01",
+          "kind": "paths",
+          "overlap_m2": 3.6734
+        },
+        {
+          "id": "W6-P01",
+          "kind": "paths",
+          "overlap_m2": 3.5683
+        },
+        {
+          "id": "K5-01",
+          "kind": "skate_routes",
+          "overlap_m2": 1.4683
+        }
+      ]
+    },
+    {
+      "id": "W6-B02",
+      "label": "B02 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 72.329,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC48",
+          "kind": "hold",
+          "overlap_m2": 35.1826
+        },
+        {
+          "id": "J12",
+          "kind": "hold",
+          "overlap_m2": 32.9465
+        },
+        {
+          "id": "W6-P02",
+          "kind": "paths",
+          "overlap_m2": 3.5683
+        },
+        {
+          "id": "ACC-B02",
+          "kind": "paths",
+          "overlap_m2": 3.2751
+        },
+        {
+          "id": "N05",
+          "kind": "roads",
+          "overlap_m2": 11.004
+        },
+        {
+          "id": "K3-01",
+          "kind": "skate_routes",
+          "overlap_m2": 1.9471
+        }
+      ]
+    },
+    {
+      "id": "W6-B03",
+      "label": "B03 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 74.257,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC02",
+          "kind": "hold",
+          "overlap_m2": 15.2661
+        },
+        {
+          "id": "W6-B04",
+          "kind": "paths",
+          "overlap_m2": 18.0314
+        },
+        {
+          "id": "ACC-B03",
+          "kind": "paths",
+          "overlap_m2": 4.5848
+        },
+        {
+          "id": "ACC-B04",
+          "kind": "paths",
+          "overlap_m2": 4.0211
+        },
+        {
+          "id": "K3-03",
+          "kind": "skate_routes",
+          "overlap_m2": 4.3369
+        }
+      ]
+    },
+    {
+      "id": "W6-B04",
+      "label": "B04 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 55.12,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC02",
+          "kind": "hold",
+          "overlap_m2": 12.9148
+        },
+        {
+          "id": "W6-B03",
+          "kind": "paths",
+          "overlap_m2": 18.0314
+        },
+        {
+          "id": "ACC-B04",
+          "kind": "paths",
+          "overlap_m2": 3.4947
+        },
+        {
+          "id": "K3-03",
+          "kind": "skate_routes",
+          "overlap_m2": 4.3369
+        }
+      ]
+    },
+    {
+      "id": "W6-B05",
+      "label": "B05 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 2.5,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "ACC-B05",
+          "kind": "paths",
+          "overlap_m2": 6.1365
+        },
+        {
+          "id": "K3-13",
+          "kind": "skate_routes",
+          "overlap_m2": 3.0683
+        }
+      ]
+    },
+    {
+      "id": "W6-B08",
+      "label": "B08 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 35.536,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC24",
+          "kind": "hold",
+          "overlap_m2": 8.865
+        },
+        {
+          "id": "ACC-B08",
+          "kind": "paths",
+          "overlap_m2": 4.393
+        },
+        {
+          "id": "K3-23",
+          "kind": "skate_routes",
+          "overlap_m2": 5.0532
+        },
+        {
+          "id": "K5-12",
+          "kind": "skate_routes",
+          "overlap_m2": 5.0532
+        },
+        {
+          "id": "K3-22",
+          "kind": "skate_routes",
+          "overlap_m2": 5.0443
+        }
+      ]
+    },
+    {
+      "id": "W6-B14",
+      "label": "B14 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 37.603,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC49",
+          "kind": "hold",
+          "overlap_m2": 32.2416
+        },
+        {
+          "id": "ACC-B14",
+          "kind": "paths",
+          "overlap_m2": 3.1411
+        },
+        {
+          "id": "N08",
+          "kind": "roads",
+          "overlap_m2": 14.0
+        },
+        {
+          "id": "K3-23",
+          "kind": "skate_routes",
+          "overlap_m2": 1.3001
+        },
+        {
+          "id": "K5-12",
+          "kind": "skate_routes",
+          "overlap_m2": 1.3001
+        },
+        {
+          "id": "K3-22",
+          "kind": "skate_routes",
+          "overlap_m2": 1.2735
+        },
+        {
+          "id": "K3-24",
+          "kind": "skate_routes",
+          "overlap_m2": 1.2735
+        }
+      ]
+    },
+    {
+      "id": "W6-B16",
+      "label": "B16 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 0.986,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "ACC-B16",
+          "kind": "paths",
+          "overlap_m2": 4.4532
+        },
+        {
+          "id": "K3-04",
+          "kind": "skate_routes",
+          "overlap_m2": 5.0508
+        }
+      ]
+    },
+    {
+      "id": "W6-B17",
+      "label": "B17 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 4.569,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "ACC-B17",
+          "kind": "paths",
+          "overlap_m2": 9.2375
+        },
+        {
+          "id": "K3-04",
+          "kind": "skate_routes",
+          "overlap_m2": 3.0683
+        }
+      ]
+    },
+    {
+      "id": "W6-B18",
+      "label": "B18 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 2.427,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "ACC-B18",
+          "kind": "paths",
+          "overlap_m2": 6.133
+        },
+        {
+          "id": "K3-04",
+          "kind": "skate_routes",
+          "overlap_m2": 5.2096
+        }
+      ]
+    },
+    {
+      "id": "W6-B20",
+      "label": "B20 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 35.693,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC06",
+          "kind": "hold",
+          "overlap_m2": 10.7191
+        },
+        {
+          "id": "PC32",
+          "kind": "hold",
+          "overlap_m2": 7.0341
+        },
+        {
+          "id": "ACC-B20",
+          "kind": "paths",
+          "overlap_m2": 3.6052
+        },
+        {
+          "id": "W3-08",
+          "kind": "paths",
+          "overlap_m2": 0.1125
+        },
+        {
+          "id": "E01",
+          "kind": "roads",
+          "overlap_m2": 0.1762
+        },
+        {
+          "id": "K3-09",
+          "kind": "skate_routes",
+          "overlap_m2": 2.9376
+        }
+      ]
+    },
+    {
+      "id": "W6-B21",
+      "label": "B21 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 95.07,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "ACC-B21",
+          "kind": "paths",
+          "overlap_m2": 3.1857
+        },
+        {
+          "id": "W3-09",
+          "kind": "paths",
+          "overlap_m2": 3.0683
+        },
+        {
+          "id": "E03",
+          "kind": "roads",
+          "overlap_m2": 0.4979
+        },
+        {
+          "id": "K3-08",
+          "kind": "skate_routes",
+          "overlap_m2": 4.0683
+        }
+      ]
+    },
+    {
+      "id": "W6-B22",
+      "label": "B22 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 54.928,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "J17",
+          "kind": "hold",
+          "overlap_m2": 14.691
+        },
+        {
+          "id": "ACC-B22",
+          "kind": "paths",
+          "overlap_m2": 6.5728
+        },
+        {
+          "id": "K3-05",
+          "kind": "skate_routes",
+          "overlap_m2": 3.0683
+        }
+      ]
+    },
+    {
+      "id": "W6-B24",
+      "label": "B24 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 15.576,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC50",
+          "kind": "hold",
+          "overlap_m2": 32.5309
+        },
+        {
+          "id": "W3-10",
+          "kind": "paths",
+          "overlap_m2": 4.0683
+        },
+        {
+          "id": "ACC-B24",
+          "kind": "paths",
+          "overlap_m2": 3.137
+        },
+        {
+          "id": "E05",
+          "kind": "roads",
+          "overlap_m2": 15.1286
+        }
+      ]
+    },
+    {
+      "id": "W6-B27",
+      "label": "B27 entrance to continuous circulation",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 5.385,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC04",
+          "kind": "hold",
+          "overlap_m2": 13.36
+        },
+        {
+          "id": "ACC-B27",
+          "kind": "paths",
+          "overlap_m2": 3.1369
+        },
+        {
+          "id": "E05",
+          "kind": "roads",
+          "overlap_m2": 2.2379
+        },
+        {
+          "id": "K3-07",
+          "kind": "skate_routes",
+          "overlap_m2": 7.117
+        }
+      ]
+    },
+    {
+      "id": "W6-GATE",
+      "label": "Public gate footway",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 16.28,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "J01",
+          "kind": "hold",
+          "overlap_m2": 0.7176
+        },
+        {
+          "id": "W6-B01",
+          "kind": "paths",
+          "overlap_m2": 6.4907
+        },
+        {
+          "id": "ACC-B01",
+          "kind": "paths",
+          "overlap_m2": 4.4291
+        }
+      ]
+    },
+    {
+      "id": "W6-P01",
+      "label": "Staff car park protected exit",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 8.0,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "W6-B01",
+          "kind": "paths",
+          "overlap_m2": 3.5683
+        }
+      ]
+    },
+    {
+      "id": "W6-P02",
+      "label": "Visitor parking south footway",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 10.0,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC48",
+          "kind": "hold",
+          "overlap_m2": 10.5541
+        },
+        {
+          "id": "J12",
+          "kind": "hold",
+          "overlap_m2": 1.3805
+        },
+        {
+          "id": "W6-B02",
+          "kind": "paths",
+          "overlap_m2": 3.5683
+        },
+        {
+          "id": "W6-P04",
+          "kind": "paths",
+          "overlap_m2": 3.3524
+        }
+      ]
+    },
+    {
+      "id": "W6-P04",
+      "label": "Accessible parking arrival",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 35.0,
+      "plan_width_m": 2,
+      "intersections": [
+        {
+          "id": "PC51",
+          "kind": "hold",
+          "overlap_m2": 33.8797
+        },
+        {
+          "id": "J13",
+          "kind": "hold",
+          "overlap_m2": 20.4855
+        },
+        {
+          "id": "W6-P02",
+          "kind": "paths",
+          "overlap_m2": 3.3524
+        },
+        {
+          "id": "N11",
+          "kind": "roads",
+          "overlap_m2": 10.0
+        }
+      ]
+    },
+    {
+      "id": "W6-SHIP-N",
+      "label": "Ship ground landing connection",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 2.0,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "K3-20",
+          "kind": "skate_routes",
+          "overlap_m2": 6.9259
+        },
+        {
+          "id": "K3-27",
+          "kind": "skate_routes",
+          "overlap_m2": 6.5889
+        },
+        {
+          "id": "K3-SHIP",
+          "kind": "skate_routes",
+          "overlap_m2": 5.6998
+        }
+      ]
+    },
+    {
+      "id": "W6-SHIP-S",
+      "label": "Ship ground landing connection",
+      "status_in_plan": "reserved_connection",
+      "survey_m": 4.031,
+      "plan_width_m": 2.5,
+      "intersections": [
+        {
+          "id": "K3-SHIP",
+          "kind": "skate_routes",
+          "overlap_m2": 14.5826
+        },
+        {
+          "id": "K3-24",
+          "kind": "skate_routes",
+          "overlap_m2": 6.5378
+        },
+        {
+          "id": "K3-26",
+          "kind": "skate_routes",
+          "overlap_m2": 6.5378
+        },
+        {
+          "id": "K3-25",
+          "kind": "skate_routes",
+          "overlap_m2": 6.4148
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "LOCAL_NATIVE_PAVEMENT_CANDIDATE_PC49_HELD",
+  "plan_id": "W6-B14",
+  "z_limits_m": [
+    236.5,
+    253.0
+  ],
+  "walk_clear_width_m": 2.0,
+  "modelled_kerb_each_m": 0.16,
+  "alignment_arc_m": 17.022802,
+  "max_axis_delta_from_plan_m": 0.265374,
+  "grade_limit_percent": 5.0,
+  "crossfall_percent": 1.2,
+  "screened_features": 826,
+  "plan_distances_m": {
+    "N08NativeContinuousFormation": 0.51,
+    "PC49:1": 0.637695,
+    "L-N08-04": 0.64852,
+    "Access:T28": 0.7,
+    "N08": 1.34,
+    "ENV-T28": 2.004185,
+    "R74:T28": 2.094182,
+    "K3-23": 3.111674,
+    "K3-24": 3.111674,
+    "K5-12": 3.111674,
+    "K3-22": 3.112348
+  },
+  "negative_control": "Untrimmed extension to z229.5 intersects the unchanged PC49 ribbon"
+}

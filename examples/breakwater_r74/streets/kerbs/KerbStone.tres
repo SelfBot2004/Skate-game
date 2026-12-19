@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://examples/breakwater_r74/streets/kerbs/KerbConcrete.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/cement = Color(0.54, 0.52, 0.48, 1)
+shader_parameter/grain = Color(0.25, 0.25, 0.22, 1)
+shader_parameter/roughness = 0.84
+shader_parameter/aggregate_scale = 175.0
+shader_parameter/tonal_scale = 4.0

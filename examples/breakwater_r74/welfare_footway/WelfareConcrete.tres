@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://examples/breakwater_r74/welfare_footway/welfare_concrete.gdshader" id="shader"]
+[ext_resource type="Texture2D" path="res://art/bd04/bd04_angular_aggregate.png" id="aggregate"]
+
+[resource]
+shader = ExtResource("shader")
+shader_parameter/aggregate = ExtResource("aggregate")

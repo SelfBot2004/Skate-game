@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n08_west_shift/N08ContinuousWestShiftQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_b14_pavement/w6_b14_pavement.gd" id="pavement"]
+
+[node name="W6B14PavementQA" instance=ExtResource("base")]
+metadata/status = "LOCAL_PAVEMENT_QA_PC49_AND_ROAD_HOLDS_UNCHANGED"
+
+[node name="W6B14Pavement" type="Node3D" parent="."]
+script=ExtResource("pavement")

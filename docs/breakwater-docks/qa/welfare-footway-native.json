@@ -1,0 +1,19 @@
+{
+  "cap_rays": 40,
+  "checks": 4754,
+  "error_count": 0,
+  "errors": [],
+  "exclusive_floor_samples": 45,
+  "kerb_samples": 348,
+  "max_edge_rise_mm": 34.999137878418,
+  "max_inherited_grade_pct": 0.284267030656338,
+  "max_protected_drift_mm": 0.0057220458984375,
+  "max_source_grade_delta_mm": 0.00146484374996536,
+  "native_paving_floor_samples": 890,
+  "plan_projected_m2": 121.04005429172,
+  "previous_road_spans": 42,
+  "protected_control_columns": 436,
+  "retained_old_collision_shapes": 1317,
+  "staged_length_m": 44.5,
+  "width_m": 2.5
+}

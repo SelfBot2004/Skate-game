@@ -1,0 +1,50 @@
+{
+  "scope": "native separate closed review fixtures; not live access",
+  "credited_fixtures": [
+    {
+      "path_ids": [
+        "W6-B14"
+      ],
+      "native_report": "w6-b14-pavement-native.json",
+      "added_footway_m": 17.022557,
+      "clear_width_m": [
+        2.0
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "failures"
+    },
+    {
+      "path_ids": [
+        "K3-04",
+        "W6-B20"
+      ],
+      "native_report": "east-footway-native.json",
+      "added_footway_m": 95.75,
+      "clear_width_m": [
+        2.0,
+        3.5
+      ],
+      "metres_field": "walk_hard_m",
+      "check_field": "checks",
+      "error_field": "failures",
+      "native_object": "integrated"
+    },
+    {
+      "path_ids": [
+        "W3-03"
+      ],
+      "native_report": "welfare-footway-native.json",
+      "added_footway_m": 44.5,
+      "clear_width_m": [
+        2.5
+      ],
+      "metres_field": "staged_length_m",
+      "check_field": "checks",
+      "error_field": "errors"
+    }
+  ],
+  "total_new_footway_m": 157.272557,
+  "added_road_centreline_m": 0,
+  "new_crossing_releases": 0
+}

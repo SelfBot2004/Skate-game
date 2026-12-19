@@ -1,0 +1,108 @@
+{
+  "status": "PLAN_CHECK_STANDALONE_W3_03_NO_ROAD_OPENING",
+  "audited_shapes": 850,
+  "spans": [
+    {
+      "name": "WelfareNorth",
+      "world_x_m": -150.0,
+      "world_z_m": [
+        34.0,
+        59.0
+      ],
+      "length_m": 25.0,
+      "asphalt_width_m": null,
+      "concrete_paved_width_m": 2.5,
+      "edge_width_each_m": 0.11,
+      "max_edge_rise_m": 0.035,
+      "formation_m2": 68.0,
+      "near_reserves": [
+        {
+          "id": "K3-11",
+          "clearance_m": 1.89
+        },
+        {
+          "id": "K5-10",
+          "clearance_m": 1.89
+        },
+        {
+          "id": "ACC-B06",
+          "clearance_m": 2.0
+        },
+        {
+          "id": "B06",
+          "clearance_m": 6.64
+        },
+        {
+          "id": "ENV-FT17",
+          "clearance_m": 7.45
+        },
+        {
+          "id": "R74:FT17",
+          "clearance_m": 7.54
+        },
+        {
+          "id": "R74-link:FT17",
+          "clearance_m": 7.765488
+        },
+        {
+          "id": "W3-02",
+          "clearance_m": 7.822474
+        }
+      ]
+    },
+    {
+      "name": "WelfareSouth",
+      "world_x_m": -150.0,
+      "world_z_m": [
+        69.5,
+        89.0
+      ],
+      "length_m": 19.5,
+      "asphalt_width_m": null,
+      "concrete_paved_width_m": 2.5,
+      "edge_width_each_m": 0.11,
+      "max_edge_rise_m": 0.035,
+      "formation_m2": 53.04,
+      "near_reserves": [
+        {
+          "id": "K5-10",
+          "clearance_m": 1.833363
+        },
+        {
+          "id": "K3-11",
+          "clearance_m": 1.89
+        },
+        {
+          "id": "FL08",
+          "clearance_m": 5.99
+        },
+        {
+          "id": "ACC-B06",
+          "clearance_m": 6.5
+        },
+        {
+          "id": "B06",
+          "clearance_m": 6.64
+        },
+        {
+          "id": "Y02",
+          "clearance_m": 6.64
+        },
+        {
+          "id": "R74-link:FT17",
+          "clearance_m": 6.721581
+        },
+        {
+          "id": "ENV-FT17",
+          "clearance_m": 8.690853
+        }
+      ]
+    }
+  ],
+  "new_footway_not_road_m": 44.5,
+  "excluded": [
+    "W3-02 shares K3-02/K5-10 and ACC-B15. No duplicate pavement.",
+    "W3-03 breaks at ACC-B06 so its entrance and ground remain intact.",
+    "No dropped kerb crossing or through-route has been certified."
+  ]
+}

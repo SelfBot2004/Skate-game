@@ -1,0 +1,142 @@
+{
+  "status": "OPT_IN_NATIVE_FOOTWAY_FOOTPRINT_ONLY_NO_HELD_ROUTE_OPENED",
+  "length_m": 95.75,
+  "spans": {
+    "B20ProtectedFootway": {
+      "route": "W6-B20",
+      "hard_s_m": [
+        6.0,
+        28.0
+      ],
+      "clear_width_m": 2.0,
+      "hard_walkway_m": 22.0,
+      "occupied_m2": {
+        "cut": 60.0,
+        "caps": 0.907181
+      },
+      "nearest_m": {
+        "cut": {
+          "E01-flush-caps": 0.800014,
+          "E01-flush-exact": 0.810051,
+          "E01": 1.1,
+          "ACC-B20": 1.934844,
+          "PC06:1": 1.997754,
+          "PC32:1": 3.889455
+        },
+        "caps": {
+          "E01-flush-exact": 0.838509,
+          "E01-flush-caps": 0.980817,
+          "E01": 1.090002,
+          "ACC-B20": 3.064844,
+          "PC06:1": 3.127758
+        }
+      },
+      "reserves_checked": 1639,
+      "min_clearance_m": 0.800014,
+      "pass": true
+    },
+    "K304EastFootway": {
+      "route": "K3-04",
+      "hard_s_m": [
+        153.0,
+        162.75
+      ],
+      "clear_width_m": 3.5,
+      "hard_walkway_m": 9.75,
+      "occupied_m2": {
+        "cut": 46.999999,
+        "caps": 1.447186
+      },
+      "nearest_m": {
+        "cut": {
+          "prop:Pass3Street/B18_Port/Pack06SecurityLight/security_light": 0.587959,
+          "prop:Pass3Street/B18_Port/Pack06SecurityLight/security_light_glass": 0.600067,
+          "B18": 1.0,
+          "ACC-B18": 2.044445,
+          "RT05-access": 2.214902,
+          "earlier-batch-cap:E04LowerEndHold": 2.737127
+        },
+        "caps": {
+          "prop:Pass3Street/B18_Port/Pack06SecurityLight/security_light": 0.576588,
+          "prop:Pass3Street/B18_Port/Pack06SecurityLight/security_light_glass": 0.588696,
+          "B18": 0.988628,
+          "native-road-batch-exact": 3.146926,
+          "earlier-batch-cap:E04LowerEndHold": 3.192681,
+          "RT05-access": 3.344903
+        }
+      },
+      "reserves_checked": 1639,
+      "min_clearance_m": 0.576588,
+      "pass": true
+    },
+    "K304MiddleFootway": {
+      "route": "K3-04",
+      "hard_s_m": [
+        103.0,
+        133.5
+      ],
+      "clear_width_m": 3.5,
+      "hard_walkway_m": 30.5,
+      "occupied_m2": {
+        "cut": 130.0,
+        "caps": 1.4472
+      },
+      "nearest_m": {
+        "cut": {
+          "P71": 1.43346,
+          "P71-REAR": 1.43346,
+          "ENV-RT04": 1.61,
+          "RT04-actual": 1.7,
+          "RT04-access": 2.214902,
+          "P71-W": 2.401748
+        },
+        "caps": {
+          "ENV-RT04": 1.600002,
+          "RT04-actual": 1.690002,
+          "P71": 1.965786,
+          "P71-REAR": 1.965786,
+          "RT04-access": 3.344902,
+          "P71-W": 3.531749
+        }
+      },
+      "reserves_checked": 1639,
+      "min_clearance_m": 1.43346,
+      "pass": true
+    },
+    "K304WestFootway": {
+      "route": "K3-04",
+      "hard_s_m": [
+        57.75,
+        91.25
+      ],
+      "clear_width_m": 3.5,
+      "hard_walkway_m": 33.5,
+      "occupied_m2": {
+        "cut": 142.000007,
+        "caps": 1.447206
+      },
+      "nearest_m": {
+        "cut": {
+          "native-road-batch-exact": 0.54263,
+          "E01": 1.353321,
+          "RT02-access": 2.19222,
+          "ENV-RT02": 2.507359,
+          "RT02-actual": 2.597359,
+          "W6-B17": 2.745098
+        },
+        "caps": {
+          "native-road-batch-exact": 0.565095,
+          "E01": 1.409683,
+          "earlier-batch-cap:E01MiddleEndHold": 2.829483,
+          "RT02-access": 3.322217,
+          "ENV-RT02": 3.600186,
+          "prop:Pass3Street/B17_Port/Pack06SecurityLight/security_light": 3.648336
+        }
+      },
+      "reserves_checked": 1639,
+      "min_clearance_m": 0.54263,
+      "pass": true
+    }
+  },
+  "passes": true
+}
