@@ -1,0 +1,104 @@
+{
+  "status": "CLOSED_OPT_IN_SOURCE_QA_ONLY",
+  "scope": "A continuous 6.00m roadway, with P71-D and J16 held at their previous outside stops",
+  "new_survey_chainage_m": [
+    41.25,
+    76.5
+  ],
+  "new_survey_chainage_length_m": 35.25,
+  "refitted_actual_new_centreline_length_m_approx": 30.965,
+  "total_joined_survey_chainage_m": [
+    15.5,
+    92.75
+  ],
+  "max_sampled_plan_offset_m": 4.45829,
+  "native_full_mount": {
+    "cap_capsules": 20,
+    "cap_rays": 20,
+    "checks": 8242,
+    "failure_count": 0,
+    "failures": [],
+    "floor_rays": 7170,
+    "joined_hard_m": 77.25,
+    "max_floor_delta_mm": 0.279024243354797,
+    "new_hard_m": 35.25,
+    "single_support_rays": 717
+  },
+  "mounted_clearance": {
+    "new_hard_s_m": [
+      41.25,
+      76.5
+    ],
+    "joined_hard_s_m": [
+      15.5,
+      92.75
+    ],
+    "guard_count": 770,
+    "checks": {
+      "new": {
+        "closest_id": "K3-05",
+        "min_clearance_m": 0.823786,
+        "area_m2": 237.186588,
+        "closest_m": {
+          "K3-05": 0.823786,
+          "W6-B18": 1.503437,
+          "ACC-B18": 1.918367,
+          "K3-04": 2.157394,
+          "RT06-access": 5.687351,
+          "LB09": 6.058966,
+          "ENV-RT06": 6.309969,
+          "RT06-actual": 6.399952,
+          "B18": 8.373642
+        },
+        "passes": true
+      },
+      "whole": {
+        "closest_id": "P71",
+        "min_clearance_m": 0.662584,
+        "area_m2": 626.981484,
+        "closest_m": {
+          "P71": 0.662584,
+          "P71-D": 0.749772,
+          "K3-05": 0.823786,
+          "W6-B18": 1.503437,
+          "ACC-B18": 1.918367,
+          "K3-04": 2.157394,
+          "W6-B22": 5.282293,
+          "RT06-access": 5.687351,
+          "LB09": 6.058966,
+          "J16": 6.252131
+        },
+        "passes": true
+      },
+      "caps": {
+        "closest_id": "P71",
+        "min_clearance_m": 0.729634,
+        "area_m2": 3.324603,
+        "closest_m": {
+          "P71": 0.729634,
+          "K3-05": 1.289101,
+          "P71-D": 2.069727,
+          "W6-B22": 6.599087,
+          "P71-01": 6.729634,
+          "P71-02": 6.735047,
+          "P71-03": 7.277409,
+          "J16": 7.572094,
+          "E02-native-formation": 7.745817,
+          "E02-native-caps": 7.791949
+        },
+        "passes": true
+      }
+    },
+    "passes": true
+  },
+  "observations": [
+    "Both original physical outer cap specifications match. Three previous interior cap locations are open within the two outer caps.",
+    "The road-side path narrows to a kerbed maintenance strip through the bend. Registered K3/W6 footways and building access remain clear.",
+    "Unmodified surveyed elevation and two existing approaches. The current default scene, stock ride model and device build are unmodified and are not covered by this native check."
+  ],
+  "commands": [
+    "E04_SERVICE_FOOTPRINT=/tmp/e04-native.json godot --headless --path . -s tests/e04_service_join_gate.gd",
+    "E02_LOWER_JOIN_FOOTPRINT=/tmp/e02-native.json godot --headless --path . -s tests/e02_lower_join_gate.gd",
+    "/usr/bin/python3 tools/breakwater_qa/e04_service_join_footprints.py /tmp/e04-native.json /tmp/e02-native.json"
+  ]
+}

@@ -37,4 +37,4 @@ func _install()->void:
 	for spec:Dictionary in specs:
 		_network_panel(spec)
 		installed[spec.id].body.add_to_group(CLOSURE_GROUP)
-	closed_ready=installed.size()==2
+	closed_ready=installed.size()==int(terrain.junction_terminal_count)

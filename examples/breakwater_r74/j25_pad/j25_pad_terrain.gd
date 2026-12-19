@@ -5,6 +5,8 @@ const DOMAIN := Rect2(-395.,203.99,22.,31.02)
 const FINISH := preload("res://examples/breakwater_r74/streets/n02_art/N02AsphaltFinish.tres")
 @export var junction_surface_path := INPUT
 @export var junction_surface_domain := DOMAIN
+@export var junction_terminal_count := 2
+@export var junction_area_limit_m2 := 360.
 var j25_parts := {}
 var j25_cut_cells := {}
 var j25_examined := false
@@ -22,7 +24,7 @@ func _ready() -> void:
 
 func _prepare_j25()->void:
 	var d:=load_json(junction_surface_path)
-	if d.get("regions",{}).size()!=5 or d.get("formation_xz",[]).size()<3 or d.get("terminals",[]).size()!=2:
+	if d.get("regions",{}).size()!=5 or d.get("formation_xz",[]).size()<3 or d.get("terminals",[]).size()!=junction_terminal_count:
 		return
 	var boundary:=PackedVector2Array()
 	for xy:Array in d.formation_xz:
@@ -59,11 +61,26 @@ func _prepare_j25()->void:
 		parts[part]=mesh
 	var cuts:={}
 	var cut_area:=0.
-	for i:int in range(0,tris.size(),3):
-		var cut:=[]
-		for j:int in 3:
-			var q:=boundary[tris[i+j]]
-			cut.append(Vector3(q.x,0.,q.y))
+	var source_cuts:Array=[]
+	if d.has("cut_tiles_xz"):
+		if not d.cut_tiles_xz is Array or d.cut_tiles_xz.size()>1800:return
+		for tile:Array in d.cut_tiles_xz:
+			if tile.size()!=3:return
+			var cut:Array=[]
+			for q:Array in tile:
+				if q.size()!=2:return
+				var p:=Vector2(q[0],q[1])
+				if not p.is_finite() or not junction_surface_domain.has_point(p):return
+				cut.append(Vector3(p.x,0.,p.y))
+			source_cuts.append(cut)
+	else:
+		for i:int in range(0,tris.size(),3):
+			var cut:Array=[]
+			for j:int in 3:
+				var q:=boundary[tris[i+j]]
+				cut.append(Vector3(q.x,0.,q.y))
+			source_cuts.append(cut)
+	for cut:Array in source_cuts:
 		var a:Vector3=cut[0]
 		var b:Vector3=cut[1]
 		var c:Vector3=cut[2]
@@ -75,7 +92,7 @@ func _prepare_j25()->void:
 		for key:Vector2i in _batch_cells(box):
 			if not cuts.has(key):cuts[key]=[]
 			cuts[key].append({"verts":cut,"bounds":box})
-	if absf(projected-cut_area)>.085 or cut_area<300. or cut_area>360. or cuts.is_empty():return
+	if absf(projected-cut_area)>.085 or cut_area<300. or cut_area>junction_area_limit_m2 or cuts.is_empty():return
 	j25_parts=parts
 	j25_cut_cells=cuts
 	j25_terminals=d.terminals

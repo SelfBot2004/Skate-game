@@ -2,8 +2,8 @@
   "scope": "Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",
   "roads": {
     "count": 22,
-    "screened_preview_m": 2108.4,
-    "outstanding_m": 1724.607,
+    "screened_preview_m": 2150.731,
+    "outstanding_m": 1682.276,
     "by_road": [
       {
         "road": "N01",
@@ -357,16 +357,12 @@
       },
       {
         "road": "E04",
-        "tested_closed_preview_m": 42.0,
-        "unbuilt_m": 52.449,
+        "tested_closed_preview_m": 77.25,
+        "unbuilt_m": 17.199,
         "unbuilt_intervals_s_m": [
           [
             0.0,
             15.5
-          ],
-          [
-            41.25,
-            76.5
           ],
           [
             92.75,
@@ -418,8 +414,8 @@
       },
       {
         "road": "R401",
-        "tested_closed_preview_m": 272.75,
-        "unbuilt_m": 190.05,
+        "tested_closed_preview_m": 279.831,
+        "unbuilt_m": 182.969,
         "unbuilt_intervals_s_m": [
           [
             0.0,
@@ -451,7 +447,7 @@
           ],
           [
             318.75,
-            360.0
+            352.919
           ],
           [
             366.25,
@@ -1564,7 +1560,7 @@
           "R401",
           "R405"
         ],
-        "closed_preview": "Opt-in shared pad approach revised 2.254451m toward R401. No outside connection; measure separately from full-width unique paved road.",
+        "closed_preview": "Shared pad to R401 spur: 7.081m new R401 beyond previous pad, prior works screen still closes passage and R405 length is unchanged.",
         "ordinary_access": "held"
       }
     ]

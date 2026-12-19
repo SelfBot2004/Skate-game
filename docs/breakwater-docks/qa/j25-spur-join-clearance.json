@@ -1,0 +1,62 @@
+{
+  "status": "CLOSED_J25_SPUR_NATIVE_INPUT_EXACT_FOOTPRINT",
+  "road": "R401",
+  "crossings_clearance_m": {
+    "W402": 1.28859,
+    "K5-07": 3.806004,
+    "K5-08": 4.919,
+    "PC44:1": 10.267131,
+    "PC45:1": 0.962481,
+    "PC46:1": 0.669
+  },
+  "witness": {
+    "formation": {
+      "area_m2": 472.637155,
+      "nearest_m": {
+        "PC46:1": 0.669,
+        "PC45:1": 0.962481,
+        "ExactFootway:W402MarineUpper": 1.188854,
+        "W402": 1.28859,
+        "ExactFootway:W402RepairNorthApproach": 1.4447,
+        "ExactFootway:W402MarineSouth": 1.538738,
+        "K5-07": 3.806004,
+        "L4-09": 4.87,
+        "K5-08": 4.919,
+        "X71-049": 5.819
+      }
+    },
+    "cap:Inbound122": {
+      "area_m2": 1.633494,
+      "nearest_m": {
+        "ExactFootway:W402RepairNorthApproach": 1.736141,
+        "W402": 1.986141,
+        "L4-08": 6.81315,
+        "ENV-WT5-05": 7.306281,
+        "R74:WT5-05": 7.396277
+      }
+    },
+    "cap:PairedThroat": {
+      "area_m2": 2.636287,
+      "nearest_m": {
+        "ExactFootway:W402MarineUpper": 1.434064,
+        "W402": 1.684083,
+        "PC45:1": 2.418221,
+        "ExactFootway:W402MarineSouth": 2.549724,
+        "K5-07": 4.762979,
+        "L4-09": 4.974803
+      }
+    },
+    "cap:SpurNorth": {
+      "area_m2": 1.63008,
+      "nearest_m": {
+        "ExactFootway:W402MarineSouth": 1.767237,
+        "PC46:1": 1.969,
+        "W402": 2.017254,
+        "PC45:1": 3.589004,
+        "K5-08": 6.219,
+        "X71-049": 7.119,
+        "K5-07": 7.630039
+      }
+    }
+  }
+}

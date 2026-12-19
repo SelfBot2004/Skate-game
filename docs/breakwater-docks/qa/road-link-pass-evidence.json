@@ -454,6 +454,36 @@
       "barriers": {
         "file": "docs/breakwater-docks/qa/n03-p03-west-join-caps.json"
       }
+    },
+    {
+      "road": "R401",
+      "new_s_m": [
+        352.919,
+        360.0
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/j25-spur-join-native.json",
+        "metres_field": "measured_R401_new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/j25-spur-join-native.json"
+      }
+    },
+    {
+      "road": "E04",
+      "new_s_m": [
+        41.25,
+        76.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e04-service-join-native.json",
+        "object": "native_full_mount",
+        "proof_metres_field": "new_survey_chainage_length_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e04-service-join-native.json",
+        "object": "native_full_mount"
+      }
     }
   ],
   "junctions": [
@@ -505,6 +535,12 @@
       "scope": "Opt-in shared pad approach revised 2.254451m toward R401. No outside connection; measure separately from full-width unique paved road.",
       "native": "j25-inbound-native.json",
       "new_road_metres": 0
+    },
+    {
+      "id": "J25",
+      "scope": "Shared pad to R401 spur: 7.081m new R401 beyond previous pad, prior works screen still closes passage and R405 length is unchanged.",
+      "native": "j25-spur-join-native.json",
+      "new_road_metres": 7.081
     }
   ]
 }

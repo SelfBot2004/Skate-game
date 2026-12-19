@@ -1,0 +1,67 @@
+{
+  "state": "HELD_SHARED_GRADE_PAD_NO_SWEEP_RELEASE",
+  "projected_formation_m2": 472.637155,
+  "region_projected_m2": {
+    "Carriageway": 393.467307,
+    "KerbToe": 2.872316,
+    "Kerb": 12.830276,
+    "ServiceShoulder": 17.243035,
+    "Feather": 46.224221
+  },
+  "areas_in_world_z": [
+    201.75,
+    248.331
+  ],
+  "hard_s_m": {
+    "R401": [
+      322.143304,
+      366.25
+    ],
+    "R405": [
+      0.0,
+      19.65729
+    ]
+  },
+  "double_count_note": "Route chainages share one central surface; area is union, not additive asphalt",
+  "plan_clearance_m": {
+    "Public:R401:271.25": 0.605612,
+    "PC46:1": 0.669,
+    "PC45:1": 0.962481,
+    "W402": 1.28859,
+    "K5-07": 3.806004,
+    "L4-09": 4.87,
+    "K5-08": 4.919
+  },
+  "priority_route": "R401",
+  "branch_route": "R405",
+  "terminals": [
+    {
+      "id": "Inbound122",
+      "z": 203.14,
+      "left_x": -387.31110620169295,
+      "right_x": -378.23614063890574
+    },
+    {
+      "id": "PairedThroat",
+      "z": 233.61,
+      "left_x": -392.11803826198735,
+      "right_x": -377.47200000000004
+    },
+    {
+      "id": "SpurNorth",
+      "z": 246.941,
+      "left_x": -386.52799999999996,
+      "right_x": -377.47200000000004
+    }
+  ],
+  "existing_pc44_pc45_buffers_m": 6.0,
+  "negative_control": "Continuing R405 to s26 enters PC45 buffer",
+  "status": "CLOSED_J25_SPUR_SHARED_FORMATION_PC45_PC46_HELD",
+  "R401_new_hard_s_m": [
+    352.919,
+    360.0
+  ],
+  "R401_new_hard_m": 7.081,
+  "R405_new_hard_m": 0.0,
+  "cut_tiles": 617
+}

@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/e02_lower_join/EastClosedRoadLinksQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e04_service_join/e04_service_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e04_p71_approach/e04_p71_holds.gd" id="3"]
+
+[node name="EastE04ServiceJoinQA" instance=ExtResource("1")]
+metadata/status = "EAST_E04_SERVICE_JOIN_CLOSED_AT_ORIGINAL_OUTER_STOPS"
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+batch_allows = PackedStringArray("res://examples/breakwater_r74/road_batch/connectors_spans.json","res://examples/breakwater_r74/e04_service_join/east_service_joins.json","res://examples/breakwater_r74/road_batch/industrial_spans.json","res://examples/breakwater_r74/road_batch/north_spans.json","res://examples/breakwater_r74/road_batch/south_spans.json","res://examples/breakwater_r74/road_batch/north_service_phase2.json","res://examples/breakwater_r74/e01_customs_join/east_followup_without_extra.json","res://examples/breakwater_r74/east_grade_trial/closed_e01_flush.json")
+[node name="RoadBatchHolds" parent="."]
+script = ExtResource("3")

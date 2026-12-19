@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/j25_inbound/J25InboundClosedQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j25_spur_join/j25_spur_terrain.gd" id="terrain"]
+
+[node name="J25SpurJoinHeldQA" instance=ExtResource("base")]
+metadata/status = "R401_SHARED_ASPHALT_J25_TO_SPUR_WITH_THREE_NATIVE_CLOSURES"
+
+[node name="R74Terrain" parent="." index="4"]
+script=ExtResource("terrain")
+junction_surface_path="res://examples/breakwater_r74/j25_spur_join/j25-spur-surface.json"
+junction_surface_domain=Rect2(-395,201.74,22,46.61)
+junction_terminal_count=3
+junction_area_limit_m2=490.0

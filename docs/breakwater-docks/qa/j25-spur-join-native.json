@@ -1,0 +1,14 @@
+{
+  "cap_rays": 198,
+  "checks": 2814,
+  "failures": [],
+  "hard_surface_rays": 858,
+  "max_interior_grade_delta_mm": 0.345864241561689,
+  "new_link_rays": 444,
+  "measured_R401_new_hard_s_m": [
+    352.919,
+    360.0
+  ],
+  "measured_R401_new_hard_m": 7.081,
+  "chainage_evidence": "j25-spur-join-plan.json"
+}

@@ -1,10 +1,10 @@
 {
   "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
   "scope": "Native closed-test mileage across distinct optional fixtures; not a single open network.",
-  "verified_added_road_m": 171.0,
+  "verified_added_road_m": 213.331,
   "old_tested_closed_preview_total_m": 1937.4,
-  "tested_closed_preview_total_m": 2108.4,
-  "still_unbuilt_m": 1724.607,
+  "tested_closed_preview_total_m": 2150.731,
+  "still_unbuilt_m": 1682.276,
   "still_unbuilt_inside_registered_holds_m": 663.157,
   "counted_rows": [
     {
@@ -325,6 +325,28 @@
       "geometry": "docs/breakwater-docks/qa/n03-p03-west-join-native.json",
       "barrier_evidence": "docs/breakwater-docks/qa/n03-p03-west-join-caps.json",
       "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "R401",
+      "new_s_m": [
+        352.919,
+        360.0
+      ],
+      "unique_new_m": 7.081,
+      "geometry": "docs/breakwater-docks/qa/j25-spur-join-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/j25-spur-join-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "E04",
+      "new_s_m": [
+        41.25,
+        76.5
+      ],
+      "unique_new_m": 35.25,
+      "geometry": "docs/breakwater-docks/qa/e04-service-join-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/e04-service-join-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
     }
   ],
   "junctions": [
@@ -376,6 +398,12 @@
       "scope": "Opt-in shared pad approach revised 2.254451m toward R401. No outside connection; measure separately from full-width unique paved road.",
       "native": "j25-inbound-native.json",
       "new_road_metres": 0
+    },
+    {
+      "id": "J25",
+      "scope": "Shared pad to R401 spur: 7.081m new R401 beyond previous pad, prior works screen still closes passage and R405 length is unchanged.",
+      "native": "j25-spur-join-native.json",
+      "new_road_metres": 7.081
     }
   ],
   "remaining_by_road": [
@@ -731,16 +759,12 @@
     },
     {
       "road": "E04",
-      "tested_closed_preview_m": 42.0,
-      "unbuilt_m": 52.449,
+      "tested_closed_preview_m": 77.25,
+      "unbuilt_m": 17.199,
       "unbuilt_intervals_s_m": [
         [
           0.0,
           15.5
-        ],
-        [
-          41.25,
-          76.5
         ],
         [
           92.75,
@@ -792,8 +816,8 @@
     },
     {
       "road": "R401",
-      "tested_closed_preview_m": 272.75,
-      "unbuilt_m": 190.05,
+      "tested_closed_preview_m": 279.831,
+      "unbuilt_m": 182.969,
       "unbuilt_intervals_s_m": [
         [
           0.0,
@@ -825,7 +849,7 @@
         ],
         [
           318.75,
-          360.0
+          352.919
         ],
         [
           366.25,
