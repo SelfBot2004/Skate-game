@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit the actual west E03 Godot triangle and terminal footprints."""
+"""Audit the actual west and mid E03 Godot triangle and terminal footprints."""
 import argparse
 import json
 from pathlib import Path
@@ -16,12 +16,15 @@ def union(parts):
     return geoms.UnionCascaded()
 
 
-def audit(shapes, plan, traffic, overlay):
+def audit(shapes, plan, traffic, overlay, mid=False):
     formation, asphalt, caps = (union(shapes[k]) for k in ("formation", "asphalt", "caps"))
     assert all(g.IsValid() and not g.IsEmpty() for g in (formation, asphalt, caps))
     assert formation.GetGeometryName() == "POLYGON"
     assert len(shapes["caps"]) == 2
-    assert 537 < formation.GetArea() < 552 and 291 < asphalt.GetArea() < 302
+    if mid:
+        assert 438 < formation.GetArea() < 450 and 233 < asphalt.GetArea() < 240
+    else:
+        assert 537 < formation.GetArea() < 552 and 291 < asphalt.GetArea() < 302
     guards = {}
     for row in plan["items"]:
         if row["id"] == "E03" or row["layer"] in ADVISORY:
@@ -53,6 +56,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("footprint", type=Path)
     parser.add_argument("register", type=Path)
+    parser.add_argument("--mid", action="store_true")
     args = parser.parse_args()
 
     def load(name):
@@ -62,7 +66,7 @@ def main():
         json.loads(args.footprint.read_text()),
         load("Breakwater_Docks_Masterplan_R7_1.json"),
         load("R7_2_Traffic_and_Detail_Register.json"),
-        load("R7_4_Integration_and_Stunt_Register.json")))
+        load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid))
 
 
 if __name__ == "__main__":

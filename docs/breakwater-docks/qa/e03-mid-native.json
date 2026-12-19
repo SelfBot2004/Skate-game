@@ -1,0 +1,62 @@
+{
+  "road": "E03",
+  "hard_s_m": [
+    89.5,
+    123.25
+  ],
+  "formation_s_m": [
+    88.25,
+    124.5
+  ],
+  "status": "isolated_native_preview",
+  "native": {
+    "checks": 31288,
+    "fail": 0,
+    "first": [],
+    "last": [],
+    "max_floor_delta_mm": 1.75108624855147,
+    "max_protected_floor_drift_mm": 0.00095367431640625,
+    "retained_shapes": 640
+  },
+  "footprints": {
+    "formation_m2": 443.1401367029889,
+    "asphalt_m2": 236.42357029135633,
+    "caps": 2,
+    "protected_footprints": 776,
+    "nearest_m": {
+      "PC33-0": 0.515056054892562,
+      "J19": 0.6587509573999195,
+      "K3-10": 2.3641550816849337,
+      "PC05-0": 2.7043187595612497,
+      "K3-08": 3.9766082763672026,
+      "W3-09": 4.476608276367202,
+      "E05": 5.1593216280746965,
+      "X71-036": 6.707966639457388,
+      "CV24-access": 7.494675298042592,
+      "B23": 8.526307770316498,
+      "RT28-access": 9.101091939354307,
+      "ENV-RT18": 9.42290161368307
+    },
+    "below_040m": []
+  },
+  "rejected_plan": {
+    "s_m": [
+      89,
+      129.25
+    ],
+    "overlapping_crossing_reserves": [
+      "PC05",
+      "PC33"
+    ],
+    "j19_clearance_m": 0.1587
+  },
+  "west_regression_without_optional_footprint_write": {
+    "checks": 37607,
+    "fail": 0,
+    "first": [],
+    "last": [],
+    "max_floor_delta_mm": 2.024458206486,
+    "max_protected_floor_drift_mm": 0.0,
+    "retained_shapes": 640
+  }
+}

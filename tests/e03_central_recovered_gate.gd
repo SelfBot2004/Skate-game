@@ -3,7 +3,11 @@ const OLD="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn"
 const NEW="res://examples/breakwater_r74/BreakwaterR74E03CentralRecoveredQA.tscn"
 const WEST="res://examples/breakwater_r74/BreakwaterR74E03WestClosedQA.tscn"
 const WEST_PROFILE="res://examples/breakwater_r74/terrain/e03_west_closed.gd"
+const MID="res://examples/breakwater_r74/BreakwaterR74E03MidClosedQA.tscn"
+const MID_PROFILE="res://examples/breakwater_r74/terrain/e03_mid_closed.gd"
+var mid_pass := "--mid" in OS.get_cmdline_user_args()
 var west_pass := "--west" in OS.get_cmdline_user_args()
+var full_walk := west_pass or mid_pass
 var errs:Array=[]
 var checks:=0
 func _initialize()->void:run.call_deferred()
@@ -14,10 +18,10 @@ func ray(a:Vector3,b:Vector3,ex:Array[RID]=[])->Dictionary:
  return root.world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(a,b,1,ex))
 func protected()->Array:
  var found:Array=[]
- if west_pass:
+ if full_walk:
   for i in 71:
-   for edge:float in [-141.,-137.,-96.,-92.]:
-    var z:=82.3+.79*i
+   for edge:float in ([-122.,-115.,-81.,-77.] if mid_pass else [-141.,-137.,-96.,-92.]):
+    var z:=34.3+.61*i if mid_pass else 82.3+.79*i
     var h:=ray(Vector3(edge,7.,z),Vector3(edge,-5.,z))
     found.append([str(h.collider.name),h.position.y] if not h.is_empty() else [])
  for pair:Array in [[Vector2(-81.293,32.845),Vector2(-84.914,26.81)],[Vector2(-87.5,28.75),Vector2(-83.214,34.286)]]:
@@ -51,11 +55,11 @@ func run()->void:
  root.add_child(prev)
  for i in 8:await physics_frame
  var before:=protected()
- var probe:Node=load(WEST_PROFILE if west_pass else "res://examples/breakwater_r74/terrain/e03_central_recovered.gd").new()
+ var probe:Node=load(MID_PROFILE if mid_pass else (WEST_PROFILE if west_pass else "res://examples/breakwater_r74/terrain/e03_central_recovered.gd")).new()
  ck(probe._e03_central_prepare(),"source preflight")
- for i in range(442 if west_pass else 388):
-  var s:=26.76+.10029*i if west_pass else 139.01+.0999*i
-  for u:float in ([-6.05,-5.59,-5.31,-4.22,-3.57,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05] if west_pass else [-4.22,-4.05,-3.85,-3.57,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05]):
+ for i in range(363 if mid_pass else (442 if west_pass else 388)):
+  var s:=88.26+.10008*i if mid_pass else (26.76+.10029*i if west_pass else 139.01+.0999*i)
+  for u:float in ([-6.05,-5.59,-5.31,-4.22,-3.57,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05] if full_walk else [-4.22,-4.05,-3.85,-3.57,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05]):
    var p:Vector2=probe._e03_central_xz(s,u)
    var a:=Vector3(p.x,7.,p.y)
    var b:=Vector3(p.x,-4.,p.y)
@@ -66,7 +70,7 @@ func run()->void:
  probe.free()
  var old_shapes:=shape_locks(prev)
  prev.free()
- var w:Node3D=load(WEST if west_pass else NEW).instantiate()
+ var w:Node3D=load(MID if mid_pass else (WEST if west_pass else NEW)).instantiate()
  root.add_child(w)
  for i in 8:await physics_frame
  var t:Node=w.get_node("R74Terrain")
@@ -87,9 +91,9 @@ func run()->void:
   var actual:Array=new_shapes.get(key,[])
   ck(actual.size()==3 and actual[0].is_equal_approx(expected[0]) and actual[1]==expected[1] and actual[2]==expected[2],["old body",key,expected,actual])
  var max_floor:=0.
- for i in range(442 if west_pass else 388):
-  var s:=26.76+.10029*i if west_pass else 139.01+.0999*i
-  for u:float in ([-6.05,-5.59,-5.31,-4.22,-3.57,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05] if west_pass else [-4.22,-4.05,-3.85,-3.57,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05]):
+ for i in range(363 if mid_pass else (442 if west_pass else 388)):
+  var s:=88.26+.10008*i if mid_pass else (26.76+.10029*i if west_pass else 139.01+.0999*i)
+  for u:float in ([-6.05,-5.59,-5.31,-4.22,-3.57,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05] if full_walk else [-4.22,-4.05,-3.85,-3.57,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05]):
    var p:Vector2=t._e03_central_xz(s,u)
    var y:float=t.e03_central_surface_y(s,u)
    var a:=Vector3(p.x,y+.03,p.y)
@@ -103,18 +107,18 @@ func run()->void:
     ck(d<.0041,["grade",s,u,d])
     var other:=ray(Vector3(p.x,y+.025,p.y),Vector3(p.x,-4,p.y),[h.rid])
     ck(other.is_empty(),["underlay",s,u,str(other.collider.name) if not other.is_empty() else ""])
- for pair:Vector2 in ([Vector2(28.16,1.),Vector2(69.59,-1.)] if west_pass else [Vector2(140.41,1.),Vector2(176.34,-1.)]):
+ for pair:Vector2 in ([Vector2(89.66,1.),Vector2(123.09,-1.)] if mid_pass else [Vector2(28.16,1.),Vector2(69.59,-1.)] if west_pass else [Vector2(140.41,1.),Vector2(176.34,-1.)]):
   var n:Vector2=t.e03_central_right_at(pair.x)
   var q:=Vector3(-n.y,0,n.x)
-  for u:float in ([-6.05,-5.5,-4.23,-3.,-2.,0.,2.,3.,4.1,5.5,6.05] if west_pass else [-4.23,-4.05,-3.,-2.,0.,2.,3.,4.1,5.5,6.05]):
+  for u:float in ([-6.05,-5.5,-4.23,-3.,-2.,0.,2.,3.,4.1,5.5,6.05] if full_walk else [-4.23,-4.05,-3.,-2.,0.,2.,3.,4.1,5.5,6.05]):
    var p:Vector2=t._e03_central_xz(pair.x,u)
    var y:float=t.e03_central_surface_y(pair.x,u)
    var base:=Vector3(p.x,y+.46,p.y)
-   for d:float in ([-1.,1.] if west_pass else [1.]):
+   for d:float in ([-1.,1.] if full_walk else [1.]):
     var h:=ray(base+q*.7*d,base-q*.7*d)
     ck(not h.is_empty() and str(h.collider.name).begins_with("E03"),["cap",pair.x,u,str(h.collider.name) if not h.is_empty() else ""])
  ck(w.find_children("MacroFormationCollision","StaticBody3D",true,false).size()==1,"one macro")
- if west_pass and not OS.get_environment("E03_NATIVE_FOOTPRINT").is_empty():
+ if full_walk and not OS.get_environment("E03_NATIVE_FOOTPRINT").is_empty():
   var footprint:Dictionary={"formation":[],"asphalt":[],"caps":[]}
   for tag:String in ["formation","asphalt"]:
    for region:String in t.P75_REGIONS:

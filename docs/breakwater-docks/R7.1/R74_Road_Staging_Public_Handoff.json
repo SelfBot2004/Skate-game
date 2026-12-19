@@ -200,6 +200,14 @@
     },
     {
       "s_m": [
+        89.5,
+        123.25
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/e03-mid-native.json"
+    },
+    {
+      "s_m": [
         140.25,
         176.5
       ],

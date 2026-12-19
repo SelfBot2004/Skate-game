@@ -12,7 +12,7 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 875.90 m in 25 documented spans across 8 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 909.65 m in 26 documented spans across 8 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
@@ -144,6 +144,34 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   res://examples/breakwater_r74/BreakwaterR74E03WestClosedQA.tscn \
   e03_central_center_at e03_central_right_at E03CentralCarriageway/Collision \
   e03_central_terminal_guard 28 69.75 3.5 --unbraked-hold
+```
+
+### E03 between J19 and PC33 (separate fixture)
+
+Another separate E03 road section adds **33.75 m** at s89.50–123.25
+(formation s88.25–124.50), with 7 m of asphalt and two 1.8 m footways.
+The wider reservation preflight rejected s89–129.25: the formation
+overlapped both crossing buffers and left only 0.159 m at J19. Moving
+both ends kept the full cross-section and left those reservations intact.
+
+All 31,288 [native checks](docs/breakwater-docks/qa/e03-mid-native.json)
+passed. The measured formation and terminal footprints clear 776
+reservations, including 0.515 m to PC33 and 0.659 m to J19. The
+[stock rider](docs/breakwater-docks/qa/e03-mid-stock.json) passed 26/48
+strict trials. All 30 stops held and no wheel rays missed; all 103 floor
+flags still swept to this road within 1.688 mm. The section remains
+capped and is not Android-tested. E03 West repeated its geometry pass.
+
+```sh
+E03_NATIVE_FOOTPRINT=/tmp/e03-mid.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . -s tests/e03_central_recovered_gate.gd -- --mid
+/usr/bin/python3 tools/breakwater_qa/e03_west_footprint.py \
+  /tmp/e03-mid.json docs/breakwater-docks/R7.1 --mid
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74E03MidClosedQA.tscn \
+  e03_central_center_at e03_central_right_at E03CentralCarriageway/Collision \
+  e03_central_terminal_guard 89.5 123.25 3.5 --unbraked-hold
 ```
 
 ### E03 Central (separate fixture)
