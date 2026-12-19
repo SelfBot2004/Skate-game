@@ -1,0 +1,483 @@
+{
+  "status": "PLAN_ONLY_INTER_SPAN_GAPS_NO_JUNCTION_CROSSING_OR_RIDE_APPROVAL",
+  "survey_step_m": 0.025,
+  "roads": {
+    "N02": {
+      "current_spans_s": [
+        [
+          75,
+          136
+        ],
+        [
+          220,
+          239
+        ],
+        [
+          263,
+          280
+        ],
+        [
+          288,
+          345
+        ]
+      ],
+      "gap_count": 3,
+      "gaps": [
+        {
+          "gap_s": [
+            136,
+            220
+          ],
+          "length_m": 84,
+          "registered_hold_overlaps_s": [
+            [
+              147.621,
+              178.644
+            ],
+            [
+              186,
+              190
+            ],
+            [
+              198,
+              202
+            ]
+          ]
+        },
+        {
+          "gap_s": [
+            239,
+            263
+          ],
+          "length_m": 24,
+          "registered_hold_overlaps_s": [
+            [
+              241.699,
+              257.699
+            ]
+          ]
+        },
+        {
+          "gap_s": [
+            280,
+            288
+          ],
+          "length_m": 8,
+          "registered_hold_overlaps_s": [],
+          "asphalt": [
+            {
+              "id": "L-N02-10",
+              "distance_m": 1.854566,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "K3-20",
+              "distance_m": 3.527609,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "LB18",
+              "distance_m": 14.302415,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "ENV-RT30",
+              "distance_m": 15.32738,
+              "overlap_m2": 0.0
+            }
+          ],
+          "kerbs": [
+            {
+              "id": "L-N02-10",
+              "distance_m": 1.694566,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "K3-20",
+              "distance_m": 3.368118,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "LB18",
+              "distance_m": 14.243216,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "ENV-RT30",
+              "distance_m": 15.195268,
+              "overlap_m2": 0.0
+            }
+          ],
+          "dual_formation": [
+            {
+              "id": "L-N02-10",
+              "distance_m": 0.0,
+              "overlap_m2": 0.799081
+            },
+            {
+              "id": "K3-20",
+              "distance_m": 0.92591,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "ENV-RT30",
+              "distance_m": 13.248542,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "RT30-actual",
+              "distance_m": 13.338479,
+              "overlap_m2": 0.0
+            }
+          ],
+          "illustrative_5m_symmetric_width": [
+            {
+              "id": "L-N02-10",
+              "distance_m": 0.504566,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "K3-20",
+              "distance_m": 2.181902,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "LB18",
+              "distance_m": 13.847927,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "ENV-RT30",
+              "distance_m": 14.230394,
+              "overlap_m2": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    "N03": {
+      "current_spans_s": [
+        [
+          42,
+          107
+        ],
+        [
+          118,
+          132
+        ],
+        [
+          195,
+          247
+        ],
+        [
+          299.25,
+          309.25
+        ],
+        [
+          348,
+          384
+        ],
+        [
+          429,
+          496
+        ]
+      ],
+      "gap_count": 5,
+      "gaps": [
+        {
+          "gap_s": [
+            107,
+            118
+          ],
+          "length_m": 11,
+          "registered_hold_overlaps_s": [
+            [
+              110.012,
+              114.012
+            ]
+          ]
+        },
+        {
+          "gap_s": [
+            132,
+            195
+          ],
+          "length_m": 63,
+          "registered_hold_overlaps_s": [
+            [
+              135.816,
+              151.816
+            ],
+            [
+              153.514,
+              157.514
+            ]
+          ]
+        },
+        {
+          "gap_s": [
+            247,
+            299.25
+          ],
+          "length_m": 52.25,
+          "registered_hold_overlaps_s": [
+            [
+              257.022,
+              261.022
+            ],
+            [
+              267,
+              271
+            ]
+          ]
+        },
+        {
+          "gap_s": [
+            309.25,
+            348
+          ],
+          "length_m": 38.75,
+          "registered_hold_overlaps_s": [
+            [
+              315,
+              319
+            ],
+            [
+              319.043,
+              343.043
+            ]
+          ]
+        },
+        {
+          "gap_s": [
+            384,
+            429
+          ],
+          "length_m": 45,
+          "registered_hold_overlaps_s": [
+            [
+              399.939,
+              423.939
+            ]
+          ]
+        }
+      ]
+    },
+    "N04": {
+      "current_spans_s": [
+        [
+          17,
+          26
+        ],
+        [
+          35,
+          65
+        ],
+        [
+          76,
+          110
+        ],
+        [
+          139,
+          165
+        ]
+      ],
+      "gap_count": 3,
+      "gaps": [
+        {
+          "gap_s": [
+            26,
+            35
+          ],
+          "length_m": 9,
+          "registered_hold_overlaps_s": [],
+          "asphalt": [
+            {
+              "id": "Y05",
+              "distance_m": 0.11379,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "PC30:1",
+              "distance_m": 6.301698,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "W3-06",
+              "distance_m": 7.072001,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "PC20:1",
+              "distance_m": 9.032819,
+              "overlap_m2": 0.0
+            }
+          ],
+          "kerbs": [
+            {
+              "id": "Y05",
+              "distance_m": 0.0,
+              "overlap_m2": 0.009076
+            },
+            {
+              "id": "PC30:1",
+              "distance_m": 6.275867,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "W3-06",
+              "distance_m": 6.91475,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "PC20:1",
+              "distance_m": 9.023323,
+              "overlap_m2": 0.0
+            }
+          ],
+          "dual_formation": [
+            {
+              "id": "Y05",
+              "distance_m": 0.0,
+              "overlap_m2": 14.152666
+            },
+            {
+              "id": "W3-06",
+              "distance_m": 4.50684,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "PC30:1",
+              "distance_m": 6.112517,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "K3-26",
+              "distance_m": 8.105996,
+              "overlap_m2": 0.0
+            }
+          ]
+        },
+        {
+          "gap_s": [
+            65,
+            76
+          ],
+          "length_m": 11,
+          "registered_hold_overlaps_s": [],
+          "asphalt": [
+            {
+              "id": "VA-Y04",
+              "distance_m": 0.0,
+              "overlap_m2": 35.201097
+            },
+            {
+              "id": "L-N04-03",
+              "distance_m": 1.847699,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "Y05",
+              "distance_m": 4.789943,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "WST05",
+              "distance_m": 5.442057,
+              "overlap_m2": 0.0
+            }
+          ],
+          "kerbs": [
+            {
+              "id": "VA-Y04",
+              "distance_m": 0.0,
+              "overlap_m2": 36.161212
+            },
+            {
+              "id": "L-N04-03",
+              "distance_m": 1.687699,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "Y05",
+              "distance_m": 4.630235,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "WST05",
+              "distance_m": 5.369875,
+              "overlap_m2": 0.0
+            }
+          ],
+          "dual_formation": [
+            {
+              "id": "L-N04-03",
+              "distance_m": 0.0,
+              "overlap_m2": 0.808344
+            },
+            {
+              "id": "VA-Y04",
+              "distance_m": 0.0,
+              "overlap_m2": 50.862976
+            },
+            {
+              "id": "Y05",
+              "distance_m": 2.184708,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "WST05",
+              "distance_m": 4.80974,
+              "overlap_m2": 0.0
+            }
+          ],
+          "existing_asymmetric_formation": [
+            {
+              "id": "VA-Y04",
+              "distance_m": 0.0,
+              "overlap_m2": 37.661391
+            },
+            {
+              "id": "L-N04-03",
+              "distance_m": 1.437699,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "Y05",
+              "distance_m": 2.184708,
+              "overlap_m2": 0.0
+            },
+            {
+              "id": "WST05",
+              "distance_m": 5.264851,
+              "overlap_m2": 0.0
+            }
+          ]
+        },
+        {
+          "gap_s": [
+            110,
+            139
+          ],
+          "length_m": 29,
+          "registered_hold_overlaps_s": [
+            [
+              129.77,
+              133.77
+            ]
+          ]
+        }
+      ]
+    },
+    "N05": {
+      "current_spans_s": [
+        [
+          47.75,
+          69.5
+        ]
+      ],
+      "gap_count": 0,
+      "gaps": []
+    }
+  }
+}

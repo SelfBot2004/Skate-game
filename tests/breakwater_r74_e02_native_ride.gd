@@ -232,7 +232,12 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 	var grade_trace: Array[Array] = []
 	var motion_trace: Array[Array] = []
 
-	for i in (2300 if kind=="brake" else 620):
+	# Explicit full-length trials need enough time to reach the braking
+	# zone at the slowest test speed. All existing protocols stay fixed.
+	var brake_ticks := 2300
+	if kind=="brake" and "--full-span-time" in OS.get_cmdline_user_args():
+		brake_ticks=maxi(brake_ticks,ceili(((east_s-west_s)/speed+7.)*60.))
+	for i in (brake_ticks if kind=="brake" else 620):
 		var p := closest(r.global_position,s)
 		s=p.x
 		var guide := at(s+dir*(1.14+.31*r.velocity.length()),u)-r.global_position

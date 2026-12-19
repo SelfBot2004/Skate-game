@@ -1,0 +1,162 @@
+{
+  "status": "PLAN_ONLY_EXISTING_CROSSING_HOLD_NOT_REMOVED",
+  "gap_s_m": [
+    203.25,
+    220.25
+  ],
+  "existing_hold_s_m": [
+    209.33,
+    213.33
+  ],
+  "station_step_m": 0.025,
+  "fixed_road_asphalt_crown_crossfall_pct": 2.0,
+  "footway_crossfall_pct": 1.5,
+  "one_footway_transverse_drop_grade_lower_bound_pct": 6.666667,
+  "maximum_game_walk_grade_pct": 4.0,
+  "approach_profiles": {
+    "footway_and_feather": {
+      "east": {
+        "raw_survey_feather_mismatch_mm": 38.77992,
+        "raw_survey_tie_length_at_4pct_lower_bound_m": 0.9695,
+        "ordinary_650mm_feather_would_meet_K5_game_grade": false,
+        "dense_K5_intersection_s_m": [
+          209.875,
+          216.8
+        ],
+        "lowered_plateau_s_m": [
+          209.8,
+          216.85
+        ],
+        "taper_lengths_m": [
+          6.4,
+          3.25
+        ],
+        "profiles": {
+          "cubic": {
+            "max_sampled_longitudinal_grade_pct": 5.539466,
+            "shared_asphalt_toe_step_mm": 0.0,
+            "profile_delta_at_existing_portals_mm": 0.0,
+            "passes_grade": false
+          },
+          "bounded_rate": {
+            "max_sampled_longitudinal_grade_pct": 4.28813,
+            "shared_asphalt_toe_step_mm": 0.0,
+            "profile_delta_at_existing_portals_mm": 0.0,
+            "passes_grade": false
+          }
+        }
+      },
+      "west": {
+        "raw_survey_feather_mismatch_mm": 48.46647,
+        "raw_survey_tie_length_at_4pct_lower_bound_m": 1.21166,
+        "ordinary_650mm_feather_would_meet_K5_game_grade": false,
+        "dense_K5_intersection_s_m": [
+          209.175,
+          212.825
+        ],
+        "lowered_plateau_s_m": [
+          209.1,
+          212.9
+        ],
+        "taper_lengths_m": [
+          5.7,
+          7.2
+        ],
+        "profiles": {
+          "cubic": {
+            "max_sampled_longitudinal_grade_pct": 3.157157,
+            "shared_asphalt_toe_step_mm": 0.0,
+            "profile_delta_at_existing_portals_mm": 0.0,
+            "passes_grade": true
+          },
+          "bounded_rate": {
+            "max_sampled_longitudinal_grade_pct": 2.419564,
+            "shared_asphalt_toe_step_mm": 0.0,
+            "profile_delta_at_existing_portals_mm": 0.0,
+            "passes_grade": true
+          }
+        }
+      }
+    },
+    "hard_footway_only": {
+      "east": {
+        "raw_survey_feather_mismatch_mm": 38.77992,
+        "raw_survey_tie_length_at_4pct_lower_bound_m": 0.9695,
+        "ordinary_650mm_feather_would_meet_K5_game_grade": false,
+        "dense_K5_intersection_s_m": [
+          209.875,
+          216.2
+        ],
+        "lowered_plateau_s_m": [
+          209.8,
+          216.25
+        ],
+        "taper_lengths_m": [
+          6.4,
+          3.85
+        ],
+        "profiles": {
+          "cubic": {
+            "max_sampled_longitudinal_grade_pct": 4.675905,
+            "shared_asphalt_toe_step_mm": 0.0,
+            "profile_delta_at_existing_portals_mm": 0.0,
+            "passes_grade": false
+          },
+          "bounded_rate": {
+            "max_sampled_longitudinal_grade_pct": 3.531402,
+            "shared_asphalt_toe_step_mm": 0.0,
+            "profile_delta_at_existing_portals_mm": 0.0,
+            "passes_grade": true
+          }
+        }
+      },
+      "west": {
+        "raw_survey_feather_mismatch_mm": 48.46647,
+        "raw_survey_tie_length_at_4pct_lower_bound_m": 1.21166,
+        "ordinary_650mm_feather_would_meet_K5_game_grade": false,
+        "dense_K5_intersection_s_m": [
+          209.2,
+          212.825
+        ],
+        "lowered_plateau_s_m": [
+          209.15,
+          212.9
+        ],
+        "taper_lengths_m": [
+          5.75,
+          7.2
+        ],
+        "profiles": {
+          "cubic": {
+            "max_sampled_longitudinal_grade_pct": 3.129712,
+            "shared_asphalt_toe_step_mm": 0.0,
+            "profile_delta_at_existing_portals_mm": 0.0,
+            "passes_grade": true
+          },
+          "bounded_rate": {
+            "max_sampled_longitudinal_grade_pct": 2.396537,
+            "shared_asphalt_toe_step_mm": 0.0,
+            "profile_delta_at_existing_portals_mm": 0.0,
+            "passes_grade": true
+          }
+        }
+      }
+    }
+  },
+  "local_known_conflicts": {
+    "K5-03": {
+      "clearance_m": 0.0,
+      "overlap_m2": 47.794769
+    },
+    "X71-044": {
+      "clearance_m": 0.0,
+      "overlap_m2": 2.266156
+    },
+    "PC41:1": {
+      "clearance_m": 0.0,
+      "overlap_m2": 148.935552
+    }
+  },
+  "unrelated_conflicts": [],
+  "limits": "Only grade and plan feasibility for an isolated K5-03 crossing design. No alignment change, holds removed, road surface emitted, native visibility/swept path, or K5-03 outside tie levels approved."
+}

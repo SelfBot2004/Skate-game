@@ -1,0 +1,793 @@
+{
+  "status": "READ_ONLY_ARTERIAL_LINK_GATE",
+  "min_clearance_m": 0.4,
+  "step_m": 0.1,
+  "roads": {
+    "N05": {
+      "current_preview_spans_s_m": [
+        [
+          47.75,
+          69.5
+        ]
+      ],
+      "links": [],
+      "no_existing_pair": true
+    },
+    "E05": {
+      "current_preview_spans_s_m": [
+        [
+          12.25,
+          27.75
+        ],
+        [
+          122,
+          155.25
+        ]
+      ],
+      "links": [
+        {
+          "gap_s_m": [
+            27.75,
+            122
+          ],
+          "length_m": 94.25,
+          "outer_capped_trial_s_m": [
+            12.25,
+            155.25
+          ],
+          "chainage_holds_in_trial": [
+            [
+              38.983,
+              42.983
+            ],
+            [
+              62.21,
+              66.21
+            ],
+            [
+              76.874,
+              95.945
+            ],
+            [
+              113.188,
+              117.188
+            ]
+          ],
+          "layouts": {
+            "asphalt_only": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "E06": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 29.146563
+                },
+                "K3-07": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 25.812178
+                },
+                "K3-18": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 28.574983
+                },
+                "W3-10": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 20.381137
+                },
+                "W6-B24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 15.21877
+                },
+                "W6-B27": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.448092
+                },
+                "X71-004": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-018": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-037": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-056": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC04:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 84.181715
+                },
+                "PC18:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 95.876273
+                },
+                "PC34:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 95.979971
+                },
+                "PC50:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 84.91256
+                },
+                "J21": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 107.789069
+                }
+              }
+            },
+            "dual_walk": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "E06": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 43.599122
+                },
+                "K3-07": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 86.416996
+                },
+                "K3-18": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 50.266466
+                },
+                "W3-10": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 71.040007
+                },
+                "B27": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 0.302638
+                },
+                "ACC-B24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 3.668444
+                },
+                "ACC-B27": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 3.918942
+                },
+                "W6-B24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 28.880548
+                },
+                "W6-B27": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 13.359973
+                },
+                "P72-W": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 1.228368
+                },
+                "X71-004": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-018": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-037": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-056": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC04:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 144.763251
+                },
+                "PC18:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 158.568238
+                },
+                "PC34:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 158.537578
+                },
+                "PC50:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 145.341414
+                },
+                "J21": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 173.402043
+                }
+              }
+            },
+            "left_walk": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "E06": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 33.744321
+                },
+                "K3-07": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 59.853859
+                },
+                "K3-18": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 42.715447
+                },
+                "W3-10": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 55.355876
+                },
+                "B27": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 0.302638
+                },
+                "ACC-B24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 0.251028
+                },
+                "ACC-B27": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 3.918942
+                },
+                "W6-B24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 25.791183
+                },
+                "W6-B27": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 13.359973
+                },
+                "X71-004": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-018": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-037": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-056": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC04:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 124.520563
+                },
+                "PC18:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 137.765062
+                },
+                "PC34:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 137.789167
+                },
+                "PC50:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 124.492683
+                },
+                "J21": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 148.762004
+                }
+              }
+            },
+            "right_walk": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "E06": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 43.599122
+                },
+                "K3-07": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 67.194928
+                },
+                "K3-18": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 42.902668
+                },
+                "W3-10": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 42.83425
+                },
+                "ACC-B24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 3.668444
+                },
+                "ACC-B27": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 0.441264
+                },
+                "W6-B24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 22.115146
+                },
+                "W6-B27": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 6.96387
+                },
+                "P72-W": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 1.228368
+                },
+                "X71-004": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-018": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-037": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "X71-056": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC04:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 124.298893
+                },
+                "PC18:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 137.803191
+                },
+                "PC34:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 137.823272
+                },
+                "PC50:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 125.633021
+                },
+                "J21": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 155.446049
+                }
+              }
+            }
+          },
+          "plan_clear_layouts": [],
+          "qualifies_for_native_trial": false
+        }
+      ],
+      "no_existing_pair": false
+    },
+    "E06": {
+      "current_preview_spans_s_m": [
+        [
+          9.75,
+          36.5
+        ]
+      ],
+      "links": [],
+      "no_existing_pair": true
+    },
+    "R401": {
+      "current_preview_spans_s_m": [
+        [
+          123.75,
+          203.25
+        ],
+        [
+          220.25,
+          231.75
+        ],
+        [
+          271.25,
+          318.75
+        ],
+        [
+          412.5,
+          452.75
+        ]
+      ],
+      "links": [
+        {
+          "gap_s_m": [
+            203.25,
+            220.25
+          ],
+          "length_m": 17.0,
+          "outer_capped_trial_s_m": [
+            123.75,
+            231.75
+          ],
+          "chainage_holds_in_trial": [
+            [
+              209.33,
+              213.33
+            ]
+          ],
+          "layouts": {
+            "asphalt_only": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "K5-03": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 26.300011
+                },
+                "X71-044": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC41:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 88.323858
+                }
+              }
+            },
+            "dual_walk": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "K5-03": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 47.794769
+                },
+                "X71-044": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC41:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 148.935552
+                }
+              }
+            },
+            "left_walk": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "K5-03": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 39.347966
+                },
+                "X71-044": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC41:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 128.569293
+                }
+              }
+            },
+            "right_walk": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "K5-03": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 41.550897
+                },
+                "X71-044": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC41:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 128.56998
+                }
+              }
+            }
+          },
+          "plan_clear_layouts": [],
+          "qualifies_for_native_trial": false
+        },
+        {
+          "gap_s_m": [
+            231.75,
+            271.25
+          ],
+          "length_m": 39.5,
+          "outer_capped_trial_s_m": [
+            220.25,
+            318.75
+          ],
+          "chainage_holds_in_trial": [
+            [
+              234.894,
+              250.894
+            ]
+          ],
+          "layouts": {
+            "asphalt_only": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "R403": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 46.343383
+                },
+                "J23": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 112.477595
+                }
+              }
+            },
+            "dual_walk": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "R403": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 65.469844
+                },
+                "W402": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 19.767705
+                },
+                "J23": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 177.153554
+                }
+              }
+            },
+            "left_walk": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "R403": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 52.426328
+                },
+                "W402": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 0.353153
+                },
+                "J23": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 154.791229
+                }
+              }
+            },
+            "right_walk": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "R403": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 65.469844
+                },
+                "W402": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 19.767705
+                },
+                "J23": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 157.665197
+                }
+              }
+            }
+          },
+          "plan_clear_layouts": [],
+          "qualifies_for_native_trial": false
+        },
+        {
+          "gap_s_m": [
+            318.75,
+            412.5
+          ],
+          "length_m": 93.75,
+          "outer_capped_trial_s_m": [
+            271.25,
+            452.75
+          ],
+          "chainage_holds_in_trial": [
+            [
+              326.169,
+              342.169
+            ],
+            [
+              372.169,
+              391.169
+            ]
+          ],
+          "layouts": {
+            "asphalt_only": {
+              "whole_ribbon_is_valid": true,
+              "unresolved_local_intervals_s_m": [],
+              "protected_conflicts": {
+                "R404": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 41.764861
+                },
+                "R405": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 86.292871
+                },
+                "W402": {
+                  "clearance_m": 0.131616,
+                  "overlap_m2": 0.0
+                },
+                "K5-08": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 25.550632
+                },
+                "X71-049": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC46:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 87.620906
+                },
+                "J24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 111.812264
+                },
+                "J25": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 112.561161
+                }
+              }
+            },
+            "dual_walk": {
+              "whole_ribbon_is_valid": false,
+              "unresolved_local_intervals_s_m": [
+                [
+                  404.521277,
+                  405.518617
+                ],
+                [
+                  409.507979,
+                  410.505319
+                ]
+              ],
+              "protected_conflicts": {
+                "R404": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 60.431604
+                },
+                "R405": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 133.956901
+                },
+                "W402": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 16.405315
+                },
+                "L4-10": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 0.66131
+                },
+                "K5-08": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 43.821091
+                },
+                "X71-049": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC46:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 148.19656
+                },
+                "J24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 175.985595
+                },
+                "J25": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 177.300019
+                }
+              }
+            },
+            "left_walk": {
+              "whole_ribbon_is_valid": false,
+              "unresolved_local_intervals_s_m": [
+                [
+                  409.507979,
+                  410.505319
+                ]
+              ],
+              "protected_conflicts": {
+                "R404": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 60.431604
+                },
+                "R405": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 133.956901
+                },
+                "W402": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 1.244961
+                },
+                "K5-08": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 37.590966
+                },
+                "X71-049": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC46:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 127.829092
+                },
+                "J24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 159.545759
+                },
+                "J25": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 155.737604
+                }
+              }
+            },
+            "right_walk": {
+              "whole_ribbon_is_valid": false,
+              "unresolved_local_intervals_s_m": [
+                [
+                  404.521277,
+                  405.518617
+                ],
+                [
+                  409.507979,
+                  410.505319
+                ]
+              ],
+              "protected_conflicts": {
+                "R404": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 47.710465
+                },
+                "R405": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 102.715158
+                },
+                "W402": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 16.405315
+                },
+                "L4-10": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 0.66131
+                },
+                "K5-08": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 37.590901
+                },
+                "X71-049": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 2.266156
+                },
+                "PC46:1": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 127.840773
+                },
+                "J24": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 150.924198
+                },
+                "J25": {
+                  "clearance_m": 0.0,
+                  "overlap_m2": 156.96782
+                }
+              }
+            }
+          },
+          "plan_clear_layouts": [],
+          "qualifies_for_native_trial": false
+        }
+      ],
+      "no_existing_pair": false
+    }
+  },
+  "limits": "Fictional game map; no road, cap, traffic flag, crossing or mileage changed. Reservation areas measure the gap; hold chainages cover the proposed outer fixture including terminal feathers."
+}

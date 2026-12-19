@@ -1,0 +1,70 @@
+{
+  "native": {
+    "bidirectional_cap_rays": 36,
+    "checks": 71523,
+    "exterior_columns": 20159,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 16191.0,
+    "last": [],
+    "max_exterior_drift_mm": 0.0147819519042969,
+    "max_floor_delta_mm": 1.75620396329224,
+    "n01_seams": {
+      "delta_mm": 0.0,
+      "shared_vertices": 1950
+    },
+    "retained_shapes": 640
+  },
+  "footprint": {
+    "formation_m2": 1393.3642136737121,
+    "asphalt_m2": 816.0002219898785,
+    "caps": 2,
+    "protected_footprints": 774,
+    "nearest_m": {
+      "L-N01-05": 0.5645794603212224,
+      "J02": 0.6390237672608425,
+      "L-N01-06": 0.826583966431525,
+      "L-N01-04": 0.8279430099944808,
+      "L-N01-07": 0.9504507018980902,
+      "L-N01-03": 3.8101870564339193,
+      "N05": 5.684465408325199,
+      "L-N05-01": 8.691678261182894,
+      "K7-01": 8.789385986327744,
+      "WST03": 10.677738080247062,
+      "B13": 10.844269303758253,
+      "H06": 12.156280517578011
+    },
+    "below_040m": [],
+    "crossing_junction_clearances_m": {
+      "J02": 0.6390237672608425,
+      "PC38-0": 19.015925757957493,
+      "J03": 22.173120270527157,
+      "PC43-0": 42.652212853338646,
+      "PC10-0": 45.25388776308725,
+      "J01": 47.134440607479945,
+      "J04": 51.40575179813887
+    }
+  },
+  "old_approach_regression": {
+    "bidirectional_cap_rays": 36,
+    "checks": 20680,
+    "exterior_columns": 8630,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 3645.0,
+    "last": [],
+    "max_exterior_drift_mm": 0.00715255737304688,
+    "max_floor_delta_mm": 1.32554719816114,
+    "n01_seams": {
+      "delta_mm": 0.0,
+      "shared_vertices": 426
+    },
+    "retained_shapes": 640
+  },
+  "complete_brake_crossings": [
+    18,
+    18,
+    18
+  ],
+  "all_terminal_rays_pass": true
+}

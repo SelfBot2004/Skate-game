@@ -16,6 +16,62 @@ The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
+## Road-link batch: west freight spine and E02
+
+This batch [inventories all 24 same-road gaps](docs/breakwater-docks/R7.1/ROAD_LINK_BATCH.md)
+against the unchanged 36-span staging ledger. It is not a release or a
+cross-junction opening. The [arterial screen](docs/breakwater-docks/qa/arterial-link-screen.json)
+rejects direct welds at the four existing R401/E05 gaps, and the
+[district screen](docs/breakwater-docks/qa/DISTRICT_LINK_SCREEN.md) includes
+the native N04 workshop-access rejection plus the approximately 100 mm
+N02 portal height mismatch. The separate
+[junction/crossing audit](docs/breakwater-docks/qa/JUNCTION_CROSSING_DEPENDENCIES.md)
+covers 25 held junctions and 52 crossing sites without opening any.
+
+### Newly connected in opt-in trial scenes
+
+| Road | Original gaps filled | Continuous test road | Route carried forward |
+|---|---|---|---|
+| N01 | s102.25–107.50, s129.25–136.50, s162.00–167.75 (18.25 m) | s80.50–192.50 (112 m) | 7.3 m asphalt and both kerbs; alternating temporary lamp-side shoulders, not a continuous footway |
+| E02 | s79.00–96.00 (17.00 m) | s52.00–145.00 (93 m) | 7.3 m asphalt and both 1.8 m walks, realigned locally around WST15 |
+
+All four original N01 previews and the two original E02 sections
+remain available; existing outer closures and reservations stay in place.
+The earlier 5.25 m N08 link is separate from these four new fills.
+No scene here is wired into the Android or default game.
+
+**N01:** See the [native gate and footprint](docs/breakwater-docks/qa/n01-join-trial-native.json)
+and [unaltered stock-rider results](docs/breakwater-docks/qa/n01-join-trial-stock.json).
+71,523 assertions, 1,950 exact shared vertices, 774 reserve footprints,
+0.565 m nearest lamp clearance. All 18 full traversals crossed all three
+former gaps in both directions and all 30 stops completed, with no missed
+wheel rays. Strict stock: **17/48**; 293 contact flags including 88 across
+the three former gaps (1, 60 and 27). Not ride-ready.
+
+**E02:** See [trial setup and measurements](examples/breakwater_r74/E02_WST15_JOIN_TRIAL.md).
+43,594 assertions and 773 reserve footprints; WST15 stays 1.267 m clear.
+All 18 full traversals and all 30 stops completed, with no missed wheel
+rays. Strict stock: **25/48**, with 272 same-pavement contact flags (57 in
+the former gap), so neither link is approved for the playable build.
+
+For N01, run from the repository root:
+```sh
+R401_NATIVE_FOOTPRINT=/tmp/n01-join-native.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . -s tests/r401_central_recovered_gate.gd -- --n01-join
+/usr/bin/python3 tools/breakwater_qa/e03_west_footprint.py \
+  /tmp/n01-join-native.json docs/breakwater-docks/R7.1 --n01-join
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74N01JoinTrialQA.tscn \
+  r401_central_center_at r401_central_right_at N01JoinTrialCarriageway/Collision \
+  r401_central_terminal_guard 80.5 192.5 3.65 --unbraked-hold --full-span-time
+```
+
+The 112 m run extends only the test time allowance. Rider thresholds,
+collision behavior and defaults have not been changed. A stock-rider
+gate exit on retained contact flags does not invalidate the independent
+native geometry passes or waive the flags.
+
 ## Continue here
 
 1. Stage only source-valid road sections against the ledger and surveyed reserves. R401 Central and E03 Central now have independent capped fixtures; neither is an accepted connection.

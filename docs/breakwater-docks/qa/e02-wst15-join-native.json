@@ -1,0 +1,203 @@
+{
+  "e03_held_gaps": [
+    {
+      "gap_s": [
+        69.75,
+        89.5
+      ],
+      "held_sections": [
+        [
+          71.593,
+          87.593
+        ]
+      ],
+      "asphalt_overlap_m2": {
+        "E05": 43.274249,
+        "J19": 108.272614
+      }
+    },
+    {
+      "gap_s": [
+        123.25,
+        140.25
+      ],
+      "held_sections": [
+        [
+          130.519,
+          137.8
+        ]
+      ],
+      "asphalt_overlap_m2": {
+        "K3-08": 24.620214,
+        "PC05:1": 73.434244,
+        "PC33:1": 84.337287,
+        "W3-09": 18.281712,
+        "X71-005": 2.266156,
+        "X71-036": 2.266156
+      }
+    },
+    {
+      "gap_s": [
+        176.5,
+        198.75
+      ],
+      "held_sections": [
+        [
+          180.203,
+          196.203
+        ]
+      ],
+      "asphalt_overlap_m2": {
+        "E06": 30.780096,
+        "J20": 108.157132
+      }
+    }
+  ],
+  "e02_alignment_plan": {
+    "held_historic_gap_s": [
+      79,
+      96
+    ],
+    "raw_gap_asphalt_clearance_m": 0.019263,
+    "raw_formation_valid": false,
+    "local_alignment_change_s": [
+      59,
+      119
+    ],
+    "maximum_actual_alignment_shift_m": 5.164128,
+    "curve_metrics": {
+      "max_heading_deflection_deg": 22.20891,
+      "min_local_radius_m": 15.56443
+    },
+    "nearest_m": {
+      "E03": 1.03869,
+      "WST15": 1.267145,
+      "ENV-RT15": 1.534325,
+      "E05": 1.620824,
+      "RT15-actual": 1.624325,
+      "J17": 1.687641,
+      "B24": 3.470906,
+      "RT15-access": 5.049745
+    },
+    "passes_plan": true
+  },
+  "e02_native_trial": {
+    "formation_m2": 1179.1361622390355,
+    "asphalt_m2": 669.2676006204706,
+    "caps": 2,
+    "minimum_clearances_m": {
+      "E03": 1.038615,
+      "WST15": 1.26715,
+      "ENV-RT15": 1.534352,
+      "E05": 1.620814,
+      "RT15-actual": 1.624352,
+      "J17": 1.68764,
+      "B24": 3.472181,
+      "RT15-access": 5.049811,
+      "W6-B22": 5.525776,
+      "ACC-B22": 6.001715,
+      "ENV-RT24": 6.22766,
+      "RT24-actual": 6.317555
+    },
+    "audited_footprints": 773,
+    "below_040m": [],
+    "passes": true
+  },
+  "native_geometry": {
+    "checks": 43594,
+    "failures": 0,
+    "first": [],
+    "floor_rays": 14310,
+    "max_floor_delta_mm": 1.89458816731998,
+    "retained_shapes": 530,
+    "wst15_drift_mm": 0.00143051147460938
+  },
+  "initial_outer_tessellation_negative_control": {
+    "checks": 43594,
+    "failures": 25,
+    "first": [
+      [
+        "native floor height",
+        51.16,
+        -5.88,
+        0.00936188390347598
+      ],
+      [
+        "native floor height",
+        51.26,
+        -5.88,
+        0.0140467156305322
+      ],
+      [
+        "native floor height",
+        51.36,
+        -5.88,
+        0.0103898179552074
+      ],
+      [
+        "native floor height",
+        51.76,
+        -5.25,
+        0.00641158860803953
+      ],
+      [
+        "native floor height",
+        51.76,
+        -4.1,
+        0.00470012843481532
+      ],
+      [
+        "native floor height",
+        51.76,
+        3.6,
+        0.00459010922146591
+      ],
+      [
+        "native floor height",
+        51.86,
+        -5.25,
+        0.0058841402896887
+      ],
+      [
+        "native floor height",
+        51.86,
+        -4.1,
+        0.00502342639183728
+      ],
+      [
+        "native floor height",
+        145.16,
+        -5.88,
+        0.00959072742218757
+      ],
+      [
+        "native floor height",
+        145.16,
+        -5.25,
+        0.00516275777187891
+      ],
+      [
+        "native floor height",
+        145.16,
+        -4.1,
+        0.00468425046283943
+      ],
+      [
+        "native floor height",
+        145.16,
+        3.6,
+        0.00654759227105325
+      ]
+    ],
+    "floor_rays": 14310,
+    "max_floor_delta_mm": 14.0467156305322,
+    "retained_shapes": 530,
+    "wst15_drift_mm": 0.00143051147460938
+  },
+  "original_terrain_regression": {
+    "checks": 26951,
+    "passed": 26951,
+    "control_floors": 4611,
+    "worst_sampler_drift_mm": 0.559
+  }
+}

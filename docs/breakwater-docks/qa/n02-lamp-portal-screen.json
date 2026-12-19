@@ -1,0 +1,188 @@
+{
+  "status": "READ_ONLY_NATIVE_PORTAL_SCREEN_BOTH_ORIGINAL_INNER_CAPS_STAY",
+  "hard_gap_s": [
+    280.0,
+    288.0
+  ],
+  "native_feather_to_feather_bracket_s": [
+    281.25,
+    286.75
+  ],
+  "all_original_cap_stations_s": {
+    "N02EastEastEndStop": 344.84,
+    "N02EastWestEndStop": 288.16,
+    "N02P75EastJ05Hold": 263.16,
+    "N02P75EastOuterHold": 279.84,
+    "N02P75WestJ05Hold": 238.84,
+    "N02P75WestOuterHold": 220.16
+  },
+  "sampled_columns": 144,
+  "proposed_lamp_side_min_formation_half_width_m": 4.8,
+  "screens": {
+    "normal_full_width": {
+      "projected_area_m2": 68.8584778,
+      "lamp_clearance_m": 0.0,
+      "clipped_projected_area_m2": 68.8584778,
+      "clipped_overlap_m2": {
+        "n02_east": 0.0,
+        "p75_east": 0.0
+      },
+      "clipped_clearance_passes": false,
+      "clipped_portal_edge_m": {
+        "n02_east": 12.51999,
+        "p75_east": 12.51999
+      },
+      "old_mesh_owner_overlap_m2": {
+        "n02_east": 0.0,
+        "p75_east": 0.0
+      },
+      "native_cap_clearance_m": {
+        "N02EastEastEndStop": 57.7174204,
+        "N02EastWestEndStop": 1.3199832,
+        "N02P75EastJ05Hold": 18.0007864,
+        "N02P75EastOuterHold": 1.3192144,
+        "N02P75WestJ05Hold": 42.0616674,
+        "N02P75WestOuterHold": 60.7379482
+      }
+    },
+    "lamp_side_apron": {
+      "projected_area_m2": 65.2082824,
+      "lamp_clearance_m": 0.4629746,
+      "clipped_projected_area_m2": 65.2082824,
+      "clipped_overlap_m2": {
+        "n02_east": 0.0,
+        "p75_east": 0.0
+      },
+      "clipped_clearance_passes": true,
+      "clipped_portal_edge_m": {
+        "n02_east": 12.51999,
+        "p75_east": 12.51999
+      },
+      "old_mesh_owner_overlap_m2": {
+        "n02_east": 0.0,
+        "p75_east": 0.0
+      },
+      "native_cap_clearance_m": {
+        "N02EastEastEndStop": 57.7174204,
+        "N02EastWestEndStop": 1.3199832,
+        "N02P75EastJ05Hold": 18.0007864,
+        "N02P75EastOuterHold": 1.3192144,
+        "N02P75WestJ05Hold": 42.0616674,
+        "N02P75WestOuterHold": 60.7379482
+      }
+    }
+  },
+  "existing_portal_floor_vs_unbroken_road": {
+    "281.24": [
+      {
+        "u_m": -3.65,
+        "owner": "P75RoadEastTieInCaps",
+        "sample_minus_full_road_mm": 98.5131
+      },
+      {
+        "u_m": -1.8,
+        "owner": "P75RoadEastTieInCaps",
+        "sample_minus_full_road_mm": 47.81929
+      },
+      {
+        "u_m": 0.0,
+        "owner": "P75RoadEastTieInCaps",
+        "sample_minus_full_road_mm": 1.2579
+      },
+      {
+        "u_m": 1.8,
+        "owner": "P75RoadEastTieInCaps",
+        "sample_minus_full_road_mm": 21.81116
+      },
+      {
+        "u_m": 3.65,
+        "owner": "P75RoadEastTieInCaps",
+        "sample_minus_full_road_mm": 47.60405
+      }
+    ],
+    "286.76": [
+      {
+        "u_m": -3.65,
+        "owner": "N02EastTieInCaps",
+        "sample_minus_full_road_mm": 99.87013
+      },
+      {
+        "u_m": -1.8,
+        "owner": "N02EastTieInCaps",
+        "sample_minus_full_road_mm": 48.42387
+      },
+      {
+        "u_m": 0.0,
+        "owner": "N02EastTieInCaps",
+        "sample_minus_full_road_mm": 1.7571
+      },
+      {
+        "u_m": 1.8,
+        "owner": "N02EastTieInCaps",
+        "sample_minus_full_road_mm": 21.76629
+      },
+      {
+        "u_m": 3.65,
+        "owner": "N02EastTieInCaps",
+        "sample_minus_full_road_mm": 54.50718
+      }
+    ],
+    "281.26": [
+      {
+        "u_m": -3.65,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 98.92956
+      },
+      {
+        "u_m": -1.8,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 48.03023
+      },
+      {
+        "u_m": 0.0,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 1.26714
+      },
+      {
+        "u_m": 1.8,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 21.77129
+      },
+      {
+        "u_m": 3.65,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 47.7945
+      }
+    ],
+    "286.74": [
+      {
+        "u_m": -3.65,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 100.27374
+      },
+      {
+        "u_m": -1.8,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 48.48702
+      },
+      {
+        "u_m": 0.0,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 1.76685
+      },
+      {
+        "u_m": 1.8,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 21.8652
+      },
+      {
+        "u_m": 3.65,
+        "owner": "R74Terrain",
+        "sample_minus_full_road_mm": 54.75248
+      }
+    ]
+  },
+  "max_hard_road_profile_mismatch_at_retained_feather_mm": 99.87013,
+  "flat_hard_splice_preserves_native_portal_level": false,
+  "limit": "OGR footprints compare the unused 5.5 m between old feathers; a road-grade connector across the full 8 m hard gap must replace the inner feathers and use one terrain owner. No native geometry or access changed."
+}

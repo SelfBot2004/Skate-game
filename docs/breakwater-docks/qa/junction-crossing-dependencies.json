@@ -1,0 +1,4362 @@
+{
+  "status": "NO_OPENING_OR_PAVEMENT_APPROVAL",
+  "junctions": 25,
+  "crossing_sites": 52,
+  "crossing_source_records": 58,
+  "contact_counts": {
+    "adjacent_reserves_distinct_roads": 9,
+    "junction_and_crossing_on_common_road": 18,
+    "same_road_crossing_cluster": 11,
+    "same_road_junction_cluster": 1
+  },
+  "plan_screen": {
+    "survey_step_m": 0.1,
+    "junction_buffer_m": 8.0,
+    "crossing_ribbon_buffer_m": 6.0
+  },
+  "same_road_joint_design_groups": [
+    [
+      "J03",
+      "PC42"
+    ],
+    [
+      "J04",
+      "PC10",
+      "PC43"
+    ],
+    [
+      "J05",
+      "PC20",
+      "PC30"
+    ],
+    [
+      "J06",
+      "J15",
+      "PC15"
+    ],
+    [
+      "J07",
+      "J18",
+      "PC03",
+      "PC35"
+    ],
+    [
+      "J10",
+      "PC21"
+    ],
+    [
+      "J12",
+      "PC48"
+    ],
+    [
+      "J13",
+      "PC51"
+    ],
+    [
+      "J14",
+      "PC07"
+    ],
+    [
+      "J21",
+      "PC34"
+    ],
+    [
+      "J22",
+      "PC36",
+      "PC40"
+    ],
+    [
+      "J24",
+      "PC46",
+      "PC52"
+    ],
+    [
+      "PC01",
+      "PC28"
+    ],
+    [
+      "PC05",
+      "PC33"
+    ],
+    [
+      "PC06",
+      "PC32"
+    ],
+    [
+      "PC16",
+      "PC17"
+    ],
+    [
+      "PC19",
+      "PC29"
+    ],
+    [
+      "PC22",
+      "PC25"
+    ],
+    [
+      "PC44",
+      "PC45"
+    ]
+  ],
+  "additional_spatial_coordination_links": [
+    {
+      "a": "J04",
+      "b": "PC08",
+      "common_roads": [],
+      "kind": "adjacent_reserves_distinct_roads",
+      "reserve_overlap_m2": 7.038
+    },
+    {
+      "a": "J06",
+      "b": "PC15",
+      "common_roads": [],
+      "kind": "adjacent_reserves_distinct_roads",
+      "reserve_overlap_m2": 25.1626
+    },
+    {
+      "a": "PC08",
+      "b": "PC10",
+      "common_roads": [],
+      "kind": "adjacent_reserves_distinct_roads",
+      "reserve_overlap_m2": 42.2791
+    },
+    {
+      "a": "PC08",
+      "b": "PC43",
+      "common_roads": [],
+      "kind": "adjacent_reserves_distinct_roads",
+      "reserve_overlap_m2": 37.4275
+    },
+    {
+      "a": "PC12",
+      "b": "PC13",
+      "common_roads": [],
+      "kind": "adjacent_reserves_distinct_roads",
+      "reserve_overlap_m2": 69.7795
+    },
+    {
+      "a": "PC15",
+      "b": "PC16",
+      "common_roads": [],
+      "kind": "adjacent_reserves_distinct_roads",
+      "reserve_overlap_m2": 32.1385
+    },
+    {
+      "a": "PC15",
+      "b": "PC17",
+      "common_roads": [],
+      "kind": "adjacent_reserves_distinct_roads",
+      "reserve_overlap_m2": 3.0883
+    },
+    {
+      "a": "PC16",
+      "b": "PC29",
+      "common_roads": [],
+      "kind": "adjacent_reserves_distinct_roads",
+      "reserve_overlap_m2": 5.3183
+    },
+    {
+      "a": "PC17",
+      "b": "PC29",
+      "common_roads": [],
+      "kind": "adjacent_reserves_distinct_roads",
+      "reserve_overlap_m2": 6.0906
+    }
+  ],
+  "isolated_among_all_held_sites": [
+    "J01",
+    "J02",
+    "J08",
+    "J09",
+    "J11",
+    "J16",
+    "J17",
+    "J19",
+    "J20",
+    "J23",
+    "J25",
+    "PC02",
+    "PC04",
+    "PC09",
+    "PC11",
+    "PC14",
+    "PC18",
+    "PC23",
+    "PC24",
+    "PC26",
+    "PC27",
+    "PC31",
+    "PC37",
+    "PC38",
+    "PC39",
+    "PC41",
+    "PC47",
+    "PC49",
+    "PC50"
+  ],
+  "strongest_same_road_pairs": [
+    {
+      "a": "PC06",
+      "b": "PC32",
+      "common_roads": [
+        "E01"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 181.906
+    },
+    {
+      "a": "PC20",
+      "b": "PC30",
+      "common_roads": [
+        "N04"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 152.7179
+    },
+    {
+      "a": "PC05",
+      "b": "PC33",
+      "common_roads": [
+        "E03"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 144.0718
+    },
+    {
+      "a": "PC10",
+      "b": "PC43",
+      "common_roads": [
+        "N01"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 143.1186
+    },
+    {
+      "a": "PC03",
+      "b": "PC35",
+      "common_roads": [
+        "E02"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 143.1017
+    },
+    {
+      "a": "PC36",
+      "b": "PC40",
+      "common_roads": [
+        "R402"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 140.8007
+    },
+    {
+      "a": "J12",
+      "b": "PC48",
+      "common_roads": [
+        "N05"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 115.17
+    },
+    {
+      "a": "PC01",
+      "b": "PC28",
+      "common_roads": [
+        "N05"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 110.6029
+    },
+    {
+      "a": "PC16",
+      "b": "PC17",
+      "common_roads": [
+        "E03"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 100.7171
+    },
+    {
+      "a": "J06",
+      "b": "J15",
+      "common_roads": [
+        "N02"
+      ],
+      "kind": "same_road_junction_cluster",
+      "reserve_overlap_m2": 92.2823
+    },
+    {
+      "a": "J13",
+      "b": "PC51",
+      "common_roads": [
+        "N11"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 89.5044
+    },
+    {
+      "a": "J22",
+      "b": "PC36",
+      "common_roads": [
+        "R402"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 78.9769
+    },
+    {
+      "a": "J04",
+      "b": "PC10",
+      "common_roads": [
+        "N01"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 75.771
+    },
+    {
+      "a": "J14",
+      "b": "PC07",
+      "common_roads": [
+        "N07"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 63.4306
+    },
+    {
+      "a": "J07",
+      "b": "PC35",
+      "common_roads": [
+        "E02"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 63.0962
+    },
+    {
+      "a": "J21",
+      "b": "PC34",
+      "common_roads": [
+        "E05"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 58.6319
+    },
+    {
+      "a": "J24",
+      "b": "PC46",
+      "common_roads": [
+        "R401"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 51.0458
+    },
+    {
+      "a": "J22",
+      "b": "PC40",
+      "common_roads": [
+        "R402"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 36.4083
+    },
+    {
+      "a": "J04",
+      "b": "PC43",
+      "common_roads": [
+        "N01"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 33.8689
+    },
+    {
+      "a": "J05",
+      "b": "PC20",
+      "common_roads": [
+        "N04"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 29.9105
+    },
+    {
+      "a": "PC44",
+      "b": "PC45",
+      "common_roads": [
+        "R405"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 25.5326
+    },
+    {
+      "a": "PC22",
+      "b": "PC25",
+      "common_roads": [
+        "N03"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 23.8671
+    },
+    {
+      "a": "J07",
+      "b": "PC03",
+      "common_roads": [
+        "E02"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 23.4918
+    },
+    {
+      "a": "J10",
+      "b": "PC21",
+      "common_roads": [
+        "N03"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 23.0327
+    },
+    {
+      "a": "J18",
+      "b": "PC03",
+      "common_roads": [
+        "E02"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 21.5739
+    },
+    {
+      "a": "J15",
+      "b": "PC15",
+      "common_roads": [
+        "N06"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 14.8999
+    },
+    {
+      "a": "J24",
+      "b": "PC52",
+      "common_roads": [
+        "R404"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 11.6139
+    },
+    {
+      "a": "J03",
+      "b": "PC42",
+      "common_roads": [
+        "R403"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 10.119
+    },
+    {
+      "a": "J05",
+      "b": "PC30",
+      "common_roads": [
+        "N04"
+      ],
+      "kind": "junction_and_crossing_on_common_road",
+      "reserve_overlap_m2": 5.2161
+    },
+    {
+      "a": "PC19",
+      "b": "PC29",
+      "common_roads": [
+        "N02"
+      ],
+      "kind": "same_road_crossing_cluster",
+      "reserve_overlap_m2": 0.0174
+    }
+  ],
+  "held_records": {
+    "J01": {
+      "roads": [
+        "N01",
+        "R401"
+      ],
+      "approaches": {
+        "N01": {
+          "projected_station_m": 23.6778,
+          "lateral_offset_m": 0.0505,
+          "projected_nominal_level_m": 1.0023,
+          "authored_hold_including_point": [
+            [
+              11.673,
+              35.673
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 44.827
+        },
+        "R401": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 3.9457,
+          "projected_nominal_level_m": 1.004,
+          "authored_hold_including_point": [
+            [
+              0,
+              12
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 111.75
+        }
+      },
+      "positive_site_overlap_count": 2,
+      "site_overlaps": [
+        {
+          "id": "W6-B01",
+          "layer": "paths",
+          "reserve_overlap_m2": 25.4298
+        },
+        {
+          "id": "W6-GATE",
+          "layer": "paths",
+          "reserve_overlap_m2": 0.7176
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J02": {
+      "roads": [
+        "N01",
+        "N05"
+      ],
+      "approaches": {
+        "N01": {
+          "projected_station_m": 70.615,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.9698,
+          "authored_hold_including_point": [
+            [
+              62.615,
+              78.615
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 1.885
+        },
+        "N05": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.97,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 47.75
+        }
+      },
+      "positive_site_overlap_count": 1,
+      "site_overlaps": [
+        {
+          "id": "L-N01-03",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.1888
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J03": {
+      "roads": [
+        "N01",
+        "N06",
+        "R403"
+      ],
+      "approaches": {
+        "N01": {
+          "projected_station_m": 224.3878,
+          "lateral_offset_m": 0.1344,
+          "projected_nominal_level_m": 0.939,
+          "authored_hold_including_point": [
+            [
+              212.38,
+              236.38
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 19.88,
+          "metres_to_higher_staging": null
+        },
+        "N06": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.939,
+          "authored_hold_including_point": [
+            [
+              0,
+              12
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        },
+        "R403": {
+          "projected_station_m": 54.251,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.939,
+          "authored_hold_including_point": [
+            [
+              39.153,
+              54.251
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 1,
+      "site_overlaps": [
+        {
+          "id": "L-N01-08",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J04": {
+      "roads": [
+        "N01",
+        "N02",
+        "N03"
+      ],
+      "approaches": {
+        "N01": {
+          "projected_station_m": 258.294,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.922,
+          "authored_hold_including_point": [
+            [
+              246,
+              258.294
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 53.5,
+          "metres_to_higher_staging": null
+        },
+        "N02": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.922,
+          "authored_hold_including_point": [
+            [
+              0,
+              8
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 67
+        },
+        "N03": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.922,
+          "authored_hold_including_point": [
+            [
+              0,
+              8
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 34
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "K3-14",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 20.3817
+        },
+        {
+          "id": "X71-010",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.1665
+        },
+        {
+          "id": "K3-13",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 2.0885
+        },
+        {
+          "id": "K5-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 1.3993
+        },
+        {
+          "id": "K3-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 1.3917
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J05": {
+      "roads": [
+        "N02",
+        "N04"
+      ],
+      "approaches": {
+        "N02": {
+          "projected_station_m": 249.6991,
+          "lateral_offset_m": 0.0063,
+          "projected_nominal_level_m": 0.2277,
+          "authored_hold_including_point": [
+            [
+              241.699,
+              257.699
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 2.699,
+          "metres_to_higher_staging": 5.301
+        },
+        "N04": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.229,
+          "authored_hold_including_point": [
+            [
+              0,
+              8
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 9
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "P75-D",
+          "layer": "parking_access",
+          "reserve_overlap_m2": 42.219
+        },
+        {
+          "id": "P75",
+          "layer": "parking",
+          "reserve_overlap_m2": 11.7814
+        },
+        {
+          "id": "L-N02-09",
+          "layer": "lighting",
+          "reserve_overlap_m2": 0.4964
+        },
+        {
+          "id": "P73",
+          "layer": "parking",
+          "reserve_overlap_m2": 0.1098
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J06": {
+      "roads": [
+        "N02",
+        "N08"
+      ],
+      "approaches": {
+        "N02": {
+          "projected_station_m": 159.6217,
+          "lateral_offset_m": 0.0005,
+          "projected_nominal_level_m": 0.6371,
+          "authored_hold_including_point": [
+            [
+              147.621,
+              178.644
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 11.621,
+          "metres_to_higher_staging": 41.356
+        },
+        "N08": {
+          "projected_station_m": 0.4292,
+          "lateral_offset_m": 0.0001,
+          "projected_nominal_level_m": 0.6364,
+          "authored_hold_including_point": [
+            [
+              0,
+              12.429
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 5.321
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "N06",
+          "layer": "roads",
+          "reserve_overlap_m2": 33.5887
+        },
+        {
+          "id": "E03",
+          "layer": "roads",
+          "reserve_overlap_m2": 25.4567
+        },
+        {
+          "id": "K3-16",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 2.2047
+        },
+        {
+          "id": "L-N02-06",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J07": {
+      "roads": [
+        "E02",
+        "N02"
+      ],
+      "approaches": {
+        "E02": {
+          "projected_station_m": 184.152,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.0,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 39.152,
+          "metres_to_higher_staging": null
+        },
+        "N02": {
+          "projected_station_m": 394.01,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.0,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 49.01,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "K3-20",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 66.5018
+        },
+        {
+          "id": "W3-10",
+          "layer": "paths",
+          "reserve_overlap_m2": 5.9861
+        },
+        {
+          "id": "X71-038",
+          "layer": "crossings",
+          "reserve_overlap_m2": 0.8481
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J08": {
+      "roads": [
+        "N03",
+        "N04",
+        "N12"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 411.9346,
+          "lateral_offset_m": 0.2226,
+          "projected_nominal_level_m": 0.1324,
+          "authored_hold_including_point": [
+            [
+              399.939,
+              423.939
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 15.939,
+          "metres_to_higher_staging": 5.061
+        },
+        "N04": {
+          "projected_station_m": 179.865,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.132,
+          "authored_hold_including_point": [
+            [
+              167.865,
+              179.865
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 2.865,
+          "metres_to_higher_staging": null
+        },
+        "N12": {
+          "projected_station_m": 85.426,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.132,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 0,
+      "site_overlaps": [],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J09": {
+      "roads": [
+        "N03",
+        "N08",
+        "N12"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 331.0422,
+          "lateral_offset_m": 0.0898,
+          "projected_nominal_level_m": 0.4072,
+          "authored_hold_including_point": [
+            [
+              319.043,
+              343.043
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 9.793,
+          "metres_to_higher_staging": 4.957
+        },
+        "N08": {
+          "projected_station_m": 178.029,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.407,
+          "authored_hold_including_point": [
+            [
+              166.029,
+              178.029
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 93.779,
+          "metres_to_higher_staging": null
+        },
+        "N12": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.407,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 0,
+      "site_overlaps": [],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J10": {
+      "roads": [
+        "N03",
+        "R401"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 143.8215,
+          "lateral_offset_m": 0.1613,
+          "projected_nominal_level_m": 0.9122,
+          "authored_hold_including_point": [
+            [
+              135.816,
+              151.816
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 3.816,
+          "metres_to_higher_staging": 43.184
+        },
+        "R401": {
+          "projected_station_m": 462.8,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.913,
+          "authored_hold_including_point": [
+            [
+              454.8,
+              462.8
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 2.05,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 1,
+      "site_overlaps": [
+        {
+          "id": "K3-21",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 14.1586
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J11": {
+      "roads": [
+        "E01",
+        "N05"
+      ],
+      "approaches": {
+        "E01": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.853,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 19.0
+        },
+        "N05": {
+          "projected_station_m": 187.355,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.853,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 117.855,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 0,
+      "site_overlaps": [],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J12": {
+      "roads": [
+        "N05",
+        "N10"
+      ],
+      "approaches": {
+        "N05": {
+          "projected_station_m": 79.6279,
+          "lateral_offset_m": 0.0001,
+          "projected_nominal_level_m": 0.9322,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 10.1279,
+          "metres_to_higher_staging": null
+        },
+        "N10": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.02,
+          "projected_nominal_level_m": 0.933,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "W6-B02",
+          "layer": "paths",
+          "reserve_overlap_m2": 32.9465
+        },
+        {
+          "id": "X71-054",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "W6-P02",
+          "layer": "paths",
+          "reserve_overlap_m2": 1.3805
+        },
+        {
+          "id": "L-N05-03",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J13": {
+      "roads": [
+        "N05",
+        "N11"
+      ],
+      "approaches": {
+        "N05": {
+          "projected_station_m": 111.1395,
+          "lateral_offset_m": 0.0108,
+          "projected_nominal_level_m": 0.9153,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 41.6395,
+          "metres_to_higher_staging": null
+        },
+        "N11": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.075,
+          "projected_nominal_level_m": 0.915,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "W6-P04",
+          "layer": "paths",
+          "reserve_overlap_m2": 20.4855
+        },
+        {
+          "id": "X71-057",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L-N05-04",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J14": {
+      "roads": [
+        "N06",
+        "N07"
+      ],
+      "approaches": {
+        "N06": {
+          "projected_station_m": 100.303,
+          "lateral_offset_m": 0.0076,
+          "projected_nominal_level_m": 0.8446,
+          "authored_hold_including_point": [
+            [
+              92.303,
+              108.303
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        },
+        "N07": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.844,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "K3-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 11.9029
+        },
+        {
+          "id": "N02",
+          "layer": "roads",
+          "reserve_overlap_m2": 5.1679
+        },
+        {
+          "id": "X71-007",
+          "layer": "crossings",
+          "reserve_overlap_m2": 1.1025
+        },
+        {
+          "id": "L-N06-04",
+          "layer": "lighting",
+          "reserve_overlap_m2": 0.907
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J15": {
+      "roads": [
+        "E03",
+        "N02",
+        "N06"
+      ],
+      "approaches": {
+        "E03": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.614,
+          "authored_hold_including_point": [
+            [
+              0,
+              15.999
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 12.001
+        },
+        "N02": {
+          "projected_station_m": 166.6443,
+          "lateral_offset_m": 0.1786,
+          "projected_nominal_level_m": 0.6134,
+          "authored_hold_including_point": [
+            [
+              147.621,
+              178.644
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 11.621,
+          "metres_to_higher_staging": 41.356
+        },
+        "N06": {
+          "projected_station_m": 201.357,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.614,
+          "authored_hold_including_point": [
+            [
+              186,
+              201.357
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 2,
+      "site_overlaps": [
+        {
+          "id": "N08",
+          "layer": "roads",
+          "reserve_overlap_m2": 34.635
+        },
+        {
+          "id": "L-N02-06",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J16": {
+      "roads": [
+        "E01",
+        "E02",
+        "E04"
+      ],
+      "approaches": {
+        "E01": {
+          "projected_station_m": 181.973,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.3,
+          "authored_hold_including_point": [
+            [
+              173.973,
+              181.973
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 3.723,
+          "metres_to_higher_staging": null
+        },
+        "E02": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.3,
+          "authored_hold_including_point": [
+            [
+              0,
+              8
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 44
+        },
+        "E04": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.3,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 1,
+      "site_overlaps": [
+        {
+          "id": "P71",
+          "layer": "parking",
+          "reserve_overlap_m2": 6.8826
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J17": {
+      "roads": [
+        "E02",
+        "E03"
+      ],
+      "approaches": {
+        "E02": {
+          "projected_station_m": 41.0452,
+          "lateral_offset_m": 0.2559,
+          "projected_nominal_level_m": 0.2411,
+          "authored_hold_including_point": [
+            [
+              33.063,
+              49.063
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 2.937
+        },
+        "E03": {
+          "projected_station_m": 266.217,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.239,
+          "authored_hold_including_point": [
+            [
+              258.217,
+              266.217
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 34.967,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 2,
+      "site_overlaps": [
+        {
+          "id": "W6-B22",
+          "layer": "paths",
+          "reserve_overlap_m2": 14.691
+        },
+        {
+          "id": "ACC-B22",
+          "layer": "paths",
+          "reserve_overlap_m2": 6.291
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J18": {
+      "roads": [
+        "E02",
+        "E05"
+      ],
+      "approaches": {
+        "E02": {
+          "projected_station_m": 161.6792,
+          "lateral_offset_m": 0.0506,
+          "projected_nominal_level_m": 0.052,
+          "authored_hold_including_point": [
+            [
+              153.68,
+              169.68
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 8.68,
+          "metres_to_higher_staging": null
+        },
+        "E05": {
+          "projected_station_m": 189.9,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.052,
+          "authored_hold_including_point": [
+            [
+              181.9,
+              189.9
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 26.65,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 2,
+      "site_overlaps": [
+        {
+          "id": "K3-06",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 3.3948
+        },
+        {
+          "id": "ENV-RT24",
+          "layer": "stunt_envelopes",
+          "reserve_overlap_m2": 1.615
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J19": {
+      "roads": [
+        "E03",
+        "E05"
+      ],
+      "approaches": {
+        "E03": {
+          "projected_station_m": 79.593,
+          "lateral_offset_m": 0.0214,
+          "projected_nominal_level_m": 0.6634,
+          "authored_hold_including_point": [
+            [
+              71.593,
+              87.593
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 1.843,
+          "metres_to_higher_staging": 1.907
+        },
+        "E05": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.663,
+          "authored_hold_including_point": [
+            [
+              0,
+              8
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 4.25
+        }
+      },
+      "positive_site_overlap_count": 0,
+      "site_overlaps": [],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J20": {
+      "roads": [
+        "E03",
+        "E06"
+      ],
+      "approaches": {
+        "E03": {
+          "projected_station_m": 188.2059,
+          "lateral_offset_m": 0.1578,
+          "projected_nominal_level_m": 0.6382,
+          "authored_hold_including_point": [
+            [
+              180.203,
+              196.203
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 3.703,
+          "metres_to_higher_staging": 2.547
+        },
+        "E06": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.639,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 9.75
+        }
+      },
+      "positive_site_overlap_count": 0,
+      "site_overlaps": [],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J21": {
+      "roads": [
+        "E05",
+        "E06"
+      ],
+      "approaches": {
+        "E05": {
+          "projected_station_m": 87.9531,
+          "lateral_offset_m": 0.3298,
+          "projected_nominal_level_m": 0.4432,
+          "authored_hold_including_point": [
+            [
+              76.874,
+              95.945
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 49.124,
+          "metres_to_higher_staging": 26.055
+        },
+        "E06": {
+          "projected_station_m": 65.798,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.445,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 29.298,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 1,
+      "site_overlaps": [
+        {
+          "id": "W3-10",
+          "layer": "paths",
+          "reserve_overlap_m2": 25.9376
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J22": {
+      "roads": [
+        "R401",
+        "R402"
+      ],
+      "approaches": {
+        "R401": {
+          "projected_station_m": 108.6482,
+          "lateral_offset_m": 0.0067,
+          "projected_nominal_level_m": 0.9858,
+          "authored_hold_including_point": [
+            [
+              100.648,
+              116.648
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 7.102
+        },
+        "R402": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.986,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "W404",
+          "layer": "paths",
+          "reserve_overlap_m2": 17.185
+        },
+        {
+          "id": "X71-039",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "W401",
+          "layer": "paths",
+          "reserve_overlap_m2": 0.0085
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J23": {
+      "roads": [
+        "R401",
+        "R403"
+      ],
+      "approaches": {
+        "R401": {
+          "projected_station_m": 242.8949,
+          "lateral_offset_m": 0.1401,
+          "projected_nominal_level_m": 0.9796,
+          "authored_hold_including_point": [
+            [
+              234.894,
+              250.894
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 3.144,
+          "metres_to_higher_staging": 20.356
+        },
+        "R403": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.979,
+          "authored_hold_including_point": [
+            [
+              0,
+              8
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 1,
+      "site_overlaps": [
+        {
+          "id": "W402",
+          "layer": "paths",
+          "reserve_overlap_m2": 2.9525
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J24": {
+      "roads": [
+        "R401",
+        "R404"
+      ],
+      "approaches": {
+        "R401": {
+          "projected_station_m": 383.1868,
+          "lateral_offset_m": 0.3901,
+          "projected_nominal_level_m": 1.014,
+          "authored_hold_including_point": [
+            [
+              372.169,
+              391.169
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 53.419,
+          "metres_to_higher_staging": 21.331
+        },
+        "R404": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 1.014,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 2,
+      "site_overlaps": [
+        {
+          "id": "W402",
+          "layer": "paths",
+          "reserve_overlap_m2": 7.2503
+        },
+        {
+          "id": "K5-08",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 3.3948
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "J25": {
+      "roads": [
+        "R401",
+        "R405"
+      ],
+      "approaches": {
+        "R401": {
+          "projected_station_m": 334.1693,
+          "lateral_offset_m": 0.0288,
+          "projected_nominal_level_m": 1.003,
+          "authored_hold_including_point": [
+            [
+              326.169,
+              342.169
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 7.419,
+          "metres_to_higher_staging": 70.331
+        },
+        "R405": {
+          "projected_station_m": 0.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 1.003,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null
+        }
+      },
+      "positive_site_overlap_count": 1,
+      "site_overlaps": [
+        {
+          "id": "W402",
+          "layer": "paths",
+          "reserve_overlap_m2": 16.8111
+        }
+      ],
+      "source_crossing_records": [],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC01": {
+      "roads": [
+        "N05"
+      ],
+      "approaches": {
+        "N05": {
+          "projected_station_m": 36.8318,
+          "lateral_offset_m": 0.0567,
+          "projected_nominal_level_m": 0.9523,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 10.9182,
+          "register_station_m": 36.83
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "K3-01",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 62.087
+        },
+        {
+          "id": "W3-01",
+          "layer": "paths",
+          "reserve_overlap_m2": 36.7374
+        },
+        {
+          "id": "K5-01",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 14.7714
+        },
+        {
+          "id": "X71-001",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "X71-030",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-001"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC02": {
+      "roads": [
+        "E01"
+      ],
+      "approaches": {
+        "E01": {
+          "projected_station_m": 27.3149,
+          "lateral_offset_m": 0.0003,
+          "projected_nominal_level_m": 0.8268,
+          "authored_hold_including_point": [
+            [
+              25.315,
+              29.315
+            ]
+          ],
+          "chainage_touching_staged_span": [
+            [
+              19,
+              49.4
+            ]
+          ],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 126.9351,
+          "register_station_m": 27.315
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "K3-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 72.8859
+        },
+        {
+          "id": "W6-B03",
+          "layer": "paths",
+          "reserve_overlap_m2": 15.2661
+        },
+        {
+          "id": "W6-B04",
+          "layer": "paths",
+          "reserve_overlap_m2": 12.9148
+        },
+        {
+          "id": "X71-002",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-002"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC03": {
+      "roads": [
+        "E02"
+      ],
+      "approaches": {
+        "E02": {
+          "projected_station_m": 173.0002,
+          "lateral_offset_m": 0.0001,
+          "projected_nominal_level_m": 0.0254,
+          "authored_hold_including_point": [
+            [
+              171,
+              178
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 28.0002,
+          "metres_to_higher_staging": null,
+          "register_station_m": 173
+        }
+      },
+      "positive_site_overlap_count": 7,
+      "site_overlaps": [
+        {
+          "id": "K3-07",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 64.2834
+        },
+        {
+          "id": "W3-10",
+          "layer": "paths",
+          "reserve_overlap_m2": 52.0421
+        },
+        {
+          "id": "K3-06",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 29.9331
+        },
+        {
+          "id": "K3-20",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 17.5496
+        },
+        {
+          "id": "X71-003",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-003"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC04": {
+      "roads": [
+        "E05"
+      ],
+      "approaches": {
+        "E05": {
+          "projected_station_m": 64.2119,
+          "lateral_offset_m": 0.0099,
+          "projected_nominal_level_m": 0.4581,
+          "authored_hold_including_point": [
+            [
+              62.21,
+              66.21
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 36.4619,
+          "metres_to_higher_staging": 57.7881,
+          "register_station_m": 64.21
+        }
+      },
+      "positive_site_overlap_count": 6,
+      "site_overlaps": [
+        {
+          "id": "K3-07",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 76.083
+        },
+        {
+          "id": "W3-10",
+          "layer": "paths",
+          "reserve_overlap_m2": 22.4368
+        },
+        {
+          "id": "B27",
+          "layer": "buildings",
+          "reserve_overlap_m2": 13.7472
+        },
+        {
+          "id": "W6-B27",
+          "layer": "paths",
+          "reserve_overlap_m2": 13.36
+        },
+        {
+          "id": "ACC-B27",
+          "layer": "paths",
+          "reserve_overlap_m2": 6.7141
+        }
+      ],
+      "source_crossing_records": [
+        "X71-004"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC05": {
+      "roads": [
+        "E03"
+      ],
+      "approaches": {
+        "E03": {
+          "projected_station_m": 135.7994,
+          "lateral_offset_m": 0.0008,
+          "projected_nominal_level_m": 0.7147,
+          "authored_hold_including_point": [
+            [
+              130.519,
+              137.8
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 12.5494,
+          "metres_to_higher_staging": 4.4506,
+          "register_station_m": 135.8
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "K3-08",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 67.0442
+        },
+        {
+          "id": "W3-09",
+          "layer": "paths",
+          "reserve_overlap_m2": 50.6883
+        },
+        {
+          "id": "X71-005",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "X71-036",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "ENV-CV24",
+          "layer": "stunt_envelopes",
+          "reserve_overlap_m2": 0.3359
+        }
+      ],
+      "source_crossing_records": [
+        "X71-005"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC06": {
+      "roads": [
+        "E01"
+      ],
+      "approaches": {
+        "E01": {
+          "projected_station_m": 56.395,
+          "lateral_offset_m": 0.3209,
+          "projected_nominal_level_m": 0.7511,
+          "authored_hold_including_point": [
+            [
+              52.151,
+              58.394
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 6.995,
+          "metres_to_higher_staging": 97.855,
+          "register_station_m": 56.394
+        }
+      },
+      "positive_site_overlap_count": 7,
+      "site_overlaps": [
+        {
+          "id": "K3-09",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 69.8382
+        },
+        {
+          "id": "W3-08",
+          "layer": "paths",
+          "reserve_overlap_m2": 52.1945
+        },
+        {
+          "id": "K3-04",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 27.2665
+        },
+        {
+          "id": "W6-B20",
+          "layer": "paths",
+          "reserve_overlap_m2": 10.7191
+        },
+        {
+          "id": "K3-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 5.0303
+        }
+      ],
+      "source_crossing_records": [
+        "X71-006"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC07": {
+      "roads": [
+        "N07"
+      ],
+      "approaches": {
+        "N07": {
+          "projected_station_m": 8.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.8504,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 8
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "K3-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 62.3814
+        },
+        {
+          "id": "N06",
+          "layer": "roads",
+          "reserve_overlap_m2": 18.3895
+        },
+        {
+          "id": "K3-13",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 13.759
+        },
+        {
+          "id": "X71-007",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L-N06-04",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [
+        "X71-007"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC08": {
+      "roads": [
+        "N06"
+      ],
+      "approaches": {
+        "N06": {
+          "projected_station_m": 25.9993,
+          "lateral_offset_m": 0.0008,
+          "projected_nominal_level_m": 0.9222,
+          "authored_hold_including_point": [
+            [
+              24,
+              28
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 26
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "K3-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 69.5316
+        },
+        {
+          "id": "K3-13",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 28.5525
+        },
+        {
+          "id": "K5-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 21.8847
+        },
+        {
+          "id": "K3-14",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 14.8344
+        },
+        {
+          "id": "X71-008",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-008"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC09": {
+      "roads": [
+        "N06"
+      ],
+      "approaches": {
+        "N06": {
+          "projected_station_m": 63.4974,
+          "lateral_offset_m": 0.0002,
+          "projected_nominal_level_m": 0.8895,
+          "authored_hold_including_point": [
+            [
+              61.497,
+              65.497
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 63.497
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "K3-13",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 76.77
+        },
+        {
+          "id": "K3-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 32.1538
+        },
+        {
+          "id": "X71-009",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "Y01",
+          "layer": "yards",
+          "reserve_overlap_m2": 1.0415
+        }
+      ],
+      "source_crossing_records": [
+        "X71-009"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC10": {
+      "roads": [
+        "N01"
+      ],
+      "approaches": {
+        "N01": {
+          "projected_station_m": 250.9998,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.9272,
+          "authored_hold_including_point": [
+            [
+              246,
+              258.294
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 58.4998,
+          "metres_to_higher_staging": null,
+          "register_station_m": 251
+        }
+      },
+      "positive_site_overlap_count": 10,
+      "site_overlaps": [
+        {
+          "id": "K5-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 66.0303
+        },
+        {
+          "id": "K3-14",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 62.2049
+        },
+        {
+          "id": "K3-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 17.0906
+        },
+        {
+          "id": "K3-13",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 15.8449
+        },
+        {
+          "id": "N03",
+          "layer": "roads",
+          "reserve_overlap_m2": 15.2086
+        }
+      ],
+      "source_crossing_records": [
+        "X71-010"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC11": {
+      "roads": [
+        "N03"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 23.0009,
+          "lateral_offset_m": 0.0003,
+          "projected_nominal_level_m": 0.9308,
+          "authored_hold_including_point": [
+            [
+              21.001,
+              25.001
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 18.9991,
+          "register_station_m": 23.001
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "K3-14",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 71.0794
+        },
+        {
+          "id": "X71-011",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "ENV-T38",
+          "layer": "stunt_envelopes",
+          "reserve_overlap_m2": 0.0447
+        }
+      ],
+      "source_crossing_records": [
+        "X71-011"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC12": {
+      "roads": [
+        "N02"
+      ],
+      "approaches": {
+        "N02": {
+          "projected_station_m": 101.0017,
+          "lateral_offset_m": 0.0151,
+          "projected_nominal_level_m": 0.795,
+          "authored_hold_including_point": [
+            [
+              99,
+              103
+            ]
+          ],
+          "chainage_touching_staged_span": [
+            [
+              75,
+              136
+            ]
+          ],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 118.9983,
+          "register_station_m": 101
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "K3-16",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 69.89
+        },
+        {
+          "id": "N06",
+          "layer": "roads",
+          "reserve_overlap_m2": 16.7075
+        },
+        {
+          "id": "X71-012",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L-N02-04",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.0832
+        }
+      ],
+      "source_crossing_records": [
+        "X71-012"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC13": {
+      "roads": [
+        "N06"
+      ],
+      "approaches": {
+        "N06": {
+          "projected_station_m": 125.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.805,
+          "authored_hold_including_point": [
+            [
+              123,
+              127
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 125
+        }
+      },
+      "positive_site_overlap_count": 6,
+      "site_overlaps": [
+        {
+          "id": "K3-16",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 73.2522
+        },
+        {
+          "id": "K3-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 30.5689
+        },
+        {
+          "id": "N02",
+          "layer": "roads",
+          "reserve_overlap_m2": 16.1678
+        },
+        {
+          "id": "X71-013",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L-N02-04",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [
+        "X71-013"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC14": {
+      "roads": [
+        "N06"
+      ],
+      "approaches": {
+        "N06": {
+          "projected_station_m": 140.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.775,
+          "authored_hold_including_point": [
+            [
+              138,
+              142
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 140
+        }
+      },
+      "positive_site_overlap_count": 6,
+      "site_overlaps": [
+        {
+          "id": "K3-16",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 76.0893
+        },
+        {
+          "id": "K3-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 32.8876
+        },
+        {
+          "id": "X71-014",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "Y02",
+          "layer": "yards",
+          "reserve_overlap_m2": 1.602
+        },
+        {
+          "id": "L-N06-05",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.2123
+        }
+      ],
+      "source_crossing_records": [
+        "X71-014"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC15": {
+      "roads": [
+        "N06"
+      ],
+      "approaches": {
+        "N06": {
+          "projected_station_m": 187.9931,
+          "lateral_offset_m": 0.1259,
+          "projected_nominal_level_m": 0.6472,
+          "authored_hold_including_point": [
+            [
+              186,
+              201.357
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 188
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "K3-16",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 70.6132
+        },
+        {
+          "id": "X71-015",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L-N02-06",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.1961
+        }
+      ],
+      "source_crossing_records": [
+        "X71-015"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC16": {
+      "roads": [
+        "E03"
+      ],
+      "approaches": {
+        "E03": {
+          "projected_station_m": 13.9995,
+          "lateral_offset_m": 0.0004,
+          "projected_nominal_level_m": 0.6036,
+          "authored_hold_including_point": [
+            [
+              0,
+              15.999
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 14.0005,
+          "register_station_m": 13.999
+        }
+      },
+      "positive_site_overlap_count": 8,
+      "site_overlaps": [
+        {
+          "id": "K3-16",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 66.9649
+        },
+        {
+          "id": "K3-17",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 34.6445
+        },
+        {
+          "id": "W3-04",
+          "layer": "paths",
+          "reserve_overlap_m2": 28.0267
+        },
+        {
+          "id": "N06",
+          "layer": "roads",
+          "reserve_overlap_m2": 6.5738
+        },
+        {
+          "id": "N02",
+          "layer": "roads",
+          "reserve_overlap_m2": 6.3879
+        }
+      ],
+      "source_crossing_records": [
+        "X71-016"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC17": {
+      "roads": [
+        "E03"
+      ],
+      "approaches": {
+        "E03": {
+          "projected_station_m": 19.1871,
+          "lateral_offset_m": 0.0003,
+          "projected_nominal_level_m": 0.6005,
+          "authored_hold_including_point": [
+            [
+              17.187,
+              21.187
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 8.8129,
+          "register_station_m": 19.187
+        }
+      },
+      "positive_site_overlap_count": 7,
+      "site_overlaps": [
+        {
+          "id": "K3-17",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 66.0655
+        },
+        {
+          "id": "W3-04",
+          "layer": "paths",
+          "reserve_overlap_m2": 47.3568
+        },
+        {
+          "id": "K3-16",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 38.4005
+        },
+        {
+          "id": "X71-017",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "X71-031",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-017",
+        "X71-031"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC18": {
+      "roads": [
+        "E05"
+      ],
+      "approaches": {
+        "E05": {
+          "projected_station_m": 40.983,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.5171,
+          "authored_hold_including_point": [
+            [
+              38.983,
+              42.983
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 13.233,
+          "metres_to_higher_staging": 81.017,
+          "register_station_m": 40.983
+        }
+      },
+      "positive_site_overlap_count": 7,
+      "site_overlaps": [
+        {
+          "id": "K3-18",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 70.2437
+        },
+        {
+          "id": "K3-08",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 5.0459
+        },
+        {
+          "id": "W3-09",
+          "layer": "paths",
+          "reserve_overlap_m2": 4.0007
+        },
+        {
+          "id": "K3-07",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 3.9736
+        },
+        {
+          "id": "X71-018",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-018"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC19": {
+      "roads": [
+        "N02"
+      ],
+      "approaches": {
+        "N02": {
+          "projected_station_m": 200.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.486,
+          "authored_hold_including_point": [
+            [
+              198,
+              202
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 64.0,
+          "metres_to_higher_staging": 20.0,
+          "register_station_m": 200
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "K3-19",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 76.3154
+        },
+        {
+          "id": "W3-05",
+          "layer": "paths",
+          "reserve_overlap_m2": 24.4293
+        },
+        {
+          "id": "ACC-B07",
+          "layer": "paths",
+          "reserve_overlap_m2": 6.3993
+        },
+        {
+          "id": "X71-019",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L-N02-07",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [
+        "X71-019"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC20": {
+      "roads": [
+        "N04"
+      ],
+      "approaches": {
+        "N04": {
+          "projected_station_m": 10.6376,
+          "lateral_offset_m": 0.0004,
+          "projected_nominal_level_m": 0.1832,
+          "authored_hold_including_point": [
+            [
+              8.637,
+              14.999
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 6.3624,
+          "register_station_m": 10.637
+        }
+      },
+      "positive_site_overlap_count": 10,
+      "site_overlaps": [
+        {
+          "id": "K3-19",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 60.8672
+        },
+        {
+          "id": "W3-05",
+          "layer": "paths",
+          "reserve_overlap_m2": 46.7063
+        },
+        {
+          "id": "K3-26",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 17.6366
+        },
+        {
+          "id": "K3-20",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 15.3587
+        },
+        {
+          "id": "K3-27",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 15.0473
+        }
+      ],
+      "source_crossing_records": [
+        "X71-020"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC21": {
+      "roads": [
+        "N03"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 155.5137,
+          "lateral_offset_m": 2.6024,
+          "projected_nominal_level_m": 0.8973,
+          "authored_hold_including_point": [
+            [
+              153.514,
+              157.514
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 23.5137,
+          "metres_to_higher_staging": 39.4863,
+          "register_station_m": 155.514
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "K3-21",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 56.7194
+        },
+        {
+          "id": "H08",
+          "layer": "heroes",
+          "reserve_overlap_m2": 12.1171
+        },
+        {
+          "id": "X71-021",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-021"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC22": {
+      "roads": [
+        "N03"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 269.0001,
+          "lateral_offset_m": 0.0002,
+          "projected_nominal_level_m": 0.6202,
+          "authored_hold_including_point": [
+            [
+              267,
+              271
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 22.0001,
+          "metres_to_higher_staging": 30.2499,
+          "register_station_m": 269
+        }
+      },
+      "positive_site_overlap_count": 6,
+      "site_overlaps": [
+        {
+          "id": "K3-22",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 76.2214
+        },
+        {
+          "id": "K3-23",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 39.61
+        },
+        {
+          "id": "K5-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 39.61
+        },
+        {
+          "id": "P03",
+          "layer": "parking",
+          "reserve_overlap_m2": 11.6414
+        },
+        {
+          "id": "X71-022",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-022"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC23": {
+      "roads": [
+        "N03"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 317.0001,
+          "lateral_offset_m": 0.0002,
+          "projected_nominal_level_m": 0.4562,
+          "authored_hold_including_point": [
+            [
+              315,
+              319
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 7.7501,
+          "metres_to_higher_staging": 30.9999,
+          "register_station_m": 317
+        }
+      },
+      "positive_site_overlap_count": 8,
+      "site_overlaps": [
+        {
+          "id": "K3-23",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 70.6216
+        },
+        {
+          "id": "K5-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 70.6216
+        },
+        {
+          "id": "K3-22",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 69.7092
+        },
+        {
+          "id": "X71-023",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "X71-026",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-023",
+        "X71-026",
+        "X71-052"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC24": {
+      "roads": [
+        "N08"
+      ],
+      "approaches": {
+        "N08": {
+          "projected_station_m": 161.0005,
+          "lateral_offset_m": 0.0003,
+          "projected_nominal_level_m": 0.4068,
+          "authored_hold_including_point": [
+            [
+              159,
+              163
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 88.7505,
+          "metres_to_higher_staging": null,
+          "register_station_m": 161
+        }
+      },
+      "positive_site_overlap_count": 8,
+      "site_overlaps": [
+        {
+          "id": "K3-23",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 72.4823
+        },
+        {
+          "id": "K5-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 72.4823
+        },
+        {
+          "id": "K3-22",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 72.4794
+        },
+        {
+          "id": "W6-B08",
+          "layer": "paths",
+          "reserve_overlap_m2": 8.865
+        },
+        {
+          "id": "X71-024",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-024",
+        "X71-025",
+        "X71-053"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC25": {
+      "roads": [
+        "N03"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 259.0212,
+          "lateral_offset_m": 0.0003,
+          "projected_nominal_level_m": 0.6521,
+          "authored_hold_including_point": [
+            [
+              257.022,
+              261.022
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 12.0212,
+          "metres_to_higher_staging": 40.2288,
+          "register_station_m": 259.022
+        }
+      },
+      "positive_site_overlap_count": 9,
+      "site_overlaps": [
+        {
+          "id": "K3-23",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 77.9769
+        },
+        {
+          "id": "K5-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 77.9769
+        },
+        {
+          "id": "K5-13",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 30.2367
+        },
+        {
+          "id": "K3-21",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 27.7809
+        },
+        {
+          "id": "K3-22",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 17.4706
+        }
+      ],
+      "source_crossing_records": [
+        "X71-027",
+        "X71-051"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC26": {
+      "roads": [
+        "N04"
+      ],
+      "approaches": {
+        "N04": {
+          "projected_station_m": 131.7803,
+          "lateral_offset_m": 0.0679,
+          "projected_nominal_level_m": 0.0769,
+          "authored_hold_including_point": [
+            [
+              129.77,
+              133.77
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 21.7803,
+          "metres_to_higher_staging": 7.2197,
+          "register_station_m": 131.77
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "K3-24",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 66.9588
+        },
+        {
+          "id": "Y05",
+          "layer": "yards",
+          "reserve_overlap_m2": 50.6014
+        },
+        {
+          "id": "W3-06",
+          "layer": "paths",
+          "reserve_overlap_m2": 4.978
+        },
+        {
+          "id": "X71-028",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L-N04-05",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [
+        "X71-028"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC27": {
+      "roads": [
+        "N03"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 508.9995,
+          "lateral_offset_m": 0.0278,
+          "projected_nominal_level_m": 0.0958,
+          "authored_hold_including_point": [
+            [
+              507,
+              511
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 12.9995,
+          "metres_to_higher_staging": null,
+          "register_station_m": 509
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "K3-25",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 87.5991
+        },
+        {
+          "id": "W3-07",
+          "layer": "paths",
+          "reserve_overlap_m2": 23.444
+        },
+        {
+          "id": "X71-029",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "ENV-FT15",
+          "layer": "stunt_envelopes",
+          "reserve_overlap_m2": 1.3652
+        }
+      ],
+      "source_crossing_records": [
+        "X71-029"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC28": {
+      "roads": [
+        "N05"
+      ],
+      "approaches": {
+        "N05": {
+          "projected_station_m": 31.9996,
+          "lateral_offset_m": 0.0321,
+          "projected_nominal_level_m": 0.9542,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 15.7504,
+          "register_station_m": 32
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "W3-01",
+          "layer": "paths",
+          "reserve_overlap_m2": 36.935
+        },
+        {
+          "id": "K3-01",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 35.3622
+        },
+        {
+          "id": "K5-01",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 21.185
+        },
+        {
+          "id": "X71-001",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "X71-030",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-030"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC29": {
+      "roads": [
+        "N02"
+      ],
+      "approaches": {
+        "N02": {
+          "projected_station_m": 187.9999,
+          "lateral_offset_m": 0.0002,
+          "projected_nominal_level_m": 0.535,
+          "authored_hold_including_point": [
+            [
+              186,
+              190
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 51.9999,
+          "metres_to_higher_staging": 32.0001,
+          "register_station_m": 188
+        }
+      },
+      "positive_site_overlap_count": 9,
+      "site_overlaps": [
+        {
+          "id": "W3-05",
+          "layer": "paths",
+          "reserve_overlap_m2": 46.9139
+        },
+        {
+          "id": "K3-19",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 26.9772
+        },
+        {
+          "id": "K3-16",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 26.2968
+        },
+        {
+          "id": "K3-17",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 17.2406
+        },
+        {
+          "id": "W3-04",
+          "layer": "paths",
+          "reserve_overlap_m2": 14.997
+        }
+      ],
+      "source_crossing_records": [
+        "X71-032"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC30": {
+      "roads": [
+        "N04"
+      ],
+      "approaches": {
+        "N04": {
+          "projected_station_m": 12.9988,
+          "lateral_offset_m": 0.0003,
+          "projected_nominal_level_m": 0.1804,
+          "authored_hold_including_point": [
+            [
+              8.637,
+              14.999
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 4.0012,
+          "register_station_m": 12.999
+        }
+      },
+      "positive_site_overlap_count": 10,
+      "site_overlaps": [
+        {
+          "id": "K3-19",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 62.0487
+        },
+        {
+          "id": "W3-05",
+          "layer": "paths",
+          "reserve_overlap_m2": 47.7122
+        },
+        {
+          "id": "K3-26",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 19.4762
+        },
+        {
+          "id": "W3-06",
+          "layer": "paths",
+          "reserve_overlap_m2": 18.137
+        },
+        {
+          "id": "K3-27",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 10.3283
+        }
+      ],
+      "source_crossing_records": [
+        "X71-033"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC31": {
+      "roads": [
+        "N03"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 522.4817,
+          "lateral_offset_m": 0.1344,
+          "projected_nominal_level_m": 0.097,
+          "authored_hold_including_point": [
+            [
+              520.482,
+              524.482
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 26.4817,
+          "metres_to_higher_staging": null,
+          "register_station_m": 522.482
+        }
+      },
+      "positive_site_overlap_count": 8,
+      "site_overlaps": [
+        {
+          "id": "W3-07",
+          "layer": "paths",
+          "reserve_overlap_m2": 52.8342
+        },
+        {
+          "id": "ACC-B12",
+          "layer": "paths",
+          "reserve_overlap_m2": 9.6776
+        },
+        {
+          "id": "K7-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 6.9677
+        },
+        {
+          "id": "Y06",
+          "layer": "yards",
+          "reserve_overlap_m2": 5.4428
+        },
+        {
+          "id": "K3-25",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 4.2599
+        }
+      ],
+      "source_crossing_records": [
+        "X71-034"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC32": {
+      "roads": [
+        "E01"
+      ],
+      "approaches": {
+        "E01": {
+          "projected_station_m": 54.1509,
+          "lateral_offset_m": 0.1548,
+          "projected_nominal_level_m": 0.7574,
+          "authored_hold_including_point": [
+            [
+              52.151,
+              58.394
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 4.7509,
+          "metres_to_higher_staging": 100.0991,
+          "register_station_m": 54.151
+        }
+      },
+      "positive_site_overlap_count": 7,
+      "site_overlaps": [
+        {
+          "id": "K3-09",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 66.8593
+        },
+        {
+          "id": "W3-08",
+          "layer": "paths",
+          "reserve_overlap_m2": 51.6221
+        },
+        {
+          "id": "K3-04",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 28.6052
+        },
+        {
+          "id": "W6-B20",
+          "layer": "paths",
+          "reserve_overlap_m2": 7.0341
+        },
+        {
+          "id": "K3-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 3.0296
+        }
+      ],
+      "source_crossing_records": [
+        "X71-035"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC33": {
+      "roads": [
+        "E03"
+      ],
+      "approaches": {
+        "E03": {
+          "projected_station_m": 132.5352,
+          "lateral_offset_m": 0.0514,
+          "projected_nominal_level_m": 0.716,
+          "authored_hold_including_point": [
+            [
+              130.519,
+              137.8
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 9.2852,
+          "metres_to_higher_staging": 7.7148,
+          "register_station_m": 132.519
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "K3-08",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 64.1247
+        },
+        {
+          "id": "W3-09",
+          "layer": "paths",
+          "reserve_overlap_m2": 48.8971
+        },
+        {
+          "id": "X71-005",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "X71-036",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-036"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC34": {
+      "roads": [
+        "E05"
+      ],
+      "approaches": {
+        "E05": {
+          "projected_station_m": 78.8743,
+          "lateral_offset_m": 0.0001,
+          "projected_nominal_level_m": 0.4465,
+          "authored_hold_including_point": [
+            [
+              76.874,
+              95.945
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 51.1243,
+          "metres_to_higher_staging": 43.1257,
+          "register_station_m": 78.874
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "W3-10",
+          "layer": "paths",
+          "reserve_overlap_m2": 51.3912
+        },
+        {
+          "id": "P72-W",
+          "layer": "parking_access",
+          "reserve_overlap_m2": 7.4802
+        },
+        {
+          "id": "E06",
+          "layer": "roads",
+          "reserve_overlap_m2": 2.3991
+        },
+        {
+          "id": "X71-037",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "K3-07",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 1.2356
+        }
+      ],
+      "source_crossing_records": [
+        "X71-037"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC35": {
+      "roads": [
+        "E02"
+      ],
+      "approaches": {
+        "E02": {
+          "projected_station_m": 175.9996,
+          "lateral_offset_m": 0.0002,
+          "projected_nominal_level_m": 0.0186,
+          "authored_hold_including_point": [
+            [
+              171,
+              178
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 30.9996,
+          "metres_to_higher_staging": null,
+          "register_station_m": 176
+        }
+      },
+      "positive_site_overlap_count": 7,
+      "site_overlaps": [
+        {
+          "id": "K3-07",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 60.8409
+        },
+        {
+          "id": "W3-10",
+          "layer": "paths",
+          "reserve_overlap_m2": 46.3431
+        },
+        {
+          "id": "K3-20",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 28.4008
+        },
+        {
+          "id": "N02",
+          "layer": "roads",
+          "reserve_overlap_m2": 25.2155
+        },
+        {
+          "id": "K3-06",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 20.8026
+        }
+      ],
+      "source_crossing_records": [
+        "X71-038"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC36": {
+      "roads": [
+        "R402"
+      ],
+      "approaches": {
+        "R402": {
+          "projected_station_m": 7.0966,
+          "lateral_offset_m": 0.0003,
+          "projected_nominal_level_m": 0.9903,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 7.097
+        }
+      },
+      "positive_site_overlap_count": 6,
+      "site_overlaps": [
+        {
+          "id": "K5-02",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 60.2297
+        },
+        {
+          "id": "W404",
+          "layer": "paths",
+          "reserve_overlap_m2": 44.1235
+        },
+        {
+          "id": "R401",
+          "layer": "roads",
+          "reserve_overlap_m2": 36.0709
+        },
+        {
+          "id": "W401",
+          "layer": "paths",
+          "reserve_overlap_m2": 14.1864
+        },
+        {
+          "id": "X71-039",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-039"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC37": {
+      "roads": [
+        "N02"
+      ],
+      "approaches": {
+        "N02": {
+          "projected_station_m": 126.3513,
+          "lateral_offset_m": 0.0004,
+          "projected_nominal_level_m": 0.7352,
+          "authored_hold_including_point": [
+            [
+              124.352,
+              128.352
+            ]
+          ],
+          "chainage_touching_staged_span": [
+            [
+              75,
+              136
+            ]
+          ],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 93.6487,
+          "register_station_m": 126.352
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "ACC-B10",
+          "layer": "paths",
+          "reserve_overlap_m2": 39.2538
+        },
+        {
+          "id": "B10",
+          "layer": "buildings",
+          "reserve_overlap_m2": 15.1144
+        },
+        {
+          "id": "K3-16",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 12.4577
+        },
+        {
+          "id": "Y08",
+          "layer": "yards",
+          "reserve_overlap_m2": 7.4835
+        },
+        {
+          "id": "X71-040",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-040"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC38": {
+      "roads": [
+        "N01"
+      ],
+      "approaches": {
+        "N01": {
+          "projected_station_m": 52.7339,
+          "lateral_offset_m": 0.0203,
+          "projected_nominal_level_m": 0.9808,
+          "authored_hold_including_point": [
+            [
+              50.744,
+              54.744
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 27.7661,
+          "register_station_m": 52.744
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "K5-01",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 68.0946
+        },
+        {
+          "id": "W6-B01",
+          "layer": "paths",
+          "reserve_overlap_m2": 5.9694
+        },
+        {
+          "id": "X71-041",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-041"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC39": {
+      "roads": [
+        "R401"
+      ],
+      "approaches": {
+        "R401": {
+          "projected_station_m": 50.1369,
+          "lateral_offset_m": 0.0597,
+          "projected_nominal_level_m": 1.0249,
+          "authored_hold_including_point": [
+            [
+              48.135,
+              52.135
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": 73.6131,
+          "register_station_m": 50.135
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "K5-01",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 69.9712
+        },
+        {
+          "id": "X71-042",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L4-01",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3213
+        }
+      ],
+      "source_crossing_records": [
+        "X71-042"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC40": {
+      "roads": [
+        "R402"
+      ],
+      "approaches": {
+        "R402": {
+          "projected_station_m": 10.1379,
+          "lateral_offset_m": 0.0005,
+          "projected_nominal_level_m": 0.9921,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 10.138
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "K5-02",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 66.2209
+        },
+        {
+          "id": "W404",
+          "layer": "paths",
+          "reserve_overlap_m2": 42.8497
+        },
+        {
+          "id": "W401",
+          "layer": "paths",
+          "reserve_overlap_m2": 20.0922
+        },
+        {
+          "id": "X71-039",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "X71-043",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-043"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC41": {
+      "roads": [
+        "R401"
+      ],
+      "approaches": {
+        "R401": {
+          "projected_station_m": 211.3304,
+          "lateral_offset_m": 0.0976,
+          "projected_nominal_level_m": 0.9753,
+          "authored_hold_including_point": [
+            [
+              209.33,
+              213.33
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 8.0804,
+          "metres_to_higher_staging": 8.9196,
+          "register_station_m": 211.33
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "K5-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 67.6363
+        },
+        {
+          "id": "K5-04",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 8.9181
+        },
+        {
+          "id": "K5-02",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 6.2513
+        },
+        {
+          "id": "W404",
+          "layer": "paths",
+          "reserve_overlap_m2": 3.4298
+        },
+        {
+          "id": "X71-044",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-044"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC42": {
+      "roads": [
+        "R403"
+      ],
+      "approaches": {
+        "R403": {
+          "projected_station_m": 41.1644,
+          "lateral_offset_m": 0.125,
+          "projected_nominal_level_m": 0.9481,
+          "authored_hold_including_point": [
+            [
+              39.153,
+              54.251
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 41.153
+        }
+      },
+      "positive_site_overlap_count": 2,
+      "site_overlaps": [
+        {
+          "id": "K5-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 69.5204
+        },
+        {
+          "id": "X71-045",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-045"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC43": {
+      "roads": [
+        "N01"
+      ],
+      "approaches": {
+        "N01": {
+          "projected_station_m": 248.0057,
+          "lateral_offset_m": 0.0353,
+          "projected_nominal_level_m": 0.9292,
+          "authored_hold_including_point": [
+            [
+              246,
+              258.294
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 55.5057,
+          "metres_to_higher_staging": null,
+          "register_station_m": 248
+        }
+      },
+      "positive_site_overlap_count": 8,
+      "site_overlaps": [
+        {
+          "id": "K5-03",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 75.0681
+        },
+        {
+          "id": "K3-14",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 56.6564
+        },
+        {
+          "id": "N06",
+          "layer": "roads",
+          "reserve_overlap_m2": 26.5215
+        },
+        {
+          "id": "K3-12",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 11.4218
+        },
+        {
+          "id": "K3-13",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 8.8613
+        }
+      ],
+      "source_crossing_records": [
+        "X71-046"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC44": {
+      "roads": [
+        "R405"
+      ],
+      "approaches": {
+        "R405": {
+          "projected_station_m": 44.0006,
+          "lateral_offset_m": 0.0851,
+          "projected_nominal_level_m": 1.037,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 44.028
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "K5-06",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 63.7435
+        },
+        {
+          "id": "K5-07",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 2.6544
+        },
+        {
+          "id": "X71-047",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-047"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC45": {
+      "roads": [
+        "R405"
+      ],
+      "approaches": {
+        "R405": {
+          "projected_station_m": 33.2684,
+          "lateral_offset_m": 0.0006,
+          "projected_nominal_level_m": 1.0263,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 33.269
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "K5-07",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 65.3468
+        },
+        {
+          "id": "K5-05",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 12.99
+        },
+        {
+          "id": "X71-048",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "K5-06",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 0.1534
+        }
+      ],
+      "source_crossing_records": [
+        "X71-048"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC46": {
+      "roads": [
+        "R401"
+      ],
+      "approaches": {
+        "R401": {
+          "projected_station_m": 374.169,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 1.0118,
+          "authored_hold_including_point": [
+            [
+              372.169,
+              391.169
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 55.419,
+          "metres_to_higher_staging": 38.331,
+          "register_station_m": 374.169
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "K5-08",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 66.9314
+        },
+        {
+          "id": "W402",
+          "layer": "paths",
+          "reserve_overlap_m2": 20.1794
+        },
+        {
+          "id": "X71-049",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "R404",
+          "layer": "roads",
+          "reserve_overlap_m2": 1.2136
+        }
+      ],
+      "source_crossing_records": [
+        "X71-049"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC47": {
+      "roads": [
+        "N03"
+      ],
+      "approaches": {
+        "N03": {
+          "projected_station_m": 112.012,
+          "lateral_offset_m": 0.0135,
+          "projected_nominal_level_m": 0.9388,
+          "authored_hold_including_point": [
+            [
+              110.012,
+              114.012
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 5.012,
+          "metres_to_higher_staging": 5.988,
+          "register_station_m": 112.012
+        }
+      },
+      "positive_site_overlap_count": 3,
+      "site_overlaps": [
+        {
+          "id": "K5-08",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 67.8494
+        },
+        {
+          "id": "X71-050",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L-N03-04",
+          "layer": "lighting",
+          "reserve_overlap_m2": 0.5198
+        }
+      ],
+      "source_crossing_records": [
+        "X71-050"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC48": {
+      "roads": [
+        "N05"
+      ],
+      "approaches": {
+        "N05": {
+          "projected_station_m": 84.1296,
+          "lateral_offset_m": 0.0005,
+          "projected_nominal_level_m": 0.9303,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 14.6296,
+          "metres_to_higher_staging": null,
+          "register_station_m": 84.13
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "N10",
+          "layer": "roads",
+          "reserve_overlap_m2": 36.3011
+        },
+        {
+          "id": "W6-B02",
+          "layer": "paths",
+          "reserve_overlap_m2": 35.1826
+        },
+        {
+          "id": "W6-P02",
+          "layer": "paths",
+          "reserve_overlap_m2": 10.5541
+        },
+        {
+          "id": "X71-054",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-054"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC49": {
+      "roads": [
+        "N08"
+      ],
+      "approaches": {
+        "N08": {
+          "projected_station_m": 81.014,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.5192,
+          "authored_hold_including_point": [
+            [
+              79.014,
+              83.014
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 8.764,
+          "metres_to_higher_staging": null,
+          "register_station_m": 81.014
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "W6-B14",
+          "layer": "paths",
+          "reserve_overlap_m2": 32.2416
+        },
+        {
+          "id": "ACC-B14",
+          "layer": "paths",
+          "reserve_overlap_m2": 10.4658
+        },
+        {
+          "id": "X71-055",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "ENV-T28",
+          "layer": "stunt_envelopes",
+          "reserve_overlap_m2": 0.86
+        },
+        {
+          "id": "L-N08-03",
+          "layer": "lighting",
+          "reserve_overlap_m2": 0.0721
+        }
+      ],
+      "source_crossing_records": [
+        "X71-055"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC50": {
+      "roads": [
+        "E05"
+      ],
+      "approaches": {
+        "E05": {
+          "projected_station_m": 115.189,
+          "lateral_offset_m": 0.0008,
+          "projected_nominal_level_m": 0.3995,
+          "authored_hold_including_point": [
+            [
+              113.188,
+              117.188
+            ]
+          ],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": 87.439,
+          "metres_to_higher_staging": 6.811,
+          "register_station_m": 115.188
+        }
+      },
+      "positive_site_overlap_count": 4,
+      "site_overlaps": [
+        {
+          "id": "W6-B24",
+          "layer": "paths",
+          "reserve_overlap_m2": 32.5309
+        },
+        {
+          "id": "ACC-B24",
+          "layer": "paths",
+          "reserve_overlap_m2": 10.5049
+        },
+        {
+          "id": "W3-10",
+          "layer": "paths",
+          "reserve_overlap_m2": 7.3189
+        },
+        {
+          "id": "X71-056",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-056"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC51": {
+      "roads": [
+        "N11"
+      ],
+      "approaches": {
+        "N11": {
+          "projected_station_m": 6.0,
+          "lateral_offset_m": 0.0,
+          "projected_nominal_level_m": 0.9162,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 6
+        }
+      },
+      "positive_site_overlap_count": 5,
+      "site_overlaps": [
+        {
+          "id": "P02",
+          "layer": "parking",
+          "reserve_overlap_m2": 52.969
+        },
+        {
+          "id": "W6-P04",
+          "layer": "paths",
+          "reserve_overlap_m2": 33.8797
+        },
+        {
+          "id": "N05",
+          "layer": "roads",
+          "reserve_overlap_m2": 31.6477
+        },
+        {
+          "id": "X71-057",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        },
+        {
+          "id": "L-N05-04",
+          "layer": "lighting",
+          "reserve_overlap_m2": 1.3252
+        }
+      ],
+      "source_crossing_records": [
+        "X71-057"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    },
+    "PC52": {
+      "roads": [
+        "R404"
+      ],
+      "approaches": {
+        "R404": {
+          "projected_station_m": 12.2668,
+          "lateral_offset_m": 0.012,
+          "projected_nominal_level_m": 1.0293,
+          "authored_hold_including_point": [],
+          "chainage_touching_staged_span": [],
+          "metres_from_lower_staging": null,
+          "metres_to_higher_staging": null,
+          "register_station_m": 12.264
+        }
+      },
+      "positive_site_overlap_count": 2,
+      "site_overlaps": [
+        {
+          "id": "K7-02",
+          "layer": "skate_routes",
+          "reserve_overlap_m2": 66.4526
+        },
+        {
+          "id": "X71-058",
+          "layer": "crossings",
+          "reserve_overlap_m2": 2.2662
+        }
+      ],
+      "source_crossing_records": [
+        "X71-058"
+      ],
+      "status": "HELD_PLAN_ONLY"
+    }
+  },
+  "limits": "Conservative plan envelopes only; same-road overlap is not pavement fusion, and isolation is not approval. Staging chainage alone is not native support. Full shared-surface, grade, physical caps, strict rider and visibility/swept-path QA must still pass."
+}

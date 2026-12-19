@@ -19,6 +19,14 @@ func _closed_pave_half() -> float:
 func _closed_cut_half() -> float:
 	return n02_cut_half_m
 
+# A join preview can preserve one half of the road formation while
+# independently pinching the other side around a fixed obstruction.
+func _closed_pave_half_at(_s:float,_side:float) -> float:
+	return _closed_pave_half()
+
+func _closed_cut_half_at(_s:float,_side:float) -> float:
+	return _closed_cut_half()
+
 func _closed_paving_prefix(i:int) -> String:
 	return R401Central_PREFIXES[i]
 
@@ -144,7 +152,7 @@ func _r401_central_xz(s:float,u:float)->Vector2:
 func _r401_central_surface_span(s:float,u:float,span:Vector2)->float:
 	var a:=absf(u)
 	var edge:=r401_central_center_at(s).y-_n02_crown_at(_closed_half_width())
-	var apron:=_closed_pave_half()
+	var apron:=_closed_pave_half_at(s,signf(u))
 	var at:=_r401_central_xz(s,u)
 	var floor_y:=0.
 	if a <= _closed_half_width():
@@ -157,7 +165,7 @@ func _r401_central_surface_span(s:float,u:float,span:Vector2)->float:
 		floor_y=edge+N02_UPSTAND_M+(a-_closed_half_width()-N02_KERB_M)*N02_SUPELEV
 	else:
 		var apron_y:=edge+N02_UPSTAND_M+(apron-_closed_half_width()-N02_KERB_M)*N02_SUPELEV
-		var extent:=_closed_cut_half()
+		var extent:=_closed_cut_half_at(s,signf(u))
 		floor_y=lerpf(apron_y,macro_y(_r401_central_xz(s,signf(u)*extent)),clampf(inverse_lerp(apron,extent,a),0.,1.))
 	var excess := maxf(span.x-s,s-span.y)
 	if excess>0.:
@@ -185,8 +193,8 @@ func _r401_central_stations(span:Vector2) -> Array[float]:
 		var a:=breaks[i-1]
 		var b:=breaks[i]
 		for side:float in [-1.,1.]:
-			var p:=_r401_central_xz(a,side*_closed_cut_half())
-			var q:=_r401_central_xz(b,side*_closed_cut_half())
+			var p:=_r401_central_xz(a,side*_closed_cut_half_at(a,side))
+			var q:=_r401_central_xz(b,side*_closed_cut_half_at(b,side))
 			for triple in [[p.x,q.x,grid.x_origin],[p.y,q.y,grid.z_origin],[p.x+p.y,q.x+q.y,grid.x_origin+grid.z_origin]]:
 				var x0:=float(triple[0])
 				var x1:=float(triple[1])
@@ -220,19 +228,19 @@ func _r401_central_build(span:Vector2) -> Dictionary:
 	for name:String in P75_REGIONS:
 		pieces[name]={"faces":PackedVector3Array(),"coords":PackedVector2Array()}
 	var w:=_closed_half_width()
-	var p:=_closed_pave_half()
-	var c:=_closed_cut_half()
 	var regions: Array[int]=[0,1,2,2,3,3,3,3,3,3,4,4,5,6]
 	for i in range(1,breaks.size()):
 		var a:=breaks[i-1]
 		var b:=breaks[i]
-		var ca:=_closed_cut_half()
-		var cb:=_closed_cut_half()
-		var ap:=_closed_pave_half()
-		var bp:=_closed_pave_half()
-		var ax: Array[float]=[-c,-p,-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
-		var bx: Array[float]=[-c,-p,-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
-		var cut: Array=[_r401_central_xyz(a,ca,span),_r401_central_xyz(a,-c,span),_r401_central_xyz(b,-c,span),_r401_central_xyz(b,cb,span)]
+		var ca:=_closed_cut_half_at(a,1.)
+		var cb:=_closed_cut_half_at(b,1.)
+		var ap:=_closed_pave_half_at(a,1.)
+		var bp:=_closed_pave_half_at(b,1.)
+		var left_a:=_closed_cut_half_at(a,-1.)
+		var left_b:=_closed_cut_half_at(b,-1.)
+		var ax: Array[float]=[-left_a,-_closed_pave_half_at(a,-1.),-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
+		var bx: Array[float]=[-left_b,-_closed_pave_half_at(b,-1.),-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
+		var cut: Array=[_r401_central_xyz(a,ca,span),_r401_central_xyz(a,-left_a,span),_r401_central_xyz(b,-left_b,span),_r401_central_xyz(b,cb,span)]
 		if not _is_convex(cut):
 			cut.reverse()
 			if not _is_convex(cut):

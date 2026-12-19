@@ -16,7 +16,7 @@ def union(parts):
     return geoms.UnionCascaded()
 
 
-def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=None, n01_south=False, previous_n08=None, n08_join=False):
+def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=None, n01_south=False, previous_n08=None, n08_join=False, n01_join=False):
     formation, asphalt, caps = (union(shapes[k]) for k in ("formation", "asphalt", "caps"))
     assert all(g.IsValid() and not g.IsEmpty() for g in (formation, asphalt, caps))
     assert formation.GetGeometryName() == "POLYGON"
@@ -27,6 +27,9 @@ def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=N
         assert 256 < formation.GetArea() < 264 and 118 < asphalt.GetArea() < 121
     elif route == "R401":
         assert 532 < formation.GetArea() < 540 and 291 < asphalt.GetArea() < 296
+    elif n01_join:
+        assert route == "N01" and asphalt.GetGeometryName() == "POLYGON"
+        assert 1350 < formation.GetArea() < 1450 and 809 < asphalt.GetArea() < 825
     elif n01_south:
         assert route == "N01" and 300 < formation.GetArea() < 308 and 156 < asphalt.GetArea() < 162
     elif route == "N01" and previous_n01 is not None:
@@ -95,6 +98,7 @@ def main():
     fixture.add_argument("--n08-join", action="store_true")
     fixture.add_argument("--n08-lower", type=Path, metavar="N08_SOUTH_FOOTPRINT")
     fixture.add_argument("--n01-freight", action="store_true")
+    fixture.add_argument("--n01-join", action="store_true")
     fixture.add_argument("--n01-north", type=Path, metavar="PRIOR_N01_FOOTPRINT",
                          help="Audit N01 North and its separation from the first native N01 fixture")
     fixture.add_argument("--n01-south", type=Path, metavar="PRIOR_N01_FOOTPRINT")
@@ -112,11 +116,11 @@ def main():
         load("Breakwater_Docks_Masterplan_R7_1.json"),
         load("R7_2_Traffic_and_Detail_Register.json"),
         load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid,
-        route=("N01" if args.n01_freight or args.n01_north or args.n01_south or args.n01_approach else "N08" if args.n08_south or args.n08_lower or args.n08_join
+        route=("N01" if args.n01_join or args.n01_freight or args.n01_north or args.n01_south or args.n01_approach else "N08" if args.n08_south or args.n08_lower or args.n08_join
                else "E05" if args.e05_east else "R401" if args.r401_far else "E06" if args.e06_workshop else "N05" if args.n05_campus else "E03"),
         previous_n01=json.loads((args.n01_north or args.n01_south or args.n01_approach).read_text())
         if args.n01_north or args.n01_south or args.n01_approach else None, n01_south=bool(args.n01_south or args.n01_approach),
-        previous_n08=json.loads(args.n08_lower.read_text()) if args.n08_lower else None, n08_join=args.n08_join))
+        previous_n08=json.loads(args.n08_lower.read_text()) if args.n08_lower else None, n08_join=args.n08_join, n01_join=args.n01_join))
 
 
 if __name__ == "__main__":

@@ -10,18 +10,30 @@ var _e02_bounds := Rect2()
 var _e02_parts: Array[Dictionary] = []
 var _e02_reservations: Array[Dictionary] = []
 
+func _e02_prefixes() -> Array:
+	return E02_PREFIXES
+
+func _e02_trial_single() -> bool:
+	return false
+
 func _ready() -> void:
 	super._ready()
-	if not generated or _e02_parts.size() != 2 or _e02_cuts.is_empty():
+	if not generated or _e02_parts.size() != _e02_prefixes().size() or _e02_cuts.is_empty():
 		return
 	for i in _e02_parts.size():
 		for part: String in P75_REGIONS:
-			var name: String = E02_PREFIXES[i]+part
+			var name: String = str(_e02_prefixes()[i])+part
 			_emit_n02_part(name,_e02_parts[i][part])
 			if part == "Carriageway":
 				get_node(name).material_override = preload("res://examples/breakwater_r74/streets/n02_art/N02AsphaltFinish.tres")
-	stats["e02_closed_span_m"] = e02_spans[0].y-e02_spans[0].x+e02_spans[1].y-e02_spans[1].x
+	stats["e02_closed_span_m"] = _e02_span_length()
 	e02_installed = true
+
+func _e02_span_length() -> float:
+	var distance := 0.
+	for span: Vector2 in e02_spans:
+		distance += span.y-span.x
+	return distance
 
 func e02_surface_y(s:float,u:float)->float:
 	if _e02_profile.is_empty() or e02_spans.is_empty():
@@ -54,7 +66,7 @@ func cut_additional(polys: Array, cell: Rect2) -> Array:
 	return _e02_apply_cuts(out,cell)
 
 func _e02_prepare() -> bool:
-	if e02_spans.size() != 2 or not is_equal_approx(n02_half_width_m,3.65):
+	if (e02_spans != [Vector2(52.,145.)] if _e02_trial_single() else e02_spans.size() != 2) or not is_equal_approx(n02_half_width_m,3.65):
 		return false
 	var traffic := load_json(P75_TRAFFIC)
 	var matches := {}
@@ -65,6 +77,12 @@ func _e02_prepare() -> bool:
 	for rec: Dictionary in traffic.get("physical_crossing_candidates",[]):
 		if rec.id in ["PC03","PC35"] and rec.get("road") == "E02":
 			matches[rec.id] = true
+			if _e02_trial_single():
+				for seg: Array in rec.ends:
+					var endpoints := PackedVector2Array()
+					for xy: Array in seg: endpoints.append(Vector2(xy[0],xy[1]))
+					for ring: PackedVector2Array in Geometry2D.offset_polyline(endpoints,6.,Geometry2D.JOIN_ROUND,Geometry2D.END_ROUND):
+						_e02_add_exclusion(ring)
 	for rec: Dictionary in traffic.get("roads",[]):
 		if rec.road == "E02" and is_equal_approx(float(rec.width_m),7.3):
 			for part: Dictionary in rec.sections:
@@ -79,7 +97,7 @@ func _e02_prepare() -> bool:
 		for hold: Vector2 in holds:
 			if span.x-N02_CAP_M < hold.y and span.y+N02_CAP_M > hold.x:
 				return false
-	if e02_spans[0].y+N02_CAP_M >= e02_spans[1].x-N02_CAP_M:
+	if not _e02_trial_single() and e02_spans[0].y+N02_CAP_M >= e02_spans[1].x-N02_CAP_M:
 		return false
 	for rec: Dictionary in load_json(TERRAIN).get("road_profiles",[]):
 		if rec.id == "E02":
