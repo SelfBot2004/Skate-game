@@ -44,7 +44,7 @@ def summarize():
     for r in path_audit["paths"]:
         kinds=sorted({e["kind"] for e in r["intersections"]})
         rows.append(dict(id=r["id"],label=r["label"],aligned_m=r["survey_m"],plan_width_m=r["plan_width_m"],
-                         measured_segment_in_major_pass=r["id"] in covered,dependency_types=kinds,
+                         has_native_segment_evidence=r["id"] in covered,dependency_types=kinds,
                          note="Partial evidence only; do not extrapolate to full route."))
     return {
         "scope":"Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",

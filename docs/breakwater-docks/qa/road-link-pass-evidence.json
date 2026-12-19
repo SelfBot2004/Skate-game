@@ -109,6 +109,12 @@
       "scope": "R401/R403 single shared asphalt grade pad with three outer screen faces held; W402 unchanged",
       "native": "j23-pad-native.json",
       "new_road_metres": 0
+    },
+    {
+      "id": "J07",
+      "scope": "Bounded 15.75m N02 half-width approach and footway; full bend, crossing pair and E02 stay held",
+      "native": "j07-half-approach-native.json",
+      "new_road_metres": 0
     }
   ]
 }

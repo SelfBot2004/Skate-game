@@ -12,7 +12,18 @@
       ],
       "metres_field": "walk_m",
       "check_field": "checks",
-      "error_field": "failures"
+      "error_field": "failures",
+      "coverage_intervals": [
+        {
+          "path": "W6-B14",
+          "axis": "world_z",
+          "limits_m": [
+            236.5,
+            253.0
+          ],
+          "credited_m": 17.022557
+        }
+      ]
     },
     {
       "path_ids": [
@@ -28,7 +39,45 @@
       "metres_field": "walk_hard_m",
       "check_field": "checks",
       "error_field": "failures",
-      "native_object": "integrated"
+      "native_object": "integrated",
+      "coverage_intervals": [
+        {
+          "path": "W6-B20",
+          "axis": "plan_chainage",
+          "limits_m": [
+            6.0,
+            28.0
+          ],
+          "credited_m": 22.0
+        },
+        {
+          "path": "K3-04",
+          "axis": "plan_chainage",
+          "limits_m": [
+            153.0,
+            162.75
+          ],
+          "credited_m": 9.75
+        },
+        {
+          "path": "K3-04",
+          "axis": "plan_chainage",
+          "limits_m": [
+            103.0,
+            133.5
+          ],
+          "credited_m": 30.5
+        },
+        {
+          "path": "K3-04",
+          "axis": "plan_chainage",
+          "limits_m": [
+            57.75,
+            91.25
+          ],
+          "credited_m": 33.5
+        }
+      ]
     },
     {
       "path_ids": [
@@ -41,7 +90,27 @@
       ],
       "metres_field": "staged_length_m",
       "check_field": "checks",
-      "error_field": "errors"
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "W3-03",
+          "axis": "world_z",
+          "limits_m": [
+            34.0,
+            59.0
+          ],
+          "credited_m": 25.0
+        },
+        {
+          "path": "W3-03",
+          "axis": "world_z",
+          "limits_m": [
+            69.5,
+            89.0
+          ],
+          "credited_m": 19.5
+        }
+      ]
     }
   ],
   "total_new_footway_m": 157.272557,

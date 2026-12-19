@@ -22,6 +22,10 @@ passed, but no equivalent stock-rider claim is made.
 
 ## Junction work
 
+- **J07:** [Capped south-half N02 approach](../../../examples/breakwater_r74/j07_half_approach/README.md).
+  The 15.75 m grade proof includes a modelled kerb and a 1.8 m footway.
+  3,266 native checks passed; the full bend and E02 are still held by
+  PC03/PC35 and the nearby skate routes. No full-width road metres counted.
 - **J19:** [All three arms are physically tied together](../../../examples/breakwater_r74/j19_three_arm/README.md)
   inside a single capped preview: E03 West, E03 Mid and E05. All **1,562**
   native checks passed, including **507** single-owner seam probes and 30

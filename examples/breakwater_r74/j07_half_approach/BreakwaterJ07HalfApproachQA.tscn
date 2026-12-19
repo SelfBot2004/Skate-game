@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n06_reprofile/BreakwaterN06ReprofileQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j07_half_approach/j07_half_approach_terrain.gd" id="terrain"]
+
+[node name="BreakwaterJ07HalfApproachQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_J07_N02_HALF_APPROACH_GRADE_ONLY_NO_THROUGH_ROUTE"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("terrain")
+batch_allows = PackedStringArray("res://examples/breakwater_r74/road_batch/connectors_spans.json", "res://examples/breakwater_r74/road_batch/east_spans.json", "res://examples/breakwater_r74/road_batch/industrial_spans.json", "res://examples/breakwater_r74/road_batch/north_spans.json", "res://examples/breakwater_r74/road_batch/south_spans.json", "res://examples/breakwater_r74/road_batch/north_service_phase2.json", "res://examples/breakwater_r74/road_batch_followup/east_spans.json")
