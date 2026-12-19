@@ -1,0 +1,11 @@
+{
+  "spans": [
+    {
+      "id": "EastExtraE05WorkshopEast",
+      "road": "E05",
+      "start_m": 97.75,
+      "end_m": 104.75,
+      "section": "right"
+    }
+  ]
+}

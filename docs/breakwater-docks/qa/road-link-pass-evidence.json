@@ -65,6 +65,24 @@
         "file": "docs/breakwater-docks/qa/n08-crossing-approaches-native.json",
         "object": "all_physical_holds"
       }
+    },
+    {
+      "road": "E01",
+      "new_s_m": [
+        140.25,
+        146.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e01-customs-join-native.json",
+        "object": "integrated",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e01-customs-join-native.json",
+        "object": "exact_prior_cap_comparison_and_capsule_sweeps",
+        "pass_field": "closed",
+        "count_field": "stops"
+      }
     }
   ],
   "junctions": [

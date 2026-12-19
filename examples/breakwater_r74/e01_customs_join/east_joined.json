@@ -1,0 +1,53 @@
+{
+  "spans": [
+    {
+      "id": "E01CustomsLink",
+      "road": "E01",
+      "start_m": 96.5,
+      "end_m": 151.25,
+      "section": "left"
+    },
+    {
+      "id": "E02Lower",
+      "road": "E02",
+      "start_m": 10.0,
+      "end_m": 17.0,
+      "section": "right"
+    },
+    {
+      "id": "E02Upper",
+      "road": "E02",
+      "start_m": 22.25,
+      "end_m": 31.0,
+      "section": "right"
+    },
+    {
+      "id": "E03Outer",
+      "road": "E03",
+      "start_m": 234.25,
+      "end_m": 253.5,
+      "section": "right"
+    },
+    {
+      "id": "E04Lower",
+      "road": "E04",
+      "start_m": 20.5,
+      "end_m": 41.25,
+      "section": "left"
+    },
+    {
+      "id": "E04Upper",
+      "road": "E04",
+      "start_m": 76.5,
+      "end_m": 92.75,
+      "section": "left"
+    },
+    {
+      "id": "E05Outer",
+      "road": "E05",
+      "start_m": 158.25,
+      "end_m": 170.5,
+      "section": "right"
+    }
+  ]
+}

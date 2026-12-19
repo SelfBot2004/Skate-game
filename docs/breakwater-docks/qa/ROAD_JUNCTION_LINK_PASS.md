@@ -12,6 +12,7 @@ All junction and crossing reservations remain protected in the ordinary map.
 | [N02 lamp splice](../../../examples/breakwater_r74/n02_join/README.md) | 8.00 m | Two older hard roads now form one 82 m closed strip; 7.3 m asphalt, narrow lamp-side maintenance apron and full opposite walk. 3,847 native assertions, four retained physical caps. |
 | [N04 Y05 access area](../../../examples/breakwater_r74/n04_join/README.md) | 9.00 m | Continuous 48 m strip around Y05, preserving the separate VA-Y04 vehicle access. 6,649 native assertions, six outer panels still in the fixture. |
 | [N08 reserve approaches](../../../examples/breakwater_r74/n08_west_shift/CROSSING_APPROACHES.md) | 6.50 m | Extended both ends of the 58 m preview to 64.50 m while retaining PC49 and PC24. Exact native formation checks and physical barrier sweeps passed. Strict stock remains 3/4. |
+| [E01 customs frontage](../../../examples/breakwater_r74/e01_customs_join/README.md) | 6.00 m | Joined two existing stretches into 54.75 m of continuous closed road. 2,219 native checks, 44 physical barrier stops, original outer panels and actual footways preserved. |
 
 The [chainage ledger](road-link-pass-progress.json) excludes reprofiled
 overlaps, half-width surfaces and shared junction grade pads. N04 stock tests

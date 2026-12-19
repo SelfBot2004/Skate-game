@@ -1,0 +1,89 @@
+{
+  "status": "CONNECTED_CAPPED_NATIVE_GEOMETRY_NO_RIDER_OR_DEVICE_APPROVAL",
+  "base": "a7f85c0",
+  "integrated": {
+    "checks": 2219,
+    "failure_count": 0,
+    "failures": [],
+    "joined_hard_m": 54.75,
+    "max_center_shift_m": 0.16000109910965,
+    "max_floor_delta_mm": 1.10349059104919,
+    "max_grade_pct": 4.53150811447318,
+    "native_combined_m": 652.5,
+    "new_hard_m": 6.0,
+    "no_duplicate_ground_rays": 141,
+    "old_hard_grade_delta_mm": 2.76565551571295e-05,
+    "other_road_controls": 117,
+    "outer_panel_rays": 20,
+    "seam_short_rays": 1692
+  },
+  "exact_prior_cap_comparison_and_capsule_sweeps": {
+    "baseline_panels_exact": true,
+    "caps": 2,
+    "closed": true,
+    "existing_walks": 4,
+    "failures": [],
+    "stops": 44,
+    "tries": 44
+  },
+  "exact_footprint_audit": {
+    "retained_panels_exact": true,
+    "old_panels_to_speculative_full_sleeves_m": {
+      "K3-04-unbuilt-future-sleeve": 0.161507,
+      "W6-B20-unbuilt-future-sleeve": 3.184259
+    },
+    "old_panels_to_actual_built_footways_m": {
+      "existing-footway:B20ProtectedFootway": 7.819413,
+      "existing-footway:K304EastFootway": 49.675175,
+      "existing-footway:K304MiddleFootway": 6.419559,
+      "existing-footway:K304WestFootway": 10.428626
+    },
+    "status": "CLOSED_NATIVE_LINK_ONLY",
+    "new_hard_m": 6.0,
+    "joined_hard_m": 54.75,
+    "survey_s_m": [
+      140.25,
+      146.25
+    ],
+    "reserve_count": 784,
+    "checks": {
+      "gap_formation": {
+        "area_m2": 61.213731,
+        "closest": "ACC-B17",
+        "min_clearance_m": 0.491409,
+        "nearest_m": {
+          "ACC-B17": 0.491409,
+          "W6-B17": 0.491755,
+          "ENV-RT04": 1.37277,
+          "RT04-actual": 1.46276,
+          "K3-04-unbuilt-future-sleeve": 2.941799,
+          "existing-footway:K304WestFootway": 2.941799,
+          "K3-04": 3.191799,
+          "RT04-access": 3.278048,
+          "existing-footway:K304MiddleFootway": 6.340654,
+          "installed-lamp:B17_Port": 10.529758
+        },
+        "pass": true
+      },
+      "outer_panels": {
+        "area_m2": 3.902407,
+        "closest": "K3-04",
+        "min_clearance_m": 0.411507,
+        "nearest_m": {
+          "K3-04": 0.411507,
+          "ENV-RT04": 1.629559,
+          "RT04-actual": 1.719559,
+          "W6-B20": 3.434224,
+          "ACC-B20": 3.929548,
+          "RT04-access": 5.347276,
+          "W6-B17": 6.418584,
+          "existing-footway:K304MiddleFootway": 6.419559,
+          "ACC-B17": 6.512909,
+          "existing-footway:B20ProtectedFootway": 7.819413
+        },
+        "pass": true
+      }
+    },
+    "passes": true
+  }
+}
