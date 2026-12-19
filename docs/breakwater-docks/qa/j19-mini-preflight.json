@@ -1,0 +1,528 @@
+{
+  "status": "PLAN_ONLY_ALL_J19_PORTAL_CAPS_REMAIN",
+  "native_portals": {
+    "north": {
+      "road": "E03",
+      "fixture": "E03WestClosedQA",
+      "chainage": 69.75,
+      "xz": [
+        -108.333679199219,
+        89.2612228393555
+      ],
+      "inward_xz": [
+        0.33871158816382485,
+        -0.9408902486706617
+      ],
+      "native_right_xz": [
+        0.940890252590179,
+        0.338711589574814
+      ],
+      "native_caps": [
+        28.16,
+        69.59
+      ],
+      "sampled_portal_surface_y": {
+        "-5.45": 0.727850019931793,
+        "-4.56": 0.71450001001358,
+        "-3.67": 0.701150059700012,
+        "-3.45": 0.581999957561493,
+        "-1.75": 0.61599987745285,
+        "0.0": 0.648599982261658,
+        "1.75": 0.616000294685364,
+        "3.45": 0.581999838352203,
+        "3.67": 0.701149940490723,
+        "4.56": 0.714500069618225,
+        "5.45": 0.727850019931793
+      },
+      "max_native_level_delta_over_quarter_m_mm": 0.4004
+    },
+    "south": {
+      "road": "E03",
+      "fixture": "E03MidClosedQA",
+      "chainage": 89.5,
+      "xz": [
+        -102.597297668457,
+        70.3880615234375
+      ],
+      "inward_xz": [
+        -0.24264782038988142,
+        0.9701144444136681
+      ],
+      "native_right_xz": [
+        0.970114469528198,
+        0.2426478266716
+      ],
+      "native_caps": [
+        89.66,
+        123.09
+      ],
+      "sampled_portal_surface_y": {
+        "-5.45": 0.757550120353699,
+        "-4.56": 0.744200050830841,
+        "-3.67": 0.730849981307983,
+        "-3.45": 0.611699998378754,
+        "-1.75": 0.645699918270111,
+        "0.0": 0.678300023078918,
+        "1.75": 0.645699858665466,
+        "3.45": 0.611700057983398,
+        "3.67": 0.730849921703339,
+        "4.56": 0.744200050830841,
+        "5.45": 0.757550060749054
+      },
+      "max_native_level_delta_over_quarter_m_mm": 0.3506
+    },
+    "east": {
+      "road": "E05",
+      "fixture": "E05WestRecoveredQA",
+      "chainage": 12.25,
+      "xz": [
+        -93.5981369018555,
+        84.4796676635742
+      ],
+      "inward_xz": [
+        -0.9307526468020734,
+        -0.3656494365795397
+      ],
+      "native_right_xz": [
+        -0.365649431943893,
+        0.930752635002136
+      ],
+      "native_caps": [
+        12.41,
+        27.59
+      ],
+      "sampled_portal_surface_y": {
+        "-5.45": 0.700149953365326,
+        "-4.56": 0.686799883842468,
+        "-3.67": 0.673449873924255,
+        "-3.45": 0.554300010204315,
+        "-1.75": 0.588300108909607,
+        "0.0": 0.62090003490448,
+        "1.75": 0.588299930095673,
+        "3.45": 0.55430006980896,
+        "3.67": 0.67345005273819,
+        "4.56": 0.686800003051758,
+        "5.45": 0.700149953365326
+      },
+      "max_native_level_delta_over_quarter_m_mm": 0.9001
+    }
+  },
+  "centreline_level_range_mm": 57.4,
+  "portal_chord_checks": [
+    {
+      "arms": [
+        "north",
+        "south"
+      ],
+      "distance_m": 19.7257,
+      "centreline_level_difference_mm": 29.7,
+      "chord_grade_pct": 0.1506
+    },
+    {
+      "arms": [
+        "north",
+        "east"
+      ],
+      "distance_m": 15.4919,
+      "centreline_level_difference_mm": 27.6999,
+      "chord_grade_pct": 0.1788
+    },
+    {
+      "arms": [
+        "south",
+        "east"
+      ],
+      "distance_m": 16.72,
+      "centreline_level_difference_mm": 57.4,
+      "chord_grade_pct": 0.3433
+    }
+  ],
+  "centre_pin_only_plane": {
+    "centre_pin_plane_grade_pct": 0.3563,
+    "max_asphalt_portal_error_mm": 77.9895,
+    "max_kerb_footway_portal_error_mm": 97.2421
+  },
+  "variants": [
+    {
+      "fillet_m": 0.0,
+      "asphalt_m2": 200.0251,
+      "nearest_protected_plan_items": [
+        {
+          "id": "K3-10",
+          "layer": "skate_routes",
+          "clearance_m": 1.5512,
+          "overlap_m2": 0.0
+        }
+      ],
+      "all_protected_plan_margins_pass": true,
+      "turns": [
+        {
+          "arms": [
+            "north",
+            "east"
+          ],
+          "proxy": "service_van",
+          "samples": 1892,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "north",
+            "east"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1823,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "north"
+          ],
+          "proxy": "service_van",
+          "samples": 1892,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "north"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1823,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "south",
+            "east"
+          ],
+          "proxy": "service_van",
+          "samples": 1931,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "south",
+            "east"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1885,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "south"
+          ],
+          "proxy": "service_van",
+          "samples": 1931,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "south"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1885,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        }
+      ]
+    },
+    {
+      "fillet_m": 2.0,
+      "asphalt_m2": 201.5761,
+      "nearest_protected_plan_items": [
+        {
+          "id": "K3-10",
+          "layer": "skate_routes",
+          "clearance_m": 1.5512,
+          "overlap_m2": 0.0
+        }
+      ],
+      "all_protected_plan_margins_pass": true,
+      "turns": [
+        {
+          "arms": [
+            "north",
+            "east"
+          ],
+          "proxy": "service_van",
+          "samples": 1892,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "north",
+            "east"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1823,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "north"
+          ],
+          "proxy": "service_van",
+          "samples": 1892,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "north"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1823,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "south",
+            "east"
+          ],
+          "proxy": "service_van",
+          "samples": 1931,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "south",
+            "east"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1885,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "south"
+          ],
+          "proxy": "service_van",
+          "samples": 1931,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "south"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1885,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        }
+      ]
+    },
+    {
+      "fillet_m": 4.0,
+      "asphalt_m2": 206.2292,
+      "nearest_protected_plan_items": [
+        {
+          "id": "K3-10",
+          "layer": "skate_routes",
+          "clearance_m": 1.5512,
+          "overlap_m2": 0.0
+        }
+      ],
+      "all_protected_plan_margins_pass": true,
+      "turns": [
+        {
+          "arms": [
+            "north",
+            "east"
+          ],
+          "proxy": "service_van",
+          "samples": 1892,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "north",
+            "east"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1823,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "north"
+          ],
+          "proxy": "service_van",
+          "samples": 1892,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "north"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1823,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "south",
+            "east"
+          ],
+          "proxy": "service_van",
+          "samples": 1931,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "south",
+            "east"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1885,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "south"
+          ],
+          "proxy": "service_van",
+          "samples": 1931,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "south"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1885,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        }
+      ]
+    },
+    {
+      "fillet_m": 6.0,
+      "asphalt_m2": 213.9844,
+      "nearest_protected_plan_items": [
+        {
+          "id": "K3-10",
+          "layer": "skate_routes",
+          "clearance_m": 1.5512,
+          "overlap_m2": 0.0
+        }
+      ],
+      "all_protected_plan_margins_pass": true,
+      "turns": [
+        {
+          "arms": [
+            "north",
+            "east"
+          ],
+          "proxy": "service_van",
+          "samples": 1892,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "north",
+            "east"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1823,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "north"
+          ],
+          "proxy": "service_van",
+          "samples": 1892,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "north"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1823,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "south",
+            "east"
+          ],
+          "proxy": "service_van",
+          "samples": 1931,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "south",
+            "east"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1885,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "south"
+          ],
+          "proxy": "service_van",
+          "samples": 1931,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        },
+        {
+          "arms": [
+            "east",
+            "south"
+          ],
+          "proxy": "rigid_freight",
+          "samples": 1885,
+          "max_outside_asphalt_m2": 0.0,
+          "passes_centreline_proxy": true
+        }
+      ]
+    }
+  ],
+  "limits": "Native heights are from independent held fixtures; proposed centreline proxy uses planar fillets and virtual leads. Chord grades do not prove local grades, kerb returns, wheel tracking, actual lane turns or accessible crossings. No scene edited."
+}

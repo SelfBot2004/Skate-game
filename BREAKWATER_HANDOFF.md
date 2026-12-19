@@ -28,6 +28,13 @@ N02 portal height mismatch. The separate
 [junction/crossing audit](docs/breakwater-docks/qa/JUNCTION_CROSSING_DEPENDENCIES.md)
 covers 25 held junctions and 52 crossing sites without opening any.
 
+Follow-up checks: the [native N08 drain A/B](docs/breakwater-docks/qa/N08_DRAIN_REJECTION.md)
+rejects both meshes for new stock-rider grounding flags. The
+[J19 native-portal preflight](docs/breakwater-docks/qa/J19_MINI_PREFLIGHT.md)
+rejects a flat tie into E03/E05: the turn plan fits, but a flat surface
+would lose the crown and leave a step at the footway. Neither test
+changed the build or opened a hold.
+
 ### Newly connected in opt-in trial scenes
 
 | Road | Original gaps filled | Continuous test road | Route carried forward |
