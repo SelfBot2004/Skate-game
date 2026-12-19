@@ -20,3 +20,7 @@ See [combined fixture and test scope](examples/breakwater_r74/RECOVERED_THREE_QA
 2. Prove the native terrain seams, preserved clearance and physical caps before integrating any additional piece into the preview. Keep one terrain collision owner.
 3. Run stock-rider acceptance before claiming a span is ride-ready. Design and validate junctions and crossings separately; leave them closed until then.
 4. Keep the default game and Android release unchanged. Commit the test and evidence with each meaningful pass. Use checked-in notices for asset provenance; don't add restricted downloads or unpublished source references.
+
+### R401 Central (separate fixture)
+
+An additional 11.5 m of full-width carriageway and two footways is staged in a separate capped QA scene. This does not add an open connection or change the three-road preview. The Godot gate passed 14,922 checks; neither stock-rider nor phone acceptance has been run. See [R401 fixture notes](examples/breakwater_r74/R401_CENTRAL_RECOVERED_QA.md).

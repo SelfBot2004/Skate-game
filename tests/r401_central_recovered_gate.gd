@@ -1,0 +1,126 @@
+extends SceneTree
+const OLD="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn"
+const NEW="res://examples/breakwater_r74/BreakwaterR74R401CentralRecoveredQA.tscn"
+var errs:Array=[]
+var checks:=0
+func _initialize()->void:run.call_deferred()
+func ck(ok:bool,key:Variant)->void:
+ checks+=1
+ if not ok:errs.append(key)
+func ray(a:Vector3,b:Vector3,ex:Array[RID]=[])->Dictionary:
+ return root.world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(a,b,1,ex))
+func protected()->Array:
+ var found:Array=[]
+ for i in range(83):
+  for j in range(105):
+   var x:float=-403.17+.492*i
+   var z:float=82.11+.439*j
+   var h:=ray(Vector3(x,7,z),Vector3(x,-5,z))
+   found.append([Vector2(x,z),str(h.collider.name),h.position.y] if not h.is_empty() else [Vector2(x,z)])
+ return found
+func shape_locks(n:Node)->Dictionary:
+ var rows:Dictionary={}
+ for body:StaticBody3D in n.find_children("*","StaticBody3D",true,false):
+  if str(body.name)=="MacroFormationCollision":continue
+  for shape:CollisionShape3D in body.find_children("*","CollisionShape3D",true,false):
+   var data:Variant=shape.shape.get_faces() if shape.shape is ConcavePolygonShape3D else shape.shape.size if shape.shape is BoxShape3D else null
+   var ctx:=HashingContext.new()
+   ctx.start(HashingContext.HASH_SHA256)
+   ctx.update(var_to_bytes(data))
+   rows[str(n.get_path_to(body))+"#"+str(shape.get_index())]=[shape.global_transform,body.collision_layer,ctx.finish().hex_encode()]
+ return rows
+func run()->void:
+ var prev:Node3D=load(OLD).instantiate()
+ root.add_child(prev)
+ for i in 8:await physics_frame
+ var before:=protected()
+ var old_shapes:=shape_locks(prev)
+ prev.free()
+ var w:Node3D=load(NEW).instantiate()
+ root.add_child(w)
+ for i in 8:await physics_frame
+ var t:Node=w.get_node("R74Terrain")
+ var caps:Node=w.get_node("R401CentralHolds")
+ ck(t.r401_central_installed,"road installed")
+ ck(caps.closed_ready,"caps installed")
+ if not errs.is_empty():
+  print(JSON.stringify({"errors":errs,"cuts":t._r401_central_cuts.size(),"reserves":t._r401_central_reservations.size()}));quit(1);return
+ var after:=protected()
+ var max_old:=0.
+ var outside:=0
+ for i in before.size():
+  var at:Vector2=before[i][0]
+  var near_cut:=false
+  for cut:Dictionary in t._r401_central_cuts:
+   if not cut.bounds.grow(.03).has_point(at):continue
+   var contour:=PackedVector2Array()
+   for p:Vector3 in cut.verts:contour.append(Vector2(p.x,p.z))
+   if Geometry2D.is_point_in_polygon(at,contour):
+    near_cut=true
+    break
+   for k in contour.size():
+    if Geometry2D.get_closest_point_to_segment(at,contour[k],contour[(k+1)%contour.size()]).distance_to(at)<.03:
+     near_cut=true
+     break
+  if near_cut:continue
+  outside+=1
+  if before[i].size()==3 and after[i].size()==3:
+   max_old=maxf(max_old,absf(before[i][2]-after[i][2]))
+  ck(before[i].size()==after[i].size() and (before[i].size()==1 or (before[i][1]==after[i][1] and absf(before[i][2]-after[i][2])<=.00010)),["exterior",i,before[i],after[i]])
+ var new_shapes:=shape_locks(w)
+ for key:String in old_shapes:
+  var expected:Array=old_shapes[key]
+  var actual:Array=new_shapes.get(key,[])
+  ck(actual.size()==3 and actual[0].is_equal_approx(expected[0]) and actual[1]==expected[1] and actual[2]==expected[2],["old body",key,expected,actual])
+ var max_floor:=0.
+ for i in range(141):
+  var s:=219.01+.0998*i
+  for u:float in [-6.20,-5.72,-5.48,-4.11,-3.59,-1.81,-.21,0.,.21,1.81,3.59,4.11,5.48,5.72,6.20]:
+   var p:Vector2=t._r401_central_xz(s,u)
+   var y:float=t.r401_central_surface_y(s,u)
+   var a:=Vector3(p.x,y+.03,p.y)
+   var b:=Vector3(p.x,y-.06,p.y)
+   var h:=ray(a,b)
+   var owner: String=str(h.collider.get_parent().name) if not h.is_empty() else ""
+   ck(owner.begins_with("R401Central"),["owner",s,u,owner])
+   if not h.is_empty():
+    var d:=absf(h.position.y-y)
+    max_floor=maxf(max_floor,d)
+    ck(d<.0041,["grade",s,u,d])
+    var other:=ray(Vector3(p.x,y+.025,p.y),Vector3(p.x,-4,p.y),[h.rid])
+    ck(other.is_empty(),["underlay",s,u,str(other.collider.name) if not other.is_empty() else ""])
+ for pair:Vector2 in [Vector2(220.41,1.),Vector2(231.59,-1.)]:
+  var n:Vector2=t.r401_central_right_at(pair.x)
+  var q:=Vector3(-n.y,0,n.x)
+  for u:float in [-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5]:
+   var p:Vector2=t._r401_central_xz(pair.x,u)
+   var y:float=t.r401_central_surface_y(pair.x,u)
+   var base:=Vector3(p.x,y+.46,p.y)
+   for d:float in [-1.,1.]:
+    var h:=ray(base+q*.7*d,base-q*.7*d)
+    ck(not h.is_empty() and str(h.collider.name).begins_with("R401"),["cap",pair.x,u,d,str(h.collider.name) if not h.is_empty() else ""])
+ ck(w.find_children("MacroFormationCollision","StaticBody3D",true,false).size()==1,"one macro")
+ var footprint:Dictionary={"formation":[],"asphalt":[],"caps":[]}
+ for tag:String in ["formation","asphalt"]:
+  for region:String in t.P75_REGIONS:
+   if tag=="asphalt" and region!="Carriageway":continue
+   var collider:CollisionShape3D=t.get_node("R401Central"+region+"/Collision").get_child(0)
+   var verts:PackedVector3Array=collider.shape.get_faces()
+   for j:int in range(0,verts.size(),3):
+    var tri:Array=[]
+    for k:int in 3:
+     var p:=collider.to_global(verts[j+k])
+     tri.append([p.x,p.z])
+    footprint[tag].append(tri)
+ for spec:Dictionary in caps.installed.values():
+  var cap_points:Array=[]
+  for p:Vector2 in spec.footprint:cap_points.append([p.x,p.y])
+  footprint.caps.append(cap_points)
+ var export_dir:String=OS.get_environment("R401_NATIVE_FOOTPRINT")
+ if not export_dir.is_empty():
+  var f:=FileAccess.open(export_dir,FileAccess.WRITE)
+  ck(f!=null,"opened native footprint output")
+  if f!=null:f.store_string(JSON.stringify(footprint))
+ ck(outside>=7000,"adequate exterior coverage")
+ print(JSON.stringify({"checks":checks,"fail":errs.size(),"first":errs.slice(0,5),"last":errs.slice(-12),"max_exterior_drift_mm":1000.*max_old,"max_floor_delta_mm":1000.*max_floor,"retained_shapes":old_shapes.size(),"exterior_columns":outside,"floor_rays":141*15,"bidirectional_cap_rays":36}))
+ quit(int(not errs.is_empty()))
