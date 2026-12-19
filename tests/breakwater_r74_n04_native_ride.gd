@@ -17,6 +17,7 @@ var center_method: StringName
 var right_method: StringName
 var guard_group: StringName
 var unbraked_hold := false
+var qa_contact_assist := false
 
 func _initialize() -> void:
 	call_deferred("run")
@@ -32,6 +33,10 @@ func run() -> void:
 		printerr("required: scene center_method right_method pavement_node guard_group [start_s end_s or start_prop end_prop or vector_span -] [half_width] [--wide]")
 		quit(2)
 		return
+	# Test-only opt-in; stock remains the default and is labelled separately.
+	qa_contact_assist = OS.get_environment("E03_CONTACT_QA") == "1" and String(args[0]).get_file() in [
+		"BreakwaterR74E03CentralRecoveredQA.tscn", "BreakwaterR74E03J17ApproachRecoveredQA.tscn",
+	]
 	var packed := load(args[0]) as PackedScene
 	if packed == null:
 		quit(2)
@@ -101,7 +106,7 @@ func run() -> void:
 			cap.append({"station":at_end,"offset":lateral,"pass":ok,"body":body_label(h.collider) if not h.is_empty() else "missing"})
 			if not ok: issues.append("physical terminal ray failed at %s/%s" % [at_end,lateral])
 	print("CLOSED_SURVEYED_NATIVE_RIDE ",JSON.stringify({"trial_count":outcomes.size(),"trials":outcomes,
-		"issues":issues,"physical_terminal_rays":cap,"scene":args[0],"stock_controller":true,"wide":wide,"spot":spot,"survey_bounds_m":[west_s,east_s]}))
+		"issues":issues,"physical_terminal_rays":cap,"scene":args[0],"stock_controller":not qa_contact_assist,"qa_contact_assist":qa_contact_assist,"wide":wide,"spot":spot,"survey_bounds_m":[west_s,east_s]}))
 	quit(0 if issues.is_empty() else 1)
 
 func record(r:Dictionary) -> void:
@@ -171,6 +176,8 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 	if h.is_empty() or h.collider!=paving:
 		return {"name":name,"kind":kind,"pass":false,"errors":["no actual surveyed ground at start"]}
 	var r := Rider.new()
+	if qa_contact_assist:
+		r.rolling_contact_surface = paving
 	root.add_child(r)
 	r.reset_at(h.position+Vector3.UP*.302)
 	r.velocity=Vector3.ZERO

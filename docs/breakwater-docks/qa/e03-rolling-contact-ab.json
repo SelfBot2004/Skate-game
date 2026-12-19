@@ -1,0 +1,438 @@
+{
+  "scope": "Godot 4.8 headless fixed 60 fps; closed desktop fixtures; not an opening or Android acceptance",
+  "mode": "The existing same-body rolling contact helper is assigned only with the test-only opt-in",
+  "negative_controls": {
+    "drop": {
+      "air_frames": 11,
+      "byte_identical": true,
+      "landed_lower": true,
+      "passed": true
+    },
+    "issues": [],
+    "ollies": [
+      {
+        "air_frames": 59,
+        "apex_m": 1.21644425392151,
+        "byte_identical": true,
+        "direction": -1.0,
+        "landed": true,
+        "passed": true,
+        "s": 27.0,
+        "u": -1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21176958084106,
+        "byte_identical": true,
+        "direction": 1.0,
+        "landed": true,
+        "passed": true,
+        "s": 27.0,
+        "u": -1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21644473075867,
+        "byte_identical": true,
+        "direction": -1.0,
+        "landed": true,
+        "passed": true,
+        "s": 27.0,
+        "u": 1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21176862716675,
+        "byte_identical": true,
+        "direction": 1.0,
+        "landed": true,
+        "passed": true,
+        "s": 27.0,
+        "u": 1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21696376800537,
+        "byte_identical": true,
+        "direction": -1.0,
+        "landed": true,
+        "passed": true,
+        "s": 41.4,
+        "u": -1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21303868293762,
+        "byte_identical": true,
+        "direction": 1.0,
+        "landed": true,
+        "passed": true,
+        "s": 41.4,
+        "u": -1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.21735167503357,
+        "byte_identical": true,
+        "direction": -1.0,
+        "landed": true,
+        "passed": true,
+        "s": 41.4,
+        "u": 1.25
+      },
+      {
+        "air_frames": 59,
+        "apex_m": 1.20907807350159,
+        "byte_identical": true,
+        "direction": 1.0,
+        "landed": true,
+        "passed": true,
+        "s": 41.4,
+        "u": 1.25
+      }
+    ]
+  },
+  "central": {
+    "stock": {
+      "trials": 48,
+      "strict_passed": 29,
+      "strict_failures": [
+        {
+          "name": "brake lower s 2.17 side -1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 2.17 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 2.17 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 2.17 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 2.17 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 3.32 side -1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 3.32 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 3.32 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 3.32 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 4.82 side -1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 4.82 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 4.82 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 4.82 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 4.82 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "held lower s 2.24 side -1.43",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "held lower s 2.24 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "held lower s 4.15 side -1.43",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "held lower s 4.15 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "held lower s 4.15 side +1.43",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        }
+      ],
+      "floor_flags": 139,
+      "maximum_same_floor_sweep_travel_mm": 1.2188,
+      "wheel_ray_misses": 0,
+      "unbraked_guard_stop_passed": 12,
+      "physical_rays_passed": 10
+    },
+    "opt_in": {
+      "trials": 48,
+      "strict_passed": 47,
+      "strict_failures": [
+        {
+          "name": "held lower s 4.15 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        }
+      ],
+      "floor_flags": 1,
+      "maximum_same_floor_sweep_travel_mm": 1.008,
+      "wheel_ray_misses": 0,
+      "unbraked_guard_stop_passed": 12,
+      "physical_rays_passed": 10
+    },
+    "residual_frames": [
+      {
+        "trial": "held lower s 4.15 side +0.00",
+        "guard_contact": true,
+        "frames": [
+          {
+            "capsule_sweep": {
+              "floor": "E03CentralCarriageway",
+              "normal_y": 0.999949872493744,
+              "sweep_mm": 3.0,
+              "travel_mm": 1.00799300707877
+            },
+            "side": -0.0889467224478722,
+            "station": 140.739791870117,
+            "support": "E03CentralCarriageway",
+            "tick": 58,
+            "xyz": [
+              -79.210205078125,
+              1.0128368139267,
+              26.7837886810303
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "east_toward_J17": {
+    "stock": {
+      "trials": 30,
+      "strict_passed": 15,
+      "strict_failures": [
+        {
+          "name": "coast lower s 2.17 side -1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 2.17 side -1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 2.17 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 2.17 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 2.17 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 2.17 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 4.82 side -1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 4.82 side -1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 4.82 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 4.82 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "coast lower s 4.82 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "brake lower s 4.82 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "held lower s 4.15 side -1.43",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "held lower s 4.15 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "held lower s 4.15 side +1.43",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        }
+      ],
+      "floor_flags": 108,
+      "maximum_same_floor_sweep_travel_mm": 1.5703,
+      "wheel_ray_misses": 0,
+      "unbraked_guard_stop_passed": 6,
+      "physical_rays_passed": 10
+    },
+    "opt_in": {
+      "trials": 30,
+      "strict_passed": 28,
+      "strict_failures": [
+        {
+          "name": "coast lower s 2.17 side +1.50",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        },
+        {
+          "name": "held lower s 4.15 side +0.00",
+          "errors": [
+            "unexpected independently measured native floor losses"
+          ]
+        }
+      ],
+      "floor_flags": 2,
+      "maximum_same_floor_sweep_travel_mm": 3.0,
+      "wheel_ray_misses": 0,
+      "unbraked_guard_stop_passed": 6,
+      "physical_rays_passed": 10
+    },
+    "residual_frames": [
+      {
+        "trial": "coast lower s 2.17 side +1.50",
+        "guard_contact": false,
+        "frames": [
+          {
+            "capsule_sweep": {
+              "floor": "E03J17ApproachCarriageway",
+              "normal_y": 0.999788582324982,
+              "sweep_mm": 6.0,
+              "travel_mm": 3.00000002607703
+            },
+            "side": 1.51521563529968,
+            "station": 210.256011962891,
+            "support": "E03J17ApproachCarriageway",
+            "tick": 91,
+            "xyz": [
+              -11.6761102676392,
+              0.81366628408432,
+              23.220724105835
+            ]
+          }
+        ]
+      },
+      {
+        "trial": "held lower s 4.15 side +0.00",
+        "guard_contact": true,
+        "frames": [
+          {
+            "capsule_sweep": {
+              "floor": "E03J17ApproachCarriageway",
+              "normal_y": 0.99994033575058,
+              "sweep_mm": 3.0,
+              "travel_mm": 1.05470302514732
+            },
+            "side": 0.0118942260742188,
+            "station": 199.240936279297,
+            "support": "E03J17ApproachCarriageway",
+            "tick": 58,
+            "xyz": [
+              -22.9620609283447,
+              0.892397046089172,
+              22.0118942260742
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

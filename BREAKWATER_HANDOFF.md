@@ -51,3 +51,32 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
 ### E03 east approach toward J17 (separate fixture)
 
 The [capped approach](examples/breakwater_r74/E03_J17_APPROACH_QA.md) adds 24.5 m of hard road and preserves the pedestrian reserve. It is not a shortcut through the J20 hold or a connection to J17. Its 22,189 native geometry checks passed; the stock rider passed 15/30 strict trials, so it stays capped. The remaining J17 throat needs a coordinated E02/E03 design, including the E02 held interval s33.063–49.063 and E03 terminal hold s258.217–266.217.
+
+#### J17 junction preflight
+
+Run `python3 tools/breakwater_qa/j17_preflight.py` with GDAL/OGR. The two
+nominal work envelopes overlap by 153.245 m². Their union also overlaps
+ACC-B22 and W6-B22, so two independently cut full-width road sections are
+not a valid design for the throat. Use one formation owner, preserve both
+links and check RT15, which is only 0.607 m from this planning envelope.
+The current held pavement stops 34.967 m short of the E03 hold and
+2.937 m short of the E02 hold on its higher-chainage side. No lower-side
+E02 pavement is recorded. These are survey-screen results, not swept-path,
+kerb, drainage, collision or opening approval.
+
+#### Experimental E03 contact diagnostic (not a fix)
+
+The same-body, millimetre-scale helper already in the rider can be tested
+without enabling it in either scene. Repeat the stock commands above for
+E03 Central and in the J17 approach notes, prefixing the Godot command
+with `E03_CONTACT_QA=1`. This switch exists only in the QA harnesses and
+only accepts these two fixtures. Stock remains the default.
+
+It reduced grounded-state drops from 139 to 1 on Central, and from 108 to
+2 on the east approach. Neither passed the strict acceptance gate. Two
+residual events occur during the lower-end barrier stops; another is
+mid-run near E03 s210.256. All still detected the same road in the capsule
+sweep. The existing eight ollie comparisons and one genuine drop
+comparison remained trace-identical with the helper enabled in their
+separate negative-control gate. No production rider, floors, barriers,
+or default scene were changed. See the [A/B results](docs/breakwater-docks/qa/e03-rolling-contact-ab.json).
