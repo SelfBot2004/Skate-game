@@ -77,7 +77,7 @@ func _e05_west_prepare() -> bool:
 			continue
 		_n08_point(Vector2(row.point_xz[0],row.point_xz[1]),8.)
 		junctions+=1
-	return clear_section and paths==3 and lamps==2 and crossings==2 and junctions==2
+	return clear_section and paths==3 and lamps==_n08_lamps().size() and crossings==2 and junctions==2
 
 func _n08_point(at:Vector2,radius:float) -> void:
 	var ring:=PackedVector2Array()
@@ -96,9 +96,12 @@ func _n08_guard(points:Array,radius:float) -> bool:
 		_e05_west_add_exclusion(outline)
 	return not shapes.is_empty()
 
+func _n08_retriangulate_south(span:Vector2) -> bool:
+	return span == N08_SPAN
+
 func _e05_west_build(span:Vector2) -> Dictionary:
 	var built := super._e05_west_build(span)
-	if built.is_empty() or span != N08_SPAN:
+	if built.is_empty() or not _n08_retriangulate_south(span):
 		return built
 	# Retriangulate only the two mirrored 14 mm asphalt quads implicated by
 	# the stock s60.995 coast contacts. No change to the survey, cut rings,

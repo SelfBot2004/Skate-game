@@ -153,10 +153,18 @@ func _e05_west_xz(s:float,u:float)->Vector2:
 	var c:=e05_west_center_at(s)
 	return Vector2(c.x,c.z)+e05_west_right_at(s)*u
 
+# Closed splice trials can narrow only the east formation. Normal road
+# subclasses use the exact original apron, feather and raster endpoints.
+func _e05_east_apron(_s:float) -> float:
+	return E05_PAVE
+
+func _e05_east_cut(s:float) -> float:
+	return _e05_east_apron(s)+(E05_CUT-E05_PAVE)
+
 func _e05_west_surface_span(s:float,u:float,span:Vector2)->float:
 	var a:=absf(u)
 	var edge:=e05_west_center_at(s).y-_n02_crown_at(E05_HALF)
-	var apron:=E05_PAVE
+	var apron:=_e05_east_apron(s) if u<0. else E05_PAVE
 	var at:=_e05_west_xz(s,u)
 	var floor_y:=0.
 	if a <= E05_HALF:
@@ -169,7 +177,7 @@ func _e05_west_surface_span(s:float,u:float,span:Vector2)->float:
 		floor_y=edge+N02_UPSTAND_M+(a-E05_HALF-N02_KERB_M)*N02_SUPELEV
 	else:
 		var apron_y:=edge+N02_UPSTAND_M+(apron-E05_HALF-N02_KERB_M)*N02_SUPELEV
-		var extent:=E05_CUT
+		var extent:=_e05_east_cut(s) if u<0. else E05_CUT
 		floor_y=lerpf(apron_y,macro_y(_e05_west_xz(s,signf(u)*extent)),clampf(inverse_lerp(apron,extent,a),0.,1.))
 	var excess := maxf(span.x-s,s-span.y)
 	if excess>0.:
@@ -197,8 +205,8 @@ func _e05_west_stations(span:Vector2) -> Array[float]:
 		var a:=breaks[i-1]
 		var b:=breaks[i]
 		for side:float in [-1.,1.]:
-			var p:=_e05_west_xz(a,side*E05_CUT)
-			var q:=_e05_west_xz(b,side*E05_CUT)
+			var p:=_e05_west_xz(a,-_e05_east_cut(a) if side<0. else E05_CUT)
+			var q:=_e05_west_xz(b,-_e05_east_cut(b) if side<0. else E05_CUT)
 			for triple in [[p.x,q.x,grid.x_origin],[p.y,q.y,grid.z_origin],[p.x+p.y,q.x+q.y,grid.x_origin+grid.z_origin]]:
 				var x0:=float(triple[0])
 				var x1:=float(triple[1])
@@ -232,8 +240,6 @@ func _e05_west_build(span:Vector2) -> Dictionary:
 	for name:String in P75_REGIONS:
 		pieces[name]={"faces":PackedVector3Array(),"coords":PackedVector2Array()}
 	var w:=E05_HALF
-	var p:=E05_PAVE
-	var c:=E05_CUT
 	var regions: Array[int]=[0,1,2,2,3,3,3,3,3,3,4,4,5,6]
 	for i in range(1,breaks.size()):
 		var a:=breaks[i-1]
@@ -242,9 +248,11 @@ func _e05_west_build(span:Vector2) -> Dictionary:
 		var cb:=E05_CUT
 		var ap:=E05_PAVE
 		var bp:=E05_PAVE
-		var ax: Array[float]=[-c,-p,-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
-		var bx: Array[float]=[-c,-p,-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
-		var cut: Array=[_e05_west_xyz(a,ca,span),_e05_west_xyz(a,-c,span),_e05_west_xyz(b,-c,span),_e05_west_xyz(b,cb,span)]
+		var left_a := _e05_east_cut(a)
+		var left_b := _e05_east_cut(b)
+		var ax: Array[float]=[-left_a,-_e05_east_apron(a),-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
+		var bx: Array[float]=[-left_b,-_e05_east_apron(b),-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
+		var cut: Array=[_e05_west_xyz(a,ca,span),_e05_west_xyz(a,-left_a,span),_e05_west_xyz(b,-left_b,span),_e05_west_xyz(b,cb,span)]
 		if not _is_convex(cut):
 			cut.reverse()
 			if not _is_convex(cut):

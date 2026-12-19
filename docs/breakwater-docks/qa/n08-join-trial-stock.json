@@ -1,0 +1,2496 @@
+{
+  "issues": [
+    "brake lower s 2.17 side +0.00: [\"unexpected independently measured native floor losses\"]",
+    "brake lower s 2.17 side +1.50: [\"unexpected independently measured native floor losses\"]",
+    "brake lower s 3.32 side -1.50: [\"unexpected independently measured native floor losses\"]",
+    "brake lower s 3.32 side +1.50: [\"unexpected independently measured native floor losses\"]",
+    "brake lower s 4.82 side -1.50: [\"unexpected independently measured native floor losses\"]",
+    "brake lower s 4.82 side +0.00: [\"unexpected independently measured native floor losses\"]",
+    "brake lower s 4.82 side +1.50: [\"unexpected independently measured native floor losses\"]",
+    "held lower s 2.24 side -1.43: [\"unexpected independently measured native floor losses\"]",
+    "held lower s 2.24 side +0.00: [\"unexpected independently measured native floor losses\"]",
+    "held lower s 2.24 side +1.43: [\"unexpected independently measured native floor losses\"]",
+    "held lower s 4.15 side -1.43: [\"unexpected independently measured native floor losses\"]",
+    "held lower s 4.15 side +0.00: [\"unexpected independently measured native floor losses\"]",
+    "held lower s 4.15 side +1.43: [\"unexpected independently measured native floor losses\"]"
+  ],
+  "physical_terminal_rays": [
+    {
+      "body": "N08Section01EndHold",
+      "offset": -2.87,
+      "pass": true,
+      "station": 72.25
+    },
+    {
+      "body": "N08Section01EndHold",
+      "offset": -1.4,
+      "pass": true,
+      "station": 72.25
+    },
+    {
+      "body": "N08Section01EndHold",
+      "offset": 0.0,
+      "pass": true,
+      "station": 72.25
+    },
+    {
+      "body": "N08Section01EndHold",
+      "offset": 1.4,
+      "pass": true,
+      "station": 72.25
+    },
+    {
+      "body": "N08Section01EndHold",
+      "offset": 2.87,
+      "pass": true,
+      "station": 72.25
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": -2.87,
+      "pass": true,
+      "station": 17.75
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": -1.4,
+      "pass": true,
+      "station": 17.75
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": 0.0,
+      "pass": true,
+      "station": 17.75
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": 1.4,
+      "pass": true,
+      "station": 17.75
+    },
+    {
+      "body": "N08Section01StartHold",
+      "offset": 2.87,
+      "pass": true,
+      "station": 17.75
+    }
+  ],
+  "qa_contact_assist": false,
+  "scene": "res://examples/breakwater_r74/BreakwaterR74N08JoinTrialQA.tscn",
+  "spot": false,
+  "stock_controller": true,
+  "survey_bounds_m": [
+    17.75,
+    72.25
+  ],
+  "trial_count": 48,
+  "trials": [
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53813171386719,
+      "end_s": 46.0976295471191,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -149.461868286133,
+        0.848091006278992,
+        195.083618164062
+      ],
+      "loss_trace": [],
+      "name": "coast higher s 2.17 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.00262954711914176,
+      "peak_mps": 2.16826272010803,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 40.095,
+      "stop_margin_m": 26.1523704528809,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 45,
+      "worst_nearest_tire_mm": 1.11889734398574
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53737950325012,
+      "end_s": 66.5068511962891,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -149.464477539062,
+        0.816278100013733,
+        215.49284362793
+      ],
+      "loss_trace": [],
+      "name": "brake higher s 2.17 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.256851196289062,
+      "peak_mps": 2.1681981086731,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 2.14921927452087,
+      "start_s": 27.75,
+      "stop_margin_m": 5.74314880371094,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 273,
+      "worst_nearest_tire_mm": 1.08527601696551
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0158233642578125,
+      "end_s": 46.1013984680176,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -150.984176635742,
+        0.876254200935364,
+        195.087387084961
+      ],
+      "loss_trace": [],
+      "name": "coast higher s 2.17 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.00639846801757926,
+      "peak_mps": 2.16826176643372,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 40.095,
+      "stop_margin_m": 26.1486015319824,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 45,
+      "worst_nearest_tire_mm": 2.02659820206463
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0156402587890625,
+      "end_s": 66.5014953613281,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -151.015258789062,
+        0.844405651092529,
+        215.487487792969
+      ],
+      "loss_trace": [],
+      "name": "brake higher s 2.17 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.251495361328125,
+      "peak_mps": 2.16819667816162,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 2.14692115783691,
+      "start_s": 27.75,
+      "stop_margin_m": 5.74850463867188,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 273,
+      "worst_nearest_tire_mm": 2.05876887775958
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53833019733429,
+      "end_s": 46.1192512512207,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -152.538055419922,
+        0.848062574863434,
+        195.105239868164
+      ],
+      "loss_trace": [],
+      "name": "coast higher s 2.17 side +1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0242512512207043,
+      "peak_mps": 2.16826319694519,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 40.095,
+      "stop_margin_m": 26.1307487487793,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 45,
+      "worst_nearest_tire_mm": 1.14513048902154
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53627252578735,
+      "end_s": 66.4936218261719,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -152.535446166992,
+        0.816291868686676,
+        215.479614257812
+      ],
+      "loss_trace": [],
+      "name": "brake higher s 2.17 side +1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.243621826171875,
+      "peak_mps": 2.1681981086731,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 2.14972615242004,
+      "start_s": 27.75,
+      "stop_margin_m": 5.75637817382812,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 273,
+      "worst_nearest_tire_mm": 1.13454659003764
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53143310546875,
+      "end_s": 46.1112098693848,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -149.468566894531,
+        0.848207592964172,
+        195.097198486328
+      ],
+      "loss_trace": [],
+      "name": "coast higher s 3.32 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0162098693847668,
+      "peak_mps": 3.31826233863831,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 40.095,
+      "stop_margin_m": 26.1387901306152,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 28,
+      "worst_nearest_tire_mm": 1.11361627932638
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.5332578420639,
+      "end_s": 66.8358459472656,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -149.470138549805,
+        0.815857648849487,
+        215.821838378906
+      ],
+      "loss_trace": [],
+      "name": "brake higher s 3.32 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.585845947265625,
+      "peak_mps": 3.31819725036621,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 3.29728364944458,
+      "start_s": 27.75,
+      "stop_margin_m": 5.41415405273438,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 181,
+      "worst_nearest_tire_mm": 1.09766272362322
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.000518798828125,
+      "end_s": 46.1088752746582,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -150.99951171875,
+        0.87639057636261,
+        195.094863891602
+      ],
+      "loss_trace": [],
+      "name": "coast higher s 3.32 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0138752746582043,
+      "peak_mps": 3.31826162338257,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 40.095,
+      "stop_margin_m": 26.1411247253418,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 28,
+      "worst_nearest_tire_mm": 1.93226686678827
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0131683349609375,
+      "end_s": 66.8493347167969,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -150.98779296875,
+        0.843872606754303,
+        215.835327148438
+      ],
+      "loss_trace": [],
+      "name": "brake higher s 3.32 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.599334716796875,
+      "peak_mps": 3.31819653511047,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 3.29747438430786,
+      "start_s": 27.75,
+      "stop_margin_m": 5.40066528320312,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 181,
+      "worst_nearest_tire_mm": 2.01159249991179
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53253185749054,
+      "end_s": 46.1028938293457,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -152.531600952148,
+        0.848214626312256,
+        195.088882446289
+      ],
+      "loss_trace": [],
+      "name": "coast higher s 3.32 side +1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.00789382934570426,
+      "peak_mps": 3.31826233863831,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 40.095,
+      "stop_margin_m": 26.1471061706543,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 28,
+      "worst_nearest_tire_mm": 1.13792670890689
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53398561477661,
+      "end_s": 66.8606262207031,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -152.52946472168,
+        0.815825402736664,
+        215.846618652344
+      ],
+      "loss_trace": [],
+      "name": "brake higher s 3.32 side +1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.610626220703125,
+      "peak_mps": 3.31819725036621,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 3.2982337474823,
+      "start_s": 27.75,
+      "stop_margin_m": 5.38937377929688,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 181,
+      "worst_nearest_tire_mm": 1.11695495434105
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.52713012695312,
+      "end_s": 46.1190223693848,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -149.472869873047,
+        0.84828120470047,
+        195.105010986328
+      ],
+      "loss_trace": [],
+      "name": "coast higher s 4.82 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0240223693847668,
+      "peak_mps": 4.81826257705688,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 40.095,
+      "stop_margin_m": 26.1309776306152,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 19,
+      "worst_nearest_tire_mm": 1.12136453390121
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.5310732126236,
+      "end_s": 67.4781494140625,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -149.47314453125,
+        0.814890801906586,
+        216.464157104492
+      ],
+      "loss_trace": [],
+      "name": "brake higher s 4.82 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 1.2281494140625,
+      "peak_mps": 4.81819725036621,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 4.79631614685059,
+      "start_s": 27.75,
+      "stop_margin_m": 4.7718505859375,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 128,
+      "worst_nearest_tire_mm": 1.13480910658836
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0003662109375,
+      "end_s": 46.1154823303223,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -150.999908447266,
+        0.876379668712616,
+        195.101470947266
+      ],
+      "loss_trace": [],
+      "name": "coast higher s 4.82 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0204823303222668,
+      "peak_mps": 4.81826162338257,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 40.095,
+      "stop_margin_m": 26.1345176696777,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 19,
+      "worst_nearest_tire_mm": 2.08624242804945
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0163421630859375,
+      "end_s": 67.5194396972656,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -151.011047363281,
+        0.842857480049133,
+        216.505447387695
+      ],
+      "loss_trace": [],
+      "name": "brake higher s 4.82 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 1.26943969726562,
+      "peak_mps": 4.81819677352905,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 4.80153942108154,
+      "start_s": 27.75,
+      "stop_margin_m": 4.73056030273438,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 129,
+      "worst_nearest_tire_mm": 1.93601357750595
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.52976989746094,
+      "end_s": 46.111011505127,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -152.529708862305,
+        0.848243296146393,
+        195.09700012207
+      ],
+      "loss_trace": [],
+      "name": "coast higher s 4.82 side +1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0160115051269543,
+      "peak_mps": 4.81826257705688,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 40.095,
+      "stop_margin_m": 26.138988494873,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 19,
+      "worst_nearest_tire_mm": 1.10304576810449
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.5387749671936,
+      "end_s": 67.5535430908203,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -152.526947021484,
+        0.814781606197357,
+        216.53955078125
+      ],
+      "loss_trace": [],
+      "name": "brake higher s 4.82 side +1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 1.30354309082031,
+      "peak_mps": 4.81819677352905,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 4.79698801040649,
+      "start_s": 27.75,
+      "stop_margin_m": 4.69645690917969,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 129,
+      "worst_nearest_tire_mm": 1.14369275979698
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.46961975097656,
+      "end_s": 71.7438812255859,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 108,
+      "kind": "held",
+      "last_xyz": [
+        -149.530380249023,
+        0.808859825134277,
+        220.729858398438
+      ],
+      "loss_trace": [],
+      "name": "held higher s 2.24 side -1.43",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 5.49388122558594,
+      "peak_mps": 2.23826336860657,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01EndHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "owner": "N08Section01EndHold",
+          "position": [
+            -149.531967163086,
+            0.868865311145782,
+            220.985992431641
+          ],
+          "station": 71.7436981201172,
+          "tick": 108
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 67.75,
+      "stop_margin_m": 0.506118774414062,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 32,
+      "worst_nearest_tire_mm": 1.12112204078585
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0112457275390625,
+      "end_s": 71.743896484375,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 108,
+      "kind": "held",
+      "last_xyz": [
+        -150.988754272461,
+        0.835703194141388,
+        220.729873657227
+      ],
+      "loss_trace": [],
+      "name": "held higher s 2.24 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 5.493896484375,
+      "peak_mps": 2.23826193809509,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01EndHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "owner": "N08Section01EndHold",
+          "position": [
+            -150.988647460938,
+            0.895674169063568,
+            220.985992431641
+          ],
+          "station": 71.743896484375,
+          "tick": 108
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 67.75,
+      "stop_margin_m": 0.506103515625,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 32,
+      "worst_nearest_tire_mm": 1.9829215016216
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.46961975097656,
+      "end_s": 71.7438812255859,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 108,
+      "kind": "held",
+      "last_xyz": [
+        -152.469619750977,
+        0.808859348297119,
+        220.729858398438
+      ],
+      "loss_trace": [],
+      "name": "held higher s 2.24 side +1.43",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 5.49388122558594,
+      "peak_mps": 2.23826336860657,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01EndHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "owner": "N08Section01EndHold",
+          "position": [
+            -152.468032836914,
+            0.868863105773926,
+            220.985992431641
+          ],
+          "station": 71.7436981201172,
+          "tick": 108
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 67.75,
+      "stop_margin_m": 0.506118774414062,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 32,
+      "worst_nearest_tire_mm": 1.11512013245374
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.45791625976562,
+      "end_s": 71.7421569824219,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 58,
+      "kind": "held",
+      "last_xyz": [
+        -149.542083740234,
+        0.809097051620483,
+        220.728134155273
+      ],
+      "loss_trace": [],
+      "name": "held higher s 4.15 side -1.43",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 5.49215698242188,
+      "peak_mps": 4.1482629776001,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01EndHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "owner": "N08Section01EndHold",
+          "position": [
+            -149.543731689453,
+            0.869103014469147,
+            220.985992431641
+          ],
+          "station": 71.7419738769531,
+          "tick": 58
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 67.75,
+      "stop_margin_m": 0.507843017578125,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 19,
+      "worst_nearest_tire_mm": 1.12177326809615
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 9.1552734375e-05,
+      "end_s": 71.7421569824219,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 58,
+      "kind": "held",
+      "last_xyz": [
+        -150.999908447266,
+        0.835805773735046,
+        220.728134155273
+      ],
+      "loss_trace": [],
+      "name": "held higher s 4.15 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 5.49215698242188,
+      "peak_mps": 4.14826250076294,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01EndHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "owner": "N08Section01EndHold",
+          "position": [
+            -150.999923706055,
+            0.895772993564606,
+            220.985992431641
+          ],
+          "station": 71.7421569824219,
+          "tick": 58
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 67.75,
+      "stop_margin_m": 0.507843017578125,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 19,
+      "worst_nearest_tire_mm": 2.0975423976779
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.45791625976562,
+      "end_s": 71.7421569824219,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 58,
+      "kind": "held",
+      "last_xyz": [
+        -152.457916259766,
+        0.80909651517868,
+        220.728134155273
+      ],
+      "loss_trace": [],
+      "name": "held higher s 4.15 side +1.43",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 5.49215698242188,
+      "peak_mps": 4.1482629776001,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01EndHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "owner": "N08Section01EndHold",
+          "position": [
+            -152.456268310547,
+            0.869100630283356,
+            220.985992431641
+          ],
+          "station": 71.7419738769531,
+          "tick": 58
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 67.75,
+      "stop_margin_m": 0.507843017578125,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 19,
+      "worst_nearest_tire_mm": 1.11994694452733
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53909349441528,
+      "end_s": 43.893367767334,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -149.461456298828,
+        0.851380586624146,
+        192.878158569336
+      ],
+      "loss_trace": [],
+      "name": "coast lower s 2.17 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0116322326660168,
+      "peak_mps": 2.16777300834656,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 49.905,
+      "stop_margin_m": 26.143367767334,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 46,
+      "worst_nearest_tire_mm": 1.04859203565866
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53646850585938,
+      "end_s": 23.5019798278809,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -149.117431640625,
+        0.87818455696106,
+        172.535308837891
+      ],
+      "loss_trace": [],
+      "name": "brake lower s 2.17 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.248020172119141,
+      "peak_mps": 2.1677405834198,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 2.15098142623901,
+      "start_s": 62.25,
+      "stop_margin_m": 5.75197982788086,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 273,
+      "worst_nearest_tire_mm": 1.08679721597582
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0013427734375,
+      "end_s": 43.8830223083496,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -151.000839233398,
+        0.879733979701996,
+        192.868988037109
+      ],
+      "loss_trace": [],
+      "name": "coast lower s 2.17 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0219776916503918,
+      "peak_mps": 2.16777157783508,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 49.905,
+      "stop_margin_m": 26.1330223083496,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 46,
+      "worst_nearest_tire_mm": 2.95804254710674
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0163283012807369,
+      "end_s": 23.5082683563232,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 1,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -150.637268066406,
+        0.906299591064453,
+        172.499282836914
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999949038028717,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": -0.0150299072265625,
+          "station": 49.9744491577148,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 342,
+          "xyz": [
+            -150.984970092773,
+            0.870849847793579,
+            198.960433959961
+          ]
+        }
+      ],
+      "name": "brake lower s 2.17 side +0.00",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 0.241731643676758,
+      "peak_mps": 2.16773915290833,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 2.14984846115112,
+      "start_s": 62.25,
+      "stop_margin_m": 5.75826835632324,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 273,
+      "worst_nearest_tire_mm": 3.25520057231188
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53909349441528,
+      "end_s": 43.8911094665527,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -152.539642333984,
+        0.851382970809937,
+        192.87825012207
+      ],
+      "loss_trace": [],
+      "name": "coast lower s 2.17 side +1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0138905334472668,
+      "peak_mps": 2.16777300834656,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 49.905,
+      "stop_margin_m": 26.1411094665527,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 46,
+      "worst_nearest_tire_mm": 1.05915847234428
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53675746917725,
+      "end_s": 23.5170402526855,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 2,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -152.187637329102,
+        0.878170430660248,
+        172.464889526367
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799072742462,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.902343774214387
+          },
+          "side": 1.53382170200348,
+          "station": 35.7161026000977,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 741,
+          "xyz": [
+            -152.515716552734,
+            0.863722205162048,
+            184.682952880859
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799430370331,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": 1.53454256057739,
+          "station": 34.4754905700684,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 776,
+          "xyz": [
+            -152.496063232422,
+            0.86534172296524,
+            183.430648803711
+          ]
+        }
+      ],
+      "name": "brake lower s 2.17 side +1.50",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 0.232959747314453,
+      "peak_mps": 2.1677405834198,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 2.14740920066833,
+      "start_s": 62.25,
+      "stop_margin_m": 5.76704025268555,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 273,
+      "worst_nearest_tire_mm": 1.10064051114023
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53190624713898,
+      "end_s": 43.8946876525879,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -149.468734741211,
+        0.851522922515869,
+        192.879486083984
+      ],
+      "loss_trace": [],
+      "name": "coast lower s 3.32 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0103123474121105,
+      "peak_mps": 3.31777238845825,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 49.905,
+      "stop_margin_m": 26.1446876525879,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 29,
+      "worst_nearest_tire_mm": 1.05719536077231
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53144836425781,
+      "end_s": 23.1721096038818,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 1,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -149.113967895508,
+        0.878623962402344,
+        172.205459594727
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.99979954957962,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": -1.52907800674438,
+          "station": 24.9491710662842,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 677,
+          "xyz": [
+            -149.164093017578,
+            0.876871407032013,
+            173.981658935547
+          ]
+        }
+      ],
+      "name": "brake lower s 3.32 side -1.50",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 0.577890396118164,
+      "peak_mps": 3.31773972511292,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 3.29706358909607,
+      "start_s": 62.25,
+      "stop_margin_m": 5.42210960388184,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 181,
+      "worst_nearest_tire_mm": 1.09117408283055
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.000946044921875,
+      "end_s": 43.8917503356934,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -151.000030517578,
+        0.87971705198288,
+        192.877716064453
+      ],
+      "loss_trace": [],
+      "name": "coast lower s 3.32 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0132496643066418,
+      "peak_mps": 3.31777143478394,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 49.905,
+      "stop_margin_m": 26.1417503356934,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 29,
+      "worst_nearest_tire_mm": 2.89240246638656
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.000824115879368037,
+      "end_s": 23.1598644256592,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -150.642471313477,
+        0.906782746315002,
+        172.150604248047
+      ],
+      "loss_trace": [],
+      "name": "brake lower s 3.32 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.59013557434082,
+      "peak_mps": 3.3177387714386,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 3.29723834991455,
+      "start_s": 62.25,
+      "stop_margin_m": 5.40986442565918,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 181,
+      "worst_nearest_tire_mm": 3.12879635021091
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53216576576233,
+      "end_s": 43.8925514221191,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -152.532348632812,
+        0.851527512073517,
+        192.879684448242
+      ],
+      "loss_trace": [],
+      "name": "coast lower s 3.32 side +1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0124485778808605,
+      "peak_mps": 3.31777238845825,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 49.905,
+      "stop_margin_m": 26.1425514221191,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 29,
+      "worst_nearest_tire_mm": 1.05711980722845
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.53505682945251,
+      "end_s": 23.1487197875977,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 3,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -152.171615600586,
+        0.878645539283752,
+        172.096832275391
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799132347107,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": 1.52870965003967,
+          "station": 35.4513549804688,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 487,
+          "xyz": [
+            -152.50715637207,
+            0.864195168018341,
+            184.418334960938
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799430370331,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": 1.52949714660645,
+          "station": 34.9624481201172,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 496,
+          "xyz": [
+            -152.500411987305,
+            0.864859342575073,
+            183.923782348633
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799609184265,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.867187511175871
+          },
+          "side": 1.52781116962433,
+          "station": 24.9791107177734,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 678,
+          "xyz": [
+            -152.220642089844,
+            0.876864731311798,
+            173.926696777344
+          ]
+        }
+      ],
+      "name": "brake lower s 3.32 side +1.50",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 0.601280212402344,
+      "peak_mps": 3.31773972511292,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 3.29334735870361,
+      "start_s": 62.25,
+      "stop_margin_m": 5.39871978759766,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 181,
+      "worst_nearest_tire_mm": 1.1037967633456
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.52877855300903,
+      "end_s": 43.8324928283691,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -149.471817016602,
+        0.851681888103485,
+        192.817291259766
+      ],
+      "loss_trace": [],
+      "name": "coast lower s 4.82 side -1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0725071716308605,
+      "peak_mps": 4.81777238845825,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 49.905,
+      "stop_margin_m": 26.0824928283691,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 20,
+      "worst_nearest_tire_mm": 1.05153408367187
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.52868223190308,
+      "end_s": 22.5277233123779,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 3,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -149.097106933594,
+        0.879287958145142,
+        171.561218261719
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799072742462,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": -1.52432250976562,
+          "station": 49.9360618591309,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 153,
+          "xyz": [
+            -149.475677490234,
+            0.843010783195496,
+            198.92204284668
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799132347107,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": -1.52406811714172,
+          "station": 39.9383544921875,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 278,
+          "xyz": [
+            -149.475769042969,
+            0.858006119728088,
+            188.92822265625
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.99979954957962,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": -1.52805519104004,
+          "station": 24.949047088623,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 465,
+          "xyz": [
+            -149.165115356445,
+            0.876891851425171,
+            173.981506347656
+          ]
+        }
+      ],
+      "name": "brake lower s 4.82 side -1.50",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 1.22227668762207,
+      "peak_mps": 4.81773996353149,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 4.80018091201782,
+      "start_s": 62.25,
+      "stop_margin_m": 4.77772331237793,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 128,
+      "worst_nearest_tire_mm": 1.13594951108098
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0008392333984375,
+      "end_s": 43.8309631347656,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -150.999771118164,
+        0.879817843437195,
+        192.816925048828
+      ],
+      "loss_trace": [],
+      "name": "coast lower s 4.82 side +0.00",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0740368652343761,
+      "peak_mps": 4.81777191162109,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 49.905,
+      "stop_margin_m": 26.0809631347656,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 20,
+      "worst_nearest_tire_mm": 2.98269442282617
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0210969243198633,
+      "end_s": 22.4925270080566,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 6,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -150.633529663086,
+        0.907371282577515,
+        171.483276367188
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999949038028717,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.867187511175871
+          },
+          "side": 0.00018310546875,
+          "station": 49.9361839294434,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 153,
+          "xyz": [
+            -151.000183105469,
+            0.871043741703033,
+            198.922164916992
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999949038028717,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": 0.00054931640625,
+          "station": 39.9423713684082,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 278,
+          "xyz": [
+            -151.000396728516,
+            0.88603937625885,
+            188.928375244141
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999949276447296,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": 0.000564781366847456,
+          "station": 34.8244705200195,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 342,
+          "xyz": [
+            -150.969375610352,
+            0.893160998821259,
+            183.811492919922
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999949276447296,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.890625000465661
+          },
+          "side": 0.00112956273369491,
+          "station": 34.5846786499023,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 345,
+          "xyz": [
+            -150.965255737305,
+            0.893446445465088,
+            183.571731567383
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999949276447296,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.914062489755452
+          },
+          "side": 0.00184688088484108,
+          "station": 34.2649040222168,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 349,
+          "xyz": [
+            -150.95930480957,
+            0.893826842308044,
+            183.251998901367
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999949276447296,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.843750021886081
+          },
+          "side": 0.00812134612351656,
+          "station": 33.1459999084473,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 363,
+          "xyz": [
+            -150.936660766602,
+            0.895106494426727,
+            182.133087158203
+          ]
+        }
+      ],
+      "name": "brake lower s 4.82 side +0.00",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 1.25747299194336,
+      "peak_mps": 4.81773900985718,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 4.79562997817993,
+      "start_s": 62.25,
+      "stop_margin_m": 4.74252700805664,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 129,
+      "worst_nearest_tire_mm": 3.41575313359499
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.52861070632935,
+      "end_s": 43.8303909301758,
+      "errors": [],
+      "floor_losses": 0,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "coast",
+      "last_xyz": [
+        -152.529205322266,
+        0.851690828800201,
+        192.817520141602
+      ],
+      "loss_trace": [],
+      "name": "coast lower s 4.82 side +1.50",
+      "off_body": [],
+      "pass": true,
+      "passed_target_m": 0.0746090698242199,
+      "peak_mps": 4.81777238845825,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 49.905,
+      "stop_margin_m": 26.0803909301758,
+      "stopped": false,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 20,
+      "worst_nearest_tire_mm": 1.06149865314364
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.54032671451569,
+      "end_s": 22.4534015655518,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 6,
+      "goal_reached": true,
+      "guard_contact": false,
+      "guard_tick": -1,
+      "kind": "brake",
+      "last_xyz": [
+        -152.147705078125,
+        0.879432857036591,
+        171.40202331543
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799072742462,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.867187511175871
+          },
+          "side": 1.52432250976562,
+          "station": 49.9360618591309,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 153,
+          "xyz": [
+            -152.524322509766,
+            0.843011021614075,
+            198.92204284668
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799072742462,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.867187511175871
+          },
+          "side": 1.52544128894806,
+          "station": 39.9462203979492,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 278,
+          "xyz": [
+            -152.525299072266,
+            0.857972800731659,
+            188.928359985352
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799072742462,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": 1.52652740478516,
+          "station": 35.5640411376953,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 333,
+          "xyz": [
+            -152.506439208984,
+            0.864081859588623,
+            184.531021118164
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799430370331,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.878906284924597
+          },
+          "side": 1.5282609462738,
+          "station": 34.9300117492676,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 341,
+          "xyz": [
+            -152.498626708984,
+            0.864930391311646,
+            183.891372680664
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799370765686,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": 1.53722643852234,
+          "station": 32.9503593444824,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 366,
+          "xyz": [
+            -152.459411621094,
+            0.867114961147308,
+            181.892974853516
+          ]
+        },
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799609184265,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "side": 1.52098751068115,
+          "station": 24.9538269042969,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 466,
+          "xyz": [
+            -152.213119506836,
+            0.877027750015259,
+            173.901611328125
+          ]
+        }
+      ],
+      "name": "brake lower s 4.82 side +1.50",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 1.29659843444824,
+      "peak_mps": 4.81773996353149,
+      "settled_guard_frames": 0,
+      "side_contacts": [],
+      "side_trace": [],
+      "speed_at_brake_mps": 4.79835653305054,
+      "start_s": 62.25,
+      "stop_margin_m": 4.70340156555176,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 129,
+      "worst_nearest_tire_mm": 1.09282182529569
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.46990346908569,
+      "end_s": 18.2410755157471,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 1,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 108,
+      "kind": "held",
+      "last_xyz": [
+        -149.037078857422,
+        0.885453820228577,
+        167.274291992188
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799072742462,
+            "sweep_mm": 3.0,
+            "travel_mm": 1.03170145303011
+          },
+          "side": -1.46814811229706,
+          "station": 18.240894317627,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 108,
+          "xyz": [
+            -149.038833618164,
+            0.885514080524445,
+            167.274063110352
+          ]
+        }
+      ],
+      "name": "held lower s 2.24 side -1.43",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 5.50910568237305,
+      "peak_mps": 2.23783850669861,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01StartHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -149.032196044922,
+            0.945491552352905,
+            167.033218383789
+          ],
+          "station": 18.240894317627,
+          "tick": 108
+        },
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -149.032196044922,
+            0.94551408290863,
+            167.033218383789
+          ],
+          "station": 18.240894317627,
+          "tick": 108
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 22.25,
+      "stop_margin_m": 0.49107551574707,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 32,
+      "worst_nearest_tire_mm": 1.01779447868466
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.0106850862503052,
+      "end_s": 18.2409591674805,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 1,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 108,
+      "kind": "held",
+      "last_xyz": [
+        -150.495742797852,
+        0.912311315536499,
+        167.233963012695
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999949038028717,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.867321738041937
+          },
+          "side": -0.0106545798480511,
+          "station": 18.2409439086914,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 108,
+          "xyz": [
+            -150.49577331543,
+            0.912337303161621,
+            167.233947753906
+          ]
+        }
+      ],
+      "name": "held lower s 2.24 side +0.00",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 5.50905609130859,
+      "peak_mps": 2.23783683776855,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01StartHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -150.489135742188,
+            0.972311854362488,
+            166.993087768555
+          ],
+          "station": 18.2409439086914,
+          "tick": 108
+        },
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -150.489135742188,
+            0.972337305545807,
+            166.993087768555
+          ],
+          "station": 18.2409439086914,
+          "tick": 108
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 22.25,
+      "stop_margin_m": 0.490959167480469,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 32,
+      "worst_nearest_tire_mm": 3.09761404059827
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.46993398666382,
+      "end_s": 18.2411575317383,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 1,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 108,
+      "kind": "held",
+      "last_xyz": [
+        -151.975799560547,
+        0.885453760623932,
+        167.193359375
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799072742462,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.890755734872073
+          },
+          "side": 1.46817862987518,
+          "station": 18.24098777771,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 108,
+          "xyz": [
+            -151.974044799805,
+            0.885517597198486,
+            167.193237304688
+          ]
+        }
+      ],
+      "name": "held lower s 2.24 side +1.43",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 5.50901222229004,
+      "peak_mps": 2.23783874511719,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01StartHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -151.967407226562,
+            0.945493340492249,
+            166.952377319336
+          ],
+          "station": 18.24098777771,
+          "tick": 108
+        },
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -151.967407226562,
+            0.945517599582672,
+            166.952377319336
+          ],
+          "station": 18.24098777771,
+          "tick": 108
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 22.25,
+      "stop_margin_m": 0.491157531738281,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 32,
+      "worst_nearest_tire_mm": 1.01733463816345
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.4583328962326,
+      "end_s": 18.2410736083984,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 1,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 58,
+      "kind": "held",
+      "last_xyz": [
+        -149.048645019531,
+        0.885688424110413,
+        167.273971557617
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799072742462,
+            "sweep_mm": 3.0,
+            "travel_mm": 1.03136291727424
+          },
+          "side": -1.45657753944397,
+          "station": 18.2409076690674,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 58,
+          "xyz": [
+            -149.050399780273,
+            0.885788440704346,
+            167.27375793457
+          ]
+        }
+      ],
+      "name": "held lower s 4.15 side -1.43",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 5.50909233093262,
+      "peak_mps": 4.14783763885498,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01StartHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -149.043746948242,
+            0.945723176002502,
+            167.032897949219
+          ],
+          "station": 18.2409076690674,
+          "tick": 58
+        },
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -149.043762207031,
+            0.945788443088531,
+            167.032897949219
+          ],
+          "station": 18.2409076690674,
+          "tick": 58
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 22.25,
+      "stop_margin_m": 0.491073608398438,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 20,
+      "worst_nearest_tire_mm": 0.994253903627396
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 0.000320797669701278,
+      "end_s": 18.2409610748291,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 1,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 58,
+      "kind": "held",
+      "last_xyz": [
+        -150.506362915039,
+        0.912403881549835,
+        167.233673095703
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999949038028717,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.949709210544825
+          },
+          "side": -7.62939453125e-05,
+          "station": 18.240930557251,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 58,
+          "xyz": [
+            -150.50634765625,
+            0.912477791309357,
+            167.233642578125
+          ]
+        }
+      ],
+      "name": "held lower s 4.15 side +0.00",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 5.50906944274902,
+      "peak_mps": 4.14783668518066,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01StartHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -150.499725341797,
+            0.972409546375275,
+            166.992797851562
+          ],
+          "station": 18.240930557251,
+          "tick": 58
+        },
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -150.499710083008,
+            0.972477793693542,
+            166.992797851562
+          ],
+          "station": 18.240930557251,
+          "tick": 58
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 22.25,
+      "stop_margin_m": 0.490961074829102,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 20,
+      "worst_nearest_tire_mm": 3.02974181249738
+    },
+    {
+      "all_tires_over_5mm": 0,
+      "cross_track_m": 1.45805788040161,
+      "end_s": 18.2411670684814,
+      "errors": [
+        "unexpected independently measured native floor losses"
+      ],
+      "floor_losses": 1,
+      "goal_reached": true,
+      "guard_contact": true,
+      "guard_tick": 58,
+      "kind": "held",
+      "last_xyz": [
+        -151.963928222656,
+        0.885691106319427,
+        167.193695068359
+      ],
+      "loss_trace": [
+        {
+          "capsule_sweep": {
+            "floor": "N08JoinTrialCarriageway",
+            "normal_y": 0.999799072742462,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.92590699205175
+          },
+          "side": 1.45630252361298,
+          "station": 18.2409954071045,
+          "support": "N08JoinTrialCarriageway",
+          "tick": 58,
+          "xyz": [
+            -151.962173461914,
+            0.885793805122375,
+            167.193572998047
+          ]
+        }
+      ],
+      "name": "held lower s 4.15 side +1.43",
+      "off_body": [],
+      "pass": false,
+      "passed_target_m": 5.50900459289551,
+      "peak_mps": 4.14783811569214,
+      "settled_guard_frames": 18,
+      "side_contacts": [
+        "N08Section01StartHold"
+      ],
+      "side_trace": [
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -151.955535888672,
+            0.945727288722992,
+            166.952713012695
+          ],
+          "station": 18.2409954071045,
+          "tick": 58
+        },
+        {
+          "normal": [
+            -0.0275302417576313,
+            0.0,
+            0.999620914459229
+          ],
+          "owner": "N08Section01StartHold",
+          "position": [
+            -151.955535888672,
+            0.945793807506561,
+            166.952713012695
+          ],
+          "station": 18.2409954071045,
+          "tick": 58
+        }
+      ],
+      "speed_at_brake_mps": -1.0,
+      "start_s": 22.25,
+      "stop_margin_m": 0.491167068481445,
+      "stopped": true,
+      "unbraked_hold": true,
+      "wheel_ray_misses": 0,
+      "wheel_samples": 20,
+      "worst_nearest_tire_mm": 0.991179724223912
+    }
+  ],
+  "wide": false
+}

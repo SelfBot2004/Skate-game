@@ -1,0 +1,136 @@
+{
+  "status": "DESIGN_ONLY_NO_DRAIN_OR_ROAD_SCENE_CHANGED",
+  "anchor_xz": [
+    -147.75,
+    193.99
+  ],
+  "station_s": 45.004,
+  "inset_from_east_edge_m": 0.25,
+  "raw_terrain_minus_nominal_edge_mm": 56.121118,
+  "grate_top_at_centre_relative_to_stock_mm": -12.0,
+  "grate_half_extents_m": [
+    0.15,
+    0.1
+  ],
+  "patch_half_length_m": 1.25,
+  "patch_inward_extent_m": 0.95,
+  "actual_cap_clearances_m": {
+    "lower:N08Section01EndHold": 1.57211,
+    "lower:N08Section01StartHold": 25.651802,
+    "south:N08Section01EndHold": 25.745992,
+    "south:N08Section01StartHold": 1.316
+  },
+  "trials": {
+    "stock": [
+      {
+        "step_m": 0.025,
+        "max_sampled_triangle_grade_pct": 2.00639,
+        "max_edge_or_exterior_height_change_mm": 0.0,
+        "local": {
+          "exits_screen": 3422,
+          "inlet": 416
+        },
+        "target_kerb_feed": {
+          "exits_screen": 15
+        },
+        "near_inlet": {
+          "exits_screen": 686,
+          "inlet": 169
+        },
+        "passes": false
+      },
+      {
+        "step_m": 0.0125,
+        "max_sampled_triangle_grade_pct": 2.00639,
+        "max_edge_or_exterior_height_change_mm": 0.0,
+        "local": {
+          "exits_screen": 13676,
+          "inlet": 1600
+        },
+        "target_kerb_feed": {
+          "exits_screen": 29
+        },
+        "near_inlet": {
+          "exits_screen": 2668,
+          "inlet": 625
+        },
+        "passes": false
+      }
+    ],
+    "bowl": [
+      {
+        "step_m": 0.025,
+        "max_sampled_triangle_grade_pct": 5.96648,
+        "max_edge_or_exterior_height_change_mm": 0.0,
+        "local": {
+          "exits_screen": 1458,
+          "inlet": 196,
+          "strands_before_inlet": 2184
+        },
+        "target_kerb_feed": {
+          "exits_screen": 15
+        },
+        "near_inlet": {
+          "exits_screen": 203,
+          "inlet": 196,
+          "strands_before_inlet": 456
+        },
+        "passes": false
+      },
+      {
+        "step_m": 0.0125,
+        "max_sampled_triangle_grade_pct": 5.966103,
+        "max_edge_or_exterior_height_change_mm": 0.0,
+        "local": {
+          "exits_screen": 5686,
+          "inlet": 763,
+          "strands_before_inlet": 8827
+        },
+        "target_kerb_feed": {
+          "exits_screen": 29
+        },
+        "near_inlet": {
+          "exits_screen": 738,
+          "inlet": 763,
+          "strands_before_inlet": 1792
+        },
+        "passes": false
+      }
+    ],
+    "edge_feed": [
+      {
+        "step_m": 0.025,
+        "max_sampled_triangle_grade_pct": 4.690621,
+        "max_edge_or_exterior_height_change_mm": 0.0,
+        "local": {
+          "exits_screen": 534,
+          "inlet": 3304
+        },
+        "target_kerb_feed": {
+          "inlet": 15
+        },
+        "near_inlet": {
+          "inlet": 855
+        },
+        "passes": true
+      },
+      {
+        "step_m": 0.0125,
+        "max_sampled_triangle_grade_pct": 4.69479,
+        "max_edge_or_exterior_height_change_mm": 0.0,
+        "local": {
+          "exits_screen": 2048,
+          "inlet": 13228
+        },
+        "target_kerb_feed": {
+          "inlet": 29
+        },
+        "near_inlet": {
+          "inlet": 3293
+        },
+        "passes": true
+      }
+    ]
+  },
+  "limits": "Discrete downhill search over designed levels, not fluid simulation, installed grate, approved cut or rider clearance. A drain only claims its immediate target feed."
+}

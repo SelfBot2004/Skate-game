@@ -6,7 +6,9 @@ var east_pass := "--east" in OS.get_cmdline_user_args()
 const N08="res://examples/breakwater_r74/BreakwaterR74N08SouthClosedQA.tscn"
 const N08_LOW="res://examples/breakwater_r74/BreakwaterR74N08LowerClosedQA.tscn"
 var low_pass := "--n08-lower" in OS.get_cmdline_user_args()
-var n08_pass := "--n08" in OS.get_cmdline_user_args() or low_pass
+const N08_JOIN="res://examples/breakwater_r74/BreakwaterR74N08JoinTrialQA.tscn"
+var join_pass := "--n08-join" in OS.get_cmdline_user_args()
+var n08_pass := "--n08" in OS.get_cmdline_user_args() or low_pass or join_pass
 var errs:Array=[]
 var checks:=0
 func _initialize()->void:run.call_deferred()
@@ -43,12 +45,12 @@ func run()->void:
  var before:=protected()
  var old_shapes:=shape_locks(prev)
  prev.free()
- var w:Node3D=load((N08_LOW if low_pass else N08) if n08_pass else (EAST if east_pass else NEW)).instantiate()
+ var w:Node3D=load(N08_JOIN if join_pass else (N08_LOW if low_pass else N08) if n08_pass else (EAST if east_pass else NEW)).instantiate()
  root.add_child(w)
  for i in 8:await physics_frame
  var t:Node=w.get_node("R74Terrain")
- var caps:Node=w.get_node("E05WestHolds")
- var prefix: String = ("N08Lower" if low_pass else "N08South") if n08_pass else "E05West"
+ var caps:Node=w.get_node("N08OuterHolds" if join_pass else "E05WestHolds")
+ var prefix: String = "N08JoinTrial" if join_pass else ("N08Lower" if low_pass else "N08South") if n08_pass else "E05West"
  ck(t.n08_lower_installed if low_pass else t.n08_south_installed if n08_pass else t.e05_west_installed,"road installed")
  ck(caps.closed_ready,"caps installed")
  if not errs.is_empty():
@@ -65,9 +67,10 @@ func run()->void:
   var actual:Array=new_shapes.get(key,[])
   ck(actual.size()==3 and actual[0].is_equal_approx(expected[0]) and actual[1]==expected[1] and actual[2]==expected[2],["old body",key,expected,actual])
  var max_floor:=0.
- for i in range(270 if low_pass else 273 if n08_pass else (358 if east_pass else 180)):
-  var s:=16.51+.1000*i if low_pass else 46.26+.1000*i if n08_pass else (120.76+.10008*i if east_pass else 11.01+.0999*i)
+ for i in range(570 if join_pass else 270 if low_pass else 273 if n08_pass else (358 if east_pass else 180)):
+  var s:=16.51+.1000*i if (low_pass or join_pass) else 46.26+.1000*i if n08_pass else (120.76+.10008*i if east_pass else 11.01+.0999*i)
   for u:float in [-6.05,-5.59,-5.31,-4.11,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05]:
+   if join_pass and u < -float(t._e05_east_cut(s))+.01:continue
    var p:Vector2=t._e05_west_xz(s,u)
    var y:float=t.e05_west_surface_y(s,u)
    var a:=Vector3(p.x,y+.03,p.y)
@@ -81,7 +84,7 @@ func run()->void:
     ck(d<.0041,["grade",s,u,d])
     var other:=ray(Vector3(p.x,y+.025,p.y),Vector3(p.x,-4,p.y),[h.rid])
     ck(other.is_empty(),["underlay",s,u,str(other.collider.name) if not other.is_empty() else ""])
- for pair:Vector2 in ([Vector2(17.91,1.),Vector2(42.09,-1.)] if low_pass else [Vector2(47.66,1.),Vector2(72.09,-1.)] if n08_pass else [Vector2(122.16,1.),Vector2(155.09,-1.)] if east_pass else [Vector2(12.41,1.),Vector2(27.59,-1.)]):
+ for pair:Vector2 in ([Vector2(17.91,1.),Vector2(72.09,-1.)] if join_pass else [Vector2(17.91,1.),Vector2(42.09,-1.)] if low_pass else [Vector2(47.66,1.),Vector2(72.09,-1.)] if n08_pass else [Vector2(122.16,1.),Vector2(155.09,-1.)] if east_pass else [Vector2(12.41,1.),Vector2(27.59,-1.)]):
   var n:Vector2=t.e05_west_right_at(pair.x)
   var q:=Vector3(-n.y,0,n.x)
   for u:float in ([-6.05,-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5,6.05] if (east_pass or n08_pass) else [-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5]):
@@ -91,6 +94,18 @@ func run()->void:
    for d:float in ([-1.,1.] if (east_pass or n08_pass) else [1.]):
     var h:=ray(base+q*.7*d,base-q*.7*d)
     ck(not h.is_empty() and str(h.collider.name).begins_with("N08" if n08_pass else "E05"),["cap",pair.x,u,str(h.collider.name) if not h.is_empty() else ""])
+ if join_pass:
+  ck(caps.installed.size()==2,"only outer holds")
+  for s:float in [42.09,42.25,43.,45.004,47.5,47.66]:
+   var nn:Vector2=t.e05_west_right_at(s)
+   var f:=Vector3(-nn.y,0,nn.x)
+   for u:float in [-3.1,0.,3.1,4.4]:
+    var pos:Vector2=t._e05_west_xz(s,u)
+    var q:=Vector3(pos.x,t.e05_west_surface_y(s,u)+.46,pos.y)
+    ck(ray(q+f*.60,q-f*.60).is_empty(),["no internal wall",s,u])
+    var hit:=ray(q,q-Vector3(0,1,0))
+    var expected:="RightFootway" if u>3.5 else "Carriageway"
+    ck(not hit.is_empty() and str(hit.collider.get_parent().name)==prefix+expected,["portal surface",s,u])
  ck(w.find_children("MacroFormationCollision","StaticBody3D",true,false).size()==1,"one macro")
  if (east_pass or n08_pass) and not OS.get_environment("E05_NATIVE_FOOTPRINT").is_empty():
   var footprint:Dictionary={"formation":[],"asphalt":[],"caps":[]}

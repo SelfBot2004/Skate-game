@@ -471,6 +471,56 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   --reference-log /tmp/n08-taper.log --verify
 ```
 
+### N08 continuous carriageway proof (closed trial)
+
+The opt-in `BreakwaterR74N08JoinTrialQA.tscn` joins the two capped N08
+carriageways across the **5.25 m** gap, making one **54.50 m** surveyed
+section for tests. The 7.0 m asphalt, both kerbs and 1.8 m west footway
+continue across the seam. The reusable asphalt material and road profiles
+are unchanged. The east side temporarily narrows to an apron by the
+lamp: this is **not** the east-footway detour. The drain and east footway
+are still unbuilt in this scene, which is not in the playable build.
+The two original preview scenes and the old staging ledger are unchanged.
+
+The [native geometry and independent footprint checks](docs/breakwater-docks/qa/n08-join-trial-native.json)
+passed all 26,897 assertions, retained all 640 inherited
+collision shapes, and kept 0.700 m lamp clearance and 1.514 m crossing
+clearance. Ground probes show one pavement owner and no wall at either
+former internal cap; both outer holds still stop the rider. All 18 brake
+runs traversed the full join in both directions, all 30 stopping trials
+stopped, and no wheel rays missed. The [stock rider](docs/breakwater-docks/qa/n08-join-trial-stock.json)
+passed only 35/48 strictly: 28 brief contact flags, none inside the join,
+all still finding the same pavement within 1.032 mm.
+These are not waived. No junction, crossing or playable access opened.
+
+```sh
+E05_NATIVE_FOOTPRINT=/tmp/n08-join-native.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . -s tests/e05_west_recovered_gate.gd -- --n08-join
+/usr/bin/python3 tools/breakwater_qa/e03_west_footprint.py \
+  /tmp/n08-join-native.json docs/breakwater-docks/R7.1 --n08-join
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74N08JoinTrialQA.tscn \
+  n08_south_center_at n08_south_right_at N08JoinTrialCarriageway/Collision \
+  n08_south_terminal_guard 17.75 72.25 3.5 --unbraked-hold
+```
+
+Separate [drain level screen](docs/breakwater-docks/qa/n08-drain-screen.json):
+at both 25 mm and 12.5 mm test spacing, the ordinary crown and a rounded
+bowl miss the inlet from the target kerb feed. The asymmetric 12 mm-deep
+edge-fed grade drained all 15/29 target kerb samples with no trapped nodes
+and 4.695% maximum graded triangle, holding kerb and exterior levels
+fixed. Its plan patch remains 1.316 m from the closest old cap. This is
+a discrete downhill check of an authored grade, not fluid simulation,
+a modeled grate or a wheel test; the proposal is not applied in the join.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/n08_drain_screen.py --probes >/tmp/n08-drain-probes.json
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/n08_detour_native_samples.gd -- /tmp/n08-drain-probes.json >/tmp/n08-drain.log
+/usr/bin/python3 tools/breakwater_qa/n08_drain_screen.py --log /tmp/n08-drain.log --verify
+```
+
 ### N08 lower south-central link (separate fixture)
 
 **24.50 m** at s17.75–42.25, with 7.0 m asphalt and two 1.8 m footways
