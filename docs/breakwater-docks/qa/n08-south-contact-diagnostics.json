@@ -1,0 +1,316 @@
+{
+  "status": "qa_only_closed",
+  "baseline_commit": "9ffa5862655d2b509a03c47b4d5d05d41743d481",
+  "contacts_s_m": 60.995319,
+  "baseline_faces": {
+    "backface_collision": false,
+    "downward_or_degenerate": 0,
+    "point_face_candidates": [
+      [
+        {
+          "index": 422,
+          "normal": [
+            0.019995991140604,
+            0.999798774719238,
+            0.00159962358884513
+          ],
+          "normal_dot_with_recorded": -0.999777317047119,
+          "plane_distance_mm": 0.000129513864521869,
+          "span_mm": 14.007568359375
+        },
+        {
+          "index": 423,
+          "normal": [
+            0.019995991140604,
+            0.999798774719238,
+            0.00159966258797795
+          ],
+          "normal_dot_with_recorded": -0.999777317047119,
+          "plane_distance_mm": 0.000129626641864888,
+          "span_mm": 14.007568359375
+        }
+      ],
+      [
+        {
+          "index": 428,
+          "normal": [
+            -0.019995991140604,
+            0.999798774719238,
+            0.00159962358884513
+          ],
+          "normal_dot_with_recorded": -0.999777317047119,
+          "plane_distance_mm": 0.000152358552441001,
+          "span_mm": 14.007568359375
+        },
+        {
+          "index": 429,
+          "normal": [
+            -0.019995991140604,
+            0.999798774719238,
+            0.00159966258797795
+          ],
+          "normal_dot_with_recorded": -0.999777317047119,
+          "plane_distance_mm": 0.000152791471919045,
+          "span_mm": 14.007568359375
+        }
+      ]
+    ],
+    "triangles": 780
+  },
+  "rejected_remove_raster_row": {
+    "trial": {
+      "strict_pass": 41,
+      "trials": 48,
+      "by_kind": {
+        "coast": {
+          "pass": 18,
+          "total": 18
+        },
+        "brake": {
+          "pass": 17,
+          "total": 18
+        },
+        "held": {
+          "pass": 6,
+          "total": 12
+        }
+      },
+      "brake_stops": 18,
+      "unbraked_caps_stopped": 12,
+      "min_brake_margin_m": 4.72560882568359,
+      "terminal_rays_pass": 10,
+      "floor_losses": 10,
+      "wheel_ray_misses": 0,
+      "trials_with_new_side_contacts_on_coast": {},
+      "failures": {
+        "brake lower s 2.17 side +0.00": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 2.24 side -1.43": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 2.24 side +0.00": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 2.24 side +1.43": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 4.15 side -1.43": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 4.15 side +0.00": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 4.15 side +1.43": [
+          "unexpected independently measured native floor losses"
+        ]
+      }
+    },
+    "native": {
+      "checks": 14758,
+      "fail": 0,
+      "first": [],
+      "last": [],
+      "max_floor_delta_mm": 1.94597697004917,
+      "max_protected_floor_drift_mm": 0.0019073486328125,
+      "retained_shapes": 640
+    }
+  },
+  "accepted_flip_two_local_diagonals": {
+    "baseline_trials": {
+      "strict_pass": 40,
+      "trials": 48,
+      "by_kind": {
+        "coast": {
+          "pass": 16,
+          "total": 18
+        },
+        "brake": {
+          "pass": 18,
+          "total": 18
+        },
+        "held": {
+          "pass": 6,
+          "total": 12
+        }
+      },
+      "brake_stops": 18,
+      "unbraked_caps_stopped": 12,
+      "min_brake_margin_m": 4.72560882568359,
+      "terminal_rays_pass": 10,
+      "floor_losses": 9,
+      "wheel_ray_misses": 0,
+      "trials_with_new_side_contacts_on_coast": {
+        "coast higher s 4.82 side -1.50": [
+          {
+            "normal": [
+              -0.0199922136962414,
+              -0.999609887599945,
+              0.0195010658353567
+            ],
+            "owner": "N08SouthCarriageway",
+            "position": [
+              -149.483215332031,
+              0.524459898471832,
+              209.988891601562
+            ],
+            "station": 60.9953193664551,
+            "tick": 41
+          }
+        ],
+        "coast higher s 4.82 side +1.50": [
+          {
+            "normal": [
+              0.0199922155588865,
+              -0.999609887599945,
+              0.0195010267198086
+            ],
+            "owner": "N08SouthCarriageway",
+            "position": [
+              -152.516662597656,
+              0.524449169635773,
+              209.997100830078
+            ],
+            "station": 60.9953193664551,
+            "tick": 41
+          }
+        ]
+      },
+      "failures": {
+        "coast higher s 4.82 side -1.50": [
+          "unexpected sideways or terminal collision"
+        ],
+        "coast higher s 4.82 side +1.50": [
+          "unexpected sideways or terminal collision"
+        ],
+        "held lower s 2.24 side -1.43": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 2.24 side +0.00": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 2.24 side +1.43": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 4.15 side -1.43": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 4.15 side +0.00": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 4.15 side +1.43": [
+          "unexpected independently measured native floor losses"
+        ]
+      }
+    },
+    "after_trials": {
+      "strict_pass": 42,
+      "trials": 48,
+      "by_kind": {
+        "coast": {
+          "pass": 18,
+          "total": 18
+        },
+        "brake": {
+          "pass": 18,
+          "total": 18
+        },
+        "held": {
+          "pass": 6,
+          "total": 12
+        }
+      },
+      "brake_stops": 18,
+      "unbraked_caps_stopped": 12,
+      "min_brake_margin_m": 4.72560882568359,
+      "terminal_rays_pass": 10,
+      "floor_losses": 9,
+      "wheel_ray_misses": 0,
+      "trials_with_new_side_contacts_on_coast": {},
+      "failures": {
+        "held lower s 2.24 side -1.43": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 2.24 side +0.00": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 2.24 side +1.43": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 4.15 side -1.43": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 4.15 side +0.00": [
+          "unexpected independently measured native floor losses"
+        ],
+        "held lower s 4.15 side +1.43": [
+          "unexpected independently measured native floor losses"
+        ]
+      }
+    },
+    "stock_repeat_identical": true,
+    "faces": {
+      "backface_collision": false,
+      "downward_or_degenerate": 0,
+      "point_face_candidates": [
+        [
+          {
+            "index": 422,
+            "normal": [
+              0.019995991140604,
+              0.999798774719238,
+              0.00159962358884513
+            ],
+            "normal_dot_with_recorded": -0.999777317047119,
+            "plane_distance_mm": 0.000129513864521869,
+            "span_mm": 14.007568359375
+          }
+        ],
+        [
+          {
+            "index": 429,
+            "normal": [
+              -0.019995991140604,
+              0.999798774719238,
+              0.00159966258797795
+            ],
+            "normal_dot_with_recorded": -0.999777317047119,
+            "plane_distance_mm": 0.000153029759530909,
+            "span_mm": 14.007568359375
+          }
+        ]
+      ],
+      "triangles": 780
+    },
+    "native": {
+      "checks": 14758,
+      "fail": 0,
+      "first": [],
+      "last": [],
+      "max_floor_delta_mm": 1.94597697004917,
+      "max_protected_floor_drift_mm": 0.0019073486328125,
+      "retained_shapes": 640
+    },
+    "footprints": {
+      "formation_m2": 332.9948468017601,
+      "asphalt_m2": 173.25000000000088,
+      "caps": 2,
+      "protected_footprints": 773,
+      "nearest_m": {
+        "L-N08-02": 0.5963687361193206,
+        "L-N08-03": 0.8540228271480146,
+        "PC49-0": 1.5140228271480112,
+        "ENV-T28": 2.8000345036642744,
+        "T28-actual": 2.8900334101610485,
+        "H03": 4.8399963378909945,
+        "ACC-B14": 6.014022827148011,
+        "W6-B14": 6.014393438410906,
+        "X71-055": 6.664022827148017,
+        "B07": 10.839996337890994,
+        "Y04": 10.839996337890996,
+        "PROP09": 11.089999389648
+      },
+      "below_040m": []
+    }
+  }
+}

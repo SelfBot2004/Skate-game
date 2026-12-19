@@ -89,3 +89,33 @@ func _n08_guard(points:Array,radius:float) -> bool:
 	for outline:PackedVector2Array in shapes:
 		_e05_west_add_exclusion(outline)
 	return not shapes.is_empty()
+
+func _e05_west_build(span:Vector2) -> Dictionary:
+	var built := super._e05_west_build(span)
+	if built.is_empty():
+		return built
+	# Retriangulate only the two mirrored 14 mm asphalt quads implicated by
+	# the stock s60.995 coast contacts. No change to the survey, cut rings,
+	# footways or holds. Leave other raster cuts and lanes untouched.
+	var part: Dictionary = built.parts["Carriageway"]
+	var faces: PackedVector3Array = part.faces
+	var uv: PackedVector2Array = part.coords
+	for i in range(0,faces.size(),6):
+		if absf(minf(uv[i].x,minf(uv[i+1].x,uv[i+2].x))-61.0)>.0001:
+			continue
+		if absf(maxf(uv[i].x,maxf(uv[i+1].x,uv[i+2].x))-61.014)>.0001:
+			continue
+		var min_u := minf(uv[i].y,minf(uv[i+1].y,uv[i+2].y))
+		var max_u := maxf(uv[i].y,maxf(uv[i+1].y,uv[i+2].y))
+		if not ((is_equal_approx(min_u,-1.85) and is_equal_approx(max_u,-.24)) or (is_equal_approx(min_u,.24) and is_equal_approx(max_u,1.85))):
+			continue
+		# Same quadrilateral boundary and plane; only flip the interior diagonal.
+		var old := faces.slice(i,i+6)
+		var old_uv := uv.slice(i,i+6)
+		var map := [0,1,5,1,4,5] if old[2]==old[4] else [0,4,2,4,1,2]
+		for j in 6:
+			faces[i+j]=old[map[j]]
+			uv[i+j]=old_uv[map[j]]
+	part.faces=faces
+	part.coords=uv
+	return built

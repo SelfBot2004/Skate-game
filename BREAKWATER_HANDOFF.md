@@ -133,6 +133,24 @@ The two failed coast trials hit a downward-facing normal on the road
 itself at s60.995, rather than a barrier. Keep the span capped; no
 Android test or through access. E05 East repeated its geometry pass.
 
+A [follow-up contact study](docs/breakwater-docks/qa/n08-south-contact-diagnostics.json)
+found that all 780 asphalt collision triangles face up; the two contacts
+were at mirrored points on a 14 mm strip with backface collision disabled.
+Removing the entire raster row cleared those contacts but regressed a
+previously passing braking trial, so it was rejected. Instead the local
+fixture now flips only the diagonals of the two implicated asphalt quads,
+preserving the boundary vertices and road profile. The two coasts now pass
+without side contacts, and stock strict acceptance rises from **40/48 to
+42/48** on a repeated run. The six lower-cap floor-loss trials still fail.
+No gate thresholds, rider code, holds or other routes changed.
+
+To inspect the real collision faces at the original two points:
+
+```sh
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/n08_south_contact_faces.gd
+```
+
 ```sh
 E05_NATIVE_FOOTPRINT=/tmp/n08-south.json godot --headless --disable-render-loop \
   --fixed-fps 60 --path . -s tests/e05_west_recovered_gate.gd -- --n08
