@@ -121,3 +121,30 @@ In the emitted `CLOSED_SURVEYED_NATIVE_RIDE` JSON inspect `floor_losses`,
 `guard_tick`, `side_trace` and `loss_trace` for the three flagged trials.
 Keep both strict gates failing until an actual fix passes; no changes
 were made to the helper, guard, playback rules or default game.
+
+#### J17 kerb and low-speed turn screen
+
+The 2 m, 4 m and 6 m nominal plan fillets all retain the source-width
+carriageways and fit a 150 mm kerb ribbon. The tightest kerb-to-buffered
+B22 path margin is 0.193 m; no extra path fits there. Use the 2 m plan
+fillet for the first grade prototype: it is the smallest tested addition
+(1.2382 m²) and already accommodates all four centred service-van turn
+witnesses between E03 west and the two E02 arms, in either direction.
+
+The 8 m rear-axle-radius rigid-freight proxy needs tangency beyond a
+terminal hold on every tested centreline turn. This rejects those paths,
+not every possible truck manoeuvre. Keep freight unapproved; assess a
+different axle path or revise the junction's freight role before moving
+any protected boundary. The model uses padded body rectangles and
+virtual straight leads, not verified lanes, wheel tracks, or swept paths
+through an actual 3D approach. E02 through movements were not part of the
+branch-turn trial.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/j17_turn_screen.py \
+  --verify docs/breakwater-docks/qa/j17-turn-screen.json
+```
+
+Next test a single graded surface with the 2 m plan fillet and fixed
+portal elevations, then add physical caps and native grade, weld, wheel
+support and barrier tests. Do not open the junction or any adjoining route.

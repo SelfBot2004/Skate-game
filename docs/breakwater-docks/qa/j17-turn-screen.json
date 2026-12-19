@@ -1,0 +1,331 @@
+{
+  "status": "PLAN_ONLY_ALL_HOLDS_RETAINED",
+  "kerb_width_m": 0.15,
+  "plan_clearance_allowance_m": 0.1,
+  "max_axle_step_m": 0.02,
+  "vehicle_proxy_front_rear_halfwidth_minradius_m": {
+    "service_van": [
+      3.8,
+      1.15,
+      1.05,
+      5.0
+    ],
+    "rigid_freight": [
+      6.0,
+      2.2,
+      1.275,
+      8.0
+    ]
+  },
+  "kerb_variants": [
+    {
+      "radius_m": 2.0,
+      "passes_plan": true,
+      "fillet_asphalt_m2": 1.2382,
+      "nominal_core_loss_m2": 0.0,
+      "outside_works_m2": 0.0,
+      "kerb_to_reserves_m": {
+        "ACC-B22": 0.19308,
+        "W6-B22": 0.19311,
+        "RT15-filled": 2.90685,
+        "RT15-access": 5.75295,
+        "B22": 7.35314
+      }
+    },
+    {
+      "radius_m": 4.0,
+      "passes_plan": true,
+      "fillet_asphalt_m2": 3.17126,
+      "nominal_core_loss_m2": 0.0,
+      "outside_works_m2": 0.0,
+      "kerb_to_reserves_m": {
+        "ACC-B22": 0.19308,
+        "W6-B22": 0.19311,
+        "RT15-filled": 2.90685,
+        "RT15-access": 5.75295,
+        "B22": 7.35314
+      }
+    },
+    {
+      "radius_m": 6.0,
+      "passes_plan": true,
+      "fillet_asphalt_m2": 6.19284,
+      "nominal_core_loss_m2": 0.0,
+      "outside_works_m2": 0.0,
+      "kerb_to_reserves_m": {
+        "ACC-B22": 0.19308,
+        "W6-B22": 0.19311,
+        "RT15-filled": 2.90685,
+        "RT15-access": 5.75295,
+        "B22": 7.35314
+      }
+    }
+  ],
+  "sweeps": [
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "south",
+      "to": "west",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 1624,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.8526,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "south",
+      "to": "west",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 1576,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.92795,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "west",
+      "to": "south",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 1624,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.85259,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "west",
+      "to": "south",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 1576,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.92794,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "north",
+      "to": "west",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "north",
+      "to": "west",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "west",
+      "to": "north",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 2.0,
+      "from": "west",
+      "to": "north",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 4.0,
+      "from": "south",
+      "to": "west",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 1624,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.8526,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 4.0,
+      "from": "south",
+      "to": "west",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 1576,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.92795,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 4.0,
+      "from": "west",
+      "to": "south",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 1624,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.85259,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 4.0,
+      "from": "west",
+      "to": "south",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 1576,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.92794,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 4.0,
+      "from": "north",
+      "to": "west",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 4.0,
+      "from": "north",
+      "to": "west",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 4.0,
+      "from": "west",
+      "to": "north",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 4.0,
+      "from": "west",
+      "to": "north",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 6.0,
+      "from": "south",
+      "to": "west",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 1624,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.8526,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 6.0,
+      "from": "south",
+      "to": "west",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 1576,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.92795,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 6.0,
+      "from": "west",
+      "to": "south",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 1624,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.85259,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 6.0,
+      "from": "west",
+      "to": "south",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 1576,
+      "max_outside_pavement_m2_per_sample": 0.0,
+      "min_in_hold_reserve_clearance_m": 3.92794,
+      "status": "PLAN_WITNESS_ONLY"
+    },
+    {
+      "kerb_return_radius_m": 6.0,
+      "from": "north",
+      "to": "west",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 6.0,
+      "from": "north",
+      "to": "west",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 6.0,
+      "from": "west",
+      "to": "north",
+      "proxy": "service_van",
+      "rear_axle_turn_radius_m": 5.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    },
+    {
+      "kerb_return_radius_m": 6.0,
+      "from": "west",
+      "to": "north",
+      "proxy": "rigid_freight",
+      "rear_axle_turn_radius_m": 8.0,
+      "samples": 0,
+      "max_outside_pavement_m2_per_sample": null,
+      "min_in_hold_reserve_clearance_m": null,
+      "status": "TURN_WOULD_START_OUTSIDE_HOLD"
+    }
+  ],
+  "scope": "Centred forward-only circular-path witnesses; no lane assignment, optimality, grade, drainage, collider or freight clearance approval. Straight virtual leads are not verified. No hold changes."
+}
