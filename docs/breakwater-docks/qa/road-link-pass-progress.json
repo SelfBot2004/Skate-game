@@ -1,0 +1,615 @@
+{
+  "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
+  "scope": "Native closed-test mileage across distinct optional fixtures; not a single open network.",
+  "verified_added_road_m": 23.5,
+  "old_tested_closed_preview_total_m": 1937.4,
+  "tested_closed_preview_total_m": 1960.9,
+  "still_unbuilt_m": 1872.107,
+  "still_unbuilt_inside_registered_holds_m": 663.157,
+  "counted_rows": [
+    {
+      "road": "N02",
+      "new_s_m": [
+        280.0,
+        288.0
+      ],
+      "unique_new_m": 8.0,
+      "geometry": "docs/breakwater-docks/qa/n02-lamp-join-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n02-lamp-join-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N04",
+      "new_s_m": [
+        26.0,
+        35.0
+      ],
+      "unique_new_m": 9.0,
+      "geometry": "docs/breakwater-docks/qa/n04-y05-join-length-proof.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n04-y05-join-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N08",
+      "new_s_m": [
+        88.75,
+        93.5
+      ],
+      "unique_new_m": 4.75,
+      "geometry": "docs/breakwater-docks/qa/n08-crossing-approaches-length-proof.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n08-crossing-approaches-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N08",
+      "new_s_m": [
+        151.5,
+        153.25
+      ],
+      "unique_new_m": 1.75,
+      "geometry": "docs/breakwater-docks/qa/n08-crossing-approaches-length-proof.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n08-crossing-approaches-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    }
+  ],
+  "junctions": [
+    {
+      "id": "J19",
+      "scope": "All three arms join inside a single opt-in E03 West/E03 Mid/E05 preview, with three original outer barriers",
+      "native": "j19-three-arm-native.json",
+      "new_road_metres": 0
+    },
+    {
+      "id": "J25",
+      "scope": "Shared R401 and R405 asphalt throat inside capped proof only; PC44/PC45 are held",
+      "native": "j25-pad-native.json",
+      "new_road_metres": 0
+    },
+    {
+      "id": "J22",
+      "scope": "A 19.25m east half-width approach and footway bounded off from PC36/PC40 and W404; not a through junction",
+      "native": "j22-east-grade-native.json",
+      "new_road_metres": 0
+    }
+  ],
+  "remaining_by_road": [
+    {
+      "road": "N01",
+      "tested_closed_preview_m": 142.25,
+      "unbuilt_m": 116.044,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          10.25,
+          37.0
+        ],
+        [
+          44.5,
+          80.5
+        ],
+        [
+          192.5,
+          195.5
+        ],
+        [
+          211.0,
+          258.294
+        ]
+      ]
+    },
+    {
+      "road": "N02",
+      "tested_closed_preview_m": 245.0,
+      "unbuilt_m": 149.01,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          9.75
+        ],
+        [
+          16.75,
+          19.75
+        ],
+        [
+          72.25,
+          75.0
+        ],
+        [
+          136.0,
+          207.75
+        ],
+        [
+          217.25,
+          220.0
+        ],
+        [
+          239.0,
+          263.0
+        ],
+        [
+          345.0,
+          347.5
+        ],
+        [
+          355.25,
+          378.0
+        ],
+        [
+          384.25,
+          394.01
+        ]
+      ]
+    },
+    {
+      "road": "N03",
+      "tested_closed_preview_m": 288.25,
+      "unbuilt_m": 262.622,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          31.0
+        ],
+        [
+          39.0,
+          42.0
+        ],
+        [
+          107.0,
+          118.0
+        ],
+        [
+          132.0,
+          165.0
+        ],
+        [
+          192.25,
+          195.0
+        ],
+        [
+          247.0,
+          277.75
+        ],
+        [
+          286.75,
+          299.25
+        ],
+        [
+          309.25,
+          348.0
+        ],
+        [
+          384.0,
+          429.0
+        ],
+        [
+          496.0,
+          550.872
+        ]
+      ]
+    },
+    {
+      "road": "N04",
+      "tested_closed_preview_m": 113.5,
+      "unbuilt_m": 66.365,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          17.0
+        ],
+        [
+          65.0,
+          67.75
+        ],
+        [
+          73.25,
+          76.0
+        ],
+        [
+          110.0,
+          139.0
+        ],
+        [
+          165.0,
+          179.865
+        ]
+      ]
+    },
+    {
+      "road": "N05",
+      "tested_closed_preview_m": 78.5,
+      "unbuilt_m": 108.855,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          10.0
+        ],
+        [
+          22.25,
+          47.75
+        ],
+        [
+          69.5,
+          92.25
+        ],
+        [
+          101.0,
+          121.25
+        ],
+        [
+          139.0,
+          148.0
+        ],
+        [
+          158.0,
+          169.0
+        ],
+        [
+          177.0,
+          187.355
+        ]
+      ]
+    },
+    {
+      "road": "N06",
+      "tested_closed_preview_m": 37.75,
+      "unbuilt_m": 163.607,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          81.75
+        ],
+        [
+          90.25,
+          110.5
+        ],
+        [
+          117.0,
+          148.75
+        ],
+        [
+          163.5,
+          168.75
+        ],
+        [
+          176.75,
+          201.357
+        ]
+      ]
+    },
+    {
+      "road": "N07",
+      "tested_closed_preview_m": 79.0,
+      "unbuilt_m": 24.24,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          16.25
+        ],
+        [
+          72.0,
+          78.25
+        ],
+        [
+          101.5,
+          103.24
+        ]
+      ]
+    },
+    {
+      "road": "N08",
+      "tested_closed_preview_m": 119.0,
+      "unbuilt_m": 59.029,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          17.75
+        ],
+        [
+          72.25,
+          88.75
+        ],
+        [
+          153.25,
+          178.029
+        ]
+      ]
+    },
+    {
+      "road": "N10",
+      "tested_closed_preview_m": 0.0,
+      "unbuilt_m": 33.75,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          33.75
+        ]
+      ]
+    },
+    {
+      "road": "N11",
+      "tested_closed_preview_m": 0.0,
+      "unbuilt_m": 12.5,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          12.5
+        ]
+      ]
+    },
+    {
+      "road": "N12",
+      "tested_closed_preview_m": 39.5,
+      "unbuilt_m": 45.926,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          16.75
+        ],
+        [
+          39.5,
+          46.25
+        ],
+        [
+          63.0,
+          85.426
+        ]
+      ]
+    },
+    {
+      "road": "E01",
+      "tested_closed_preview_m": 114.4,
+      "unbuilt_m": 67.573,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          19.0
+        ],
+        [
+          49.4,
+          68.5
+        ],
+        [
+          87.75,
+          96.5
+        ],
+        [
+          140.25,
+          146.25
+        ],
+        [
+          151.25,
+          154.25
+        ],
+        [
+          170.25,
+          181.973
+        ]
+      ]
+    },
+    {
+      "road": "E02",
+      "tested_closed_preview_m": 108.75,
+      "unbuilt_m": 75.402,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          10.0
+        ],
+        [
+          17.0,
+          22.25
+        ],
+        [
+          31.0,
+          52.0
+        ],
+        [
+          145.0,
+          184.152
+        ]
+      ]
+    },
+    {
+      "road": "E03",
+      "tested_closed_preview_m": 155.5,
+      "unbuilt_m": 110.717,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          28.0
+        ],
+        [
+          69.75,
+          89.5
+        ],
+        [
+          123.25,
+          140.25
+        ],
+        [
+          176.5,
+          198.75
+        ],
+        [
+          223.25,
+          234.25
+        ],
+        [
+          253.5,
+          266.217
+        ]
+      ]
+    },
+    {
+      "road": "E04",
+      "tested_closed_preview_m": 37.0,
+      "unbuilt_m": 57.449,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          20.5
+        ],
+        [
+          41.25,
+          76.5
+        ],
+        [
+          92.75,
+          94.449
+        ]
+      ]
+    },
+    {
+      "road": "E05",
+      "tested_closed_preview_m": 68.0,
+      "unbuilt_m": 121.9,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          12.25
+        ],
+        [
+          27.75,
+          97.75
+        ],
+        [
+          104.75,
+          122.0
+        ],
+        [
+          155.25,
+          158.25
+        ],
+        [
+          170.5,
+          189.9
+        ]
+      ]
+    },
+    {
+      "road": "E06",
+      "tested_closed_preview_m": 26.75,
+      "unbuilt_m": 39.048,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          9.75
+        ],
+        [
+          36.5,
+          65.798
+        ]
+      ]
+    },
+    {
+      "road": "R401",
+      "tested_closed_preview_m": 260.0,
+      "unbuilt_m": 202.8,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          13.25
+        ],
+        [
+          38.75,
+          60.0
+        ],
+        [
+          70.5,
+          89.25
+        ],
+        [
+          98.75,
+          123.75
+        ],
+        [
+          203.25,
+          220.25
+        ],
+        [
+          231.75,
+          255.75
+        ],
+        [
+          318.75,
+          360.0
+        ],
+        [
+          366.25,
+          394.0
+        ],
+        [
+          408.0,
+          412.5
+        ],
+        [
+          452.75,
+          462.8
+        ]
+      ]
+    },
+    {
+      "road": "R402",
+      "tested_closed_preview_m": 18.0,
+      "unbuilt_m": 28.633,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          19.25
+        ],
+        [
+          32.75,
+          40.25
+        ],
+        [
+          44.75,
+          46.633
+        ]
+      ]
+    },
+    {
+      "road": "R403",
+      "tested_closed_preview_m": 19.75,
+      "unbuilt_m": 34.501,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          10.0
+        ],
+        [
+          29.75,
+          54.251
+        ]
+      ]
+    },
+    {
+      "road": "R404",
+      "tested_closed_preview_m": 0.0,
+      "unbuilt_m": 28.21,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          28.21
+        ]
+      ]
+    },
+    {
+      "road": "R405",
+      "tested_closed_preview_m": 10.0,
+      "unbuilt_m": 63.926,
+      "unbuilt_intervals_s_m": [
+        [
+          0.0,
+          57.75
+        ],
+        [
+          67.75,
+          73.926
+        ]
+      ]
+    }
+  ]
+}

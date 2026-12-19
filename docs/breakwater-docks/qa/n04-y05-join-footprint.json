@@ -1,0 +1,42 @@
+{
+  "status": "NATIVE_GENERATOR_FOOTPRINT_CLOSED_TRIAL_ONLY",
+  "new_nominal_hard_s_m": [
+    26.0,
+    35.0
+  ],
+  "candidate_new_hard_m": 9.0,
+  "whole_carriageway_m2": 337.8224705,
+  "full_formation_m2": 531.8272723,
+  "previous_formation_m2": 468.0450662,
+  "delta_formation_positive_m2": 76.1634399,
+  "tested_reserves": 851,
+  "new_footprint_nearest": [
+    {
+      "id": "Y05",
+      "clearance_m": 0.473778
+    },
+    {
+      "id": "PC30:1",
+      "clearance_m": 1.232736
+    },
+    {
+      "id": "PC20:1",
+      "clearance_m": 3.015924
+    },
+    {
+      "id": "L-N04-01",
+      "clearance_m": 4.068616
+    },
+    {
+      "id": "K3-19",
+      "clearance_m": 5.381141
+    },
+    {
+      "id": "W3-05",
+      "clearance_m": 5.510594
+    }
+  ],
+  "whole_formation_to_Y05_m": 0.473778,
+  "whole_formation_to_VA_Y04_m": 1.053086,
+  "scope": "Read-only Godot-emitted formation polygons. No controlled crossing opened; installed floor and physical guard evidence are separate."
+}

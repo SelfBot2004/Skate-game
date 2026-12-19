@@ -1,0 +1,21 @@
+{
+  "added_road_ledger_m": 0,
+  "checks": 3374,
+  "end_cap_rays": 20,
+  "error_count": 0,
+  "errors": [],
+  "footway_width_m": 1.8,
+  "formed_m2": 142.490895159543,
+  "max_grade_height_residual_mm": 0.600755214691162,
+  "max_protected_moved_mm": 0.0057220458984375,
+  "maximum_grade_pct": 2.00095514699123,
+  "native_support_samples": 693,
+  "no_lower_duplicate_floor": 144,
+  "paved_width_m": 3.65,
+  "preserved_batch_spans": 42,
+  "retained_collider_signatures": 1317,
+  "road_ready": false,
+  "surfaced_east_half_only_m": 19.25,
+  "swept_cap_stops": 20,
+  "unchanged_protected_columns": 242
+}

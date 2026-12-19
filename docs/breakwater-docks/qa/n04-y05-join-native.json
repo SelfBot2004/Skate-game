@@ -1,0 +1,9 @@
+{
+  "caps": 6,
+  "checks": 6649,
+  "columns": 2196,
+  "errors": [],
+  "failure_count": 0,
+  "max_error_mm": 0.116629672050478,
+  "mode": "native isolated scene"
+}

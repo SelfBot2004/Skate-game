@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n08_west_shift/N08WestShiftApproachQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n08_west_shift/n08_crossing_end_terrain.gd" id="terrain"]
+
+[node name="N08CrossingApproachesQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_N08_PC49_PC24_ROAD_APPROACH_ONLY_HELD"
+
+[node name="R74Terrain" parent="." index="4"]
+script=ExtResource("terrain")
+batch_allows = PackedStringArray("res://examples/breakwater_r74/road_batch/connectors_spans.json", "res://examples/breakwater_r74/road_batch/east_spans.json", "res://examples/breakwater_r74/road_batch/industrial_spans.json", "res://examples/breakwater_r74/n08_west_shift/north_without_n08.json", "res://examples/breakwater_r74/road_batch/south_spans.json", "res://examples/breakwater_r74/road_batch/north_service_phase2.json", "res://examples/breakwater_r74/road_batch_followup/east_spans.json", "res://examples/breakwater_r74/n08_west_shift/crossing_approaches.json")

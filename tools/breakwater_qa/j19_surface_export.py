@@ -133,7 +133,8 @@ def derivative(a,b,c):
     return 100.*math.hypot((ry*ez-dz*s_y)/det,(dx*s_y-ry*ex)/det)
 
 
-def export(east_join=False):
+def export(east_join=False,north_join=False,south_join=False):
+    joined={name for name,use in (("east",east_join),("north",north_join),("south",south_join)) if use}
     prior=json.loads(SOURCE.read_text())
     witnesses=json.loads(WITNESS.read_text())
     settings=json.loads(TARGET.read_text())["preferred"]
@@ -146,7 +147,7 @@ def export(east_join=False):
     keep,trim=None,None
     for name,(p,t,*_) in native.items():
         domain=box(p,t,0.,100.,100.)
-        inset=box(p,t,0. if east_join and name=="east" else PORTAL_INSET,100.,100.)
+        inset=box(p,t,0. if name in joined else PORTAL_INSET,100.,100.)
         keep=domain if keep is None else keep.Intersection(domain)
         trim=inset if trim is None else trim.Intersection(inset)
     core=union(box(p,t,0.,math.dist(p,j)+2.,3.5) for p,t,*_ in native.values()).Intersection(keep)
@@ -210,8 +211,48 @@ def export(east_join=False):
         if w<=5.46:return floor+.12+.015*(w-3.66)
         return macro_height(base,add(east_p,east_n,u))
     old_ys=[old_analytic(u) for u in old_offsets]
+    def north_analytic(u):
+        w=abs(u)
+        c=native["north"][3][0.]
+        edge=c-nominal_crown(3.5)
+        if w<=3.5:return c-nominal_crown(w)
+        if w<=3.529:return edge+.12*(w-3.5)/.029
+        if w<=3.66:return edge+.12
+        if w<=5.46:return edge+.12+.015*(w-3.66)
+        return macro_height(base,add(native["north"][0],native["north"][2],u))
+    north_heights=[north_analytic(u) for u in old_offsets]
+    def south_analytic(u):
+        w=abs(u)
+        c=native["south"][3][0.]
+        edge=c-nominal_crown(3.5)
+        if w<=3.5:return c-nominal_crown(w)
+        if w<=3.529:return edge+.12*(w-3.5)/.029
+        if w<=3.66:return edge+.12
+        if w<=5.46:return edge+.12+.015*(w-3.66)
+        return macro_height(base,add(native["south"][0],native["south"][2],u))
+    south_heights=[south_analytic(u) for u in old_offsets]
     def z(p):
         source=isolated_z(p)
+        if south_join:
+            origin,inward,lateral,_,grade=native["south"]
+            rel=add(p,origin,-1.)
+            dd=max(0.,dot(rel,inward))
+            if dd<1.3:
+                u=max(-6.11,min(6.11,dot(rel,lateral)))
+                old=lerp(old_offsets,south_heights,u)+dd*lerp(sorted(grade),[grade[v] for v in sorted(grade)],u)
+                r=dd/1.3
+                w=r*r*(3.-2.*r)
+                return (1.-w)*old+w*source
+        if north_join:
+            origin,inward,lateral,_,grade=native["north"]
+            rel=add(p,origin,-1.)
+            dd=max(0.,dot(rel,inward))
+            if dd<1.3:
+                u=max(-6.11,min(6.11,dot(rel,lateral)))
+                old=lerp(old_offsets,north_heights,u)+dd*lerp(sorted(grade),[grade[v] for v in sorted(grade)],u)
+                r=dd/1.3
+                w=r*r*(3.-2.*r)
+                return (1.-w)*old+w*source
         if not east_join:return source
         rel=add(p,east_p,-1.)
         d=max(0.,dot(rel,east_t))
@@ -224,7 +265,7 @@ def export(east_join=False):
 
     portal_rows={}
     for name,(p,t,n,h,signed) in native.items():
-        inset=0. if east_join and name=="east" else PORTAL_INSET
+        inset=0. if name in joined else PORTAL_INSET
         preview=add(p,t,inset)
         row=prior["native_portals"][name]
         portal_rows[name]=dict(xz=p,preview_xz=preview,inward_xz=t,right_xz=n,
@@ -234,7 +275,7 @@ def export(east_join=False):
                                height_samples=[{"u_m":u,"original_y_m":h[u],"inward_slope":signed[u],
                                                 "preview_y_m":round(z(add(preview,n,u)),8)}
                                                for u in sorted(h)])
-        if east_join and name=="east":pins.extend(add(preview,n,u) for u in old_offsets)
+        if name in joined:pins.extend(add(preview,n,u) for u in old_offsets)
         pins.extend(add(preview,n,u) for u in [-6.11,-5.46,-5.45,-4.56,-3.67,-3.66,-3.529,-3.5,-3.45,
                                               -1.75,0.,1.75,3.45,3.5,3.529,3.66,3.67,4.56,5.45,5.46,6.11])
     sections={}
@@ -249,6 +290,7 @@ def export(east_join=False):
     slopes={k:0. for k in sections}
     node_areas={}
     raw_hash=hashlib.sha256()
+    microscopic_drop_m2=0.
 
     def xyz(p):
         pos=tuple(round(v,9) for v in p)
@@ -266,7 +308,13 @@ def export(east_join=False):
                         if abs(area(r))<TOL:continue
                         for face in ears(insert(r,pins)):
                             points3=[xyz(q) for q in face]
-                            if cross(*[(p[0],p[2]) for p in points3])<1e-9:continue
+                            twice_area=cross(*[(p[0],p[2]) for p in points3])
+                            if south_join and 1e-9<=twice_area<4e-8:
+                                # Nested clipped arc/pin duplicates smaller than
+                                # 0.02mm² are not representable reliable floors.
+                                microscopic_drop_m2+=twice_area*.5
+                                continue
+                            if twice_area<1e-9:continue
                             regions[k]["vertices"].extend(points3)
                             areas[k]+=area(list(face))
                             slopes[k]=max(slopes[k],derivative(*points3))
@@ -292,7 +340,7 @@ def export(east_join=False):
                 if dz>1e-5:bowls.append((round(dz*1000.,6),point))
     seam_rows=[(p,t,n,h,s) for p,t,n,h,s in native.values()]
     seam=max(abs(z_asphalt(add(p,n,u))-h[u]) for p,t,n,h,s in seam_rows for u in h if abs(u)<=3.45)
-    surface=dict(status="CLOSED_J19_E05_SINGLE_PORTAL_JOIN" if east_join else "CLOSED_J19_SHARED_GRADE_PAD_ONLY",preview_inset_m=PORTAL_INSET,
+    surface=dict(status="CLOSED_J19_ALL_THREE_PORTAL_JOIN" if south_join else "CLOSED_J19_E05_E03_NORTH_JOIN" if north_join else "CLOSED_J19_E05_SINGLE_PORTAL_JOIN" if east_join else "CLOSED_J19_SHARED_GRADE_PAD_ONLY",preview_inset_m=PORTAL_INSET,
                  winding="X_Z_CCW_GODOT_CLOCKWISE_TOP",formation_xz=macro_boundary,portals=portal_rows,
                  regions=regions)
     proof=dict(status="GEOMETRY_CANDIDATE_ONLY_NO_NATIVE_OR_DRAINAGE_APPROVAL",
@@ -315,6 +363,13 @@ def export(east_join=False):
         proof["east_portal_retained_mesh_curve_max_delta_mm"]=round(1000*max(abs(z(add(east_p,east_n,u))-y) for u,y in zip(old_offsets,old_ys)),8)
         proof["east_portal_retained_section_offsets_m"]=old_offsets
         proof["east_inward_old_taper_removed_only_m"]=[11.,12.25]
+    if north_join:
+        proof["north_portal_retained_mesh_curve_max_delta_mm"]=round(1000*max(abs(z(add(native["north"][0],native["north"][2],u))-y) for u,y in zip(old_offsets,north_heights)),8)
+        proof["north_inward_E03_taper_replaced_only_m"]=[69.75,71.]
+    if south_join:
+        proof["south_portal_retained_mesh_curve_max_delta_mm"]=round(1000*max(abs(z(add(native["south"][0],native["south"][2],u))-y) for u,y in zip(old_offsets,south_heights)),8)
+        proof["filtered_numerical_sliver_area_m2"]=round(microscopic_drop_m2,12)
+        proof["south_inward_E03_taper_replaced_only_m"]=[88.25,89.5]
     return surface,proof
 
 
@@ -322,9 +377,18 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--verify",action="store_true")
     p.add_argument("--east-join",action="store_true")
+    p.add_argument("--north-join",action="store_true",help="also connect already staged E03 West at J19")
+    p.add_argument("--south-join",action="store_true",help="compose all three previously staged J19 arms")
     a=p.parse_args()
-    s,d=export(a.east_join)
-    data=[((EAST_SURFACE if a.east_join else SURFACE),json.dumps(s,separators=(",",":"))+"\n"),((EAST_QA if a.east_join else QA),json.dumps(d,indent=2,sort_keys=True)+"\n")]
+    s,d=export(a.east_join or a.north_join or a.south_join,a.north_join or a.south_join,a.south_join)
+    if a.south_join:
+        paths=(Path("examples/breakwater_r74/j19_three_arm/j19-three-arm-surface.json"),Path("docs/breakwater-docks/qa/j19-three-arm-export.json"))
+    elif a.north_join:
+        a.east_join=False
+        paths=(Path("examples/breakwater_r74/j19_north_join/j19-north-joined-surface.json"),Path("docs/breakwater-docks/qa/j19-north-joined-export.json"))
+    else:
+        paths=(EAST_SURFACE if a.east_join else SURFACE,EAST_QA if a.east_join else QA)
+    data=[(paths[0],json.dumps(s,separators=(",",":"))+"\n"),(paths[1],json.dumps(d,indent=2,sort_keys=True)+"\n")]
     if a.verify:
         for f,payload in data:
             if f.read_text()!=payload:raise SystemExit(f"J19 shared surface evidence changed: {f}")

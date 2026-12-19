@@ -1,0 +1,136 @@
+{
+  "terrain": {
+    "checks": 5003,
+    "errors": [],
+    "hard_chainage_m": [
+      88.75,
+      153.25
+    ],
+    "increment_over_previous_held_58m": 6.5,
+    "max_level_error_mm": 0.0168955802917203,
+    "outer_hold_rays": 28,
+    "profile_rays_exact": 2331,
+    "status": "CLOSED_BOUNDED_ROAD_APPROACHES_NO_PC49_PC24_OPENING"
+  },
+  "all_physical_holds": {
+    "approved_spans": 40,
+    "checks": 6001,
+    "failures": [],
+    "guards": 80,
+    "minimum_guard_inside_hard_end_m": 0.0277704781293869,
+    "physical_rays": 4160,
+    "status": "PHYSICAL_CLOSED_PREVIEW",
+    "swept_capsule_stops": 1760
+  },
+  "independent_footprint": {
+    "scope": "Closed road approach preview only. Existing N08 fixture choices are not additive; no crossing or playable opening.",
+    "hard_s_m": [
+      88.75,
+      153.25
+    ],
+    "old_hard_s_m": [
+      93.5,
+      151.5
+    ],
+    "additional_hard_m": 6.5,
+    "formation_s_m": [
+      87.5,
+      154.5
+    ],
+    "nominal_carriageway_m": 7.0,
+    "formation_plan_m2": 700.332957,
+    "curve": {
+      "max_heading_deflection_deg": 5.28474,
+      "min_local_radius_m": 52.79772
+    },
+    "registered_crossing_bounds_m": {
+      "PC49": 0.486,
+      "PC24": 0.499691
+    },
+    "planned_nearest_m": {
+      "L-N08-05-local-fixture-only": 0.425,
+      "W6-B14": 0.455,
+      "FL04": 0.455,
+      "PC49:1": 0.486,
+      "PC24:1": 0.499691,
+      "PC24:2": 0.499691,
+      "PC24:3": 0.499691,
+      "K3-22": 0.524716,
+      "K3-23": 0.524716,
+      "K5-12": 0.524716,
+      "L-N08-04": 1.021922,
+      "H07": 2.138815,
+      "Y03": 2.138815,
+      "approach:T28": 2.345624,
+      "W6-B08": 4.152004,
+      "ENV-T28": 4.47283,
+      "stunt:T28": 4.562808,
+      "K3-24": 5.023306,
+      "N03": 18.015235,
+      "K3-16": 73.658811
+    },
+    "registered_protected_shapes": 850,
+    "middle_gap_not_built": {
+      "s_m": [
+        72.25,
+        88.75
+      ],
+      "hard_length_m": 16.5,
+      "as_surveyed_7m_bridge_overlap_pc49_m2": 84.0,
+      "as_surveyed_7m_bridge_overlap_w6_b14_m2": 14.0
+    },
+    "native_formation_m2": 700.331741,
+    "native_nearest_m": {
+      "L-N08-05-local-fixture-only": 0.424994,
+      "FL04": 0.454996,
+      "W6-B14": 0.455002,
+      "PC49:1": 0.485992,
+      "PC24:1": 0.499713,
+      "PC24:2": 0.499713,
+      "PC24:3": 0.499713,
+      "K3-22": 0.524704,
+      "K3-23": 0.524704,
+      "K5-12": 0.524704,
+      "L-N08-04": 1.02198,
+      "H07": 2.13884,
+      "Y03": 2.13884,
+      "approach:T28": 2.345623,
+      "W6-B08": 4.152019,
+      "ENV-T28": 4.47283,
+      "stunt:T28": 4.562809,
+      "K3-24": 5.023746,
+      "N03": 18.015169,
+      "K3-16": 73.658806
+    },
+    "native_padded_crossing_distance_m": {
+      "PC49": 0.485992,
+      "PC24": 0.499713
+    },
+    "exact_native_guard_clearances_m": {
+      "EndHold": {
+        "K3-22": 0.514618,
+        "K3-23": 0.514618,
+        "K5-12": 0.514618,
+        "PC24:1": 1.81948,
+        "PC24:2": 1.81948,
+        "PC24:3": 1.81948,
+        "H07": 2.194763,
+        "Y03": 2.194763,
+        "W6-B08": 5.359934,
+        "N03": 19.301769
+      },
+      "StartHold": {
+        "W6-B14": 0.404999,
+        "FL04": 1.623641,
+        "PC49:1": 1.805984,
+        "approach:T28": 3.031977,
+        "H07": 3.218885,
+        "Y03": 3.218885,
+        "ENV-T28": 4.882083,
+        "stunt:T28": 4.97208,
+        "K3-23": 18.788773,
+        "N03": 82.984421
+      }
+    }
+  }
+}

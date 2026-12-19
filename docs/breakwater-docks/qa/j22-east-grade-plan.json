@@ -1,0 +1,142 @@
+{
+  "status": "J22_HOLD_EAST_ONLY_GRADE_PROOF_NO_JUNCTION_OPENING",
+  "road": "R401",
+  "hard_chainage_m": [
+    101.5,
+    120.75
+  ],
+  "formation_chainages_m": [
+    100.25,
+    122.0
+  ],
+  "existing_staged_collar_standoffs_m": {
+    "south": 0.25,
+    "north": 0.5
+  },
+  "limited_hard_length_m": 19.25,
+  "road_ledger_add_m": 0.0,
+  "east_asphalt_width_m": 3.65,
+  "east_footway_width_m": 1.8,
+  "reserved_j22_holds_retained": [
+    100.648,
+    116.648
+  ],
+  "full_formation": {
+    "projected_m2": 142.485682,
+    "nearest": [
+      {
+        "id": "PC36:1",
+        "clearance_m": 0.554051
+      },
+      {
+        "id": "L4-03",
+        "clearance_m": 3.400894
+      },
+      {
+        "id": "PC40:1",
+        "clearance_m": 3.578072
+      },
+      {
+        "id": "W401",
+        "clearance_m": 5.097
+      },
+      {
+        "id": "W404",
+        "clearance_m": 5.097
+      },
+      {
+        "id": "X71-039",
+        "clearance_m": 5.915405
+      },
+      {
+        "id": "K5-02",
+        "clearance_m": 7.471744
+      },
+      {
+        "id": "X71-043",
+        "clearance_m": 8.940624
+      }
+    ]
+  },
+  "end_caps_support_envelopes": [
+    {
+      "projected_m2": 4.993597,
+      "nearest": [
+        {
+          "id": "PC36:1",
+          "clearance_m": 1.469529
+        },
+        {
+          "id": "PC40:1",
+          "clearance_m": 4.331504
+        },
+        {
+          "id": "W401",
+          "clearance_m": 5.047009
+        },
+        {
+          "id": "W404",
+          "clearance_m": 5.047009
+        },
+        {
+          "id": "K5-02",
+          "clearance_m": 7.489896
+        },
+        {
+          "id": "X71-039",
+          "clearance_m": 8.998704
+        },
+        {
+          "id": "X71-043",
+          "clearance_m": 11.459964
+        },
+        {
+          "id": "P74",
+          "clearance_m": 13.852965
+        }
+      ]
+    },
+    {
+      "projected_m2": 4.994679,
+      "nearest": [
+        {
+          "id": "L4-03",
+          "clearance_m": 3.410417
+        },
+        {
+          "id": "PC36:1",
+          "clearance_m": 3.980122
+        },
+        {
+          "id": "PC40:1",
+          "clearance_m": 6.108521
+        },
+        {
+          "id": "W404",
+          "clearance_m": 6.159107
+        },
+        {
+          "id": "K5-02",
+          "clearance_m": 8.659107
+        },
+        {
+          "id": "X71-039",
+          "clearance_m": 11.78392
+        },
+        {
+          "id": "X71-043",
+          "clearance_m": 13.400833
+        },
+        {
+          "id": "Y42",
+          "clearance_m": 17.339078
+        }
+      ]
+    }
+  ],
+  "excluded_next": [
+    "Full two-way through pavement intersects PC36.",
+    "R402 west approach crosses both PC36 and PC40.",
+    "No west turn, crossing kerb design, sightline or stock rider approval."
+  ]
+}

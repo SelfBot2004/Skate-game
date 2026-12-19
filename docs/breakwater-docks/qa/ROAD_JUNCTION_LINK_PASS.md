@@ -1,0 +1,41 @@
+# Breakwater Docks: connected road and junction previews
+
+This pass closes gaps in the surveyed layout without promoting test scenes to
+the playable game. Each row below is a separate opt-in Godot fixture. Do not
+load them together as additive terrain; they inherit their own macro terrain.
+All junction and crossing reservations remain protected in the ordinary map.
+
+## Verified road links
+
+| Location | Added hard road | What changed |
+| --- | ---: | --- |
+| [N02 lamp splice](../../../examples/breakwater_r74/n02_join/README.md) | 8.00 m | Two older hard roads now form one 82 m closed strip; 7.3 m asphalt, narrow lamp-side maintenance apron and full opposite walk. 3,847 native assertions, four retained physical caps. |
+| [N04 Y05 access area](../../../examples/breakwater_r74/n04_join/README.md) | 9.00 m | Continuous 48 m strip around Y05, preserving the separate VA-Y04 vehicle access. 6,649 native assertions, six outer panels still in the fixture. |
+| [N08 reserve approaches](../../../examples/breakwater_r74/n08_west_shift/CROSSING_APPROACHES.md) | 6.50 m | Extended both ends of the 58 m preview to 64.50 m while retaining PC49 and PC24. Exact native formation checks and physical barrier sweeps passed. Strict stock remains 3/4. |
+
+The [chainage ledger](road-link-pass-progress.json) excludes reprofiled
+overlaps, half-width surfaces and shared junction grade pads. N04 stock tests
+hit all 30 scripted goals with no wheel-ray misses, but only 11 met strict
+contact requirements; N04 is not approved to ship. N02 clearance and geometry
+passed, but no equivalent stock-rider claim is made.
+
+## Junction work
+
+- **J19:** [All three arms are physically tied together](../../../examples/breakwater_r74/j19_three_arm/README.md)
+  inside a single capped preview: E03 West, E03 Mid and E05. All **1,562**
+  native checks passed, including **507** single-owner seam probes and 30
+  physical guard interceptions at the three original outer stops. Maximum
+  measured change across any 16 mm seam pair was 0.472 mm. No road metres are
+  counted again for the pre-existing approaches.
+- **J22:** [East-half approach and footway](../../../examples/breakwater_r74/j22_east_grade/README.md).
+  A 19.25 m bounded approach witness preserves PC36, PC40 and W404. It is not
+  a complete T or drivable join. Native comparison passed 3,374 checks,
+  including 20 swept stops.
+- **J25:** [Shared R401/R405 asphalt throat](../../../examples/breakwater_r74/j25_pad/README.md).
+  One 280.6 m² asphalt pad replaces independent overlapping candidate
+  alignments. 1,754 native checks and 132 barrier ray strikes passed.
+  PC44/PC45, heavy-vehicle swept paths and access operation remain held.
+
+No tests here qualify an Android build, a public crossing opening, proper
+drainage, or full stock riding. For prior work see
+[road completion pass](ROAD_NETWORK_COMPLETION_PASS.md).

@@ -1,0 +1,21 @@
+{
+  "toward_pc49": {
+    "checks": 5003,
+    "errors": [],
+    "new_metres": 4.75,
+    "new_hard_s_m": [
+      88.75,
+      93.5
+    ]
+  },
+  "toward_pc24": {
+    "checks": 5003,
+    "errors": [],
+    "new_metres": 1.75,
+    "new_hard_s_m": [
+      151.5,
+      153.25
+    ]
+  },
+  "native_evidence": "n08-crossing-approaches-native.json"
+}

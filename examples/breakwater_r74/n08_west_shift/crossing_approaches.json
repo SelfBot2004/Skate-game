@@ -1,0 +1,10 @@
+{
+  "spans": [{"id":"N08WestShiftApproach","road":"N08","start_m":88.75,"end_m":153.25,"section":"left"}],
+  "baseline_hard_m":[93.5,151.5],
+  "west_axis_offsets": [
+    {"offset_m":-0.215,"fade_out_s_m":[92.5,101.5],"reason":"clear FL04 and W6-B14 without moving assets"},
+    {"offset_m":0.74,"fade_in_s_m":[104.0,119.0],"reason":"retain existing grade and local island/lamp arrangement"},
+    {"offset_m":0.15,"fade_in_s_m":[145.0,152.0],"reason":"preserve K3-22/K3-23/K5-12 near PC24"}
+  ],
+  "state":"CAPPED_APPROACHES_NOT_CROSSINGS"
+}

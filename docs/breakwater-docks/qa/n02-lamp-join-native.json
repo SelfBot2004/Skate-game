@@ -1,0 +1,31 @@
+{
+  "checks": 3847,
+  "failed": 0,
+  "issues": [],
+  "joined_chainage_m": [
+    263,
+    345
+  ],
+  "max_plane_error_mm": 0.961451994062598,
+  "mode": "paired_native",
+  "new_hard_chainage_m": [
+    280,
+    288
+  ],
+  "new_metres": 8.0,
+  "physical_panel_corner_sweeps": 0,
+  "physical_panel_directional_rays": 40,
+  "retained_caps": [
+    "N02P75WestOuterHold",
+    "N02P75WestJ05Hold",
+    "N02P75EastJ05Hold",
+    "N02EastEastEndStop"
+  ],
+  "sampled_join_columns": 948,
+  "stable_outside": {
+    "outside_columns": 238,
+    "outside_height_delta_mm": 0.00286102294921875,
+    "outside_normal_delta": 2.54283463618776e-07
+  },
+  "trial_scope": "native geometry and outer caps only"
+}

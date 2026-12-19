@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/j19_north_join/BreakwaterJ19NorthTieQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j19_three_arm/j19_three_arm_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j19_three_arm/e03_mid_outer_hold.gd" id="3"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/j19_three_arm/j19_internal_holds.gd" id="4"]
+[node name="BreakwaterJ19ThreeArmQA" instance=ExtResource("1")]
+metadata/status="OPT_IN_J19_THREE_ARMS_ALL_EXTREMITIES_CAPPED"
+[node name="R74Terrain" parent="." index="4"]
+script=ExtResource("2")
+[node name="J19PadHolds" parent="."]
+script=ExtResource("4")
+[node name="E03MidJoinHolds" type="Node3D" parent="."]
+script=ExtResource("3")
+route="E03"
+native_prefix="e03_mid_join"
+approved_spans=Array[Vector2]([Vector2(89.5,123.25)])
+approved_cut_half=6.11

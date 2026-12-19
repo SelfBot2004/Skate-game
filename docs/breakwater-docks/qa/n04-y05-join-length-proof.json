@@ -1,0 +1,16 @@
+{
+  "caps": 6,
+  "checks": 6649,
+  "columns": 2196,
+  "errors": [],
+  "failure_count": 0,
+  "footprint_evidence": "n04-y05-join-footprint.json",
+  "max_error_mm": 0.116629672050478,
+  "mode": "native isolated scene",
+  "native_evidence": "n04-y05-join-native.json",
+  "new_hard_s_m": [
+    26.0,
+    35.0
+  ],
+  "new_metres": 9.0
+}

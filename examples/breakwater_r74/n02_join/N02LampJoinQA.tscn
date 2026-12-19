@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N02EastQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n02_join/n02_lamp_join_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n02_join/p75_holds.gd" id="3"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n02_join/n02_east_holds.gd" id="4"]
+
+[node name="N02LampJoinQA" instance=ExtResource("1")]
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="P75ApproachHolds" parent="."]
+script = ExtResource("3")
+
+[node name="N02EastRoadHolds" parent="."]
+script = ExtResource("4")

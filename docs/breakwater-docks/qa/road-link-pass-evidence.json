@@ -1,0 +1,90 @@
+{
+  "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
+  "new_spans": [
+    {
+      "road": "N02",
+      "new_s_m": [
+        280.0,
+        288.0
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n02-lamp-join-native.json",
+        "metres_field": "new_metres"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n02-lamp-join-native.json"
+      }
+    },
+    {
+      "road": "N04",
+      "new_s_m": [
+        26.0,
+        35.0
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n04-y05-join-native.json"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n04-y05-join-native.json"
+      },
+      "measured_length_evidence": {
+        "file": "docs/breakwater-docks/qa/n04-y05-join-footprint.json",
+        "chainage_field": "new_nominal_hard_s_m",
+        "metres_field": "candidate_new_hard_m"
+      },
+      "combined_length_proof": "docs/breakwater-docks/qa/n04-y05-join-length-proof.json"
+    },
+    {
+      "road": "N08",
+      "new_s_m": [
+        88.75,
+        93.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n08-crossing-approaches-length-proof.json",
+        "object": "toward_pc49",
+        "metres_field": "new_metres"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n08-crossing-approaches-native.json",
+        "object": "all_physical_holds"
+      }
+    },
+    {
+      "road": "N08",
+      "new_s_m": [
+        151.5,
+        153.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n08-crossing-approaches-length-proof.json",
+        "object": "toward_pc24",
+        "metres_field": "new_metres"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n08-crossing-approaches-native.json",
+        "object": "all_physical_holds"
+      }
+    }
+  ],
+  "junctions": [
+    {
+      "id": "J19",
+      "scope": "All three arms join inside a single opt-in E03 West/E03 Mid/E05 preview, with three original outer barriers",
+      "native": "j19-three-arm-native.json",
+      "new_road_metres": 0
+    },
+    {
+      "id": "J25",
+      "scope": "Shared R401 and R405 asphalt throat inside capped proof only; PC44/PC45 are held",
+      "native": "j25-pad-native.json",
+      "new_road_metres": 0
+    },
+    {
+      "id": "J22",
+      "scope": "A 19.25m east half-width approach and footway bounded off from PC36/PC40 and W404; not a through junction",
+      "native": "j22-east-grade-native.json",
+      "new_road_metres": 0
+    }
+  ]
+}

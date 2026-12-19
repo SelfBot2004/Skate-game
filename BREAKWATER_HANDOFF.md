@@ -2,6 +2,13 @@
 
 This branch contains the complete recovered Checkpoint 22 source and subsequent closed road infills. It is a continuation point for development, not a release. The separate `development` branch has two newer isolated hero-ramp prototypes; they are not part of this recovered test baseline.
 
+## Latest road and junction trials
+
+See [connected road and junction previews](docs/breakwater-docks/qa/ROAD_JUNCTION_LINK_PASS.md)
+for the N02 and N04 joins, N08 approaches and the J19/J22/J25 native
+fixtures, with current mileage and exact entry points. These remain
+separate opt-in test scenes, not updates to the playable build.
+
 ## Run from the repository root
 
 Use Godot 4.8. Import first, then run the combined collision gate:

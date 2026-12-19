@@ -1,0 +1,72 @@
+{
+  "baseline_shape_comparison": "Not repeated: earlier scene source not modified; native test checked presence of original far barrier group and sole support across new seam.",
+  "checks": 356,
+  "control_shapes": 1159,
+  "credited_road_ledger_m": 0,
+  "errors": [],
+  "existing_hard_E03_West_staged_m": 41.75,
+  "floor_rays": 169,
+  "formed_area_m2": 302.077443260321,
+  "geometry_only": true,
+  "max_16mm_bracket_jump_mm": 0.137805938720703,
+  "new_hard_asphalt_area_m2": 9.1,
+  "preserved_terminal_caps": 3,
+  "seam_preview_result": "PASS_NATIVE_GEOMETRY_ONLY",
+  "surface_sha256": "bb1d6196eb898006f68e3fab0a98c186b4a48931f49785b4e67e97f00014d61c",
+  "unchanged_east_cap": true,
+  "unstacked_rays": 169,
+  "xz_profile": {
+    "-1.0": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0257492065429688
+    },
+    "-2.0": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.026702880859375
+    },
+    "-3.3": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0257492065429688
+    },
+    "-3.67": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0257492065429688
+    },
+    "-4.56": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0262260437011719
+    },
+    "-5.25": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0257492065429688
+    },
+    "0.0": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.137805938720703
+    },
+    "1.0": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0252723693847656
+    },
+    "2.0": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0257492065429688
+    },
+    "3.3": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0271797180175781
+    },
+    "3.67": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0257492065429688
+    },
+    "4.56": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0257492065429688
+    },
+    "5.25": {
+      "depth_span_m": 0.016,
+      "height_jump_mm": 0.0252723693847656
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "carry_forward_E03_Mid_hard_m": 33.75,
+  "checks": 1562,
+  "errors": [],
+  "failure_count": 0,
+  "geometry_only": true,
+  "incremental_pad_hard_asphalt_area_m2": 9.1,
+  "new_road_ledger_m": 0,
+  "pad_formation_m2": 317.963421703491,
+  "retained_E03_Mid_to_crossing_6m_buffers_m": {
+    "PC05": 2.70444,
+    "PC33": 0.515163
+  },
+  "retained_outer_caps": {
+    "E03MidJoinHolds": {
+      "guard_width_m": 12.32,
+      "station": 123.09,
+      "stop_rays_passed": 10
+    },
+    "E03WestJoinHolds": {
+      "guard_width_m": 12.32,
+      "station": 28.16,
+      "stop_rays_passed": 10
+    },
+    "E05WestHolds": {
+      "guard_width_m": 12.32,
+      "station": 27.59,
+      "stop_rays_passed": 10
+    }
+  },
+  "seams": {
+    "east": {
+      "max_height_delta_mm_stations_16mm_apart": 0.0591278076171875,
+      "native_hits": 169,
+      "single_support_columns": 169
+    },
+    "north": {
+      "max_height_delta_mm_stations_16mm_apart": 0.137805938720703,
+      "native_hits": 169,
+      "single_support_columns": 169
+    },
+    "south": {
+      "max_height_delta_mm_stations_16mm_apart": 0.472068786621094,
+      "native_hits": 169,
+      "single_support_columns": 169
+    }
+  },
+  "status": "HELD_THREE_ARM_J19_ENGINEERING_PREVIEW_ONLY",
+  "surface_sha256": "33f1d71595002137eaf75f5bca273f797807c9942bc715c2c0c991c547a093b4"
+}
