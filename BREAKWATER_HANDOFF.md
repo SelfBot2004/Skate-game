@@ -9,6 +9,13 @@ for the N02 and N04 joins, N08 approaches and the J19/J22/J25 native
 fixtures, with current mileage and exact entry points. These remain
 separate opt-in test scenes, not updates to the playable build.
 
+## Persistent road and footway work
+
+Start from the [road and path workflow](docs/breakwater-docks/qa/ROAD_PATH_WORKFLOW.md)
+and [reproducible surveyed queue](docs/breakwater-docks/qa/road-path-workflow-status.json).
+Keep review work and tested public handoffs moving independently, without
+counting closed split fixtures as ordinary map completion.
+
 ## Run from the repository root
 
 Use Godot 4.8. Import first, then run the combined collision gate:

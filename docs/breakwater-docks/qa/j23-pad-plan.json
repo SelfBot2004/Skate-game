@@ -1,0 +1,59 @@
+{
+  "state": "HELD_SHARED_GRADE_PAD_NO_SWEEP_RELEASE",
+  "projected_formation_m2": 147.580801,
+  "region_projected_m2": {
+    "Carriageway": 128.496385,
+    "KerbToe": 0.759102,
+    "Kerb": 3.27726,
+    "ServiceShoulder": 4.157132,
+    "Feather": 10.890923
+  },
+  "areas_in_world_z": [
+    115.0,
+    128.25
+  ],
+  "hard_s_m": {
+    "R401": [
+      235.026057,
+      246.005718
+    ],
+    "R403": [
+      0.0,
+      6.68043
+    ]
+  },
+  "double_count_note": "Route chainages share one central surface; area is union, not additive asphalt",
+  "plan_clearance_m": {
+    "W402": 0.50039,
+    "Public:R401:220.25": 0.574372,
+    "Batch:R403IndustryMiddle": 0.582221,
+    "L4-06": 3.383253
+  },
+  "priority_route": "R401",
+  "branch_route": "R403",
+  "terminals": [
+    {
+      "id": "SpineApproach",
+      "axis": "x",
+      "fixed": 116.3,
+      "lo": -386.0512214312317,
+      "hi": -376.97388099253357
+    },
+    {
+      "id": "SpineFootwayHold",
+      "axis": "x",
+      "fixed": 127.91,
+      "lo": -385.86218806531963,
+      "hi": -373.77
+    },
+    {
+      "id": "BranchApproach",
+      "axis": "z",
+      "fixed": -373.68,
+      "lo": 120.14883712725288,
+      "hi": 128.0
+    }
+  ],
+  "existing_pc42_buffer_m": 6.0,
+  "negative_control": "Continuing north to z130 enters unchanged W402 footway"
+}

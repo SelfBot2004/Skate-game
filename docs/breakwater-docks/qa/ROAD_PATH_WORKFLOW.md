@@ -1,0 +1,83 @@
+# Breakwater Docks: continuous road and path delivery
+
+The [reproducible queue](road-path-workflow-status.json) enumerates all 22
+surveyed roads, 62 surveyed path records, 25 junctions and 52 crossing sites.
+It is a coverage ledger, not a statement that all previews fit together, are
+ride-ready, or represent a real public-highway approval.
+
+## Run the next pass
+
+1. Fetch and verify the current `breakwater-road-handoff` branch. Read
+   [the handoff](../../../BREAKWATER_HANDOFF.md) and this queue. Recover progress
+   from checked-in scenes, test code and native reports, not a vanished
+   scratch checkout. Confirm the actual entry scene and branch before testing.
+2. Give each active lane a different piece of the plan. Pick a dependency
+   that unlocks a meaningful connection over an isolated strip. Use spare
+   capacity for one path/crossing chain and one installed road-detail pass,
+   not repeated copies of the same road. Verify active lanes first.
+3. Build in separate opt-in fixtures, leaving the default scene, Android
+   build, release and ordinary crossing reservations unchanged. A joined
+   fixture may retire its interior temporary panels only after proving
+   continuous single-owner native ground and the exact exterior barriers.
+4. Use the exact surveyed guides and full local grades for roads and walks.
+   Check functional vehicle and service access, corridor continuity,
+   skatable surfaces, sightlines, usable footway width and downhill water
+   paths. Use deliberate dropped kerbs, tactile paving and inset grates at
+   designated crossings or low points, not arbitrary obstacles. Paint,
+   signage and hand-placed pothole repairs should match the working dock
+   plan and never substitute for its geometry or create raised collision.
+5. Test the actual Godot scene before a public checkpoint. Keep projected
+   footprint, native independent support/floor, barrier stop, rider behavior
+   and Android/visual verification separate. Record exact preservation
+   witnesses and honest failures. When an acceptance check fails, isolate
+   the cause, try a reversible correction and retest; do not relax limits
+   or pave over a protected route to count another metre.
+6. For each verified batch, publish its allowlisted source and evidence to
+   this handoff branch only. Save exact path/road chainage changes, scene
+   entry point, replay commands and the next eligible tasks. Update the
+   ledger before counting. The previous public commit must stay recoverable.
+7. Start the next eligible task as soon as a lane clears, without a routine
+   approval break. If a runner stops or resets, the scheduled recovery opens
+   the latest public state and continues the next verified dependency. Only
+   report a grouped test-backed milestone, a material change to the plan,
+   or a blocker that rules out further progress. Stop on user pause or
+   verified completion.
+
+## Acceptance and counting
+
+- **Roads:** count unique, newly tested full-hard surveyed chainage. Keep
+  overlapping trials, half-width approaches and pad area separate. The
+  [road evidence manifest](road-link-pass-evidence.json) points to real
+  exported carriages and original or replacement outside stops.
+- **Footways:** keep both sides and path IDs distinct; the raw surveyed
+  alignment overlaps by design. Add measured, non-overlapping intervals
+  backed by native collision proof to the footway ledger. Connector strips
+  shared with a skate route get a single terrain owner; don't count twice.
+- **Junctions/crossings:** distinguish an isolated grade pad from an actual
+  portal tie, and both from approved traffic or pedestrian routing.
+  Check footway drops, visible approach, turning and protection separately.
+- **Roadside details:** ground-model kerbs, local asphalt repair patterns,
+  grates and inspection covers have their own material and collision check.
+  Place bins, lighting, barriers and markings where they make sense without
+  pinching loading, walking or skating corridors.
+
+The network is finished only when the surveyed plan is accounted for,
+connected in appropriate review scenes, and remaining holds have an explicit
+validated design or documented disposition. The playable build moves on a
+separate verification step. No repeated manual test is required to take the
+next engineering pass.
+
+## Replay status
+
+Run from the repository root with Godot 4.8 and the documented Python/GIS
+dependencies:
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/road_link_pass_progress.py --verify
+/usr/bin/python3 tools/breakwater_qa/footway_pass_summary.py
+/usr/bin/python3 tools/breakwater_qa/road_path_workflow.py --verify
+godot --headless --editor --import --path . --quit
+```
+
+Use each fixture README for the actual native replay. Regenerate the queue
+after changes to the evidence ledgers, not from how many files were added.

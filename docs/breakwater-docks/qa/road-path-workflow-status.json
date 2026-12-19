@@ -1,0 +1,2064 @@
+{
+  "scope": "Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",
+  "roads": {
+    "count": 22,
+    "screened_preview_m": 1966.9,
+    "outstanding_m": 1866.107,
+    "by_road": [
+      {
+        "road": "N01",
+        "tested_closed_preview_m": 142.25,
+        "unbuilt_m": 116.044,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            10.25,
+            37.0
+          ],
+          [
+            44.5,
+            80.5
+          ],
+          [
+            192.5,
+            195.5
+          ],
+          [
+            211.0,
+            258.294
+          ]
+        ]
+      },
+      {
+        "road": "N02",
+        "tested_closed_preview_m": 245.0,
+        "unbuilt_m": 149.01,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            9.75
+          ],
+          [
+            16.75,
+            19.75
+          ],
+          [
+            72.25,
+            75.0
+          ],
+          [
+            136.0,
+            207.75
+          ],
+          [
+            217.25,
+            220.0
+          ],
+          [
+            239.0,
+            263.0
+          ],
+          [
+            345.0,
+            347.5
+          ],
+          [
+            355.25,
+            378.0
+          ],
+          [
+            384.25,
+            394.01
+          ]
+        ]
+      },
+      {
+        "road": "N03",
+        "tested_closed_preview_m": 288.25,
+        "unbuilt_m": 262.622,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            31.0
+          ],
+          [
+            39.0,
+            42.0
+          ],
+          [
+            107.0,
+            118.0
+          ],
+          [
+            132.0,
+            165.0
+          ],
+          [
+            192.25,
+            195.0
+          ],
+          [
+            247.0,
+            277.75
+          ],
+          [
+            286.75,
+            299.25
+          ],
+          [
+            309.25,
+            348.0
+          ],
+          [
+            384.0,
+            429.0
+          ],
+          [
+            496.0,
+            550.872
+          ]
+        ]
+      },
+      {
+        "road": "N04",
+        "tested_closed_preview_m": 113.5,
+        "unbuilt_m": 66.365,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            17.0
+          ],
+          [
+            65.0,
+            67.75
+          ],
+          [
+            73.25,
+            76.0
+          ],
+          [
+            110.0,
+            139.0
+          ],
+          [
+            165.0,
+            179.865
+          ]
+        ]
+      },
+      {
+        "road": "N05",
+        "tested_closed_preview_m": 78.5,
+        "unbuilt_m": 108.855,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            10.0
+          ],
+          [
+            22.25,
+            47.75
+          ],
+          [
+            69.5,
+            92.25
+          ],
+          [
+            101.0,
+            121.25
+          ],
+          [
+            139.0,
+            148.0
+          ],
+          [
+            158.0,
+            169.0
+          ],
+          [
+            177.0,
+            187.355
+          ]
+        ]
+      },
+      {
+        "road": "N06",
+        "tested_closed_preview_m": 37.75,
+        "unbuilt_m": 163.607,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            81.75
+          ],
+          [
+            90.25,
+            110.5
+          ],
+          [
+            117.0,
+            148.75
+          ],
+          [
+            163.5,
+            168.75
+          ],
+          [
+            176.75,
+            201.357
+          ]
+        ]
+      },
+      {
+        "road": "N07",
+        "tested_closed_preview_m": 79.0,
+        "unbuilt_m": 24.24,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            16.25
+          ],
+          [
+            72.0,
+            78.25
+          ],
+          [
+            101.5,
+            103.24
+          ]
+        ]
+      },
+      {
+        "road": "N08",
+        "tested_closed_preview_m": 119.0,
+        "unbuilt_m": 59.029,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            17.75
+          ],
+          [
+            72.25,
+            88.75
+          ],
+          [
+            153.25,
+            178.029
+          ]
+        ]
+      },
+      {
+        "road": "N10",
+        "tested_closed_preview_m": 0.0,
+        "unbuilt_m": 33.75,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            33.75
+          ]
+        ]
+      },
+      {
+        "road": "N11",
+        "tested_closed_preview_m": 0.0,
+        "unbuilt_m": 12.5,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            12.5
+          ]
+        ]
+      },
+      {
+        "road": "N12",
+        "tested_closed_preview_m": 39.5,
+        "unbuilt_m": 45.926,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            16.75
+          ],
+          [
+            39.5,
+            46.25
+          ],
+          [
+            63.0,
+            85.426
+          ]
+        ]
+      },
+      {
+        "road": "E01",
+        "tested_closed_preview_m": 120.4,
+        "unbuilt_m": 61.573,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            19.0
+          ],
+          [
+            49.4,
+            68.5
+          ],
+          [
+            87.75,
+            96.5
+          ],
+          [
+            151.25,
+            154.25
+          ],
+          [
+            170.25,
+            181.973
+          ]
+        ]
+      },
+      {
+        "road": "E02",
+        "tested_closed_preview_m": 108.75,
+        "unbuilt_m": 75.402,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            10.0
+          ],
+          [
+            17.0,
+            22.25
+          ],
+          [
+            31.0,
+            52.0
+          ],
+          [
+            145.0,
+            184.152
+          ]
+        ]
+      },
+      {
+        "road": "E03",
+        "tested_closed_preview_m": 155.5,
+        "unbuilt_m": 110.717,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            28.0
+          ],
+          [
+            69.75,
+            89.5
+          ],
+          [
+            123.25,
+            140.25
+          ],
+          [
+            176.5,
+            198.75
+          ],
+          [
+            223.25,
+            234.25
+          ],
+          [
+            253.5,
+            266.217
+          ]
+        ]
+      },
+      {
+        "road": "E04",
+        "tested_closed_preview_m": 37.0,
+        "unbuilt_m": 57.449,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            20.5
+          ],
+          [
+            41.25,
+            76.5
+          ],
+          [
+            92.75,
+            94.449
+          ]
+        ]
+      },
+      {
+        "road": "E05",
+        "tested_closed_preview_m": 68.0,
+        "unbuilt_m": 121.9,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            12.25
+          ],
+          [
+            27.75,
+            97.75
+          ],
+          [
+            104.75,
+            122.0
+          ],
+          [
+            155.25,
+            158.25
+          ],
+          [
+            170.5,
+            189.9
+          ]
+        ]
+      },
+      {
+        "road": "E06",
+        "tested_closed_preview_m": 26.75,
+        "unbuilt_m": 39.048,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            9.75
+          ],
+          [
+            36.5,
+            65.798
+          ]
+        ]
+      },
+      {
+        "road": "R401",
+        "tested_closed_preview_m": 260.0,
+        "unbuilt_m": 202.8,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            13.25
+          ],
+          [
+            38.75,
+            60.0
+          ],
+          [
+            70.5,
+            89.25
+          ],
+          [
+            98.75,
+            123.75
+          ],
+          [
+            203.25,
+            220.25
+          ],
+          [
+            231.75,
+            255.75
+          ],
+          [
+            318.75,
+            360.0
+          ],
+          [
+            366.25,
+            394.0
+          ],
+          [
+            408.0,
+            412.5
+          ],
+          [
+            452.75,
+            462.8
+          ]
+        ]
+      },
+      {
+        "road": "R402",
+        "tested_closed_preview_m": 18.0,
+        "unbuilt_m": 28.633,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            19.25
+          ],
+          [
+            32.75,
+            40.25
+          ],
+          [
+            44.75,
+            46.633
+          ]
+        ]
+      },
+      {
+        "road": "R403",
+        "tested_closed_preview_m": 19.75,
+        "unbuilt_m": 34.501,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            10.0
+          ],
+          [
+            29.75,
+            54.251
+          ]
+        ]
+      },
+      {
+        "road": "R404",
+        "tested_closed_preview_m": 0.0,
+        "unbuilt_m": 28.21,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            28.21
+          ]
+        ]
+      },
+      {
+        "road": "R405",
+        "tested_closed_preview_m": 10.0,
+        "unbuilt_m": 63.926,
+        "unbuilt_intervals_s_m": [
+          [
+            0.0,
+            57.75
+          ],
+          [
+            67.75,
+            73.926
+          ]
+        ]
+      }
+    ]
+  },
+  "paths": {
+    "count": 62,
+    "survey_alignment_m_not_deduplicated": 2379.689,
+    "verified_new_standalone_m": 157.272557,
+    "shared_corridor_evidence_outside_path_register": {
+      "K3-04": "skate_routes"
+    },
+    "by_path": [
+      {
+        "id": "ACC-B01",
+        "label": "Security gatehouse entrance corridor",
+        "aligned_m": 6.692,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B02",
+        "label": "Port administration entrance corridor",
+        "aligned_m": 8.296,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B03",
+        "label": "Staff welfare centre entrance corridor",
+        "aligned_m": 39.613,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B04",
+        "label": "Driver welfare / dispatch entrance corridor",
+        "aligned_m": 6.13,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B05",
+        "label": "Transit shed A entrance corridor",
+        "aligned_m": 6.5,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B06",
+        "label": "Warehouse B entrance corridor",
+        "aligned_m": 8.0,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B07",
+        "label": "Maintenance workshop entrance corridor",
+        "aligned_m": 11.0,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "hold",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B08",
+        "label": "Engineering stores entrance corridor",
+        "aligned_m": 6.5,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B09",
+        "label": "Harbour control annex entrance corridor",
+        "aligned_m": 3.5,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B10",
+        "label": "Weighbridge office entrance corridor",
+        "aligned_m": 21.5,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "hold",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B11",
+        "label": "Power and pump house entrance corridor",
+        "aligned_m": 8.5,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B12",
+        "label": "Marine stores entrance corridor",
+        "aligned_m": 8.5,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "hold",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B13",
+        "label": "Retired transit annex entrance corridor",
+        "aligned_m": 7.425,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B14",
+        "label": "Freight office cabin entrance corridor",
+        "aligned_m": 31.0,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "hold",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B15",
+        "label": "Staff training annex entrance corridor",
+        "aligned_m": 18.0,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B16",
+        "label": "Customs and freight records office entrance corridor",
+        "aligned_m": 15.85,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B17",
+        "label": "Quay transit warehouse C entrance corridor",
+        "aligned_m": 12.088,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B18",
+        "label": "Marine workshop and stores entrance corridor",
+        "aligned_m": 5.699,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B19",
+        "label": "West distribution shed entrance corridor",
+        "aligned_m": 12.075,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B20",
+        "label": "Cargo handling annex entrance corridor",
+        "aligned_m": 11.376,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B21",
+        "label": "Freight canteen / rest building entrance corridor",
+        "aligned_m": 9.702,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B22",
+        "label": "East quay transit shed entrance corridor",
+        "aligned_m": 7.345,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "hold",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B23",
+        "label": "Engineering training shed entrance corridor",
+        "aligned_m": 2.0,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B24",
+        "label": "Port operations workshop entrance corridor",
+        "aligned_m": 16.393,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "hold",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B25",
+        "label": "Rail freight stores entrance corridor",
+        "aligned_m": 19.235,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B26",
+        "label": "Historic hydraulic pump house entrance corridor",
+        "aligned_m": 3.162,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "ACC-B27",
+        "label": "Marine waste reception store entrance corridor",
+        "aligned_m": 1.789,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "buildings",
+          "hold",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-01",
+        "label": "Public path corridor: gate to campus",
+        "aligned_m": 97.634,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-02",
+        "label": "Public path corridor: campus to welfare",
+        "aligned_m": 98.107,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-03",
+        "label": "Public path corridor: welfare to warehouse",
+        "aligned_m": 98.68,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": true,
+        "dependency_types": [
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-04",
+        "label": "Public path corridor: warehouse to cross",
+        "aligned_m": 33.234,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-05",
+        "label": "Public path corridor: cross to basin",
+        "aligned_m": 78.634,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-06",
+        "label": "Public path corridor: basin to ship_out",
+        "aligned_m": 149.271,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-07",
+        "label": "Public path corridor: ship_out to south_quay",
+        "aligned_m": 145.48,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-08",
+        "label": "Public path corridor: east_n to east_c",
+        "aligned_m": 63.396,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-09",
+        "label": "Public path corridor: east_c to east_s",
+        "aligned_m": 90.467,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W3-10",
+        "label": "Public path corridor: east_s to quay_s",
+        "aligned_m": 168.07,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "parking_access",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W401",
+        "label": "Rail terminal protected staff path",
+        "aligned_m": 47.295,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W402",
+        "label": "Western repair district footway",
+        "aligned_m": 152.525,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W403",
+        "label": "Marine heritage viewing access",
+        "aligned_m": 37.0,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W404",
+        "label": "Rail/repair district pedestrian connection",
+        "aligned_m": 202.0,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B01",
+        "label": "B01 entrance to continuous circulation",
+        "aligned_m": 42.736,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B02",
+        "label": "B02 entrance to continuous circulation",
+        "aligned_m": 72.329,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B03",
+        "label": "B03 entrance to continuous circulation",
+        "aligned_m": 74.257,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B04",
+        "label": "B04 entrance to continuous circulation",
+        "aligned_m": 55.12,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B05",
+        "label": "B05 entrance to continuous circulation",
+        "aligned_m": 2.5,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B08",
+        "label": "B08 entrance to continuous circulation",
+        "aligned_m": 35.536,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B14",
+        "label": "B14 entrance to continuous circulation",
+        "aligned_m": 37.603,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": true,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B16",
+        "label": "B16 entrance to continuous circulation",
+        "aligned_m": 0.986,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B17",
+        "label": "B17 entrance to continuous circulation",
+        "aligned_m": 4.569,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B18",
+        "label": "B18 entrance to continuous circulation",
+        "aligned_m": 2.427,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B20",
+        "label": "B20 entrance to continuous circulation",
+        "aligned_m": 35.693,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": true,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B21",
+        "label": "B21 entrance to continuous circulation",
+        "aligned_m": 95.07,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B22",
+        "label": "B22 entrance to continuous circulation",
+        "aligned_m": 54.928,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B24",
+        "label": "B24 entrance to continuous circulation",
+        "aligned_m": 15.576,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-B27",
+        "label": "B27 entrance to continuous circulation",
+        "aligned_m": 5.385,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads",
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-GATE",
+        "label": "Public gate footway",
+        "aligned_m": 16.28,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-P01",
+        "label": "Staff car park protected exit",
+        "aligned_m": 8.0,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-P02",
+        "label": "Visitor parking south footway",
+        "aligned_m": 10.0,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-P04",
+        "label": "Accessible parking arrival",
+        "aligned_m": 35.0,
+        "plan_width_m": 2,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "hold",
+          "paths",
+          "roads"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-SHIP-N",
+        "label": "Ship ground landing connection",
+        "aligned_m": 2.0,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      },
+      {
+        "id": "W6-SHIP-S",
+        "label": "Ship ground landing connection",
+        "aligned_m": 4.031,
+        "plan_width_m": 2.5,
+        "measured_segment_in_major_pass": false,
+        "dependency_types": [
+          "skate_routes"
+        ],
+        "note": "Partial evidence only; do not extrapolate to full route."
+      }
+    ]
+  },
+  "junctions": {
+    "count": 25,
+    "closed_preview_evidence_count": 4,
+    "by_site": [
+      {
+        "id": "J01",
+        "roads": [
+          "N01",
+          "R401"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J02",
+        "roads": [
+          "N01",
+          "N05"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J03",
+        "roads": [
+          "N01",
+          "N06",
+          "R403"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J04",
+        "roads": [
+          "N01",
+          "N02",
+          "N03"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J05",
+        "roads": [
+          "N02",
+          "N04"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J06",
+        "roads": [
+          "N02",
+          "N08"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J07",
+        "roads": [
+          "N02",
+          "E02"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J08",
+        "roads": [
+          "N03",
+          "N04",
+          "N12"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J09",
+        "roads": [
+          "N03",
+          "N08",
+          "N12"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J10",
+        "roads": [
+          "N03",
+          "R401"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J11",
+        "roads": [
+          "N05",
+          "E01"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J12",
+        "roads": [
+          "N05",
+          "N10"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J13",
+        "roads": [
+          "N05",
+          "N11"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J14",
+        "roads": [
+          "N06",
+          "N07"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J15",
+        "roads": [
+          "N02",
+          "N06",
+          "E03"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J16",
+        "roads": [
+          "E01",
+          "E02",
+          "E04"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J17",
+        "roads": [
+          "E02",
+          "E03"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J18",
+        "roads": [
+          "E02",
+          "E05"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J19",
+        "roads": [
+          "E03",
+          "E05"
+        ],
+        "closed_preview": "All three arms join inside a single opt-in E03 West/E03 Mid/E05 preview, with three original outer barriers",
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J20",
+        "roads": [
+          "E03",
+          "E06"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J21",
+        "roads": [
+          "E05",
+          "E06"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J22",
+        "roads": [
+          "R401",
+          "R402"
+        ],
+        "closed_preview": "A 19.25m east half-width approach and footway bounded off from PC36/PC40 and W404; not a through junction",
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J23",
+        "roads": [
+          "R401",
+          "R403"
+        ],
+        "closed_preview": "R401/R403 single shared asphalt grade pad with three outer screen faces held; W402 unchanged",
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J24",
+        "roads": [
+          "R401",
+          "R404"
+        ],
+        "closed_preview": null,
+        "ordinary_access": "held"
+      },
+      {
+        "id": "J25",
+        "roads": [
+          "R401",
+          "R405"
+        ],
+        "closed_preview": "Shared R401 and R405 asphalt throat inside capped proof only; PC44/PC45 are held",
+        "ordinary_access": "held"
+      }
+    ]
+  },
+  "crossings": {
+    "count": 52,
+    "by_site": [
+      {
+        "id": "PC01",
+        "road": "N05",
+        "station_m": 36.83,
+        "routes": [
+          "K3-01"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC02",
+        "road": "E01",
+        "station_m": 27.315,
+        "routes": [
+          "K3-03"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC03",
+        "road": "E02",
+        "station_m": 173,
+        "routes": [
+          "K3-07"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC04",
+        "road": "E05",
+        "station_m": 64.21,
+        "routes": [
+          "K3-07"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC05",
+        "road": "E03",
+        "station_m": 135.8,
+        "routes": [
+          "K3-08"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC06",
+        "road": "E01",
+        "station_m": 56.394,
+        "routes": [
+          "K3-09"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC07",
+        "road": "N07",
+        "station_m": 8,
+        "routes": [
+          "K3-12"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC08",
+        "road": "N06",
+        "station_m": 26,
+        "routes": [
+          "K3-12"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC09",
+        "road": "N06",
+        "station_m": 63.497,
+        "routes": [
+          "K3-13"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC10",
+        "road": "N01",
+        "station_m": 251,
+        "routes": [
+          "K3-14"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC11",
+        "road": "N03",
+        "station_m": 23.001,
+        "routes": [
+          "K3-14"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC12",
+        "road": "N02",
+        "station_m": 101,
+        "routes": [
+          "K3-16"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC13",
+        "road": "N06",
+        "station_m": 125,
+        "routes": [
+          "K3-16"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC14",
+        "road": "N06",
+        "station_m": 140,
+        "routes": [
+          "K3-16"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC15",
+        "road": "N06",
+        "station_m": 188,
+        "routes": [
+          "K3-16"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC16",
+        "road": "E03",
+        "station_m": 13.999,
+        "routes": [
+          "K3-16"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC17",
+        "road": "E03",
+        "station_m": 19.187,
+        "routes": [
+          "K3-17",
+          "W3-04"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC18",
+        "road": "E05",
+        "station_m": 40.983,
+        "routes": [
+          "K3-18"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC19",
+        "road": "N02",
+        "station_m": 200,
+        "routes": [
+          "K3-19"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC20",
+        "road": "N04",
+        "station_m": 10.637,
+        "routes": [
+          "K3-19"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC21",
+        "road": "N03",
+        "station_m": 155.514,
+        "routes": [
+          "K3-21"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC22",
+        "road": "N03",
+        "station_m": 269,
+        "routes": [
+          "K3-22"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC23",
+        "road": "N03",
+        "station_m": 317,
+        "routes": [
+          "K3-22",
+          "K3-23",
+          "K5-12"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC24",
+        "road": "N08",
+        "station_m": 161,
+        "routes": [
+          "K3-22",
+          "K3-23",
+          "K5-12"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC25",
+        "road": "N03",
+        "station_m": 259.022,
+        "routes": [
+          "K3-23",
+          "K5-12"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC26",
+        "road": "N04",
+        "station_m": 131.77,
+        "routes": [
+          "K3-24"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC27",
+        "road": "N03",
+        "station_m": 509,
+        "routes": [
+          "K3-25"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC28",
+        "road": "N05",
+        "station_m": 32,
+        "routes": [
+          "W3-01"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC29",
+        "road": "N02",
+        "station_m": 188,
+        "routes": [
+          "W3-05"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC30",
+        "road": "N04",
+        "station_m": 12.999,
+        "routes": [
+          "W3-05"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC31",
+        "road": "N03",
+        "station_m": 522.482,
+        "routes": [
+          "W3-07"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC32",
+        "road": "E01",
+        "station_m": 54.151,
+        "routes": [
+          "W3-08"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC33",
+        "road": "E03",
+        "station_m": 132.519,
+        "routes": [
+          "W3-09"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC34",
+        "road": "E05",
+        "station_m": 78.874,
+        "routes": [
+          "W3-10"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC35",
+        "road": "E02",
+        "station_m": 176,
+        "routes": [
+          "W3-10"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC36",
+        "road": "R402",
+        "station_m": 7.097,
+        "routes": [
+          "W404"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC37",
+        "road": "N02",
+        "station_m": 126.352,
+        "routes": [
+          "ACC-B10"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC38",
+        "road": "N01",
+        "station_m": 52.744,
+        "routes": [
+          "K5-01"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC39",
+        "road": "R401",
+        "station_m": 50.135,
+        "routes": [
+          "K5-01"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC40",
+        "road": "R402",
+        "station_m": 10.138,
+        "routes": [
+          "K5-02"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC41",
+        "road": "R401",
+        "station_m": 211.33,
+        "routes": [
+          "K5-03"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC42",
+        "road": "R403",
+        "station_m": 41.153,
+        "routes": [
+          "K5-03"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC43",
+        "road": "N01",
+        "station_m": 248,
+        "routes": [
+          "K5-03"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC44",
+        "road": "R405",
+        "station_m": 44.028,
+        "routes": [
+          "K5-06"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC45",
+        "road": "R405",
+        "station_m": 33.269,
+        "routes": [
+          "K5-07"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC46",
+        "road": "R401",
+        "station_m": 374.169,
+        "routes": [
+          "K5-08"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC47",
+        "road": "N03",
+        "station_m": 112.012,
+        "routes": [
+          "K5-08"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC48",
+        "road": "N05",
+        "station_m": 84.13,
+        "routes": [
+          "W6-B02"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC49",
+        "road": "N08",
+        "station_m": 81.014,
+        "routes": [
+          "W6-B14"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC50",
+        "road": "E05",
+        "station_m": 115.188,
+        "routes": [
+          "W6-B24"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC51",
+        "road": "N11",
+        "station_m": 6,
+        "routes": [
+          "W6-P04"
+        ],
+        "ordinary_access": "held"
+      },
+      {
+        "id": "PC52",
+        "road": "R404",
+        "station_m": 12.264,
+        "routes": [
+          "K7-02"
+        ],
+        "ordinary_access": "held"
+      }
+    ]
+  }
+}

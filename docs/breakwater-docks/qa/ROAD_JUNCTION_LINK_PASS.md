@@ -32,6 +32,11 @@ passed, but no equivalent stock-rider claim is made.
   A 19.25 m bounded approach witness preserves PC36, PC40 and W404. It is not
   a complete T or drivable join. Native comparison passed 3,374 checks,
   including 20 swept stops.
+- **J23:** [Shared R401/R403 path around the industrial turn](../../../examples/breakwater_r74/j23_pad/README.md).
+  A single 128.5 m² asphalt pad retained all outside screens and continues to
+  protect W402. 1,824 native checks and 198 bidirectional barrier rays passed.
+  Not a stock rider or vehicle approval.
+
 - **J25:** [Shared R401/R405 asphalt throat](../../../examples/breakwater_r74/j25_pad/README.md).
   One 280.6 m² asphalt pad replaces independent overlapping candidate
   alignments. 1,754 native checks and 132 barrier ray strikes passed.

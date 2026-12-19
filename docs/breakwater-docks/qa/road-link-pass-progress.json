@@ -81,6 +81,12 @@
       "scope": "A 19.25m east half-width approach and footway bounded off from PC36/PC40 and W404; not a through junction",
       "native": "j22-east-grade-native.json",
       "new_road_metres": 0
+    },
+    {
+      "id": "J23",
+      "scope": "R401/R403 single shared asphalt grade pad with three outer screen faces held; W402 unchanged",
+      "native": "j23-pad-native.json",
+      "new_road_metres": 0
     }
   ],
   "remaining_by_road": [
