@@ -11,9 +11,46 @@ from r401_contact_observations import PREFIX, summarize
 
 FIXTURE = "res://examples/breakwater_r74/BreakwaterR74E06WorkshopClosedQA.tscn"
 NEGATIVE = "E06_NEGATIVE_CONTROLS "
+WIDE_BASELINE = BASELINE.with_name("e06-contact-wide-stock.json")
+
+
+def validate_wide(run):
+    expected = [
+        f"{kind} {direction} s {speed:.2f} side {2.75*lane:+.2f}"
+        for direction in ("higher", "lower")
+        for speeds, lanes, kinds in (
+            ((2.01, 3.29, 4.82, 6.63), (-.67, -.33, 0., .33, .67), ("coast", "brake")),
+            ((2.24, 4.15, 5.92), (-.64, 0., .64), ("held",)),
+        )
+        for speed in speeds for lane in lanes for kind in kinds
+    ]
+    if (run["scene"] != FIXTURE or run["survey_bounds_m"] != [9.75, 36.5]
+            or not run["wide"] or run["spot"] or run["trial_count"] != len(expected)
+            or [t["name"] for t in run["trials"]] != expected
+            or not all(t["unbraked_hold"] for t in run["trials"])
+            or len(run["physical_terminal_rays"]) != 10):
+        raise ValueError("Run did not use the exact E06 98-trial wide protocol")
+
+
+def compact_wide_stock(run):
+    validate_wide(run)
+    if not run["stock_controller"] or run["qa_contact_assist"]:
+        raise ValueError("Only stock runs can produce a stock baseline")
+    keys = ("name", "kind", "pass", "floor_losses", "stopped", "guard_contact",
+            "stop_margin_m", "wheel_ray_misses", "errors")
+    return {
+        **{k: run[k] for k in ("scene", "stock_controller", "qa_contact_assist",
+                               "survey_bounds_m", "trial_count", "physical_terminal_rays")},
+        "strict_pass": sum(t["pass"] for t in run["trials"]),
+        "trials": [{k: t[k] for k in keys} for t in run["trials"]],
+    }
 
 
 def compare(stock, helper, baseline, negative):
+    if stock["wide"]:
+        validate_wide(stock)
+        validate_wide(helper)
+    expected_stops = (40, 18) if stock["wide"] else (18, 12)
     observations = summarize(stock, baseline, PAVEMENT)
     if (stock["scene"] != FIXTURE or helper["scene"] != FIXTURE
             or not stock["stock_controller"] or stock["qa_contact_assist"]
@@ -35,6 +72,7 @@ def compare(stock, helper, baseline, negative):
     residual_by_kind = Counter()
     residual_foreign_body = 0
     max_residual_sweep = 0.
+    wide_residual_events = []
     for a, b in zip(stock["trials"], helper["trials"]):
         if any(a[k] != b[k] for k in ("name", "kind", "start_s", "unbraked_hold")):
             raise ValueError("Trial setups differ")
@@ -50,6 +88,14 @@ def compare(stock, helper, baseline, negative):
             o = f["contact_inputs"]
             residual["wall_or_ceiling" if o["wall"] or o["ceiling"] else "no_wall_or_ceiling"] += 1
             sweep = f["capsule_sweep"]
+            if stock["wide"]:
+                wide_residual_events.append({
+                    "trial": b["name"], "tick": f["tick"], "guard_tick": b["guard_tick"],
+                    "wall": o["wall"], "ceiling": o["ceiling"],
+                    "side_contacts": b["side_contacts"],
+                    "sweep_floor": sweep.get("floor"),
+                    "sweep_mm": sweep.get("travel_mm"),
+                })
             if sweep.get("floor") != PAVEMENT:
                 residual_foreign_body += 1
             else:
@@ -75,7 +121,7 @@ def compare(stock, helper, baseline, negative):
             helper_errors=b["errors"],
         ))
     accepted_controls = (counts["stock_pass"] == counts["stock_pass_trial_identical"]
-                         and counts["helper_commanded_stops"] == 18 and counts["helper_terminal_stops"] == 12
+                         and (counts["helper_commanded_stops"], counts["helper_terminal_stops"]) == expected_stops
                          and not counts["helper_wheel_ray_misses"] and not counts["helper_unexpected_contacts"]
                          and all(x["pass"] for x in helper["physical_terminal_rays"]))
     return {
@@ -87,6 +133,7 @@ def compare(stock, helper, baseline, negative):
         "helper_residual_max_same_pavement_sweep_mm": max_residual_sweep,
         "control_byte_identical_ollies": len(negative["ollies"]),
         "control_byte_identical_true_drop": negative["drop"]["byte_identical"],
+        **({"wide_residual_events": wide_residual_events} if stock["wide"] else {}),
         "trials": result_trials,
     }
 
@@ -96,9 +143,14 @@ def main():
     parser.add_argument("stock_log", type=Path)
     parser.add_argument("helper_log", type=Path)
     parser.add_argument("negative_log", type=Path)
+    parser.add_argument("--wide", action="store_true", help="Compare the held 98-trial protocol")
     args = parser.parse_args()
-    record = compare(read_record(args.stock_log, PREFIX), read_record(args.helper_log, PREFIX),
-                     json.loads(BASELINE.read_text()), read_record(args.negative_log, NEGATIVE))
+    stock = read_record(args.stock_log, PREFIX)
+    if stock["wide"] != args.wide:
+        parser.error("Choose --wide only for the 98-trial protocol")
+    baseline = WIDE_BASELINE if args.wide else BASELINE
+    record = compare(stock, read_record(args.helper_log, PREFIX),
+                     json.loads(baseline.read_text()), read_record(args.negative_log, NEGATIVE))
     print(json.dumps(record, indent=2))
 
 

@@ -229,6 +229,21 @@ python3 tools/breakwater_qa/e06_contact_ab.py /tmp/e06-stock.log \
   /tmp/e06-helper.log /tmp/e06-negative.log
 ```
 
+The separate [98-run wide comparison](docs/breakwater-docks/qa/e06-contact-wide-ab.json)
+uses four roll speeds (2.01–6.63 m/s), five lateral roll offsets through
+±1.84 m, both directions, and 18 unbraked barrier trials. The [wide stock
+baseline](docs/breakwater-docks/qa/e06-contact-wide-stock.json) is separate
+from the unchanged 48-run record. The opt-in helper went from **55/98 to
+93/98** strict passes, with all 55 previous passes unchanged tick for tick.
+All 80 rolling trials passed, as did all 58 actual stopping checks, all
+wheel-support checks, and the same eight ollies and true drop controls.
+The remaining five strict failures occurred on the first contact tick with
+the uphill end barrier. Each still had same-road support within 1.161 mm;
+the flags were not waived. No change to the stock rider or access.
+
+Repeat with `--wide` added to both Godot A/B runs and to the Python
+comparison command. Do not replace the 48-run stock results.
+
 ### N01 lower freight approach (separate fixture)
 
 **21.75 m** of capped road at s80.50–102.25, with 7.3 m of asphalt
