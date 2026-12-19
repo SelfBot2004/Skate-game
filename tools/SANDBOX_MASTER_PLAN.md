@@ -1,0 +1,21 @@
+# SkateLab sandbox master plan
+
+Design proposal, not implemented features. Preserve existing approved map, physics milestone and zero-cost toolchain. Prioritize responsive skating, emergent play, believable city and sustained mobile performance. No mandatory online service or paid dependency.
+
+## P0: foundation
+Finish existing five-lane physics milestone and Android verification. Input buffering, configurable touch/controller controls, deadzones, calibration, camera collision and comfort, stable fixed physics tick and interpolation. Board contact, pop, flips, grinds, manuals, pumping, landing and bail telemetry; procedural foot IK blended with authored animations. Separate arcade assists from simulation settings. Recovery: quick reset, place session marker, return to marker, retrieve board, walk/run and remount. Save settings and progress atomically with versioned migrations. Accessibility: remapping, hold/toggle, subtitles, reduced motion, scalable UI and readable contrast. Offline first.
+
+## P1: core sandbox vertical slice
+One dense representative district with realistic pedestrian connectivity, traffic markings, parking, architectural skate lines and large stunt. Validate approaches, landings, grind edges, route loops and vertical access. Surface metadata drives friction, rolling audio and particles; consistent collision independent of visual LOD. Contextual sound, wheel/board impacts, spatial ambience and camera feedback. Spot discovery, optional challenges, personal bests, line scoring with repeat-trick diminishing returns, session markers, photo mode and replay. Replay records timestamped transforms/animation/events with bounded buffers rather than assuming deterministic physics across devices. No mandatory progression gates for free skate.
+
+## P2: creative sandbox
+Object placement editor with snap, precise transforms, duplicate, undo/redo, collision validation, static/dynamic toggle, reset and local save/shareable versioned layouts. Portable ramps, rails, benches, pallets, barriers and modular platforms. Protect critical routes and spawn volumes in normal mode; separate unrestricted creative mode. Use stable asset IDs, bounded object counts and sleeping rigid bodies, reject malformed imported layouts. Optional trick challenges, custom routes and park blueprints. No paid asset requirement.
+
+## P3: living city
+Traffic and pedestrian simulation with spatial activation, pooled agents, safe spawn/despawn out of view, coarse distant simulation and persistent state where meaningful. Traffic signals, crossings, parking, ambient activity, local reactions and optional moving obstacles. Avoid NPCs blocking critical stunt lines in practice mode. Time of day/weather only after renderer/device tests; wet surfaces optional physics profile, not uncontrolled changes to core handling. Dynamic props, ambient sound zones, graffiti customization with local assets, board/clothing customization. No requirement for full building interiors; select purposeful accessible interiors and rooftops. Use WORLD_LOD_STREAMING_SPEC.md for residency and performance.
+
+## P4: expansion
+Replay editor with camera keyframes, slow motion, timeline and supported local export; advanced park creator; downhill/time trials, trick challenges, spot challenges and optional progression; ghost runs and local leaderboards. Multiplayer, shared parks, online leaderboards and mod scripting are separate feasibility gates (networking, moderation, privacy, security, operating cost); no promise of zero-cost hosted services. Optional PC expansion after mobile baseline.
+
+## QA and production gates
+Maintain asset/spot/surface IDs and data-driven schemas. Automated tests for input, physics, scoring, saves, placement, streaming, route connectivity and replay. Test low/mid/high device tiers, sustained thermals, memory, frame pacing, touch usability, offline launch, background/resume, corrupted save recovery and accessibility. Measure baseline and regressions; no fabricated performance claims. Keep near-player collision and visual fidelity protected. Build one polished district and repeatable pipeline before expanding. No engine upgrade or physics replacement without evidence. Track scope by P0-P4, avoid adding plugins merely for feature count. All priorities provisional pending user approval and actual repository/host inspection.
