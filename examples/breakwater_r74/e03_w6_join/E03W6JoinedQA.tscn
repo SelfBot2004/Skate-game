@@ -1,0 +1,15 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74E03J17ApproachRecoveredQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e03_w6_join/e03_w6_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e03_w6_join/lower_hold.gd" id="3"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e03_w6_join/upper_hold.gd" id="4"]
+
+[node name="E03W6JoinedQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_JOINED_E03_NO_CROSSING_OR_JUNCTION"
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+[node name="E03J17ApproachHolds" parent="."]
+script = ExtResource("3")
+[node name="E03OuterFarHold" type="Node3D" parent="."]
+script = ExtResource("4")

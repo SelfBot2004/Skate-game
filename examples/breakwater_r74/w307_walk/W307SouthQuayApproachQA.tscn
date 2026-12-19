@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n08_west_shift/N08CrossingApproachesQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w307_walk/w307_walk.gd" id="walk"]
+
+[node name="W307SouthQuayApproachQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_W307_PEDESTRIAN_APPROACH_KEEP_PC31_PC27_CLOSED"
+
+[node name="W307SouthQuayApproach" type="Node3D" parent="."]
+script = ExtResource("walk")

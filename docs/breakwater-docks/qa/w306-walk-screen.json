@@ -1,0 +1,85 @@
+{
+  "status": "NOMINAL_CAD_CLOSED_APPROACH",
+  "path_id": "W3-06",
+  "axis": "plan_chainage",
+  "limits_m": [
+    140.5,
+    147.25
+  ],
+  "native_target_m": 6.75,
+  "walk_clear_width_m": 2.5,
+  "concrete_kerb_each_side_m": 0.16,
+  "footprint_area_m2": 19.035,
+  "footprint_points": [
+    [
+      -52.66114889669045,
+      296.52484635834435
+    ],
+    [
+      -55.18343357531022,
+      297.78598869765426
+    ],
+    [
+      -52.1647418056855,
+      303.8233722369037
+    ],
+    [
+      -49.64245712706573,
+      302.5622298975938
+    ]
+  ],
+  "tested_reserves": 902,
+  "retained_crossing_clearances_m": {
+    "PC26": 17.234522,
+    "PC30": 131.404155,
+    "W3-07": 0.770973
+  },
+  "nearest": [
+    {
+      "id": "W3-07",
+      "clearance_m": 0.770973
+    },
+    {
+      "id": "K3-24",
+      "clearance_m": 0.78182
+    },
+    {
+      "id": "K3-26",
+      "clearance_m": 0.78182
+    },
+    {
+      "id": "LB19",
+      "clearance_m": 4.977697
+    },
+    {
+      "id": "G04",
+      "clearance_m": 5.535013
+    },
+    {
+      "id": "K3-25",
+      "clearance_m": 5.78428
+    },
+    {
+      "id": "K3-SHIP",
+      "clearance_m": 6.034828
+    },
+    {
+      "id": "W6-SHIP-S",
+      "clearance_m": 6.284273
+    }
+  ],
+  "negative_full_leg_interferences": [
+    {
+      "id": "K3-24",
+      "clearance_m": 0.0
+    },
+    {
+      "id": "K3-26",
+      "clearance_m": 0.0
+    },
+    {
+      "id": "W3-07",
+      "clearance_m": 0.0
+    }
+  ]
+}

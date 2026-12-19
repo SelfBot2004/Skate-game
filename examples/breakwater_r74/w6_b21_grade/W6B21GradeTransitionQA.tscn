@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/w6_b21_workshop/W6B21WorkshopFootwayQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_b21_grade/w6_b21_grade_terrain.gd" id="2"]
+
+[node name="W6B21GradeTransitionQA" instance=ExtResource("1")]
+metadata/status = "CAPPED_W6_B21_GRADED_APPROACH_NO_CROSSINGS_OR_PATH_CONNECTION_OPEN"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")

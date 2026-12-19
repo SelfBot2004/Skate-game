@@ -1,0 +1,133 @@
+{
+  "status": "CLOSED_K704_RAIL_HERITAGE_WALK",
+  "new_hard_m": 67.5,
+  "existing_hard_m": 111.25,
+  "minimum_clearance_m": 0.4,
+  "previous_footway_cut_and_cap_shapes_unchanged": true,
+  "spans": {
+    "K704RailNorth": {
+      "route": "K7-04",
+      "hard_s_m": [
+        18.0,
+        36.5
+      ],
+      "walk_hard_m": 18.5,
+      "clear_width_m": 3.5,
+      "guards": 903,
+      "exact": {
+        "cut": {
+          "m2": 82.000256,
+          "nearest_m": {
+            "T7-07-access": 1.569527,
+            "ENV-T7-07": 2.100884,
+            "native-plan-T7-07": 2.190884,
+            "Walk:K704RailLookout": 3.315537
+          }
+        },
+        "caps": {
+          "m2": 1.447073,
+          "nearest_m": {
+            "ENV-T7-07": 2.15429,
+            "native-plan-T7-07": 2.24429,
+            "T7-07-access": 2.699572,
+            "Walk:K704RailLookout": 4.444325
+          }
+        }
+      }
+    },
+    "K704RailLookout": {
+      "route": "K7-04",
+      "hard_s_m": [
+        42.0,
+        57.0
+      ],
+      "walk_hard_m": 15.0,
+      "clear_width_m": 3.5,
+      "guards": 903,
+      "exact": {
+        "cut": {
+          "m2": 68.000023,
+          "nearest_m": {
+            "Walk:K704RailQuietSide": 0.821636,
+            "T7-07-access": 1.489031,
+            "ENV-T7-07": 2.064389,
+            "native-plan-T7-07": 2.154389,
+            "Walk:K704RailNorth": 3.315537
+          }
+        },
+        "caps": {
+          "m2": 1.447203,
+          "nearest_m": {
+            "Walk:K704RailQuietSide": 1.89872,
+            "ENV-T7-07": 2.09321,
+            "native-plan-T7-07": 2.18321,
+            "T7-07-access": 2.61902,
+            "Walk:K704RailNorth": 4.444394
+          }
+        }
+      }
+    },
+    "K704RailQuietSide": {
+      "route": "K7-04",
+      "hard_s_m": [
+        62.5,
+        80.0
+      ],
+      "walk_hard_m": 17.5,
+      "clear_width_m": 3.5,
+      "guards": 903,
+      "exact": {
+        "cut": {
+          "m2": 77.999825,
+          "nearest_m": {
+            "Walk:K704RailLookout": 0.821636,
+            "ENV-T7-08": 1.529495,
+            "native-plan-T7-08": 1.619495,
+            "T7-08-access": 1.702452,
+            "Walk:K704RailSouth": 3.239422
+          }
+        },
+        "caps": {
+          "m2": 1.447227,
+          "nearest_m": {
+            "ENV-T7-08": 1.614654,
+            "native-plan-T7-08": 1.704654,
+            "Walk:K704RailLookout": 1.844861,
+            "T7-08-access": 2.832445,
+            "Walk:K704RailSouth": 4.35257
+          }
+        }
+      }
+    },
+    "K704RailSouth": {
+      "route": "K7-04",
+      "hard_s_m": [
+        86.0,
+        102.5
+      ],
+      "walk_hard_m": 16.5,
+      "clear_width_m": 3.5,
+      "guards": 903,
+      "exact": {
+        "cut": {
+          "m2": 74.00008,
+          "nearest_m": {
+            "ENV-T7-08": 2.005855,
+            "native-plan-T7-08": 2.095855,
+            "T7-08-access": 2.307213,
+            "Walk:K704RailQuietSide": 3.239422
+          }
+        },
+        "caps": {
+          "m2": 1.447163,
+          "nearest_m": {
+            "ENV-T7-08": 2.2946,
+            "native-plan-T7-08": 2.3846,
+            "T7-08-access": 3.437219,
+            "Walk:K704RailQuietSide": 4.35762
+          }
+        }
+      }
+    }
+  }
+}

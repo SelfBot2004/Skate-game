@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""Fast opt-in handoff gate; never replaces mounted geometry or rider checks."""
+import argparse
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path, PurePosixPath
+
+ALLOWED = ("examples/breakwater_r74/", "docs/breakwater-docks/qa/",
+           "tests/", "tools/breakwater_qa/")
+ALLOWED_FILE = {"BREAKWATER_HANDOFF.md"}
+SIDECARS = (".uid", ".import", ".tmp", ".pyc", ".bak")
+SCENE_RESOURCES = re.compile(r'\bpath="res://([^"]+)"')
+ROAD_CHECKS = [
+    ("road ledger", ("tools/breakwater_qa/road_link_pass_progress.py","--verify")),
+    ("footway ledger", ("tools/breakwater_qa/footway_pass_summary.py",)),
+    ("public queue", ("tools/breakwater_qa/road_path_workflow.py","--verify")),
+]
+
+def run(args):
+    return subprocess.run(args,text=True,capture_output=True,check=True)
+
+def git(*args):
+    return run(["git",*args]).stdout
+
+def allowed(name):
+    return (name in ALLOWED_FILE or name.startswith(ALLOWED)) and not (
+        name.endswith(SIDECARS) or any(x.startswith(".") for x in PurePosixPath(name).parts)
+    )
+
+def scene_issues(scene, content, indexed):
+    return [f"{scene}: not in Git index: res://{name}"
+            for name in sorted(set(SCENE_RESOURCES.findall(content)))
+            if name not in indexed]
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--check-head",action="store_true",
+                   help="compare the most recent commit against its first parent (default: stage)")
+    a=p.parse_args()
+    start=time.monotonic()
+    if git("rev-parse","--show-prefix").strip():
+        p.error("Run from the repository root.")
+    base=["HEAD^","HEAD"] if a.check_head else ["--cached"]
+    changes=git("diff",*base,"--name-status","--no-renames","-z").rstrip("\0").split("\0")
+    if len(changes)%2: raise SystemExit("Malformed test-batch Git status.")
+    entries=list(zip(changes[::2],changes[1::2]))
+    if not entries:
+        raise SystemExit("No changed handoff files to screen.")
+    problems=[]
+    indexed=set(git("ls-tree","-r","--name-only","-z","HEAD").split("\0")) if a.check_head else set(
+        git("ls-files","-z","--cached").split("\0"))
+    selector="HEAD:" if a.check_head else ":"
+    workbase=["HEAD"] if a.check_head else []
+    modified=set(git("diff",*workbase,"--name-only","-z").split("\0"))
+    for status,name in entries:
+        if not allowed(name): problems.append(f"outside opt-in handoff scope: {name}")
+        if status not in {"A","M"}: problems.append(f"unsupported change {status}: {name}")
+        if name in modified: problems.append(f"working copy differs from screened revision: {name}")
+        if status in {"A","M"} and name.endswith(".tscn"):
+            problems.extend(scene_issues(name,git("show",selector+name),indexed))
+    # Fixed ledger paths matter even when the batch only adds a visual scene.
+    ledger_files=("docs/breakwater-docks/qa/footway-pass-summary.json",
+                  "docs/breakwater-docks/qa/road-link-pass-evidence.json",
+                  "docs/breakwater-docks/qa/road-link-pass-progress.json",
+                  "docs/breakwater-docks/qa/road-path-workflow-status.json")
+    for path in ledger_files:
+        if path in modified and path not in {name for _,name in entries}:
+            problems.append(f"unstaged ledger source differs: {path}")
+    if problems:
+        raise SystemExit("\n".join(problems))
+    for label,argv in ROAD_CHECKS:
+        try:
+            run([sys.executable,*argv])
+        except subprocess.CalledProcessError as error:
+            raise SystemExit(f"{label} failed:\n{error.stdout}{error.stderr}") from None
+    print(f"PASS: {len(entries)} handoff paths, indexed scene references and 3 ledgers in "
+          f"{time.monotonic()-start:.2f}s (source preflight only; no native/rider approval).")
+
+if __name__=="__main__":
+    main()

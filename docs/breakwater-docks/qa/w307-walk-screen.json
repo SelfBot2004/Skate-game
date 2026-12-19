@@ -1,0 +1,68 @@
+{
+  "status": "NOMINAL_CAD_CLOSED_APPROACH",
+  "path_id": "W3-07",
+  "axis": "plan_chainage",
+  "limits_m": [
+    2.0,
+    12.75
+  ],
+  "native_target_m": 10.75,
+  "walk_clear_width_m": 2.5,
+  "concrete_kerb_each_side_m": 0.16,
+  "footprint_area_m2": 30.315,
+  "footprint_points": [
+    [
+      -47.58876587615388,
+      305.41719300090006
+    ],
+    [
+      -49.58280699909994,
+      307.41123412384616
+    ],
+    [
+      -41.981409101344546,
+      315.0126320216015
+    ],
+    [
+      -39.98736797839849,
+      313.0185908986554
+    ]
+  ],
+  "tested_reserves": 902,
+  "retained_crossing_clearances_m": {
+    "PC27": 60.570319,
+    "PC31": 74.202413
+  },
+  "nearest": [
+    {
+      "id": "LB19",
+      "clearance_m": 0.618427
+    },
+    {
+      "id": "K3-25",
+      "clearance_m": 0.737368
+    },
+    {
+      "id": "W3-06",
+      "clearance_m": 0.750463
+    },
+    {
+      "id": "Y06",
+      "clearance_m": 5.987368
+    },
+    {
+      "id": "N03",
+      "clearance_m": 7.382651
+    }
+  ],
+  "negative_full_leg_interferences": [
+    {
+      "id": "K3-25",
+      "clearance_m": 0.0
+    },
+    {
+      "id": "W3-06",
+      "clearance_m": 0.0
+    }
+  ]
+}

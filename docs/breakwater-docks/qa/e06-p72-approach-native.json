@@ -1,0 +1,93 @@
+{
+  "status": "CLOSED_STANDALONE_SOURCE_QA",
+  "fixture": "res://examples/breakwater_r74/e06_p72_approach/E06P72ApproachQA.tscn",
+  "new_hard_m": 9.0,
+  "joined_hard_m": 35.75,
+  "native": {
+    "cap_capsules": 20,
+    "cap_rays": 20,
+    "checks": 4024,
+    "failure_count": 0,
+    "failures": [],
+    "floor_rays": 3641,
+    "joined_hard_m": 35.75,
+    "max_floor_delta_mm": 0.269949436187744,
+    "new_hard_m": 9.0,
+    "no_duplicate_ground_rays": 331
+  },
+  "exact_ogr": {
+    "hard_m": [
+      9.75,
+      45.5
+    ],
+    "new_hard_m": [
+      36.5,
+      45.5
+    ],
+    "protected_footprints": 775,
+    "checks": {
+      "new": {
+        "area_m2": 86.41179,
+        "closest": "P72",
+        "minimum_clearance_m": 0.586344,
+        "closest_m": {
+          "P72": 0.586344,
+          "P72-D": 1.831688,
+          "existing-scene-asset:E06_VergeChannel": 2.243923,
+          "P72-01": 4.626601,
+          "P72-02": 6.272508,
+          "existing-scene-asset:E06_RetreatLamp": 6.632405,
+          "P72-03": 7.575255,
+          "P72-04": 8.734582,
+          "P72-REAR": 9.123056,
+          "existing-scene-asset:E06_ServiceLitterBin": 9.766141,
+          "P72-05": 10.377927,
+          "WST14": 11.285599
+        },
+        "passes": true
+      },
+      "whole": {
+        "area_m2": 397.096969,
+        "closest": "J20",
+        "minimum_clearance_m": 0.501223,
+        "closest_m": {
+          "J20": 0.501223,
+          "P72": 0.586344,
+          "existing-scene-asset:E06_VergeChannel": 0.745797,
+          "P72-D": 0.776521,
+          "existing-scene-asset:E06_ServiceLitterBin": 0.922651,
+          "existing-scene-asset:E06_RetreatLamp": 0.947911,
+          "existing-scene-asset:E06_InspectionCover": 1.065633,
+          "existing-scene-asset:E06_WestLitterBin": 1.091146,
+          "existing-scene-asset:E06_ApproachLamp": 1.122833,
+          "WST14": 3.542102,
+          "P72-01": 3.624974,
+          "E03": 3.903654
+        },
+        "passes": true
+      },
+      "cap": {
+        "area_m2": 3.508165,
+        "closest": "P72",
+        "minimum_clearance_m": 1.073326,
+        "closest_m": {
+          "P72": 1.073326,
+          "J20": 1.821402,
+          "P72-D": 1.860942,
+          "existing-scene-asset:E06_ApproachLamp": 3.823231,
+          "E03": 5.193954,
+          "P72-01": 7.073326,
+          "P72-02": 7.077408,
+          "existing-scene-asset:E06_WestLitterBin": 7.123608,
+          "P72-03": 7.536393,
+          "P72-04": 8.709301,
+          "existing-scene-asset:E06_InspectionCover": 9.903715,
+          "P72-05": 10.363718
+        },
+        "passes": true
+      }
+    },
+    "passes": true
+  },
+  "scope": "Standalone closed E06. Original west stop and furniture kept. New outer stop before P72-D. No stock rider, crossing, junction, Android or default gameplay released."
+}

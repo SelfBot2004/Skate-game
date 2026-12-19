@@ -352,9 +352,159 @@
           "credited_m": 10.0
         }
       ]
+    },
+    {
+      "path_ids": [
+        "W3-07"
+      ],
+      "native_report": "w307-walk-native.json",
+      "added_footway_m": 10.75,
+      "clear_width_m": [
+        2.5
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "W3-07",
+          "axis": "plan_chainage",
+          "limits_m": [
+            2.0,
+            12.75
+          ],
+          "credited_m": 10.75
+        }
+      ]
+    },
+    {
+      "path_ids": [
+        "K7-04"
+      ],
+      "native_report": "k704-walk-length-proof.json",
+      "added_footway_m": 67.5,
+      "clear_width_m": [
+        3.5
+      ],
+      "metres_field": "new_walk_hard_m",
+      "check_field": "checks",
+      "error_field": "failures",
+      "coverage_intervals": [
+        {
+          "path": "K7-04",
+          "axis": "plan_chainage",
+          "limits_m": [
+            18.0,
+            36.5
+          ],
+          "credited_m": 18.5
+        },
+        {
+          "path": "K7-04",
+          "axis": "plan_chainage",
+          "limits_m": [
+            42.0,
+            57.0
+          ],
+          "credited_m": 15.0
+        },
+        {
+          "path": "K7-04",
+          "axis": "plan_chainage",
+          "limits_m": [
+            62.5,
+            80.0
+          ],
+          "credited_m": 17.5
+        },
+        {
+          "path": "K7-04",
+          "axis": "plan_chainage",
+          "limits_m": [
+            86.0,
+            102.5
+          ],
+          "credited_m": 16.5
+        }
+      ]
+    },
+    {
+      "path_ids": [
+        "W3-06"
+      ],
+      "native_report": "w306-walk-native.json",
+      "added_footway_m": 6.75,
+      "clear_width_m": [
+        2.5
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "W3-06",
+          "axis": "plan_chainage",
+          "limits_m": [
+            140.5,
+            147.25
+          ],
+          "credited_m": 6.75
+        }
+      ]
+    },
+    {
+      "path_ids": [
+        "K7-01"
+      ],
+      "native_report": "k701-walk-length-proof.json",
+      "added_footway_m": 78.25,
+      "clear_width_m": [
+        3.5
+      ],
+      "metres_field": "new_walk_hard_m",
+      "check_field": "checks",
+      "error_field": "failures",
+      "coverage_intervals": [
+        {
+          "path": "K7-01",
+          "axis": "plan_chainage",
+          "limits_m": [
+            4.25,
+            17.5
+          ],
+          "credited_m": 13.25
+        },
+        {
+          "path": "K7-01",
+          "axis": "plan_chainage",
+          "limits_m": [
+            74.0,
+            97.0
+          ],
+          "credited_m": 23.0
+        },
+        {
+          "path": "K7-01",
+          "axis": "plan_chainage",
+          "limits_m": [
+            102.0,
+            126.0
+          ],
+          "credited_m": 24.0
+        },
+        {
+          "path": "K7-01",
+          "axis": "plan_chainage",
+          "limits_m": [
+            131.0,
+            149.0
+          ],
+          "credited_m": 18.0
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 455.522557,
+  "total_new_footway_m": 618.772557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

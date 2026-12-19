@@ -1,0 +1,216 @@
+{
+  "scope": "No-player native exact owner and height continuity at recorded lower-direction pre-brake loss poses and same-lane \u00b10.50m controls. Does not pass the unresolved stock acceptance gate.",
+  "matrix_base": "3d1ec8c4296b5a711a73673a118195d8e9aab493",
+  "north": {
+    "checks": 10282,
+    "control_offset_m": 0.5,
+    "failures": [],
+    "max_analytic_error_mm": 0.603162415475478,
+    "max_normal_angle_degrees": 1.14778863730661,
+    "patch_diameter_m": 0.16,
+    "rays": 5420,
+    "scene": "north",
+    "smallest_normal_y": 0.99979829788208,
+    "span": "N08WestShiftApproach",
+    "witness_patches_with_multiple_faces": 20,
+    "witness_summary": [
+      {
+        "face_count_in_16cm_local_patch": 5,
+        "local_samples": 81,
+        "side_m": -1.72869372367859,
+        "station_m": 107.454391479492
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": -1.74640917778015,
+        "station_m": 106.448661804199
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": -1.76180100440979,
+        "station_m": 105.438613891602
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": -1.76753187179565,
+        "station_m": 104.969985961914
+      },
+      {
+        "face_count_in_16cm_local_patch": 5,
+        "local_samples": 81,
+        "side_m": -1.68302798271179,
+        "station_m": 96.1997528076172
+      },
+      {
+        "face_count_in_16cm_local_patch": 5,
+        "local_samples": 81,
+        "side_m": -1.69033718109131,
+        "station_m": 94.941047668457
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": 0.0010528564453125,
+        "station_m": 142.29167175293
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": 0.00909608136862516,
+        "station_m": 116.944122314453
+      },
+      {
+        "face_count_in_16cm_local_patch": 5,
+        "local_samples": 81,
+        "side_m": 0.0477423705160618,
+        "station_m": 113.433158874512
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": -0.00196932977996767,
+        "station_m": 107.217636108398
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": -0.0383633263409138,
+        "station_m": 105.460289001465
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": 0.00305362651124597,
+        "station_m": 98.3460693359375
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": 1.71730303764343,
+        "station_m": 117.44295501709
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": 1.7225501537323,
+        "station_m": 116.432151794434
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": 1.7331725358963,
+        "station_m": 115.426086425781
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": 1.73930108547211,
+        "station_m": 114.962905883789
+      },
+      {
+        "face_count_in_16cm_local_patch": 5,
+        "local_samples": 81,
+        "side_m": 1.75280833244324,
+        "station_m": 113.954322814941
+      },
+      {
+        "face_count_in_16cm_local_patch": 5,
+        "local_samples": 81,
+        "side_m": 1.76387298107147,
+        "station_m": 112.780258178711
+      },
+      {
+        "face_count_in_16cm_local_patch": 5,
+        "local_samples": 81,
+        "side_m": 1.70335042476654,
+        "station_m": 100.434028625488
+      },
+      {
+        "face_count_in_16cm_local_patch": 6,
+        "local_samples": 81,
+        "side_m": 1.72636163234711,
+        "station_m": 98.9526596069336
+      }
+    ],
+    "witnesses": 20
+  },
+  "south": {
+    "checks": 5142,
+    "control_offset_m": 0.5,
+    "failures": [],
+    "max_analytic_error_mm": 0.544649095426508,
+    "max_normal_angle_degrees": 1.1462507775263,
+    "patch_diameter_m": 0.16,
+    "rays": 2710,
+    "scene": "south",
+    "smallest_normal_y": 0.999798774719238,
+    "span": "N08J06",
+    "witness_patches_with_multiple_faces": 10,
+    "witness_summary": [
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": -1.71932983398438,
+        "station_m": 49.9373588562012
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": -1.71910643577576,
+        "station_m": 39.9398612976074
+      },
+      {
+        "face_count_in_16cm_local_patch": 5,
+        "local_samples": 81,
+        "side_m": -0.0001678466796875,
+        "station_m": 49.9335899353027
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": 0.00090039783390238,
+        "station_m": 35.1208724975586
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": 0.00132760230917484,
+        "station_m": 34.8810424804688
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": 0.00282353581860662,
+        "station_m": 34.4013481140137
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": 1.71931457519531,
+        "station_m": 49.9360618591309
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": 1.72043406963348,
+        "station_m": 39.946102142334
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": 1.73257613182068,
+        "station_m": 32.9451026916504
+      },
+      {
+        "face_count_in_16cm_local_patch": 3,
+        "local_samples": 81,
+        "side_m": 1.71590232849121,
+        "station_m": 24.9483127593994
+      }
+    ],
+    "witnesses": 10
+  }
+}

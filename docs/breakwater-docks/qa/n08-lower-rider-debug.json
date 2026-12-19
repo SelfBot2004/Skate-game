@@ -1,0 +1,990 @@
+{
+  "scope": "Specifically matched stock centre-lane approach and opposite control; diagnostic only.",
+  "first_lower_case_flags": 6,
+  "opposite_control_flags": 0,
+  "positive_entering_vertical_velocity": 6,
+  "positive_post_tick_vertical_velocity": 6,
+  "nonbraking_loss_frames": 6,
+  "contactless_loss_frames": 6,
+  "grounded_previous_frame": 6,
+  "grounded_next_frame": 6,
+  "unchanged_exact_support_frames": 6,
+  "captured_windows": [
+    {
+      "case": 0,
+      "lost_tick": 148,
+      "window": [
+        {
+          "floor_after": true,
+          "floor_before": true,
+          "floor_normal_before": [
+            -0.00999917928129435,
+            0.999948740005493,
+            0.0015999450115487
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.999847412109,
+            0.870921671390533,
+            198.999267578125
+          ],
+          "position_before": [
+            -150.999847412109,
+            0.870793759822845,
+            199.079177856445
+          ],
+          "real_vel_after": [
+            0.0,
+            0.00767469359561801,
+            -4.79461622238159
+          ],
+          "slide_contacts_after": 1,
+          "station_before": 50.093189239502,
+          "steer_before": 0.000122248633488198,
+          "throttle_before": 0.0,
+          "tick": 147,
+          "vel_after": [
+            0.000327028421452269,
+            0.00766827072948217,
+            -4.79462432861328
+          ],
+          "vel_before": [
+            0.00200184457935393,
+            0.0076951771043241,
+            -4.79688596725464
+          ]
+        },
+        {
+          "floor_after": false,
+          "floor_before": true,
+          "floor_normal_before": [
+            0.00999917928129435,
+            0.999948740005493,
+            0.00159994512796402
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.999816894531,
+            0.871049404144287,
+            198.919250488281
+          ],
+          "position_before": [
+            -150.999847412109,
+            0.870921671390533,
+            198.999267578125
+          ],
+          "real_vel_after": [
+            0.00183105457108468,
+            0.00766396475955844,
+            -4.80102491378784
+          ],
+          "same_floor_sweep": {
+            "floor": "N08J06Carriageway",
+            "normal_y": 0.999949038028717,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.878906284924597
+          },
+          "slide_contacts_after": 0,
+          "station_before": 50.0132827758789,
+          "steer_before": 0.000114314777420077,
+          "throttle_before": 0.13,
+          "tick": 148,
+          "vel_after": [
+            0.00179977889638394,
+            0.00766379199922085,
+            -4.80102920532227
+          ],
+          "vel_before": [
+            0.000327028421452269,
+            0.00766827072948217,
+            -4.79462432861328
+          ]
+        },
+        {
+          "floor_after": true,
+          "floor_before": false,
+          "floor_normal_before": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.999786376953,
+            0.871140956878662,
+            198.839233398438
+          ],
+          "position_before": [
+            -150.999816894531,
+            0.871049404144287,
+            198.919250488281
+          ],
+          "real_vel_after": [
+            0.00183105457108468,
+            0.00549316359683871,
+            -4.80102491378784
+          ],
+          "slide_contacts_after": 2,
+          "station_before": 49.9332695007324,
+          "steer_before": 0.000132891505927546,
+          "throttle_before": 0.0,
+          "tick": 149,
+          "vel_after": [
+            0.00179977889638394,
+            0.0,
+            -4.80102920532227
+          ],
+          "vel_before": [
+            0.00179977889638394,
+            0.00766379199922085,
+            -4.80102920532227
+          ]
+        }
+      ]
+    },
+    {
+      "case": 0,
+      "lost_tick": 273,
+      "window": [
+        {
+          "floor_after": true,
+          "floor_before": true,
+          "floor_normal_before": [
+            0.00999484676867723,
+            0.999948740005493,
+            0.00162254564929754
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -151.000137329102,
+            0.88591068983078,
+            189.005462646484
+          ],
+          "position_before": [
+            -151.000335693359,
+            0.885783076286316,
+            189.085357666016
+          ],
+          "real_vel_after": [
+            0.0119018545374274,
+            0.00765681220218539,
+            -4.79370069503784
+          ],
+          "slide_contacts_after": 1,
+          "station_before": 40.099365234375,
+          "steer_before": -0.00140748328703921,
+          "throttle_before": 0.0,
+          "tick": 272,
+          "vel_after": [
+            0.0120921647176147,
+            0.00765721732750535,
+            -4.79350137710571
+          ],
+          "vel_before": [
+            0.0108584240078926,
+            0.00767322350293398,
+            -4.79576587677002
+          ]
+        },
+        {
+          "floor_after": false,
+          "floor_before": true,
+          "floor_normal_before": [
+            0.00999484676867723,
+            0.999948740005493,
+            0.00162254564929754
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.999923706055,
+            0.886038303375244,
+            188.92546081543
+          ],
+          "position_before": [
+            -151.000137329102,
+            0.88591068983078,
+            189.005462646484
+          ],
+          "real_vel_after": [
+            0.0128173818811774,
+            0.00765681220218539,
+            -4.80010938644409
+          ],
+          "same_floor_sweep": {
+            "floor": "N08J06Carriageway",
+            "normal_y": 0.999949038028717,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.867187511175871
+          },
+          "slide_contacts_after": 0,
+          "station_before": 40.0194664001465,
+          "steer_before": -0.00140856140933465,
+          "throttle_before": 0.13,
+          "tick": 273,
+          "vel_after": [
+            0.0132529688999057,
+            0.00765600334852934,
+            -4.79990386962891
+          ],
+          "vel_before": [
+            0.0120921647176147,
+            0.00765721732750535,
+            -4.79350137710571
+          ]
+        },
+        {
+          "floor_after": true,
+          "floor_before": false,
+          "floor_normal_before": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.999694824219,
+            0.886132299900055,
+            188.845474243164
+          ],
+          "position_before": [
+            -150.999923706055,
+            0.886038303375244,
+            188.92546081543
+          ],
+          "real_vel_after": [
+            0.0137329092249274,
+            0.00563979102298617,
+            -4.79919385910034
+          ],
+          "slide_contacts_after": 2,
+          "station_before": 39.9394569396973,
+          "steer_before": -0.0014045189745957,
+          "throttle_before": 0.0,
+          "tick": 274,
+          "vel_after": [
+            0.0132529688999057,
+            0.0,
+            -4.79990386962891
+          ],
+          "vel_before": [
+            0.0132529688999057,
+            0.00765600334852934,
+            -4.79990386962891
+          ]
+        }
+      ]
+    },
+    {
+      "case": 0,
+      "lost_tick": 336,
+      "window": [
+        {
+          "floor_after": true,
+          "floor_before": true,
+          "floor_normal_before": [
+            0.00997519865632057,
+            0.999949038028717,
+            0.00154820096213371
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.972625732422,
+            0.892970144748688,
+            183.968505859375
+          ],
+          "position_before": [
+            -150.973831176758,
+            0.892858505249023,
+            184.048400878906
+          ],
+          "real_vel_after": [
+            0.0723266527056694,
+            0.00669836951419711,
+            -4.79370069503784
+          ],
+          "slide_contacts_after": 1,
+          "station_before": 35.0614318847656,
+          "steer_before": -0.0169736252864823,
+          "throttle_before": 0.0,
+          "tick": 335,
+          "vel_after": [
+            0.0725250914692879,
+            0.00669784983620048,
+            -4.79327774047852
+          ],
+          "vel_before": [
+            0.0695654600858688,
+            0.00673090061172843,
+            -4.79555559158325
+          ]
+        },
+        {
+          "floor_after": false,
+          "floor_before": true,
+          "floor_normal_before": [
+            0.00997278559952974,
+            0.999949276447296,
+            0.00138763070572168
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.97135925293,
+            0.893068611621857,
+            183.88850402832
+          ],
+          "position_before": [
+            -150.972625732422,
+            0.892970144748688,
+            183.968505859375
+          ],
+          "real_vel_after": [
+            0.0759887620806694,
+            0.00590801192447543,
+            -4.80010938644409
+          ],
+          "same_floor_sweep": {
+            "floor": "N08J06Carriageway",
+            "normal_y": 0.999949276447296,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          },
+          "slide_contacts_after": 0,
+          "station_before": 34.9815216064453,
+          "steer_before": -0.0169141441583633,
+          "throttle_before": 0.13,
+          "tick": 336,
+          "vel_after": [
+            0.0755835101008415,
+            0.00590670667588711,
+            -4.79969263076782
+          ],
+          "vel_before": [
+            0.0725250914692879,
+            0.00669784983620048,
+            -4.79327774047852
+          ]
+        },
+        {
+          "floor_after": true,
+          "floor_before": false,
+          "floor_normal_before": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.970092773438,
+            0.8931485414505,
+            183.808517456055
+          ],
+          "position_before": [
+            -150.97135925293,
+            0.893068611621857,
+            183.88850402832
+          ],
+          "real_vel_after": [
+            0.0759887620806694,
+            0.00479578925296664,
+            -4.79919385910034
+          ],
+          "slide_contacts_after": 2,
+          "station_before": 34.9015083312988,
+          "steer_before": -0.0168647097889334,
+          "throttle_before": 0.0,
+          "tick": 337,
+          "vel_after": [
+            0.0755835101008415,
+            0.0,
+            -4.79969263076782
+          ],
+          "vel_before": [
+            0.0755835101008415,
+            0.00590670667588711,
+            -4.79969263076782
+          ]
+        }
+      ]
+    },
+    {
+      "case": 0,
+      "lost_tick": 340,
+      "window": [
+        {
+          "floor_after": true,
+          "floor_before": true,
+          "floor_normal_before": [
+            0.00997278559952974,
+            0.999949276447296,
+            0.00138763070572168
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.967422485352,
+            0.893348455429077,
+            183.648635864258
+          ],
+          "position_before": [
+            -150.968780517578,
+            0.893251061439514,
+            183.728561401367
+          ],
+          "real_vel_after": [
+            0.0814819261431694,
+            0.00584363890811801,
+            -4.79553174972534
+          ],
+          "slide_contacts_after": 1,
+          "station_before": 34.7415428161621,
+          "steer_before": -0.0177505994215608,
+          "throttle_before": 0.0,
+          "tick": 339,
+          "vel_after": [
+            0.0813241451978683,
+            0.00584319420158863,
+            -4.79518222808838
+          ],
+          "vel_before": [
+            0.0785020291805267,
+            0.00587446382269263,
+            -4.79743337631226
+          ]
+        },
+        {
+          "floor_after": false,
+          "floor_before": true,
+          "floor_normal_before": [
+            0.00997278559952974,
+            0.999949276447296,
+            0.00138763070572168
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.966018676758,
+            0.893445312976837,
+            183.568756103516
+          ],
+          "position_before": [
+            -150.967422485352,
+            0.893348455429077,
+            183.648635864258
+          ],
+          "real_vel_after": [
+            0.0842285081744194,
+            0.0058114523999393,
+            -4.79278516769409
+          ],
+          "same_floor_sweep": {
+            "floor": "N08J06Carriageway",
+            "normal_y": 0.999949276447296,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.867187511175871
+          },
+          "slide_contacts_after": 0,
+          "station_before": 34.6616096496582,
+          "steer_before": -0.017576284124516,
+          "throttle_before": 0.0,
+          "tick": 340,
+          "vel_after": [
+            0.0841097012162209,
+            0.00581228919327259,
+            -4.7929310798645
+          ],
+          "vel_before": [
+            0.0813241451978683,
+            0.00584319420158863,
+            -4.79518222808838
+          ]
+        },
+        {
+          "floor_after": true,
+          "floor_before": false,
+          "floor_normal_before": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.964614868164,
+            0.893525183200836,
+            183.488876342773
+          ],
+          "position_before": [
+            -150.966018676758,
+            0.893445312976837,
+            183.568756103516
+          ],
+          "real_vel_after": [
+            0.0842285081744194,
+            0.00479221297428012,
+            -4.79278516769409
+          ],
+          "slide_contacts_after": 2,
+          "station_before": 34.5817222595215,
+          "steer_before": -0.0173618729459122,
+          "throttle_before": 0.13,
+          "tick": 341,
+          "vel_after": [
+            0.0841097012162209,
+            0.0,
+            -4.7929310798645
+          ],
+          "vel_before": [
+            0.0841097012162209,
+            0.00581228919327259,
+            -4.7929310798645
+          ]
+        }
+      ]
+    },
+    {
+      "case": 0,
+      "lost_tick": 343,
+      "window": [
+        {
+          "floor_after": true,
+          "floor_before": true,
+          "floor_normal_before": [
+            -0.0100180124863982,
+            0.999949276447296,
+            0.00101175822783262
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.96321105957,
+            0.893629312515259,
+            183.408889770508
+          ],
+          "position_before": [
+            -150.964614868164,
+            0.893525183200836,
+            183.488876342773
+          ],
+          "real_vel_after": [
+            0.0842285081744194,
+            0.00624775839969516,
+            -4.79919385910034
+          ],
+          "slide_contacts_after": 1,
+          "station_before": 34.5018310546875,
+          "steer_before": -0.0183026210870594,
+          "throttle_before": 0.13,
+          "tick": 342,
+          "vel_after": [
+            0.0839935019612312,
+            0.00600257562473416,
+            -4.79939413070679
+          ],
+          "vel_before": [
+            0.0841097012162209,
+            0.0,
+            -4.7929310798645
+          ]
+        },
+        {
+          "floor_after": false,
+          "floor_before": true,
+          "floor_normal_before": [
+            0.00996792502701283,
+            0.999949276447296,
+            0.0014250815147534
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.961761474609,
+            0.893728792667389,
+            183.32893371582
+          ],
+          "position_before": [
+            -150.96321105957,
+            0.893629312515259,
+            183.408889770508
+          ],
+          "real_vel_after": [
+            0.0869750902056694,
+            0.00596880866214633,
+            -4.79736280441284
+          ],
+          "same_floor_sweep": {
+            "floor": "N08J06Carriageway",
+            "normal_y": 0.999949276447296,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.867187511175871
+          },
+          "slide_contacts_after": 0,
+          "station_before": 34.4218368530273,
+          "steer_before": -0.0180789814330637,
+          "throttle_before": 0.0,
+          "tick": 343,
+          "vel_after": [
+            0.0869834572076797,
+            0.00596954673528671,
+            -4.79713153839111
+          ],
+          "vel_before": [
+            0.0839935019612312,
+            0.00600257562473416,
+            -4.79939413070679
+          ]
+        },
+        {
+          "floor_after": true,
+          "floor_before": false,
+          "floor_normal_before": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.960311889648,
+            0.893802464008331,
+            183.248977661133
+          ],
+          "position_before": [
+            -150.961761474609,
+            0.893728792667389,
+            183.32893371582
+          ],
+          "real_vel_after": [
+            0.0869750902056694,
+            0.00442028045654297,
+            -4.79736280441284
+          ],
+          "slide_contacts_after": 2,
+          "station_before": 34.341869354248,
+          "steer_before": -0.0178190774749964,
+          "throttle_before": 0.0,
+          "tick": 344,
+          "vel_after": [
+            0.0869834572076797,
+            0.0,
+            -4.79713153839111
+          ],
+          "vel_before": [
+            0.0869834572076797,
+            0.00596954673528671,
+            -4.79713153839111
+          ]
+        }
+      ]
+    },
+    {
+      "case": 0,
+      "lost_tick": 504,
+      "window": [
+        {
+          "floor_after": true,
+          "floor_before": true,
+          "floor_normal_before": [
+            -0.0100231515243649,
+            0.99994945526123,
+            0.000721623713616282
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.606674194336,
+            0.908324778079987,
+            170.541976928711
+          ],
+          "position_before": [
+            -150.608840942383,
+            0.908245384693146,
+            170.621871948242
+          ],
+          "real_vel_after": [
+            0.1300048828125,
+            0.00476360274478793,
+            -4.79370069503784
+          ],
+          "slide_contacts_after": 1,
+          "station_before": 21.6307563781738,
+          "steer_before": -0.000292876269668341,
+          "throttle_before": 0.0,
+          "tick": 503,
+          "vel_after": [
+            0.13016502559185,
+            0.00476408889517188,
+            -4.7936372756958
+          ],
+          "vel_before": [
+            0.130240142345428,
+            0.00476640556007624,
+            -4.79580450057983
+          ]
+        },
+        {
+          "floor_after": false,
+          "floor_before": true,
+          "floor_normal_before": [
+            -0.0100231515243649,
+            0.99994945526123,
+            0.000721623713616282
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.604507446289,
+            0.908404111862183,
+            170.462112426758
+          ],
+          "position_before": [
+            -150.606674194336,
+            0.908324778079987,
+            170.541976928711
+          ],
+          "real_vel_after": [
+            0.1300048828125,
+            0.00476002646610141,
+            -4.79186964035034
+          ],
+          "same_floor_sweep": {
+            "floor": "N08J06Carriageway",
+            "normal_y": 0.999949514865875,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.843750021886081
+          },
+          "slide_contacts_after": 0,
+          "station_before": 21.5508289337158,
+          "steer_before": -0.000304665383737301,
+          "throttle_before": 0.0,
+          "tick": 504,
+          "vel_after": [
+            0.130094110965729,
+            0.0047618136741221,
+            -4.79147005081177
+          ],
+          "vel_before": [
+            0.13016502559185,
+            0.00476408889517188,
+            -4.7936372756958
+          ]
+        },
+        {
+          "floor_after": true,
+          "floor_before": false,
+          "floor_normal_before": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "floor_snap_m": 0.349999994039536,
+          "position_after": [
+            -150.602355957031,
+            0.908429563045502,
+            170.382263183594
+          ],
+          "position_before": [
+            -150.604507446289,
+            0.908404111862183,
+            170.462112426758
+          ],
+          "real_vel_after": [
+            0.12908935546875,
+            0.00152707088273019,
+            -4.79095411300659
+          ],
+          "slide_contacts_after": 2,
+          "station_before": 21.4709320068359,
+          "steer_before": -0.0003157127648592,
+          "throttle_before": 0.13,
+          "tick": 505,
+          "vel_after": [
+            0.130094110965729,
+            0.0,
+            -4.79147005081177
+          ],
+          "vel_before": [
+            0.130094110965729,
+            0.0047618136741221,
+            -4.79147005081177
+          ]
+        }
+      ]
+    }
+  ],
+  "strict_stock_results": {
+    "exact_guard_stops": 0,
+    "floor_flags": 6,
+    "held_trials": 0,
+    "issues": [
+      "N08J06 brake lower s 4.82 side +0.00 [\"unexpected independently measured native floor losses\"]"
+    ],
+    "span_count": 1,
+    "spans": [
+      {
+        "id": "N08J06",
+        "trials": [
+          {
+            "all_tires_over_5mm": 0,
+            "cross_track_m": 0.0220587104558945,
+            "end_s": 18.4909038543701,
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 6,
+            "goal_reached": true,
+            "guard_contact": false,
+            "guard_tick": -1,
+            "kind": "brake",
+            "last_xyz": [
+              -150.524475097656,
+              0.911954045295715,
+              167.483200073242
+            ],
+            "loss_trace": [
+              {
+                "capsule_sweep": {
+                  "floor": "N08J06Carriageway",
+                  "normal_y": 0.999949038028717,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.878906284924597
+                },
+                "side": -0.00018310546875,
+                "station": 49.9332695007324,
+                "support": "N08J06Carriageway",
+                "tick": 148,
+                "xyz": [
+                  -150.999816894531,
+                  0.871049404144287,
+                  198.919250488281
+                ]
+              },
+              {
+                "capsule_sweep": {
+                  "floor": "N08J06Carriageway",
+                  "normal_y": 0.999949038028717,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.867187511175871
+                },
+                "side": 9.1552734375e-05,
+                "station": 39.9394569396973,
+                "support": "N08J06Carriageway",
+                "tick": 273,
+                "xyz": [
+                  -150.999923706055,
+                  0.886038303375244,
+                  188.92546081543
+                ]
+              },
+              {
+                "capsule_sweep": {
+                  "floor": "N08J06Carriageway",
+                  "normal_y": 0.999949276447296,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.855468737427145
+                },
+                "side": 0.00125131371896714,
+                "station": 34.9015083312988,
+                "support": "N08J06Carriageway",
+                "tick": 336,
+                "xyz": [
+                  -150.97135925293,
+                  0.893068611621857,
+                  183.88850402832
+                ]
+              },
+              {
+                "capsule_sweep": {
+                  "floor": "N08J06Carriageway",
+                  "normal_y": 0.999949276447296,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.867187511175871
+                },
+                "side": 0.00196891603991389,
+                "station": 34.5817222595215,
+                "support": "N08J06Carriageway",
+                "tick": 340,
+                "xyz": [
+                  -150.966018676758,
+                  0.893445312976837,
+                  183.568756103516
+                ]
+              },
+              {
+                "capsule_sweep": {
+                  "floor": "N08J06Carriageway",
+                  "normal_y": 0.999949276447296,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.867187511175871
+                },
+                "side": 0.002701495308429,
+                "station": 34.341869354248,
+                "support": "N08J06Carriageway",
+                "tick": 343,
+                "xyz": [
+                  -150.961761474609,
+                  0.893728792667389,
+                  183.32893371582
+                ]
+              },
+              {
+                "capsule_sweep": {
+                  "floor": "N08J06Carriageway",
+                  "normal_y": 0.999949514865875,
+                  "sweep_mm": 3.0,
+                  "travel_mm": 0.843750021886081
+                },
+                "side": 0.00868568290024996,
+                "station": 21.4709320068359,
+                "support": "N08J06Carriageway",
+                "tick": 504,
+                "xyz": [
+                  -150.604507446289,
+                  0.908404111862183,
+                  170.462112426758
+                ]
+              }
+            ],
+            "name": "brake lower s 4.82 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "passed_target_m": 1.25909614562988,
+            "peak_mps": 4.81994485855103,
+            "side_contacts": [],
+            "speed_at_brake_mps": 4.79948854446411,
+            "start_s": 62.25,
+            "stop_margin_m": 4.74090385437012,
+            "stopped": true,
+            "wheel_ray_misses": 0,
+            "wheel_samples": 140,
+            "worst_nearest_tire_mm": 3.41575313359499
+          },
+          {
+            "all_tires_over_5mm": 0,
+            "cross_track_m": 0.0158233642578125,
+            "end_s": 67.5186157226562,
+            "errors": [],
+            "floor_losses": 0,
+            "goal_reached": true,
+            "guard_contact": false,
+            "guard_tick": -1,
+            "kind": "brake",
+            "last_xyz": [
+              -151.011032104492,
+              0.842863798141479,
+              216.504623413086
+            ],
+            "loss_trace": [],
+            "name": "brake higher s 4.82 side +0.00",
+            "off_body": [],
+            "pass": true,
+            "passed_target_m": 1.26861572265625,
+            "peak_mps": 4.81816339492798,
+            "side_contacts": [],
+            "speed_at_brake_mps": 4.79753160476685,
+            "start_s": 23.75,
+            "stop_margin_m": 4.73138427734375,
+            "stopped": true,
+            "wheel_ray_misses": 0,
+            "wheel_samples": 137,
+            "worst_nearest_tire_mm": 2.01371498405933
+          }
+        ]
+      }
+    ],
+    "stock_controller": true,
+    "strict_pass": 1,
+    "trial_count": 2
+  }
+}

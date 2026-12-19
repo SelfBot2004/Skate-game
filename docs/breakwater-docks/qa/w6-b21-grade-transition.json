@@ -1,0 +1,26 @@
+{
+  "bidirectional_cap_rays": 60,
+  "checks": 1766,
+  "crossfall_max_pct": 1.19973282787681,
+  "entry": "res://examples/breakwater_r74/w6_b21_grade/W6B21GradeTransitionQA.tscn",
+  "errors": [],
+  "failure_count": 0,
+  "footprint_sha256": "a46c8b34878683451fde392751ea3ef5651d9b726c743e00cfd8932c975d3942",
+  "kerb_reveal_mm_at_s37_76_39_75_41_70": [
+    79.1984796524048,
+    39.6469831466675,
+    0.15336275100708
+  ],
+  "longitudinal_grade_max_pct": 3.15398880929658,
+  "max_height_error_mm": 0.307261943817139,
+  "new_road_m": 0.0,
+  "new_walk_m": 0.0,
+  "ramp_samples": 405,
+  "retained_plan_reference": "docs/breakwater-docks/qa/w6-b21-workshop.json",
+  "route": "W6-B21",
+  "station_m": [
+    37.75,
+    41.75
+  ],
+  "status": "CAPPED_W6_B21_GRADED_APPROACH_NO_CROSSINGS_OR_PATH_CONNECTION_OPEN"
+}

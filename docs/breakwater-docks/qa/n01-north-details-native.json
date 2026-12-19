@@ -1,0 +1,30 @@
+{
+  "godot": "4.8.stable",
+  "kernel": {
+    "error": "",
+    "meshes": 29,
+    "passes": true,
+    "surfaces": 6,
+    "up_faces": 454
+  },
+  "native": {
+    "added_road_m": 0,
+    "checks": 2317,
+    "error_count": 0,
+    "errors": [],
+    "feature_groups": 6,
+    "geometries": 29,
+    "max_protected_drift_mm": 0.0,
+    "max_visual_rise_mm": 7.89976119995117,
+    "min_visual_rise_mm": 3.60000133514404,
+    "native_floor_rays": 908,
+    "nonzero_changed_ray_heights": 0,
+    "preserved_equal_depth_owner_sets": 2,
+    "preserved_floor_columns": 156,
+    "preserved_old_collision_signatures": 651,
+    "routes_opened": 0
+  },
+  "note": "Preservation compares identity sets of equal-depth contacts at the unchanged macro/terminal feather boundary, not arbitrary backend tie order.",
+  "source_base": "f43e2e89eb29af11624ba63ad8de3121dc233f8e",
+  "status": "PASS_N01_NORTH_CLOSED_VISUAL_DETAIL"
+}

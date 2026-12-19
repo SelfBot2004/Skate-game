@@ -1,0 +1,45 @@
+{
+  "checks": 18325,
+  "failures": [],
+  "new_walk_hard_m": 67.5,
+  "footprint": "k704-walk-clearance.json",
+  "native": "k704-walk-native.json",
+  "intervals": [
+    {
+      "path": "K7-04",
+      "axis": "plan_chainage",
+      "limits_m": [
+        18.0,
+        36.5
+      ],
+      "credited_m": 18.5
+    },
+    {
+      "path": "K7-04",
+      "axis": "plan_chainage",
+      "limits_m": [
+        42.0,
+        57.0
+      ],
+      "credited_m": 15.0
+    },
+    {
+      "path": "K7-04",
+      "axis": "plan_chainage",
+      "limits_m": [
+        62.5,
+        80.0
+      ],
+      "credited_m": 17.5
+    },
+    {
+      "path": "K7-04",
+      "axis": "plan_chainage",
+      "limits_m": [
+        86.0,
+        102.5
+      ],
+      "credited_m": 16.5
+    }
+  ]
+}

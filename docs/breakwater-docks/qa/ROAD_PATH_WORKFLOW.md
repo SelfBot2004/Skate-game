@@ -31,7 +31,20 @@ The [W3-10 quayside path](../../../examples/breakwater_r74/w3_10_quay/README.md)
 adds 25.25 m over three 2.50 m-wide sections while keeping B09, PC50 and
 the skate crossings held. All 2,571 native checks passed with a minimum
 0.999998 m separation from the screened clearances.
-Total credited in separate closed footway fixtures is now **455.523 m**,
+The [W3-07 promenade approach](../../../examples/breakwater_r74/w307_walk/README.md)
+adds 10.75 m of 2.50 m-wide capped path with modelled kerbs. Native
+verification passed 919 checks and all 56 physical barrier contacts;
+PC27 and PC31 remain closed.
+The [W3-06 ship-out approach](../../../examples/breakwater_r74/w306_walk/README.md)
+adds 6.75 m of 2.50 m-wide pavement clear of the protected skate
+and crossing lines. It passed 599 native checks and all physical stops.
+The [K7-04 heritage walk](../../../examples/breakwater_r74/k704_walk/README.md)
+adds 67.50 m in four 3.50 m-wide segments, all 18,325 native checks green.
+The earlier W401–W404 footprints and ordinary crossing holds were preserved.
+The [K7-01 greenway](../../../examples/breakwater_r74/k701_walk/README.md)
+adds 78.25 m of verified 3.50 m-wide path with all 19,447 native checks
+passing. All four stretches remain separately capped.
+Total credited in separate closed footway fixtures is now **618.773 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)
@@ -51,6 +64,20 @@ seal. Native support and collision preservation passed all 1,198 checks.
 The [expanded N08 rider matrix](N08_HELD_STOCK_MATRIX.md) passed all 24
 physical stops but only 44/60 strict trials. Before any playable merge,
 investigate the same-asphalt support flags that precede the planned brake point.
+
+[Owner continuity replay](N08_LOWER_SUPPORT_OWNER.md) retained the same asphalt
+at all 30 pre-brake N08 floor flags. The [bounded matched rider replay](N08_LOWER_RIDER_DEBUG.md)
+reproduced six one-frame lower-direction flags and none in the reverse case.
+All six still had native asphalt within 0.879 mm on an independent capsule sweep.
+This is a diagnostic, not a controller change or ride-ready approval.
+
+The [W6-B21 grade transition](../../../examples/breakwater_r74/w6_b21_grade/W6B21GradeTransitionQA.tscn)
+reshapes 4 m of an existing footway toward RT10 with the same footprint and
+barrier. All 1,766 native checks passed. The
+[N01 north detail preview](../../../examples/breakwater_r74/n01_north_details/README.md)
+adds marked dashes, slot grilles and a round inspection cover. Its 2,317
+native checks preserve every existing collision signature. Neither detail
+adds ledger metres or opens access.
 
 ## Run the next pass
 
@@ -99,6 +126,19 @@ checkout and preserve its exact source revision. Avoid parallel copies of
 the same large baseline load. A failed check belongs in the evidence,
 not in the accepted metre totals. Prefer adjoining tests that can make
 one continuous preview of a district to three isolated showcase pieces.
+
+Use all six independent work lanes and regroup verified candidates every
+five minutes while active. Don't interrupt a running native gate to fit a
+batch timer; carry it forward. The scheduled two-per-hour recovery handles
+idle or lost sessions and does not substitute for the faster live cycle.
+
+Before publishing, stage only the intended files and run
+`/usr/bin/python3 tools/breakwater_qa/batch_preflight.py` from the repo root.
+One source-only check covers scope, staged scene dependencies and all
+three evidence ledgers. It flags unindexed assets and accidental editor
+sidecars before a full Godot load or a GitHub handoff. It does **not**
+certify native collision or rider behavior. Use `--check-head` for an
+already committed change in a checkout that includes its parent.
 
 ## Acceptance and counting
 

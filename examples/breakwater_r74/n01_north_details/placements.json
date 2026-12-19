@@ -1,0 +1,10 @@
+{
+  "road":"N01",
+  "hard_m":[167.75,192.5],
+  "marks_m":[[174.615,176.615],[180.615,182.615],[186.615,188.615]],
+  "details":[
+    {"id":"WestGutterGrille","type":"slotted","s":177.6,"u":-3.42,"half_s":0.225,"half_u":0.175},
+    {"id":"EastGutterGrille","type":"slotted","s":185.5,"u":3.42,"half_s":0.25,"half_u":0.175},
+    {"id":"RoundUtilityInspection","type":"round_cap","s":179.25,"u":1.72,"half_s":0.34,"half_u":0.34}
+  ]
+}

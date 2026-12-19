@@ -197,7 +197,9 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 			r.steer=clampf(r.heading.signed_angle_to(guide.normalized(),Vector3.UP)*2.25,-.80,.80)
 		if kind=="coast": r.throttle=0.
 		else: r.throttle=-1.0 if braking else (.13 if r.velocity.length()<speed-.025 else 0.)
+		before_ride_tick(r,i,s,kind)
 		await step()
+		after_ride_tick(r,i,kind)
 		finish=r.global_position
 		if not finish.is_finite():
 			err.append("nonfinite native pose")
@@ -290,3 +292,8 @@ func capsule(r:SkateRider) -> Dictionary:
 			return {"sweep_mm":d,"travel_mm":1000.*result.get_travel().length(),
 				"floor":body_label(result.get_collider()),"normal_y":result.get_collision_normal().y}
 	return {"sweep_mm":25.,"missing":true}
+
+
+# Optional test-only observations. No stock input or rider logic changes.
+func before_ride_tick(_r:SkateRider,_tick:int,_station:float,_kind:String)->void: pass
+func after_ride_tick(_r:SkateRider,_tick:int,_kind:String)->void: pass

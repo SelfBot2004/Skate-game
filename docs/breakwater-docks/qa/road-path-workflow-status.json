@@ -2,8 +2,8 @@
   "scope": "Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",
   "roads": {
     "count": 22,
-    "screened_preview_m": 1984.65,
-    "outstanding_m": 1848.357,
+    "screened_preview_m": 2004.65,
+    "outstanding_m": 1828.357,
     "by_road": [
       {
         "road": "N01",
@@ -338,8 +338,8 @@
       },
       {
         "road": "E03",
-        "tested_closed_preview_m": 155.5,
-        "unbuilt_m": 110.717,
+        "tested_closed_preview_m": 166.5,
+        "unbuilt_m": 99.717,
         "unbuilt_intervals_s_m": [
           [
             0.0,
@@ -356,10 +356,6 @@
           [
             176.5,
             198.75
-          ],
-          [
-            223.25,
-            234.25
           ],
           [
             253.5,
@@ -415,15 +411,15 @@
       },
       {
         "road": "E06",
-        "tested_closed_preview_m": 26.75,
-        "unbuilt_m": 39.048,
+        "tested_closed_preview_m": 35.75,
+        "unbuilt_m": 30.048,
         "unbuilt_intervals_s_m": [
           [
             0.0,
             9.75
           ],
           [
-            36.5,
+            45.5,
             65.798
           ]
         ]
@@ -540,9 +536,11 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 455.522557,
+    "verified_new_standalone_m": 618.772557,
     "shared_corridor_evidence_outside_path_register": {
-      "K3-04": "skate_routes"
+      "K3-04": "skate_routes",
+      "K7-01": "skate_routes",
+      "K7-04": "skate_routes"
     },
     "by_path": [
       {
@@ -959,7 +957,7 @@
         "label": "Public path corridor: basin to ship_out",
         "aligned_m": 149.271,
         "plan_width_m": 2.5,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths",
@@ -972,7 +970,7 @@
         "label": "Public path corridor: ship_out to south_quay",
         "aligned_m": 145.48,
         "plan_width_m": 2.5,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths",

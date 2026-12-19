@@ -1,0 +1,94 @@
+{
+  "status": "CLOSED_STANDALONE_SOURCE_QA",
+  "base": "f43e2e8",
+  "fixture": "res://examples/breakwater_r74/e03_w6_join/E03W6JoinedQA.tscn",
+  "new_hard_m": 11.0,
+  "joined_hard_m": 54.75,
+  "native": {
+    "barrier_capsules": 20,
+    "barrier_rays": 20,
+    "checks": 5274,
+    "failure_count": 0,
+    "failures": [],
+    "floor_rays": 4550,
+    "joined_hard_m": 54.75,
+    "max_floor_delta_mm": 0.197112560272217,
+    "new_hard_m": 11.0,
+    "no_duplicate_ground_rays": 455,
+    "shipyard_alignment_max_m": 1.3
+  },
+  "exact_ogr": {
+    "candidate_s_m": [
+      223.25,
+      234.25
+    ],
+    "joined_hard_s_m": [
+      198.75,
+      253.5
+    ],
+    "protected_footprints": 782,
+    "checks": {
+      "whole": {
+        "area_m2": 596.344318,
+        "closest": "W6-B21",
+        "minimum_clearance_m": 0.642219,
+        "closest_m": {
+          "W6-B21": 0.642219,
+          "J20": 1.297001,
+          "ENV-RT13": 1.359082,
+          "RT13-actual": 1.449079,
+          "ACC-B21": 1.504426,
+          "E02": 3.44066,
+          "J17": 3.467541,
+          "RT13-access": 3.823782,
+          "E06": 5.304049,
+          "B21": 5.569277,
+          "RT12-access": 5.753401,
+          "B24": 12.061615
+        },
+        "passes": true
+      },
+      "gap": {
+        "area_m2": 111.736882,
+        "closest": "W6-B21",
+        "minimum_clearance_m": 0.642219,
+        "closest_m": {
+          "W6-B21": 0.642219,
+          "ACC-B21": 1.504426,
+          "RT13-access": 6.250594,
+          "ENV-RT13": 9.31703,
+          "RT13-actual": 9.40703,
+          "B21": 10.076935,
+          "B24": 12.061615,
+          "RT12-access": 12.91839,
+          "ENV-RT12": 17.409586,
+          "RT12-actual": 17.499547,
+          "E02": 19.612039
+        },
+        "passes": true
+      },
+      "unchanged_caps": {
+        "area_m2": 3.794409,
+        "closest": "J20",
+        "minimum_clearance_m": 2.617002,
+        "closest_m": {
+          "J20": 2.617002,
+          "E02": 4.500876,
+          "W6-B21": 4.619999,
+          "J17": 4.787744,
+          "ENV-RT13": 6.460843,
+          "RT13-actual": 6.550843,
+          "E06": 6.593815,
+          "B21": 12.114761,
+          "RT13-access": 12.525192,
+          "RT12-access": 12.636782,
+          "WST12": 14.381783,
+          "RT10-access": 14.402862
+        },
+        "passes": true
+      }
+    },
+    "passes": true
+  },
+  "scope": "Standalone E03 only, with geometry/collision checks and unchanged physical end stops. No released junction, crossing, pedestrian corridor, stock rider, Android or default changes."
+}

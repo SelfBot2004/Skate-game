@@ -17,6 +17,8 @@ All junction and crossing reservations remain protected in the ordinary map.
 | [E01 linked east quay](../../../examples/breakwater_r74/e01_quay_join/README.md) | 3.00 m | Combined the Customs join and the former east gap into a single 73.75 m continuous closed route. Whole scene passed 3,651 checks; original far barriers passed 40 bidirectional ray and capsule tests. |
 | [E02 lower dock link](../../../examples/breakwater_r74/e02_lower_join/README.md) | 5.25 m | Joined s10–31 into 21 m of continuous E02 beside the protected J16 and J17 footprints, preserving the 73.75 m E01 trial in the same east scene. 4,208 native checks, 313 duplicate-floor exclusions and 40 outer cap ray/sweep checks. |
 | [N05 welfare approach](../../../examples/breakwater_r74/n05_welfare_bounded/README.md) | 5.50 m | One bounded eastern approach, not a through join. 14,823 assertions passed; the unrelated cargo box's exact authored pose was retained after nine live support checks. The western alternative stays excluded. |
+| [E03 workshop link](../../../examples/breakwater_r74/e03_w6_join/README.md) | 11.00 m | Joined s198.75–253.50 into 54.75 m of closed E03. A local offset kept 0.642 m clear of W6-B21. All 5,274 native checks passed and both original outer stops stayed in place. This is a separate preview, not an E01/E02 connection. |
+| [E06 P72 workshop approach](../../../examples/breakwater_r74/e06_p72_approach/README.md) | 9.00 m | Extended the separately capped workshop road to 35.75 m continuous. All 4,024 native checks passed; its original furniture remains and the new physical end stops before the P72 driveway. |
 
 The [chainage ledger](road-link-pass-progress.json) excludes reprofiled
 overlaps, half-width surfaces and shared junction grade pads. N04 stock tests

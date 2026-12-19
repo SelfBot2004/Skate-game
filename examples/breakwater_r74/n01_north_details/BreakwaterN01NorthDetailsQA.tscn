@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N01NorthClosedQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n01_north_details/n01_north_details.gd" id="detail"]
+
+[node name="BreakwaterN01NorthDetailsQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_N01_NORTH_CURB_DETAILS_EXISTING_END_CAPS"
+
+[node name="N01NorthDetails" type="Node3D" parent="." index="9"]
+script = ExtResource("detail")

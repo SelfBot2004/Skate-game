@@ -1,0 +1,115 @@
+{
+  "status": "CLOSED_K701_WEST_GREENWAY",
+  "new_hard_m": 78.25,
+  "existing_hard_m": 111.25,
+  "minimum_clearance_m": 0.4,
+  "emitted_local_prior_road_cuts": 3,
+  "emitted_local_prior_road_caps": 0,
+  "previous_footway_cut_and_cap_shapes_unchanged": true,
+  "spans": {
+    "K701GateBend": {
+      "route": "K7-01",
+      "hard_s_m": [
+        4.25,
+        17.5
+      ],
+      "walk_hard_m": 13.25,
+      "clear_width_m": 3.5,
+      "guards": 906,
+      "exact": {
+        "cut": {
+          "m2": 61.000224,
+          "nearest_m": {
+            "K5-01": 1.284863
+          }
+        },
+        "caps": {
+          "m2": 1.44719,
+          "nearest_m": {
+            "K5-01": 2.40826
+          }
+        }
+      }
+    },
+    "K701DistrictNorth": {
+      "route": "K7-01",
+      "hard_s_m": [
+        74.0,
+        97.0
+      ],
+      "walk_hard_m": 23.0,
+      "clear_width_m": 3.5,
+      "guards": 906,
+      "exact": {
+        "cut": {
+          "m2": 99.999912,
+          "nearest_m": {
+            "T7-02-access": 1.101934,
+            "ENV-T7-02": 1.409801,
+            "native-plan-T7-02": 1.499801,
+            "Walk:K701DistrictMiddle": 2.923725
+          }
+        },
+        "caps": {
+          "m2": 1.447197,
+          "nearest_m": {
+            "ENV-T7-02": 1.399834,
+            "native-plan-T7-02": 1.489834,
+            "T7-02-access": 2.231931,
+            "Walk:K701DistrictMiddle": 4.053376
+          }
+        }
+      }
+    },
+    "K701DistrictMiddle": {
+      "route": "K7-01",
+      "hard_s_m": [
+        102.0,
+        126.0
+      ],
+      "walk_hard_m": 24.0,
+      "clear_width_m": 3.5,
+      "guards": 906,
+      "exact": {
+        "cut": {
+          "m2": 104.000456,
+          "nearest_m": {
+            "Walk:K701DistrictSouth": 2.789481,
+            "Walk:K701DistrictNorth": 2.923725
+          }
+        },
+        "caps": {
+          "m2": 1.447239,
+          "nearest_m": {
+            "Walk:K701DistrictSouth": 3.917714,
+            "Walk:K701DistrictNorth": 4.053519
+          }
+        }
+      }
+    },
+    "K701DistrictSouth": {
+      "route": "K7-01",
+      "hard_s_m": [
+        131.0,
+        149.0
+      ],
+      "walk_hard_m": 18.0,
+      "clear_width_m": 3.5,
+      "guards": 906,
+      "exact": {
+        "cut": {
+          "m2": 80.000195,
+          "nearest_m": {
+            "Walk:K701DistrictMiddle": 2.789481
+          }
+        },
+        "caps": {
+          "m2": 1.447178,
+          "nearest_m": {
+            "Walk:K701DistrictMiddle": 3.918344
+          }
+        }
+      }
+    }
+  }
+}

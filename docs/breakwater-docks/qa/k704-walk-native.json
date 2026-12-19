@@ -1,0 +1,153 @@
+{
+  "checks": 18325,
+  "existing_road_controls": 129,
+  "failure_count": 0,
+  "failures": [],
+  "rows": {
+    "K704RailLookout": {
+      "cap_rays": 28,
+      "clear_width_m": 3.5,
+      "hard_s_m": [
+        42.0,
+        57.0
+      ],
+      "kerb_reveal_mm": [
+        66.8869018554688,
+        115.028738975525
+      ],
+      "kerb_top_and_face_rays": 402,
+      "max_native_seam_delta_mm": 0.00383377075197089,
+      "max_surface_delta_mm": 0.00095367431640625,
+      "native_seam_rays": 268,
+      "paving_rays": 603,
+      "route": "K7-04"
+    },
+    "K704RailNorth": {
+      "cap_rays": 28,
+      "clear_width_m": 3.5,
+      "hard_s_m": [
+        18.0,
+        36.5
+      ],
+      "kerb_reveal_mm": [
+        66.6607618331909,
+        115.339279174805
+      ],
+      "kerb_top_and_face_rays": 504,
+      "max_native_seam_delta_mm": 0.00233078002920273,
+      "max_surface_delta_mm": 0.000357627868652344,
+      "native_seam_rays": 336,
+      "paving_rays": 756,
+      "route": "K7-04"
+    },
+    "K704RailQuietSide": {
+      "cap_rays": 28,
+      "clear_width_m": 3.5,
+      "hard_s_m": [
+        62.5,
+        80.0
+      ],
+      "kerb_reveal_mm": [
+        67.244291305542,
+        114.755749702454
+      ],
+      "kerb_top_and_face_rays": 474,
+      "max_native_seam_delta_mm": 0.000344276428254631,
+      "max_surface_delta_mm": 0.00488758087158203,
+      "native_seam_rays": 316,
+      "paving_rays": 711,
+      "route": "K7-04"
+    },
+    "K704RailSouth": {
+      "cap_rays": 28,
+      "clear_width_m": 3.5,
+      "hard_s_m": [
+        86.0,
+        102.5
+      ],
+      "kerb_reveal_mm": [
+        67.5207376480103,
+        114.408493041992
+      ],
+      "kerb_top_and_face_rays": 444,
+      "max_native_seam_delta_mm": 0.000844955444279094,
+      "max_surface_delta_mm": 0.000596046447753906,
+      "native_seam_rays": 296,
+      "paving_rays": 666,
+      "route": "K7-04"
+    },
+    "W402LowerFootway": {
+      "cap_rays": 28,
+      "clear_width_m": 2.5,
+      "hard_s_m": [
+        10.0,
+        20.75
+      ],
+      "kerb_reveal_mm": [
+        73.4084844589233,
+        108.520984649658
+      ],
+      "kerb_top_and_face_rays": 282,
+      "max_native_seam_delta_mm": 0.000131607055586791,
+      "max_surface_delta_mm": 0.00143051147460938,
+      "native_seam_rays": 188,
+      "paving_rays": 423,
+      "route": "W402"
+    },
+    "W402MiddleFootway": {
+      "cap_rays": 28,
+      "clear_width_m": 2.5,
+      "hard_s_m": [
+        29.0,
+        63.75
+      ],
+      "kerb_reveal_mm": [
+        73.4015107154846,
+        108.588337898254
+      ],
+      "kerb_top_and_face_rays": 966,
+      "max_native_seam_delta_mm": 0.000152111053530746,
+      "max_surface_delta_mm": 0.000596046447753906,
+      "native_seam_rays": 644,
+      "paving_rays": 1449,
+      "route": "W402"
+    },
+    "W404EastArmFootway": {
+      "cap_rays": 28,
+      "clear_width_m": 2.5,
+      "hard_s_m": [
+        112.0,
+        150.75
+      ],
+      "kerb_reveal_mm": [
+        74.7998952865601,
+        106.92310333252
+      ],
+      "kerb_top_and_face_rays": 1080,
+      "max_native_seam_delta_mm": 0.00305747985840377,
+      "max_surface_delta_mm": 0.000119209289550781,
+      "native_seam_rays": 720,
+      "paving_rays": 1620,
+      "route": "W404"
+    },
+    "W404WestArmFootway": {
+      "cap_rays": 28,
+      "clear_width_m": 2.5,
+      "hard_s_m": [
+        159.0,
+        186.0
+      ],
+      "kerb_reveal_mm": [
+        73.0609893798828,
+        108.862042427063
+      ],
+      "kerb_top_and_face_rays": 744,
+      "max_native_seam_delta_mm": 0.000908851623515616,
+      "max_surface_delta_mm": 0.000238418579101562,
+      "native_seam_rays": 496,
+      "paving_rays": 1116,
+      "route": "W404"
+    }
+  },
+  "walk_hard_m": 178.75
+}

@@ -146,6 +146,38 @@
       "barriers": {
         "file": "docs/breakwater-docks/qa/n05-welfare-bounded-caps.json"
       }
+    },
+    {
+      "road": "E03",
+      "new_s_m": [
+        223.25,
+        234.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e03-w6-join-native.json",
+        "object": "native",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e03-w6-join-native.json",
+        "object": "native"
+      }
+    },
+    {
+      "road": "E06",
+      "new_s_m": [
+        36.5,
+        45.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e06-p72-approach-native.json",
+        "object": "native",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e06-p72-approach-native.json",
+        "object": "native"
+      }
     }
   ],
   "junctions": [
