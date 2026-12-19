@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Audit the actual west E03 Godot triangle and terminal footprints."""
+import argparse
+import json
+from pathlib import Path
+from osgeo import ogr
+from next_road_spans import ADVISORY, line, point, polygon, site
+
+
+def union(parts):
+    geoms = ogr.Geometry(ogr.wkbMultiPolygon)
+    for coords in parts:
+        shape = polygon(coords)
+        if shape.GetArea() > 1e-10:
+            geoms.AddGeometry(shape)
+    return geoms.UnionCascaded()
+
+
+def audit(shapes, plan, traffic, overlay):
+    formation, asphalt, caps = (union(shapes[k]) for k in ("formation", "asphalt", "caps"))
+    assert all(g.IsValid() and not g.IsEmpty() for g in (formation, asphalt, caps))
+    assert formation.GetGeometryName() == "POLYGON"
+    assert len(shapes["caps"]) == 2
+    assert 537 < formation.GetArea() < 552 and 291 < asphalt.GetArea() < 302
+    guards = {}
+    for row in plan["items"]:
+        if row["id"] == "E03" or row["layer"] in ADVISORY:
+            continue
+        shape = site(row)
+        if shape is not None:
+            guards[row["id"]] = shape
+    for row in overlay["ground_stunt_assembly_register"]:
+        guards[row["id"] + "-actual"] = polygon(row["envelope_polygon_xz"])
+        guards[row["id"] + "-access"] = line(row["access_link_xz"]).Buffer(.29)
+    for row in traffic["physical_crossing_candidates"]:
+        if row["road"] == "E03":
+            for idx, ends in enumerate(row["ends"]):
+                guards[f"{row['id']}-{idx}"] = line(ends).Buffer(6., 24)
+    for row in traffic["junctions"]:
+        if "E03" in row["roads"]:
+            guards[row["id"]] = point(row["point_xz"]).Buffer(8., 24)
+    ordered = sorted((min(formation.Distance(g), caps.Distance(g)), key)
+                     for key, g in guards.items())
+    result = dict(formation_m2=formation.GetArea(), asphalt_m2=asphalt.GetArea(),
+                  caps=len(shapes["caps"]), protected_footprints=len(ordered),
+                  nearest_m={key: distance for distance, key in ordered[:12]},
+                  below_040m=[key for distance, key in ordered if distance < .40])
+    print(json.dumps(result, indent=2))
+    return not result["below_040m"]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("footprint", type=Path)
+    parser.add_argument("register", type=Path)
+    args = parser.parse_args()
+
+    def load(name):
+        return json.loads((args.register / name).read_text())
+
+    raise SystemExit(not audit(
+        json.loads(args.footprint.read_text()),
+        load("Breakwater_Docks_Masterplan_R7_1.json"),
+        load("R7_2_Traffic_and_Detail_Register.json"),
+        load("R7_4_Integration_and_Stunt_Register.json")))
+
+
+if __name__ == "__main__":
+    main()

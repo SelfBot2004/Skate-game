@@ -15,6 +15,15 @@ var _e03_central_bounds := Rect2()
 var _e03_central_parts: Array[Dictionary] = []
 var _e03_central_reservations: Array[Dictionary] = []
 
+func _e03_span_stat() -> String:
+	return "e03_central_closed_span_m"
+
+func _e03_negative_pave() -> float:
+	return E03_CLAMP_PAVE
+
+func _e03_negative_cut() -> float:
+	return E03_CLAMP_CUT
+
 func _ready() -> void:
 	super._ready()
 	if not generated or _e03_central_parts.size() != 1 or _e03_central_cuts.is_empty():
@@ -25,7 +34,7 @@ func _ready() -> void:
 			_emit_n02_part(name,_e03_central_parts[i][part])
 			if part == "Carriageway":
 				get_node(name).material_override = preload("res://examples/breakwater_r74/streets/n02_art/N02AsphaltFinish.tres")
-	stats["e03_central_closed_span_m"] = 36.25
+	stats[_e03_span_stat()] = e03_central_spans[0].y-e03_central_spans[0].x
 	e03_central_installed = true
 
 func e03_central_surface_y(s:float,u:float)->float:
@@ -137,7 +146,7 @@ func _e03_central_xz(s:float,u:float)->Vector2:
 func _e03_central_surface_span(s:float,u:float,span:Vector2)->float:
 	var a:=absf(u)
 	var edge:=e03_central_center_at(s).y-_n02_crown_at(E03_HALF)
-	var apron:=E03_CLAMP_PAVE if u<0. else E03_PAVE
+	var apron:=_e03_negative_pave() if u<0. else E03_PAVE
 	var at:=_e03_central_xz(s,u)
 	var floor_y:=0.
 	if a <= E03_HALF:
@@ -150,7 +159,7 @@ func _e03_central_surface_span(s:float,u:float,span:Vector2)->float:
 		floor_y=edge+N02_UPSTAND_M+(a-E03_HALF-N02_KERB_M)*N02_SUPELEV
 	else:
 		var apron_y:=edge+N02_UPSTAND_M+(apron-E03_HALF-N02_KERB_M)*N02_SUPELEV
-		var extent:=E03_CLAMP_CUT if u<0. else E03_CUT
+		var extent:=_e03_negative_cut() if u<0. else E03_CUT
 		floor_y=lerpf(apron_y,macro_y(_e03_central_xz(s,signf(u)*extent)),clampf(inverse_lerp(apron,extent,a),0.,1.))
 	var excess := maxf(span.x-s,s-span.y)
 	if excess>0.:
@@ -178,8 +187,8 @@ func _e03_central_stations(span:Vector2) -> Array[float]:
 		var a:=breaks[i-1]
 		var b:=breaks[i]
 		for side:float in [-1.,1.]:
-			var p:=_e03_central_xz(a,side*(E03_CLAMP_CUT if side<0. else E03_CUT))
-			var q:=_e03_central_xz(b,side*(E03_CLAMP_CUT if side<0. else E03_CUT))
+			var p:=_e03_central_xz(a,side*(_e03_negative_cut() if side<0. else E03_CUT))
+			var q:=_e03_central_xz(b,side*(_e03_negative_cut() if side<0. else E03_CUT))
 			for triple in [[p.x,q.x,grid.x_origin],[p.y,q.y,grid.z_origin],[p.x+p.y,q.x+q.y,grid.x_origin+grid.z_origin]]:
 				var x0:=float(triple[0])
 				var x1:=float(triple[1])
@@ -221,9 +230,9 @@ func _e03_central_build(span:Vector2) -> Dictionary:
 		var cb:=E03_CUT
 		var ap:=E03_PAVE
 		var bp:=E03_PAVE
-		var ax: Array[float]=[-E03_CLAMP_CUT,-E03_CLAMP_PAVE,-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
-		var bx: Array[float]=[-E03_CLAMP_CUT,-E03_CLAMP_PAVE,-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
-		var cut: Array=[_e03_central_xyz(a,ca,span),_e03_central_xyz(a,-E03_CLAMP_CUT,span),_e03_central_xyz(b,-E03_CLAMP_CUT,span),_e03_central_xyz(b,cb,span)]
+		var ax: Array[float]=[-_e03_negative_cut(),-_e03_negative_pave(),-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
+		var bx: Array[float]=[-_e03_negative_cut(),-_e03_negative_pave(),-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
+		var cut: Array=[_e03_central_xyz(a,ca,span),_e03_central_xyz(a,-_e03_negative_cut(),span),_e03_central_xyz(b,-_e03_negative_cut(),span),_e03_central_xyz(b,cb,span)]
 		if not _is_convex(cut):
 			cut.reverse()
 			if not _is_convex(cut):

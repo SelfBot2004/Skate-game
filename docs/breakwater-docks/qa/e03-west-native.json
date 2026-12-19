@@ -1,0 +1,56 @@
+{
+  "road": "E03",
+  "hard_s_m": [
+    28,
+    69.75
+  ],
+  "formation_s_m": [
+    26.75,
+    71
+  ],
+  "status": "isolated_native_preview",
+  "native": {
+    "checks": 37608,
+    "fail": 0,
+    "first": [],
+    "last": [],
+    "max_floor_delta_mm": 2.024458206486,
+    "max_protected_floor_drift_mm": 0.0,
+    "retained_shapes": 640
+  },
+  "footprints": {
+    "formation_m2": 540.4518749325357,
+    "asphalt_m2": 292.129925840008,
+    "caps": 2,
+    "protected_footprints": 776,
+    "nearest_m": {
+      "ENV-CV14": 0.5792611083980148,
+      "J19": 0.5943678629323641,
+      "CV14-actual": 0.6692611083980182,
+      "PC17-0": 1.0421055485871464,
+      "PC17-1": 1.0421055485871464,
+      "ENV-CV26": 2.5096007869140395,
+      "CV26-actual": 2.5995285060376303,
+      "K3-10": 3.449731553591707,
+      "CV14-access": 3.9716829934452518,
+      "K3-18": 4.455338471832503,
+      "K3-17": 4.876978944572948,
+      "E05": 4.919446199593525
+    },
+    "below_040m": []
+  },
+  "rejected_end": {
+    "end_s_m": 70.25,
+    "j19_clearance_m": 0.09432453612457788,
+    "min_required_m": 0.4
+  },
+  "central_regression": {
+    "checks": 31039,
+    "fail": 0,
+    "first": [],
+    "last": [],
+    "max_floor_delta_mm": 1.84954630689804,
+    "max_protected_floor_drift_mm": 0.00619888305664062,
+    "retained_shapes": 640
+  }
+}

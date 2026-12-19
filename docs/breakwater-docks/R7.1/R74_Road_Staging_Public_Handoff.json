@@ -192,6 +192,14 @@
   "E03": [
     {
       "s_m": [
+        28,
+        69.75
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/e03-west-native.json"
+    },
+    {
+      "s_m": [
         140.25,
         176.5
       ],
