@@ -226,6 +226,62 @@
         "file": "docs/breakwater-docks/qa/e05-east-reach-native.json",
         "object": "native"
       }
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        289.5,
+        296.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n03-compact-approaches-native.json",
+        "proof_metres_field": "spans.N03CompactP03Approach.span_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n03-compact-approaches-caps.json"
+      }
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        386.75,
+        394.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n03-compact-approaches-native.json",
+        "proof_metres_field": "spans.N03CompactN12Approach.span_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n03-compact-approaches-caps.json"
+      }
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        531.0,
+        539.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n03-compact-approaches-native.json",
+        "proof_metres_field": "spans.N03CompactShipOutApproach.span_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n03-compact-approaches-caps.json"
+      }
+    },
+    {
+      "road": "R401",
+      "new_s_m": [
+        73.5,
+        86.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/p74-held-access-native.json",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/p74-held-access-native.json"
+      }
     }
   ],
   "junctions": [

@@ -1,0 +1,9 @@
+{
+    "checks": 872,
+    "failure_count": 0,
+    "failures": [],
+    "max_surface_delta_mm": 3.43847005305586,
+    "native_cut_quads": 133,
+    "new_hard_m": 12.75,
+    "retained_hard_m": 645.0
+}

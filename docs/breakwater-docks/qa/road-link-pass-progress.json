@@ -1,10 +1,10 @@
 {
   "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
   "scope": "Native closed-test mileage across distinct optional fixtures; not a single open network.",
-  "verified_added_road_m": 80.25,
+  "verified_added_road_m": 116.0,
   "old_tested_closed_preview_total_m": 1937.4,
-  "tested_closed_preview_total_m": 2017.65,
-  "still_unbuilt_m": 1815.357,
+  "tested_closed_preview_total_m": 2053.4,
+  "still_unbuilt_m": 1779.607,
   "still_unbuilt_inside_registered_holds_m": 663.157,
   "counted_rows": [
     {
@@ -160,6 +160,50 @@
       "geometry": "docs/breakwater-docks/qa/e05-east-reach-native.json",
       "barrier_evidence": "docs/breakwater-docks/qa/e05-east-reach-native.json",
       "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        289.5,
+        296.5
+      ],
+      "unique_new_m": 7.0,
+      "geometry": "docs/breakwater-docks/qa/n03-compact-approaches-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n03-compact-approaches-caps.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        386.75,
+        394.25
+      ],
+      "unique_new_m": 7.5,
+      "geometry": "docs/breakwater-docks/qa/n03-compact-approaches-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n03-compact-approaches-caps.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        531.0,
+        539.5
+      ],
+      "unique_new_m": 8.5,
+      "geometry": "docs/breakwater-docks/qa/n03-compact-approaches-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n03-compact-approaches-caps.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "R401",
+      "new_s_m": [
+        73.5,
+        86.25
+      ],
+      "unique_new_m": 12.75,
+      "geometry": "docs/breakwater-docks/qa/p74-held-access-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/p74-held-access-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
     }
   ],
   "junctions": [
@@ -276,8 +320,8 @@
     },
     {
       "road": "N03",
-      "tested_closed_preview_m": 288.25,
-      "unbuilt_m": 262.622,
+      "tested_closed_preview_m": 311.25,
+      "unbuilt_m": 239.622,
       "unbuilt_intervals_s_m": [
         [
           0.0,
@@ -305,6 +349,10 @@
         ],
         [
           286.75,
+          289.5
+        ],
+        [
+          296.5,
           299.25
         ],
         [
@@ -313,10 +361,18 @@
         ],
         [
           384.0,
+          386.75
+        ],
+        [
+          394.25,
           429.0
         ],
         [
           496.0,
+          531.0
+        ],
+        [
+          539.5,
           550.872
         ]
       ]
@@ -621,8 +677,8 @@
     },
     {
       "road": "R401",
-      "tested_closed_preview_m": 260.0,
-      "unbuilt_m": 202.8,
+      "tested_closed_preview_m": 272.75,
+      "unbuilt_m": 190.05,
       "unbuilt_intervals_s_m": [
         [
           0.0,
@@ -634,6 +690,10 @@
         ],
         [
           70.5,
+          73.5
+        ],
+        [
+          86.25,
           89.25
         ],
         [

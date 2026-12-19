@@ -1,0 +1,50 @@
+{
+    "assertions": 14527,
+    "carriageway_columns": 175,
+    "edge_support_columns": 54,
+    "errors": [],
+    "failure_count": 0,
+    "failure_groups": {},
+    "formation_profile_tolerance_mm": 8.0,
+    "max_profile_delta_mm": 0.0274720191955624,
+    "max_protected_floor_drift_mm": 0.0057220458984375,
+    "native_claimed_metres": 23.0,
+    "pavement_ray_terminal_exclusions": 90,
+    "protected_floor_columns": 12862,
+    "replaced_road_probe_columns": 60,
+    "retained_baseline_shapes": 1317,
+    "scope": "opt-in closed prototype; not stock or device acceptance",
+    "spans": {
+        "N03CompactN12Approach": {
+            "from_m": 386.75,
+            "max_profile_delta_mm": 0.0113998746871791,
+            "paving_collision_shapes": 8,
+            "road": "N03",
+            "sampled_carriageway_columns": 55,
+            "span_m": 7.5,
+            "to_m": 394.25,
+            "width_m": 7.3
+        },
+        "N03CompactP03Approach": {
+            "from_m": 289.5,
+            "max_profile_delta_mm": 0.0274720191955624,
+            "paving_collision_shapes": 8,
+            "road": "N03",
+            "sampled_carriageway_columns": 55,
+            "span_m": 7.0,
+            "to_m": 296.5,
+            "width_m": 7.3
+        },
+        "N03CompactShipOutApproach": {
+            "from_m": 531.0,
+            "max_profile_delta_mm": 0.0156829857826252,
+            "paving_collision_shapes": 8,
+            "road": "N03",
+            "sampled_carriageway_columns": 65,
+            "span_m": 8.5,
+            "to_m": 539.5,
+            "width_m": 7.3
+        }
+    },
+    "terrain_rejections": []
+}

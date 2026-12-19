@@ -1,0 +1,52 @@
+{
+  "status": "CLOSED_R401_P74_SHARED_GRADE_THROAT",
+  "hard_s_m": [
+    73.5,
+    86.25
+  ],
+  "new_hard_m": 12.75,
+  "asphalt_area_m2": 93.015034,
+  "asphalt_width_m": 7.3,
+  "authorized_shared_interface": "P74-D only; court reserve and all other assets unchanged",
+  "throat_formed_in_reserve_m2": 32.149318,
+  "side_gate_clear_to_asphalt_m": 0.49668,
+  "native_footprints": {
+    "formation": {
+      "area_m2": 136.499592,
+      "nearest_m": {
+        "BatchFormation:R401SouthMid": 0.45732,
+        "BatchFormation:R401J22Approach": 0.49986,
+        "L4-02": 0.604121,
+        "P74": 1.346341,
+        "K5-02": 1.842834,
+        "K7-04": 2.186716
+      }
+    },
+    "driveway_cap": {
+      "area_m2": 1.368101,
+      "nearest_m": {
+        "P74": 1.787338,
+        "BatchFormation:R401SouthMid": 3.766786,
+        "BatchFormation:R401J22Approach": 3.949965
+      }
+    },
+    "road_cap1": {
+      "area_m2": 1.630778,
+      "nearest_m": {
+        "P74": 1.496716,
+        "BatchFormation:R401SouthMid": 1.57324,
+        "K5-02": 1.900146
+      }
+    },
+    "road_cap2": {
+      "area_m2": 1.630824,
+      "nearest_m": {
+        "L4-02": 0.558998,
+        "P74": 1.619871,
+        "BatchFormation:R401J22Approach": 1.819893,
+        "K5-02": 2.435394,
+        "K7-04": 4.884019
+      }
+    }
+  }
+}

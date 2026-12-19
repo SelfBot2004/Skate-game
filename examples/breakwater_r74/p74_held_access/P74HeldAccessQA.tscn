@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch_followup/BreakwaterRoadReserveCompanionQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/p74_held_access/p74_terrain.gd" id="terrain"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/p74_held_access/p74_gate.gd" id="hold"]
+
+[node name="P74HeldAccessQA" instance=ExtResource("base")]
+metadata/status = "ISOLATED_CAPPED_R401_P74_D_THROAT_NO_ROUTE_OPENING"
+
+[node name="R74Terrain" parent="." index="4"]
+script=ExtResource("terrain")
+
+[node name="P74DrivewayHold" type="Node3D" parent="."]
+script=ExtResource("hold")

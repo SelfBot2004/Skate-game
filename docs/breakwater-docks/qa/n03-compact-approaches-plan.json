@@ -1,0 +1,173 @@
+{
+  "status": "EXACT_GENERATOR_CUT_SCREEN",
+  "scope": "capped N03 pilots only",
+  "reserves": 850,
+  "asphalt_width_m": 7.3,
+  "native_candidate_m": 23.0,
+  "rows": [
+    {
+      "id": "N03CompactP03Approach",
+      "hard_s_m": [
+        289.5,
+        296.5
+      ],
+      "length_m": 7.0,
+      "lateral_m": 1.5,
+      "formation_s_m": [
+        288.25,
+        297.75
+      ],
+      "conservative_nearest": [
+        {
+          "id": "P03",
+          "clearance_m": 0.979033
+        },
+        {
+          "id": "K3-22",
+          "clearance_m": 1.276523
+        },
+        {
+          "id": "K3-23",
+          "clearance_m": 1.276523
+        },
+        {
+          "id": "K5-12",
+          "clearance_m": 1.276523
+        },
+        {
+          "id": "K7-02",
+          "clearance_m": 2.955517
+        }
+      ],
+      "exact_cut": {
+        "cut_area_m2": 80.064464,
+        "nearest": [
+          {
+            "id": "P03",
+            "clearance_m": 0.988993
+          },
+          {
+            "id": "K3-22",
+            "clearance_m": 1.286377
+          },
+          {
+            "id": "K3-23",
+            "clearance_m": 1.286377
+          },
+          {
+            "id": "K5-12",
+            "clearance_m": 1.286377
+          },
+          {
+            "id": "K7-02",
+            "clearance_m": 2.960646
+          }
+        ]
+      }
+    },
+    {
+      "id": "N03CompactN12Approach",
+      "hard_s_m": [
+        386.75,
+        394.25
+      ],
+      "length_m": 7.5,
+      "lateral_m": 2.0,
+      "formation_s_m": [
+        385.5,
+        395.5
+      ],
+      "conservative_nearest": [
+        {
+          "id": "N12",
+          "clearance_m": 0.518113
+        },
+        {
+          "id": "K7-03",
+          "clearance_m": 7.308519
+        }
+      ],
+      "exact_cut": {
+        "cut_area_m2": 83.799749,
+        "nearest": [
+          {
+            "id": "N12",
+            "clearance_m": 0.527015
+          },
+          {
+            "id": "K7-03",
+            "clearance_m": 7.318268
+          }
+        ]
+      }
+    },
+    {
+      "id": "N03CompactShipOutApproach",
+      "hard_s_m": [
+        531.0,
+        539.5
+      ],
+      "length_m": 8.5,
+      "lateral_m": -1.0,
+      "formation_s_m": [
+        529.75,
+        540.75
+      ],
+      "conservative_nearest": [
+        {
+          "id": "Y06",
+          "clearance_m": 0.494091
+        },
+        {
+          "id": "PC31:1",
+          "clearance_m": 0.652619
+        },
+        {
+          "id": "K3-25",
+          "clearance_m": 0.711687
+        },
+        {
+          "id": "W3-07",
+          "clearance_m": 1.168701
+        },
+        {
+          "id": "K7-03",
+          "clearance_m": 1.204022
+        },
+        {
+          "id": "L-N03-18",
+          "clearance_m": 4.190225
+        }
+      ],
+      "exact_cut": {
+        "cut_area_m2": 92.178592,
+        "nearest": [
+          {
+            "id": "Y06",
+            "clearance_m": 0.504089
+          },
+          {
+            "id": "PC31:1",
+            "clearance_m": 0.652469
+          },
+          {
+            "id": "K3-25",
+            "clearance_m": 0.721622
+          },
+          {
+            "id": "W3-07",
+            "clearance_m": 1.178697
+          },
+          {
+            "id": "K7-03",
+            "clearance_m": 1.213844
+          },
+          {
+            "id": "L-N03-18",
+            "clearance_m": 4.192033
+          }
+        ]
+      }
+    }
+  ]
+}
