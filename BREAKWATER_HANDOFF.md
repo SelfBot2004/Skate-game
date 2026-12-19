@@ -80,3 +80,24 @@ sweep. The existing eight ollie comparisons and one genuine drop
 comparison remained trace-identical with the helper enabled in their
 separate negative-control gate. No production rider, floors, barriers,
 or default scene were changed. See the [A/B results](docs/breakwater-docks/qa/e03-rolling-contact-ab.json).
+
+#### J17 shared-formation candidate
+
+The [second plan screen](docs/breakwater-docks/qa/j17-single-owner-plan.json)
+uses flat ends at both source holds and merges E02 and E03 before cutting
+the pedestrian reserves out of the shoulders. It retains a single
+connected works polygon and the full 7.3 m / 7.0 m nominal carriageways.
+The road core clears both buffered pedestrian links by 0.343 m, and
+clears the buffered RT15 envelope by 3.057 m. The pedestrian-side margin
+is too narrow for a separate full footway between the road and the two
+reserved links: design the edge and grade to meet those existing links
+rather than drawing a second footway over them.
+
+```sh
+python3 tools/breakwater_qa/j17_single_owner_screen.py --verify --sketch /tmp/j17-plan.geojson
+```
+
+The optional sketch uses game-local X/Z metres. The next gate is a
+dimensioned kerb return and swept-path trial inside this plan envelope,
+followed by a shared grade/collision fixture with the original holds
+intact. This is not a new road mesh, junction opening, or real-road approval.

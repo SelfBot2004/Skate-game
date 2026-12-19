@@ -1,0 +1,57 @@
+{
+  "status": "RESERVE_SCREEN_ONLY",
+  "arms": {
+    "E02": {
+      "junction_chainage_m": 41.01,
+      "survey_y_m": 0.241,
+      "hold_m": [
+        33.063,
+        49.063
+      ],
+      "width_m": 7.3
+    },
+    "E03": {
+      "junction_chainage_m": 266.217,
+      "survey_y_m": 0.239,
+      "hold_m": [
+        258.217,
+        266.217
+      ],
+      "width_m": 7
+    }
+  },
+  "reservations": {
+    "ACC-B22": {
+      "core_clearance_m": 0.34308,
+      "core_overlap_m2": 0.0,
+      "nominal_works_overlap_m2": 4.99881
+    },
+    "W6-B22": {
+      "core_clearance_m": 0.34311,
+      "core_overlap_m2": 0.0,
+      "nominal_works_overlap_m2": 5.4392
+    },
+    "RT15-filled": {
+      "core_clearance_m": 3.05685,
+      "core_overlap_m2": 0.0,
+      "nominal_works_overlap_m2": 0.0
+    },
+    "RT15-access": {
+      "core_clearance_m": 5.90295,
+      "core_overlap_m2": 0.0,
+      "nominal_works_overlap_m2": 0.0
+    },
+    "B22": {
+      "core_clearance_m": 7.50314,
+      "core_overlap_m2": 0.0,
+      "nominal_works_overlap_m2": 0.0
+    }
+  },
+  "core_conflicts": [],
+  "core_union_m2": 139.3936,
+  "work_union_m2": 212.68437,
+  "work_area_after_exclusions_m2": 207.21394,
+  "core_area_removed_by_exclusions_m2": 0.0,
+  "connected_work_polygon": true,
+  "limits": "Plan-view source-width strips with flat caps; no swept paths, kerb return radii, crossfall, drainage, material or collider. No hold is released."
+}
