@@ -1,0 +1,113 @@
+{
+  "status": "CLOSED_STANDALONE_SOURCE_QA",
+  "fixture": "res://examples/breakwater_r74/e05_east_reach/E05EastReachQA.tscn",
+  "new_hard_m": 10.0,
+  "joined_hard_m": 55.5,
+  "native": {
+    "cap_capsules": 20,
+    "cap_rays": 20,
+    "checks": 4934,
+    "failure_count": 0,
+    "failures": [],
+    "floor_rays": 4410,
+    "joined_hard_m": 55.5,
+    "max_floor_delta_mm": 0.268131494522095,
+    "new_hard_m": 10.0,
+    "single_ground_rays": 441
+  },
+  "exact_ogr": {
+    "joined_hard_s_m": [
+      122.0,
+      177.5
+    ],
+    "new_hard_parts_s_m": [
+      [
+        155.25,
+        158.25
+      ],
+      [
+        170.5,
+        177.5
+      ]
+    ],
+    "reservations": 776,
+    "checks": {
+      "whole": {
+        "area_m2": 656.477292,
+        "closest_id": "E02",
+        "min_clearance_m": 0.5665,
+        "nearest_m": {
+          "E02": 0.5665,
+          "B09": 0.662488,
+          "E02_WST15-native-stops": 0.667947,
+          "E02_WST15-native-formation": 0.715556,
+          "PC50:1": 0.842483,
+          "J18": 3.150223,
+          "W6-B24": 4.465414,
+          "X71-056": 4.711799,
+          "W3-10": 4.810382,
+          "ACC-B24": 5.809488,
+          "ACC-B09": 9.991817,
+          "ENV-RT25": 11.182747
+        },
+        "passes": true
+      },
+      "bridge": {
+        "area_m2": 32.545891,
+        "closest_id": "B09",
+        "min_clearance_m": 1.028519,
+        "nearest_m": {
+          "B09": 1.028519,
+          "ACC-B09": 10.039454,
+          "E02_WST15-native-formation": 10.391119,
+          "E02": 12.99148,
+          "W3-10": 13.278519,
+          "E02_WST15-native-stops": 15.432588
+        },
+        "passes": true
+      },
+      "extension": {
+        "area_m2": 62.909169,
+        "closest_id": "E02_WST15-native-stops",
+        "min_clearance_m": 0.667947,
+        "nearest_m": {
+          "E02_WST15-native-stops": 0.667947,
+          "E02_WST15-native-formation": 0.715556,
+          "E02": 1.369553,
+          "J18": 4.400124,
+          "W3-10": 7.223494,
+          "B09": 7.631294,
+          "ENV-RT24": 13.43417,
+          "RT24-actual": 13.52417,
+          "K3-07": 13.694153,
+          "ACC-B09": 14.54102,
+          "RT24-access": 16.616924,
+          "K3-06": 16.77417
+        },
+        "passes": true
+      },
+      "caps": {
+        "area_m2": 3.708025,
+        "closest_id": "E02",
+        "min_clearance_m": 1.376026,
+        "nearest_m": {
+          "E02": 1.376026,
+          "PC50:1": 2.162401,
+          "E02_WST15-native-formation": 3.232184,
+          "J18": 4.4701,
+          "E02_WST15-native-stops": 4.557808,
+          "W3-10": 5.260092,
+          "W6-B24": 5.785414,
+          "X71-056": 6.031805,
+          "ACC-B24": 7.129363,
+          "ENV-RT25": 11.568521,
+          "RT25-actual": 11.658486,
+          "ENV-RT24": 13.47546
+        },
+        "passes": true
+      }
+    },
+    "passes": true
+  },
+  "scope": "Original PC50-side stop exact; new east cap before J18. Separate E02-and-WST15 guard compiled and compared, no route connection or playable default changes. No rider or phone approval."
+}

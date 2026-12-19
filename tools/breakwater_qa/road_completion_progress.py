@@ -30,7 +30,8 @@ def native_clean(data,file):
 
 def pick(data,field):
     val=data
-    for k in field.split("."):val=val[k]
+    for k in field.split("."):
+        val=val[int(k)] if isinstance(val,list) else val[k]
     return val
 
 def report(rows):
@@ -45,7 +46,15 @@ def report(rows):
         native=pick(proof,verdict["object"]) if verdict.get("object") else proof
         native_clean(native,verdict["file"])
         expected=measure(interval)
-        measured=pick(proof,verdict["proof_metres_field"]) if verdict.get("proof_metres_field") else pick(native,verdict["metres_field"])
+        if field := verdict.get("proof_chainage_field"):
+            chainage=pick(proof,field)
+            if chainage != row["new_s_m"]:
+                raise ValueError(f"Road chainage disagrees with native witness: {row}")
+            measured=measure([chainage])
+        elif field := verdict.get("proof_metres_field"):
+            measured=pick(proof,field)
+        else:
+            measured=pick(native,verdict["metres_field"])
         if abs(D(measured)-expected)>D(".0001"):
             raise ValueError(f"Road length disagrees with native witness: {row}")
         body=row["barriers"]

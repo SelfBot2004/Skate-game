@@ -194,6 +194,38 @@
         "file": "docs/breakwater-docks/qa/n02-early-join-native.json",
         "object": "native"
       }
+    },
+    {
+      "road": "E05",
+      "new_s_m": [
+        155.25,
+        158.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e05-east-reach-native.json",
+        "object": "native",
+        "proof_chainage_field": "exact_ogr.new_hard_parts_s_m.0"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e05-east-reach-native.json",
+        "object": "native"
+      }
+    },
+    {
+      "road": "E05",
+      "new_s_m": [
+        170.5,
+        177.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e05-east-reach-native.json",
+        "object": "native",
+        "proof_chainage_field": "exact_ogr.new_hard_parts_s_m.1"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e05-east-reach-native.json",
+        "object": "native"
+      }
     }
   ],
   "junctions": [
