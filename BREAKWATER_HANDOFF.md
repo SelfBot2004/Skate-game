@@ -434,6 +434,43 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
 /usr/bin/python3 tools/breakwater_qa/n08_detour_levels.py --log /tmp/n08-levels.log --verify
 ```
 
+### N08 footway-to-kerb taper (plan and existing-scene heights)
+
+The [taper comparison](docs/breakwater-docks/qa/n08-portal-taper.json) keeps
+the asphalt and kerb lines fixed and preserves the full 1.8 m east walk.
+Where the verge is narrow, the kerb tie and walk tie reuse one edge;
+where wide, each ties independently to existing terrain and leaves
+51.35 m² between them untouched. The first partition had no overlapping
+surface areas but produced 64 triangles with a plan altitude below
+1 mm. Reusing the kerb edge over a short approach at each end removes
+those slivers, with at most 6.45 mm change to the proposed walk alignment.
+
+Against two independent sets of 834 verge probes and identical native
+portal and barrier controls, the revised partition has no area overlap,
+no inverted triangles and a minimum triangle altitude of 1.63 mm.
+The steepest verge triangle is 12.89%; the footway remains under 0.19%
+longitudinally with 1.5% crossfall. It leaves the lamp reserve 0.510 m
+clear, and the walk with its working verge remains 0.828 m from the
+nearest existing cap. These are proposed vertices and existing-terrain
+samples, not emitted native terrain.
+
+The plan also locates the fixed D-N08-02 drain centre **250 mm inside
+the carriageway**, measured inward from the east asphalt edge, not in
+the verge. A flush grate and runoff profile still need their own design
+and tests; do not build a verge grate or take raw ground as the invert.
+Both capped road fixtures remain unchanged. No mileage or access added.
+
+```sh
+/usr/bin/python3 tools/breakwater_qa/n08_portal_taper.py --probes >/tmp/n08-taper-probes.json
+/usr/bin/python3 tools/breakwater_qa/n08_portal_taper.py --snap --probes >/tmp/n08-taper-snap-probes.json
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/n08_detour_native_samples.gd -- /tmp/n08-taper-probes.json >/tmp/n08-taper.log
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/n08_detour_native_samples.gd -- /tmp/n08-taper-snap-probes.json >/tmp/n08-taper-snap.log
+/usr/bin/python3 tools/breakwater_qa/n08_portal_taper.py --snap --log /tmp/n08-taper-snap.log \
+  --reference-log /tmp/n08-taper.log --verify
+```
+
 ### N08 lower south-central link (separate fixture)
 
 **24.50 m** at s17.75–42.25, with 7.0 m asphalt and two 1.8 m footways
