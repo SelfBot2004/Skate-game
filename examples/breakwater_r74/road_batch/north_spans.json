@@ -1,0 +1,60 @@
+{
+  "spans": [
+    {
+      "id": "NorthN01S00300",
+      "road": "N01",
+      "start_m": 3.0,
+      "end_m": 10.25,
+      "section": "dual"
+    },
+    {
+      "id": "NorthN01S19550",
+      "road": "N01",
+      "start_m": 195.5,
+      "end_m": 211.0,
+      "section": "right"
+    },
+    {
+      "id": "NorthN02S01975",
+      "road": "N02",
+      "start_m": 19.75,
+      "end_m": 72.25,
+      "section": "left"
+    },
+    {
+      "id": "NorthN02S20775",
+      "road": "N02",
+      "start_m": 207.75,
+      "end_m": 217.25,
+      "section": "right"
+    },
+    {
+      "id": "NorthN03S03100",
+      "road": "N03",
+      "start_m": 31.0,
+      "end_m": 39.0,
+      "section": "dual"
+    },
+    {
+      "id": "NorthN03S16500",
+      "road": "N03",
+      "start_m": 165.0,
+      "end_m": 192.25,
+      "section": "left"
+    },
+    {
+      "id": "NorthN04S06775",
+      "road": "N04",
+      "start_m": 67.75,
+      "end_m": 73.25,
+      "section": "right"
+    },
+    {
+      "id": "NorthN08S09350",
+      "road": "N08",
+      "start_m": 93.5,
+      "end_m": 119.25,
+      "section": "left"
+    }
+  ]
+}

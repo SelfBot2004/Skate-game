@@ -1,0 +1,315 @@
+{
+  "status": "INDUSTRIAL_PLAN_CLEARANCE_ONLY_ALL_JUNCTIONS_AND_CROSSINGS_HELD",
+  "clearance_m": 0.4,
+  "sample_step_m": 0.05,
+  "plan_and_pass4_guards": 883,
+  "pass4_guards": 32,
+  "surveyed_length_m": {
+    "R401": 462.8,
+    "R402": 46.633
+  },
+  "old_staged_spans": 4,
+  "new_one_owner_proposal_m": {
+    "R401": 72.0,
+    "R402": 13.5
+  },
+  "new_unique_m": 85.5,
+  "j22_preflight": {
+    "status": "HELD_NO_SHARED_PAVEMENT_OR_LEVEL_BLEND",
+    "approaches": {
+      "R401": {
+        "projected_station_m": 108.64827,
+        "centreline_offset_m": 0.00945,
+        "survey_centre_height_m": 0.98581,
+        "nearest_new_formation_station_m": 100.0,
+        "unmeshed_chainage_to_projected_junction_m": 8.64827,
+        "distance_to_8m_junction_disk_m": 0.64834
+      },
+      "R402": {
+        "projected_station_m": 0.0,
+        "centreline_offset_m": 0.0,
+        "survey_centre_height_m": 0.986,
+        "nearest_new_formation_station_m": 18.0,
+        "unmeshed_chainage_to_projected_junction_m": 18.0,
+        "distance_to_8m_junction_disk_m": 9.93447
+      }
+    },
+    "note": "Neither new formation releases J22. Separate shared profile, protected W401/W404 and service-vehicle turning geometry still need design and native tests."
+  },
+  "spans": {
+    "R401SouthDual": {
+      "road": "R401",
+      "hard_m": [
+        13.25,
+        38.75
+      ],
+      "hard_length_m": 25.5,
+      "section": "dual",
+      "formation_m": [
+        12.0,
+        40.0
+      ],
+      "formation_area_m2": 348.791636,
+      "road_width_m": 7.3,
+      "formation_widths_m": {
+        "left": 6.26,
+        "right": 6.26
+      },
+      "nearest_plan_or_prior_m": {
+        "PC39:1": 0.73173,
+        "L4-01": 2.39186,
+        "K5-01": 4.0629,
+        "L-N01-01": 6.49945,
+        "J01": 7.72527,
+        "X71-042": 7.87773
+      },
+      "nearest_applicable_hold_buffer_m": {
+        "PC39:1": 0.73173,
+        "J01": 7.72527,
+        "J22": 51.11166,
+        "PC41:1": 154.94139,
+        "J23": 184.05985,
+        "J25": 275.03857
+      },
+      "nearest_pass4_props_m": {
+        "Pass4Rail/Y41": 115.09594,
+        "Pass4Arrival/B02VisitorWaitingSeat": 143.59613,
+        "Pass4Arrival/B02VisitorWaitingBin": 146.74006,
+        "Pass4Pump/SpareTerminationMast": 199.24857,
+        "Pass4Pump/FeederInspectionMast": 201.42586,
+        "Pass4Pump/IsolatedTestCabinet": 201.65532
+      },
+      "nearest_new_batch_strip_m": {
+        "R401SouthMid": 11.37394
+      }
+    },
+    "R401SouthMid": {
+      "road": "R401",
+      "hard_m": [
+        60.0,
+        70.5
+      ],
+      "hard_length_m": 10.5,
+      "section": "left",
+      "formation_m": [
+        58.75,
+        71.75
+      ],
+      "formation_area_m2": 139.946648,
+      "road_width_m": 7.3,
+      "formation_widths_m": {
+        "left": 6.26,
+        "right": 4.4799999999999995
+      },
+      "nearest_plan_or_prior_m": {
+        "K5-02": 0.4673,
+        "PC39:1": 0.71151,
+        "P74": 1.1583,
+        "K5-01": 3.80153,
+        "P74-D": 4.77011,
+        "R74-link:WT5-01": 5.81364
+      },
+      "nearest_applicable_hold_buffer_m": {
+        "PC39:1": 0.71151,
+        "J22": 28.2515,
+        "J01": 42.0138,
+        "PC41:1": 132.71854,
+        "J23": 162.14352,
+        "J25": 253.13941
+      },
+      "nearest_pass4_props_m": {
+        "Pass4Rail/Y41": 87.40309,
+        "Pass4Pump/SpareTerminationMast": 172.96986,
+        "Pass4Pump/FeederInspectionMast": 174.97668,
+        "Pass4Pump/IsolatedTestCabinet": 175.33444,
+        "Pass4Arrival/B02VisitorWaitingSeat": 175.76836,
+        "Pass4Arrival/B02VisitorWaitingBin": 179.00116
+      },
+      "nearest_new_batch_strip_m": {
+        "R401SouthDual": 11.37394
+      }
+    },
+    "R401J22Approach": {
+      "road": "R401",
+      "hard_m": [
+        89.25,
+        98.75
+      ],
+      "hard_length_m": 9.5,
+      "section": "left",
+      "formation_m": [
+        88.0,
+        100.0
+      ],
+      "formation_area_m2": 128.884811,
+      "road_width_m": 7.3,
+      "formation_widths_m": {
+        "left": 6.26,
+        "right": 4.4799999999999995
+      },
+      "nearest_plan_or_prior_m": {
+        "J22": 0.64834,
+        "K5-02": 0.82218,
+        "W401": 1.04138,
+        "W404": 1.04138,
+        "L4-02": 1.06534,
+        "P74": 1.71731
+      },
+      "nearest_applicable_hold_buffer_m": {
+        "J22": 0.64834,
+        "PC39:1": 28.68638,
+        "J01": 58.76776,
+        "PC41:1": 104.89022,
+        "J23": 134.65815,
+        "J25": 225.48231
+      },
+      "nearest_pass4_props_m": {
+        "Pass4Rail/Y41": 76.47332,
+        "Pass4Pump/SpareTerminationMast": 146.40583,
+        "Pass4Pump/FeederInspectionMast": 148.6689,
+        "Pass4Pump/IsolatedTestCabinet": 148.82993,
+        "Pass4Arrival/B02VisitorWaitingSeat": 181.94944,
+        "Pass4Arrival/B02VisitorWaitingBin": 185.20835
+      },
+      "nearest_new_batch_strip_m": {
+        "R402Middle": 13.61409
+      }
+    },
+    "R401J23North": {
+      "road": "R401",
+      "hard_m": [
+        255.75,
+        268.25
+      ],
+      "hard_length_m": 12.5,
+      "section": "left",
+      "formation_m": [
+        254.5,
+        269.5
+      ],
+      "formation_area_m2": 161.099373,
+      "road_width_m": 7.3,
+      "formation_widths_m": {
+        "left": 6.26,
+        "right": 4.4799999999999995
+      },
+      "nearest_plan_or_prior_m": {
+        "W402": 0.46373,
+        "staged:R401:3": 0.49989,
+        "J23": 3.60869,
+        "L4-07": 7.83261,
+        "R403": 7.92833,
+        "K5-04": 8.28937
+      },
+      "nearest_applicable_hold_buffer_m": {
+        "J23": 3.60869,
+        "PC41:1": 36.5154,
+        "J25": 56.17752,
+        "PC46:1": 98.10096,
+        "J24": 105.14686,
+        "J10": 136.97794
+      },
+      "nearest_pass4_props_m": {
+        "Pass4Pump/SpareTerminationMast": 70.33396,
+        "Pass4Pump/IsolatedTestCabinet": 71.45599,
+        "Pass4Pump/FeederInspectionMast": 73.79275,
+        "Pass4Rail/Y41": 104.61318,
+        "Pass4MarineRepair/HauledOutInspectionRIB": 119.841,
+        "Pass4MarineRepair/HullBowSolid": 120.73309
+      },
+      "nearest_new_batch_strip_m": {
+        "R401J24North": 119.77933
+      }
+    },
+    "R401J24North": {
+      "road": "R401",
+      "hard_m": [
+        394.0,
+        408.0
+      ],
+      "hard_length_m": 14.0,
+      "section": "left",
+      "formation_m": [
+        392.75,
+        409.25
+      ],
+      "formation_area_m2": 178.419607,
+      "road_width_m": 7.3,
+      "formation_widths_m": {
+        "left": 6.26,
+        "right": 4.4799999999999995
+      },
+      "nearest_plan_or_prior_m": {
+        "staged:R401:4": 0.43356,
+        "W402": 0.59075,
+        "L4-10": 1.13123,
+        "J24": 1.58123,
+        "K7-02": 4.51486,
+        "R404": 6.08281
+      },
+      "nearest_applicable_hold_buffer_m": {
+        "J24": 1.58123,
+        "PC46:1": 10.24648,
+        "J10": 42.35054,
+        "J25": 48.18274,
+        "J23": 138.74841,
+        "PC41:1": 171.68853
+      },
+      "nearest_pass4_props_m": {
+        "Pass4MarineRepair/HauledOutInspectionRIB": 77.27697,
+        "Pass4MarineRepair/HullBowSolid": 77.8342,
+        "Pass4MarineRepair/WorkbenchTop": 78.7253,
+        "Pass4MarineRepair/WorkbenchLeg1": 78.82365,
+        "Pass4MarineRepair/MaintenanceToolChest": 79.39972,
+        "Pass4MarineRepair/ToolChestSolid": 79.44959
+      },
+      "nearest_new_batch_strip_m": {
+        "R401J23North": 119.77933
+      }
+    },
+    "R402Middle": {
+      "road": "R402",
+      "hard_m": [
+        19.25,
+        32.75
+      ],
+      "hard_length_m": 13.5,
+      "section": "left",
+      "formation_m": [
+        18.0,
+        34.0
+      ],
+      "formation_area_m2": 170.743642,
+      "road_width_m": 7.0,
+      "formation_widths_m": {
+        "left": 6.109999999999999,
+        "right": 4.33
+      },
+      "nearest_plan_or_prior_m": {
+        "PC40:1": 0.96043,
+        "W401": 1.73286,
+        "PC36:1": 3.99141,
+        "R74-link:WT5-02": 4.70867,
+        "K5-02": 4.89769,
+        "ENV-WT5-02": 5.5947
+      },
+      "nearest_applicable_hold_buffer_m": {
+        "PC40:1": 0.96043,
+        "PC36:1": 3.99141,
+        "J22": 9.93447
+      },
+      "nearest_pass4_props_m": {
+        "Pass4Rail/Y41": 45.7853,
+        "Pass4Pump/SpareTerminationMast": 117.71272,
+        "Pass4Pump/FeederInspectionMast": 119.65432,
+        "Pass4Pump/IsolatedTestCabinet": 120.05721,
+        "Pass4Arrival/B02VisitorWaitingSeat": 208.35601,
+        "Pass4Arrival/B02VisitorWaitingBin": 211.60484
+      },
+      "nearest_new_batch_strip_m": {
+        "R401J22Approach": 13.61409
+      }
+    }
+  },
+  "limitations": "Plan/cap footprint clearance including 1.25m feathers, Pass4 bounds and old staged reservations; not native collider, rider, junction, crossing, highway, drainage or device approval."
+}

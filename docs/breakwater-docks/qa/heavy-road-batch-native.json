@@ -1,0 +1,359 @@
+{
+  "assertions": 16666,
+  "carriageway_columns": 4490,
+  "edge_support_columns": 612,
+  "errors": [],
+  "failure_count": 0,
+  "failure_groups": {},
+  "formation_profile_tolerance_mm": 8.0,
+  "max_profile_delta_mm": 0.114679050445543,
+  "max_protected_floor_drift_mm": 0.0057220458984375,
+  "native_claimed_metres": 584.75,
+  "protected_floor_columns": 10257,
+  "replaced_road_probe_columns": 2015,
+  "retained_baseline_shapes": 897,
+  "scope": "opt-in closed prototype; not stock or device acceptance",
+  "spans": {
+    "ConnectorN12S01675": {
+      "from_m": 16.75,
+      "max_profile_delta_mm": 0.114679050445543,
+      "paving_collision_shapes": 8,
+      "road": "N12",
+      "sampled_carriageway_columns": 175,
+      "span_m": 22.75,
+      "to_m": 39.5,
+      "width_m": 6.0
+    },
+    "ConnectorN12S04625": {
+      "from_m": 46.25,
+      "max_profile_delta_mm": 0.0760850429534776,
+      "paving_collision_shapes": 8,
+      "road": "N12",
+      "sampled_carriageway_columns": 130,
+      "span_m": 16.75,
+      "to_m": 63.0,
+      "width_m": 6.0
+    },
+    "E01Middle": {
+      "from_m": 96.5,
+      "max_profile_delta_mm": 0.0725085639953771,
+      "paving_collision_shapes": 8,
+      "road": "E01",
+      "sampled_carriageway_columns": 335,
+      "span_m": 43.75,
+      "to_m": 140.25,
+      "width_m": 7.3
+    },
+    "E02Lower": {
+      "from_m": 10.0,
+      "max_profile_delta_mm": 0.0725095367431483,
+      "paving_collision_shapes": 8,
+      "road": "E02",
+      "sampled_carriageway_columns": 55,
+      "span_m": 7.0,
+      "to_m": 17.0,
+      "width_m": 7.3
+    },
+    "E02Upper": {
+      "from_m": 22.25,
+      "max_profile_delta_mm": 0.0572199726104894,
+      "paving_collision_shapes": 8,
+      "road": "E02",
+      "sampled_carriageway_columns": 65,
+      "span_m": 8.75,
+      "to_m": 31.0,
+      "width_m": 7.3
+    },
+    "E03Outer": {
+      "from_m": 234.25,
+      "max_profile_delta_mm": 0.00762295722961381,
+      "paving_collision_shapes": 8,
+      "road": "E03",
+      "sampled_carriageway_columns": 150,
+      "span_m": 19.25,
+      "to_m": 253.5,
+      "width_m": 7.0
+    },
+    "E04Lower": {
+      "from_m": 20.5,
+      "max_profile_delta_mm": 0.0511708736419744,
+      "paving_collision_shapes": 8,
+      "road": "E04",
+      "sampled_carriageway_columns": 160,
+      "span_m": 20.75,
+      "to_m": 41.25,
+      "width_m": 6.0
+    },
+    "E04Upper": {
+      "from_m": 76.5,
+      "max_profile_delta_mm": 0.00629917979239752,
+      "paving_collision_shapes": 8,
+      "road": "E04",
+      "sampled_carriageway_columns": 125,
+      "span_m": 16.25,
+      "to_m": 92.75,
+      "width_m": 6.0
+    },
+    "E05Outer": {
+      "from_m": 158.25,
+      "max_profile_delta_mm": 0.0461404323577885,
+      "paving_collision_shapes": 8,
+      "road": "E05",
+      "sampled_carriageway_columns": 95,
+      "span_m": 12.25,
+      "to_m": 170.5,
+      "width_m": 7.0
+    },
+    "N05CampusMidApproach": {
+      "from_m": 92.25,
+      "max_profile_delta_mm": 0.00599231719966564,
+      "paving_collision_shapes": 8,
+      "road": "N05",
+      "sampled_carriageway_columns": 65,
+      "span_m": 8.75,
+      "to_m": 101.0,
+      "width_m": 5.5
+    },
+    "N05CampusSouthEdge": {
+      "from_m": 10.0,
+      "max_profile_delta_mm": 0.00462141036983166,
+      "paving_collision_shapes": 8,
+      "road": "N05",
+      "sampled_carriageway_columns": 95,
+      "span_m": 12.25,
+      "to_m": 22.25,
+      "width_m": 5.5
+    },
+    "N05CampusVerge": {
+      "from_m": 121.25,
+      "max_profile_delta_mm": 0.00604782104496326,
+      "paving_collision_shapes": 8,
+      "road": "N05",
+      "sampled_carriageway_columns": 135,
+      "span_m": 17.75,
+      "to_m": 139.0,
+      "width_m": 5.5
+    },
+    "N05ShedApproach": {
+      "from_m": 169.0,
+      "max_profile_delta_mm": 0.0043233871459547,
+      "paving_collision_shapes": 8,
+      "road": "N05",
+      "sampled_carriageway_columns": 60,
+      "span_m": 8.0,
+      "to_m": 177.0,
+      "width_m": 5.5
+    },
+    "N05StoresApproach": {
+      "from_m": 148.0,
+      "max_profile_delta_mm": 0.0113361358642372,
+      "paving_collision_shapes": 8,
+      "road": "N05",
+      "sampled_carriageway_columns": 75,
+      "span_m": 10.0,
+      "to_m": 158.0,
+      "width_m": 5.5
+    },
+    "N06ServiceBeforeJ14": {
+      "from_m": 81.75,
+      "max_profile_delta_mm": 0.00622882843015482,
+      "paving_collision_shapes": 8,
+      "road": "N06",
+      "sampled_carriageway_columns": 65,
+      "span_m": 8.5,
+      "to_m": 90.25,
+      "width_m": 7.0
+    },
+    "N06ServiceBeyondJ14": {
+      "from_m": 110.5,
+      "max_profile_delta_mm": 0.00438737869257189,
+      "paving_collision_shapes": 8,
+      "road": "N06",
+      "sampled_carriageway_columns": 50,
+      "span_m": 6.5,
+      "to_m": 117.0,
+      "width_m": 7.0
+    },
+    "N07StoreLaneWest": {
+      "from_m": 16.25,
+      "max_profile_delta_mm": 0.00685424804691692,
+      "paving_collision_shapes": 8,
+      "road": "N07",
+      "sampled_carriageway_columns": 430,
+      "span_m": 55.75,
+      "to_m": 72.0,
+      "width_m": 6.0
+    },
+    "N07TransitShedReturn": {
+      "from_m": 78.25,
+      "max_profile_delta_mm": 0.0308042526244723,
+      "paving_collision_shapes": 8,
+      "road": "N07",
+      "sampled_carriageway_columns": 180,
+      "span_m": 23.25,
+      "to_m": 101.5,
+      "width_m": 6.0
+    },
+    "NorthN01S00300": {
+      "from_m": 3.0,
+      "max_profile_delta_mm": 0.00670600891117257,
+      "paving_collision_shapes": 8,
+      "road": "N01",
+      "sampled_carriageway_columns": 55,
+      "span_m": 7.25,
+      "to_m": 10.25,
+      "width_m": 7.3
+    },
+    "NorthN01S19550": {
+      "from_m": 195.5,
+      "max_profile_delta_mm": 0.0492627525329192,
+      "paving_collision_shapes": 8,
+      "road": "N01",
+      "sampled_carriageway_columns": 120,
+      "span_m": 15.5,
+      "to_m": 211.0,
+      "width_m": 7.3
+    },
+    "NorthN02S01975": {
+      "from_m": 19.75,
+      "max_profile_delta_mm": 0.0511104965209563,
+      "paving_collision_shapes": 8,
+      "road": "N02",
+      "sampled_carriageway_columns": 405,
+      "span_m": 52.5,
+      "to_m": 72.25,
+      "width_m": 7.3
+    },
+    "NorthN02S20775": {
+      "from_m": 207.75,
+      "max_profile_delta_mm": 0.00873256683348034,
+      "paving_collision_shapes": 8,
+      "road": "N02",
+      "sampled_carriageway_columns": 75,
+      "span_m": 9.5,
+      "to_m": 217.25,
+      "width_m": 7.3
+    },
+    "NorthN03S03100": {
+      "from_m": 31.0,
+      "max_profile_delta_mm": 0.0283415222167571,
+      "paving_collision_shapes": 8,
+      "road": "N03",
+      "sampled_carriageway_columns": 60,
+      "span_m": 8.0,
+      "to_m": 39.0,
+      "width_m": 7.3
+    },
+    "NorthN03S16500": {
+      "from_m": 165.0,
+      "max_profile_delta_mm": 0.103085746765097,
+      "paving_collision_shapes": 8,
+      "road": "N03",
+      "sampled_carriageway_columns": 210,
+      "span_m": 27.25,
+      "to_m": 192.25,
+      "width_m": 7.3
+    },
+    "NorthN04S06775": {
+      "from_m": 67.75,
+      "max_profile_delta_mm": 0.00775706768035844,
+      "paving_collision_shapes": 8,
+      "road": "N04",
+      "sampled_carriageway_columns": 40,
+      "span_m": 5.5,
+      "to_m": 73.25,
+      "width_m": 7.0
+    },
+    "NorthN08S09350": {
+      "from_m": 93.5,
+      "max_profile_delta_mm": 0.00515580177307129,
+      "paving_collision_shapes": 8,
+      "road": "N08",
+      "sampled_carriageway_columns": 200,
+      "span_m": 25.75,
+      "to_m": 119.25,
+      "width_m": 7.0
+    },
+    "R401J22Approach": {
+      "from_m": 89.25,
+      "max_profile_delta_mm": 0.00519132614140716,
+      "paving_collision_shapes": 8,
+      "road": "R401",
+      "sampled_carriageway_columns": 75,
+      "span_m": 9.5,
+      "to_m": 98.75,
+      "width_m": 7.3
+    },
+    "R401J23North": {
+      "from_m": 255.75,
+      "max_profile_delta_mm": 0.00536441802978516,
+      "paving_collision_shapes": 8,
+      "road": "R401",
+      "sampled_carriageway_columns": 95,
+      "span_m": 12.5,
+      "to_m": 268.25,
+      "width_m": 7.3
+    },
+    "R401J24North": {
+      "from_m": 394.0,
+      "max_profile_delta_mm": 0.101297607421835,
+      "paving_collision_shapes": 8,
+      "road": "R401",
+      "sampled_carriageway_columns": 105,
+      "span_m": 14.0,
+      "to_m": 408.0,
+      "width_m": 7.3
+    },
+    "R401SouthDual": {
+      "from_m": 13.25,
+      "max_profile_delta_mm": 0.104873886108359,
+      "paving_collision_shapes": 8,
+      "road": "R401",
+      "sampled_carriageway_columns": 195,
+      "span_m": 25.5,
+      "to_m": 38.75,
+      "width_m": 7.3
+    },
+    "R401SouthMid": {
+      "from_m": 60.0,
+      "max_profile_delta_mm": 0.0141916275024911,
+      "paving_collision_shapes": 8,
+      "road": "R401",
+      "sampled_carriageway_columns": 80,
+      "span_m": 10.5,
+      "to_m": 70.5,
+      "width_m": 7.3
+    },
+    "R402Middle": {
+      "from_m": 19.25,
+      "max_profile_delta_mm": 0.0577335357665465,
+      "paving_collision_shapes": 8,
+      "road": "R402",
+      "sampled_carriageway_columns": 105,
+      "span_m": 13.5,
+      "to_m": 32.75,
+      "width_m": 7.0
+    },
+    "R403IndustryMiddle": {
+      "from_m": 10.0,
+      "max_profile_delta_mm": 0.0211293601989349,
+      "paving_collision_shapes": 8,
+      "road": "R403",
+      "sampled_carriageway_columns": 150,
+      "span_m": 19.75,
+      "to_m": 29.75,
+      "width_m": 7.3
+    },
+    "R405RepairTerraceApproach": {
+      "from_m": 57.75,
+      "max_profile_delta_mm": 0.00445899963374963,
+      "paving_collision_shapes": 8,
+      "road": "R405",
+      "sampled_carriageway_columns": 75,
+      "span_m": 10.0,
+      "to_m": 67.75,
+      "width_m": 6.0
+    }
+  },
+  "terrain_rejections": []
+}

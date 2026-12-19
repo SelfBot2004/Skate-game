@@ -1,0 +1,121 @@
+{
+    "caps_verified": 22,
+    "checks": 3683,
+    "errors": [],
+    "hard_length_m": 180.5,
+    "hard_rays": 1820,
+    "max_ray_delta_m": 1.31896591186731e-05,
+    "overhead_cap_rays": 87,
+    "rows": [
+        {
+            "from_m": 10.0,
+            "id": "N05CampusSouthEdge",
+            "max_ray_delta_m": 3.80039215097661e-07,
+            "native_asphalt_rays": 125,
+            "road": "N05",
+            "section": "right",
+            "to_m": 22.25,
+            "width_m": 5.5
+        },
+        {
+            "from_m": 92.25,
+            "id": "N05CampusMidApproach",
+            "max_ray_delta_m": 1.61657333375143e-06,
+            "native_asphalt_rays": 90,
+            "road": "N05",
+            "section": "left",
+            "to_m": 101.0,
+            "width_m": 5.5
+        },
+        {
+            "from_m": 121.25,
+            "id": "N05CampusVerge",
+            "max_ray_delta_m": 4.39643859873051e-07,
+            "native_asphalt_rays": 180,
+            "road": "N05",
+            "section": "maintenance",
+            "to_m": 139.0,
+            "width_m": 5.5
+        },
+        {
+            "from_m": 148.0,
+            "id": "N05StoresApproach",
+            "max_ray_delta_m": 1.03936195373633e-05,
+            "native_asphalt_rays": 100,
+            "road": "N05",
+            "section": "left",
+            "to_m": 158.0,
+            "width_m": 5.5
+        },
+        {
+            "from_m": 169.0,
+            "id": "N05ShedApproach",
+            "max_ray_delta_m": 3.80039215097661e-07,
+            "native_asphalt_rays": 80,
+            "road": "N05",
+            "section": "left",
+            "to_m": 177.0,
+            "width_m": 5.5
+        },
+        {
+            "from_m": 81.75,
+            "id": "N06ServiceBeforeJ14",
+            "max_ray_delta_m": 3.15952300988798e-07,
+            "native_asphalt_rays": 85,
+            "road": "N06",
+            "section": "left",
+            "to_m": 90.25,
+            "width_m": 7.0
+        },
+        {
+            "from_m": 110.5,
+            "id": "N06ServiceBeyondJ14",
+            "max_ray_delta_m": 9.11998748742704e-07,
+            "native_asphalt_rays": 65,
+            "road": "N06",
+            "section": "maintenance",
+            "to_m": 117.0,
+            "width_m": 7.0
+        },
+        {
+            "from_m": 16.25,
+            "id": "N07StoreLaneWest",
+            "max_ray_delta_m": 4.06274795528017e-06,
+            "native_asphalt_rays": 560,
+            "road": "N07",
+            "section": "maintenance",
+            "to_m": 72.0,
+            "width_m": 6.0
+        },
+        {
+            "from_m": 78.25,
+            "id": "N07TransitShedReturn",
+            "max_ray_delta_m": 1.11364364624444e-05,
+            "native_asphalt_rays": 235,
+            "road": "N07",
+            "section": "left",
+            "to_m": 101.5,
+            "width_m": 6.0
+        },
+        {
+            "from_m": 10.0,
+            "id": "R403IndustryMiddle",
+            "max_ray_delta_m": 1.31896591186731e-05,
+            "native_asphalt_rays": 200,
+            "road": "R403",
+            "section": "left",
+            "to_m": 29.75,
+            "width_m": 7.3
+        },
+        {
+            "from_m": 57.75,
+            "id": "R405RepairTerraceApproach",
+            "max_ray_delta_m": 4.18281555170097e-07,
+            "native_asphalt_rays": 100,
+            "road": "R405",
+            "section": "dual",
+            "to_m": 67.75,
+            "width_m": 6.0
+        }
+    ]
+}

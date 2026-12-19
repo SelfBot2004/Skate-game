@@ -105,6 +105,13 @@ adds Y41 rail freight, B02/B09 waiting pockets, B26 inspection equipment,
 Y44 marine repair and a closed H01 quarterpipe trial, plus a separate
 N05 service-verge preview. The published game and route holds are unchanged.
 
+## Heavy surveyed road batch
+
+The [heavy road preview](docs/breakwater-docks/qa/HEAVY_ROAD_BATCH.md)
+adds a separate opt-in district fixture with native pavement and closed
+ends. It preserves the default game and holds, and is not another
+claim against the older staged-road ledger.
+
 ## Continue here
 
 1. Stage only source-valid road sections against the ledger and surveyed reserves. R401 Central and E03 Central now have independent capped fixtures; neither is an accepted connection.

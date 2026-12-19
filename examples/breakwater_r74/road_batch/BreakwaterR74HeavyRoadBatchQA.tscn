@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadePass4QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/road_batch/multi_road_batch_terrain.gd" id="2"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch/RoadBatchHolds.tscn" id="3"]
+
+[node name="BreakwaterR74HeavyRoadBatchQA" instance=ExtResource("1")]
+metadata/status = "OPT_IN_CAPPED_ROAD_BATCH_NO_JUNCTIONS_OPEN"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="RoadBatchHolds" parent="." instance=ExtResource("3")]

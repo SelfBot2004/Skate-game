@@ -1,0 +1,10 @@
+{
+  "spans": [
+    {"id":"R401SouthDual","road":"R401","start_m":13.25,"end_m":38.75,"section":"dual"},
+    {"id":"R401SouthMid","road":"R401","start_m":60.0,"end_m":70.5,"section":"left"},
+    {"id":"R401J22Approach","road":"R401","start_m":89.25,"end_m":98.75,"section":"left"},
+    {"id":"R401J23North","road":"R401","start_m":255.75,"end_m":268.25,"section":"left"},
+    {"id":"R401J24North","road":"R401","start_m":394.0,"end_m":408.0,"section":"left"},
+    {"id":"R402Middle","road":"R402","start_m":19.25,"end_m":32.75,"section":"left"}
+  ]
+}

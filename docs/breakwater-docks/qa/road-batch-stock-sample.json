@@ -1,0 +1,461 @@
+{
+    "exact_guard_stops": 4,
+    "floor_flags": 10,
+    "held_trials": 4,
+    "issues": [
+        "R401SouthDual coast lower s 3.32 side +0.00 [\"unexpected independently measured native floor losses\"]",
+        "R401SouthDual coast higher s 3.32 side +0.00 [\"unexpected independently measured native floor losses\"]",
+        "NorthN02S01975 held lower s 2.24 side +0.00 [\"unexpected independently measured native floor losses\"]",
+        "NorthN02S01975 coast lower s 3.32 side +0.00 [\"unexpected independently measured native floor losses\"]"
+    ],
+    "span_count": 2,
+    "spans": [
+        {
+            "id": "R401SouthDual",
+            "trials": [
+                {
+                    "all_tires_over_5mm": 0,
+                    "cross_track_m": 0.0187730547040701,
+                    "end_s": 13.7392091751099,
+                    "errors": [],
+                    "exact_guard": true,
+                    "floor_losses": 0,
+                    "goal_reached": true,
+                    "guard_contact": true,
+                    "guard_tick": 108,
+                    "kind": "held",
+                    "last_xyz": [
+                        -350.533508300781,
+                        1.3152107000351,
+                        -78.3676681518555
+                    ],
+                    "loss_trace": [],
+                    "name": "held lower s 2.24 side +0.00",
+                    "off_body": [],
+                    "pass": true,
+                    "passed_target_m": 5.51079082489014,
+                    "peak_mps": 2.23813104629517,
+                    "side_contacts": [
+                        "R401SouthDualStartHold"
+                    ],
+                    "speed_at_brake_mps": -1.0,
+                    "start_s": 17.75,
+                    "stop_margin_m": 0.489209175109863,
+                    "stopped": true,
+                    "wheel_ray_misses": 0,
+                    "wheel_samples": 28,
+                    "worst_nearest_tire_mm": 1.53885083273053
+                },
+                {
+                    "all_tires_over_5mm": 0,
+                    "cross_track_m": 0.0956113561987877,
+                    "end_s": 22.2583904266357,
+                    "errors": [
+                        "unexpected independently measured native floor losses"
+                    ],
+                    "floor_losses": 1,
+                    "goal_reached": true,
+                    "guard_contact": false,
+                    "guard_tick": -1,
+                    "kind": "coast",
+                    "last_xyz": [
+                        -358.901397705078,
+                        1.32140052318573,
+                        -79.6624984741211
+                    ],
+                    "loss_trace": [
+                        {
+                            "capsule_sweep": {
+                                "floor": "R401SouthDualCarriageway",
+                                "normal_y": 0.999949872493744,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.937500037252903
+                            },
+                            "side": -3.814697265625e-05,
+                            "station": 25.1951236724854,
+                            "support": "R401SouthDualCarriageway",
+                            "tick": 56,
+                            "xyz": [
+                                -361.716003417969,
+                                1.32399070262909,
+                                -79.3306045532227
+                            ]
+                        }
+                    ],
+                    "name": "coast lower s 3.32 side +0.00",
+                    "off_body": [],
+                    "pass": false,
+                    "passed_target_m": 0.0366095733642595,
+                    "peak_mps": 3.31803107261658,
+                    "side_contacts": [],
+                    "speed_at_brake_mps": -1.0,
+                    "start_s": 28.295,
+                    "stop_margin_m": 9.00839042663574,
+                    "stopped": false,
+                    "wheel_ray_misses": 0,
+                    "wheel_samples": 28,
+                    "worst_nearest_tire_mm": 2.54259095527232
+                },
+                {
+                    "all_tires_over_5mm": 0,
+                    "cross_track_m": 0.000554011727217585,
+                    "end_s": 38.2600250244141,
+                    "errors": [],
+                    "exact_guard": true,
+                    "floor_losses": 0,
+                    "goal_reached": true,
+                    "guard_contact": true,
+                    "guard_tick": 108,
+                    "kind": "held",
+                    "last_xyz": [
+                        -373.804534912109,
+                        1.32659518718719,
+                        -74.3529052734375
+                    ],
+                    "loss_trace": [],
+                    "name": "held higher s 2.24 side +0.00",
+                    "off_body": [],
+                    "pass": true,
+                    "passed_target_m": 5.51002502441406,
+                    "peak_mps": 2.23796796798706,
+                    "side_contacts": [
+                        "R401SouthDualEndHold"
+                    ],
+                    "speed_at_brake_mps": -1.0,
+                    "start_s": 34.25,
+                    "stop_margin_m": 0.489974975585938,
+                    "stopped": true,
+                    "wheel_ray_misses": 0,
+                    "wheel_samples": 28,
+                    "worst_nearest_tire_mm": 1.89946999307722
+                },
+                {
+                    "all_tires_over_5mm": 0,
+                    "cross_track_m": 0.142535284161568,
+                    "end_s": 29.7564067840576,
+                    "errors": [
+                        "unexpected independently measured native floor losses"
+                    ],
+                    "floor_losses": 6,
+                    "goal_reached": true,
+                    "guard_contact": false,
+                    "guard_tick": -1,
+                    "kind": "coast",
+                    "last_xyz": [
+                        -365.965637207031,
+                        1.32409012317657,
+                        -77.6513214111328
+                    ],
+                    "loss_trace": [
+                        {
+                            "capsule_sweep": {
+                                "floor": "R401SouthDualCarriageway",
+                                "normal_y": 0.999949753284454,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.855468737427145
+                            },
+                            "side": 0.00678531173616648,
+                            "station": 24.0494747161865,
+                            "support": "R401SouthDualCarriageway",
+                            "tick": 5,
+                            "xyz": [
+                                -360.628540039062,
+                                1.32335305213928,
+                                -79.5153427124023
+                            ]
+                        },
+                        {
+                            "capsule_sweep": {
+                                "floor": "R401SouthDualCarriageway",
+                                "normal_y": 0.999949634075165,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.843750021886081
+                            },
+                            "side": 0.00851162802428007,
+                            "station": 24.1641082763672,
+                            "support": "R401SouthDualCarriageway",
+                            "tick": 7,
+                            "xyz": [
+                                -360.738342285156,
+                                1.32338726520538,
+                                -79.5061264038086
+                            ]
+                        },
+                        {
+                            "capsule_sweep": {
+                                "floor": "R401SouthDualCarriageway",
+                                "normal_y": 0.999949991703033,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.855468737427145
+                            },
+                            "side": 0.0427626743912697,
+                            "station": 25.0131015777588,
+                            "support": "R401SouthDualCarriageway",
+                            "tick": 22,
+                            "xyz": [
+                                -361.552673339844,
+                                1.32358205318451,
+                                -79.4083404541016
+                            ]
+                        },
+                        {
+                            "capsule_sweep": {
+                                "floor": "R401SouthDualCarriageway",
+                                "normal_y": 0.999949932098389,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.878906284924597
+                            },
+                            "side": 0.0961392372846603,
+                            "station": 26.0493011474609,
+                            "support": "R401SouthDualCarriageway",
+                            "tick": 41,
+                            "xyz": [
+                                -362.546997070312,
+                                1.32325339317322,
+                                -79.1840896606445
+                            ]
+                        },
+                        {
+                            "capsule_sweep": {
+                                "floor": "R401SouthDualCarriageway",
+                                "normal_y": 0.999949991703033,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.949218752793968
+                            },
+                            "side": 0.129130661487579,
+                            "station": 26.8859100341797,
+                            "support": "R401SouthDualCarriageway",
+                            "tick": 57,
+                            "xyz": [
+                                -363.343078613281,
+                                1.32305097579956,
+                                -78.9105072021484
+                            ]
+                        },
+                        {
+                            "capsule_sweep": {
+                                "floor": "R401SouthDualCarriageway",
+                                "normal_y": 0.999949991703033,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.843750021886081
+                            },
+                            "side": 0.133668795228004,
+                            "station": 27.0413284301758,
+                            "support": "R401SouthDualCarriageway",
+                            "tick": 60,
+                            "xyz": [
+                                -363.488342285156,
+                                1.32304906845093,
+                                -78.8524703979492
+                            ]
+                        }
+                    ],
+                    "name": "coast higher s 3.32 side +0.00",
+                    "off_body": [],
+                    "pass": false,
+                    "passed_target_m": 0.0514067840576189,
+                    "peak_mps": 3.31788754463196,
+                    "side_contacts": [],
+                    "speed_at_brake_mps": -1.0,
+                    "start_s": 23.705,
+                    "stop_margin_m": 8.99359321594238,
+                    "stopped": false,
+                    "wheel_ray_misses": 0,
+                    "wheel_samples": 29,
+                    "worst_nearest_tire_mm": 2.03902693465352
+                }
+            ]
+        },
+        {
+            "id": "NorthN02S01975",
+            "trials": [
+                {
+                    "all_tires_over_5mm": 0,
+                    "cross_track_m": 0.0324124731123447,
+                    "end_s": 20.2407684326172,
+                    "errors": [
+                        "unexpected independently measured native floor losses"
+                    ],
+                    "exact_guard": true,
+                    "floor_losses": 2,
+                    "goal_reached": true,
+                    "guard_contact": true,
+                    "guard_tick": 108,
+                    "kind": "held",
+                    "last_xyz": [
+                        -287.981903076172,
+                        1.20341193675995,
+                        149.994506835938
+                    ],
+                    "loss_trace": [
+                        {
+                            "capsule_sweep": {
+                                "floor": "NorthN02S01975Carriageway",
+                                "normal_y": 0.999949395656586,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.855468737427145
+                            },
+                            "side": 0.00333483959548175,
+                            "station": 23.9512596130371,
+                            "support": "NorthN02S01975Carriageway",
+                            "tick": 7,
+                            "xyz": [
+                                -284.306335449219,
+                                1.19920682907104,
+                                150.572799682617
+                            ]
+                        },
+                        {
+                            "capsule_sweep": {
+                                "floor": "NorthN02S01975Carriageway",
+                                "normal_y": 0.999949276447296,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.843750021886081
+                            },
+                            "side": 0.0185434408485889,
+                            "station": 22.9899616241455,
+                            "support": "NorthN02S01975Carriageway",
+                            "tick": 33,
+                            "xyz": [
+                                -285.259613037109,
+                                1.20019781589508,
+                                150.453414916992
+                            ]
+                        }
+                    ],
+                    "name": "held lower s 2.24 side +0.00",
+                    "off_body": [],
+                    "pass": false,
+                    "passed_target_m": 5.50923156738281,
+                    "peak_mps": 2.23780083656311,
+                    "side_contacts": [
+                        "NorthN02S01975StartHold"
+                    ],
+                    "speed_at_brake_mps": -1.0,
+                    "start_s": 24.25,
+                    "stop_margin_m": 0.490768432617188,
+                    "stopped": true,
+                    "wheel_ray_misses": 0,
+                    "wheel_samples": 28,
+                    "worst_nearest_tire_mm": 2.44512013159692
+                },
+                {
+                    "all_tires_over_5mm": 0,
+                    "cross_track_m": 0.000251654390012845,
+                    "end_s": 44.7073707580566,
+                    "errors": [
+                        "unexpected independently measured native floor losses"
+                    ],
+                    "floor_losses": 1,
+                    "goal_reached": true,
+                    "guard_contact": false,
+                    "guard_tick": -1,
+                    "kind": "coast",
+                    "last_xyz": [
+                        -263.925933837891,
+                        1.1782374382019,
+                        147.585327148438
+                    ],
+                    "loss_trace": [
+                        {
+                            "capsule_sweep": {
+                                "floor": "NorthN02S01975Carriageway",
+                                "normal_y": 0.999949514865875,
+                                "sweep_mm": 3.0,
+                                "travel_mm": 0.855468737427145
+                            },
+                            "side": 0.000200698035769165,
+                            "station": 44.9639472961426,
+                            "support": "NorthN02S01975Carriageway",
+                            "tick": 107,
+                            "xyz": [
+                                -263.67431640625,
+                                1.17798805236816,
+                                147.535263061523
+                            ]
+                        }
+                    ],
+                    "name": "coast lower s 3.32 side +0.00",
+                    "off_body": [],
+                    "pass": false,
+                    "passed_target_m": 0.0176292419433537,
+                    "peak_mps": 3.31783652305603,
+                    "side_contacts": [],
+                    "speed_at_brake_mps": -1.0,
+                    "start_s": 50.725,
+                    "stop_margin_m": 24.9573707580566,
+                    "stopped": false,
+                    "wheel_ray_misses": 0,
+                    "wheel_samples": 29,
+                    "worst_nearest_tire_mm": 1.91337091382593
+                },
+                {
+                    "all_tires_over_5mm": 0,
+                    "cross_track_m": 0.0111270472407341,
+                    "end_s": 71.7411193847656,
+                    "errors": [],
+                    "exact_guard": true,
+                    "floor_losses": 0,
+                    "goal_reached": true,
+                    "guard_contact": true,
+                    "guard_tick": 108,
+                    "kind": "held",
+                    "last_xyz": [
+                        -237.248992919922,
+                        1.14439392089844,
+                        143.797637939453
+                    ],
+                    "loss_trace": [],
+                    "name": "held higher s 2.24 side +0.00",
+                    "off_body": [],
+                    "pass": true,
+                    "passed_target_m": 5.49111938476562,
+                    "peak_mps": 2.23822927474976,
+                    "side_contacts": [
+                        "NorthN02S01975EndHold"
+                    ],
+                    "speed_at_brake_mps": -1.0,
+                    "start_s": 67.75,
+                    "stop_margin_m": 0.508880615234375,
+                    "stopped": true,
+                    "wheel_ray_misses": 0,
+                    "wheel_samples": 28,
+                    "worst_nearest_tire_mm": 2.02279863879085
+                },
+                {
+                    "all_tires_over_5mm": 0,
+                    "cross_track_m": 0.00035622002906166,
+                    "end_s": 47.279972076416,
+                    "errors": [],
+                    "floor_losses": 0,
+                    "goal_reached": true,
+                    "guard_contact": false,
+                    "guard_tick": -1,
+                    "kind": "coast",
+                    "last_xyz": [
+                        -261.403350830078,
+                        1.17520678043365,
+                        147.080657958984
+                    ],
+                    "loss_trace": [],
+                    "name": "coast higher s 3.32 side +0.00",
+                    "off_body": [],
+                    "pass": true,
+                    "passed_target_m": 0.00497207641601705,
+                    "peak_mps": 3.31816387176514,
+                    "side_contacts": [],
+                    "speed_at_brake_mps": -1.0,
+                    "start_s": 41.275,
+                    "stop_margin_m": 24.970027923584,
+                    "stopped": false,
+                    "wheel_ray_misses": 0,
+                    "wheel_samples": 28,
+                    "worst_nearest_tire_mm": 2.37837806344032
+                }
+            ]
+        }
+    ],
+    "stock_controller": true,
+    "strict_pass": 4,
+    "trial_count": 8
+}

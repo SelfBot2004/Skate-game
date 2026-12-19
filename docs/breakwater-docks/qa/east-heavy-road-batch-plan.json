@@ -1,0 +1,353 @@
+{
+  "status": "PLAN_FOOTPRINT_ONLY_ALL_ROUTES_HELD",
+  "normal_direction": "+ offset is geometrical left in plan convention",
+  "prior_native_owner_count": 7,
+  "prior_native_cap_count": 34,
+  "prior_native_asset_mesh_count": 670,
+  "uses_exact_opt_in_e02": true,
+  "total_hard_surveyed_m": 128.0,
+  "passed_hard_surveyed_m": 128.0,
+  "spans": [
+    {
+      "id": "E01Middle",
+      "road": "E01",
+      "hard_s_m": [
+        96.5,
+        140.25
+      ],
+      "formation_s_m": [
+        95.25,
+        141.5
+      ],
+      "new_hard_m": 43.75,
+      "section": "left",
+      "asphalt_m": 7.3,
+      "footway_m": 1.8,
+      "formation_width_m": 10.74,
+      "formed_m2": 491.760012,
+      "screened": 1575,
+      "clearance_m": 0.418921,
+      "closest_formation": {
+        "K3-04": 0.418921,
+        "ACC-B17": 1.136779,
+        "W6-B17": 1.137053,
+        "W6-B20": 2.114168,
+        "ACC-B20": 2.609485
+      },
+      "closest_caps": {
+        "K3-04": 0.422467,
+        "ACC-B17": 2.857332,
+        "W6-B17": 2.857695,
+        "W6-B20": 3.464177,
+        "ACC-B20": 3.959483
+      },
+      "nearest_prior_or_peer_formation_station_m": 11.5,
+      "registered_station_overlaps": [],
+      "prior_intervals_excluded": [
+        [
+          19,
+          49.4,
+          "published"
+        ],
+        [
+          154.25,
+          170.25,
+          "published"
+        ]
+      ],
+      "pass_clearance": true
+    },
+    {
+      "id": "E02Lower",
+      "road": "E02",
+      "hard_s_m": [
+        10.0,
+        17.0
+      ],
+      "formation_s_m": [
+        8.75,
+        18.25
+      ],
+      "new_hard_m": 7.0,
+      "section": "right",
+      "asphalt_m": 7.3,
+      "footway_m": 1.8,
+      "formation_width_m": 10.739999999999998,
+      "formed_m2": 102.62988,
+      "screened": 1575,
+      "clearance_m": 0.534946,
+      "closest_formation": {
+        "peer:E02Upper:cut": 0.534946,
+        "J16": 0.750035,
+        "peer:E02Upper:caps": 1.190724,
+        "E04": 4.216111,
+        "E01": 5.103248
+      },
+      "closest_caps": {
+        "peer:E02Upper:cut": 1.539037,
+        "J16": 2.100006,
+        "peer:E02Upper:caps": 2.134878,
+        "E04": 5.521911,
+        "WST12": 6.357725
+      },
+      "nearest_prior_or_peer_formation_station_m": 2.75,
+      "registered_station_overlaps": [],
+      "prior_intervals_excluded": [
+        [
+          52,
+          79,
+          "published"
+        ],
+        [
+          96,
+          145,
+          "published"
+        ],
+        [
+          52.0,
+          145.0,
+          "WST15 opt-in join; entire hard preview excluded"
+        ]
+      ],
+      "pass_clearance": true
+    },
+    {
+      "id": "E02Upper",
+      "road": "E02",
+      "hard_s_m": [
+        22.25,
+        31.0
+      ],
+      "formation_s_m": [
+        21.0,
+        32.25
+      ],
+      "new_hard_m": 8.75,
+      "section": "right",
+      "asphalt_m": 7.3,
+      "footway_m": 1.8,
+      "formation_width_m": 10.739999999999998,
+      "formed_m2": 122.260441,
+      "screened": 1575,
+      "clearance_m": 0.534946,
+      "closest_formation": {
+        "peer:E02Lower:cut": 0.534946,
+        "J17": 0.812921,
+        "peer:E02Lower:caps": 1.539037,
+        "W6-B22": 3.095453,
+        "E03": 5.314107
+      },
+      "closest_caps": {
+        "peer:E02Lower:cut": 1.190724,
+        "peer:E02Lower:caps": 2.134878,
+        "J17": 2.162676,
+        "W6-B22": 3.632287,
+        "E03": 6.663852
+      },
+      "nearest_prior_or_peer_formation_station_m": 2.75,
+      "registered_station_overlaps": [],
+      "prior_intervals_excluded": [
+        [
+          52,
+          79,
+          "published"
+        ],
+        [
+          96,
+          145,
+          "published"
+        ],
+        [
+          52.0,
+          145.0,
+          "WST15 opt-in join; entire hard preview excluded"
+        ]
+      ],
+      "pass_clearance": true
+    },
+    {
+      "id": "E03Outer",
+      "road": "E03",
+      "hard_s_m": [
+        234.25,
+        253.5
+      ],
+      "formation_s_m": [
+        233.0,
+        254.75
+      ],
+      "new_hard_m": 19.25,
+      "section": "right",
+      "asphalt_m": 7.0,
+      "footway_m": 1.8,
+      "formation_width_m": 10.44,
+      "formed_m2": 226.854386,
+      "screened": 1575,
+      "clearance_m": 0.830987,
+      "closest_formation": {
+        "prior:_e02_cuts": 0.830987,
+        "opt-in:E02-WST15-formation": 0.83099,
+        "W6-B21": 0.943527,
+        "opt-in:E02-WST15-caps": 1.278215,
+        "prior:E02ClosedRoadHolds:E02SouthOuterHold": 1.278215
+      },
+      "closest_caps": {
+        "opt-in:E02-WST15-caps": 1.885364,
+        "prior:E02ClosedRoadHolds:E02SouthOuterHold": 1.885364,
+        "prior:_e02_cuts": 1.921701,
+        "opt-in:E02-WST15-formation": 1.921702,
+        "W6-B21": 2.296751
+      },
+      "nearest_prior_or_peer_formation_station_m": 8.5,
+      "registered_station_overlaps": [],
+      "prior_intervals_excluded": [
+        [
+          28,
+          69.75,
+          "published"
+        ],
+        [
+          89.5,
+          123.25,
+          "published"
+        ],
+        [
+          140.25,
+          176.5,
+          "published"
+        ],
+        [
+          198.75,
+          223.25,
+          "published"
+        ]
+      ],
+      "pass_clearance": true
+    },
+    {
+      "id": "E04Lower",
+      "road": "E04",
+      "hard_s_m": [
+        20.5,
+        41.25
+      ],
+      "formation_s_m": [
+        19.25,
+        42.5
+      ],
+      "new_hard_m": 20.75,
+      "section": "left",
+      "asphalt_m": 6.0,
+      "footway_m": 1.8,
+      "formation_width_m": 9.44,
+      "formed_m2": 218.265383,
+      "screened": 1575,
+      "clearance_m": 0.672228,
+      "closest_formation": {
+        "P71": 0.672228,
+        "W6-B18": 1.332579,
+        "ACC-B18": 1.644685,
+        "K3-04": 1.679134,
+        "P71-D": 5.750046
+      },
+      "closest_caps": {
+        "P71": 1.951197,
+        "K3-04": 2.441477,
+        "W6-B18": 2.794645,
+        "ACC-B18": 3.084254,
+        "P71-01": 6.714221
+      },
+      "nearest_prior_or_peer_formation_station_m": 32.75,
+      "registered_station_overlaps": [],
+      "prior_intervals_excluded": [],
+      "pass_clearance": true
+    },
+    {
+      "id": "E04Upper",
+      "road": "E04",
+      "hard_s_m": [
+        76.5,
+        92.75
+      ],
+      "formation_s_m": [
+        75.25,
+        94.0
+      ],
+      "new_hard_m": 16.25,
+      "section": "left",
+      "asphalt_m": 6.0,
+      "footway_m": 1.8,
+      "formation_width_m": 9.44,
+      "formed_m2": 176.57513,
+      "screened": 1575,
+      "clearance_m": 0.546817,
+      "closest_formation": {
+        "K3-05": 0.546817,
+        "W6-B22": 5.282466,
+        "CV11-assembly-access": 7.125364,
+        "ENV-CV11": 7.824706,
+        "CV11-assembly": 7.914621
+      },
+      "closest_caps": {
+        "K3-05": 0.556249,
+        "W6-B22": 6.62955,
+        "CV11-assembly-access": 8.475449,
+        "ENV-CV11": 9.17479,
+        "CV11-assembly": 9.264705
+      },
+      "nearest_prior_or_peer_formation_station_m": 32.75,
+      "registered_station_overlaps": [],
+      "prior_intervals_excluded": [],
+      "pass_clearance": true
+    },
+    {
+      "id": "E05Outer",
+      "road": "E05",
+      "hard_s_m": [
+        158.25,
+        170.5
+      ],
+      "formation_s_m": [
+        157.0,
+        171.75
+      ],
+      "new_hard_m": 12.25,
+      "section": "right",
+      "asphalt_m": 7.0,
+      "footway_m": 1.8,
+      "formation_width_m": 10.44,
+      "formed_m2": 155.382059,
+      "screened": 1575,
+      "clearance_m": 0.6625,
+      "closest_formation": {
+        "B09": 0.6625,
+        "opt-in:E02-WST15-formation": 0.728023,
+        "prior:_e02_cuts": 0.728023,
+        "opt-in:E02-WST15-caps": 1.120366,
+        "prior:E02ClosedRoadHolds:E02NorthOuterHold": 1.120366
+      },
+      "closest_caps": {
+        "B09": 1.536071,
+        "opt-in:E02-WST15-formation": 1.571059,
+        "prior:_e02_cuts": 1.571059,
+        "opt-in:E02-WST15-caps": 2.470257,
+        "prior:E02ClosedRoadHolds:E02NorthOuterHold": 2.470257
+      },
+      "nearest_prior_or_peer_formation_station_m": 0.5,
+      "registered_station_overlaps": [],
+      "prior_intervals_excluded": [
+        [
+          12.25,
+          27.75,
+          "published"
+        ],
+        [
+          122,
+          155.25,
+          "published"
+        ]
+      ],
+      "pass_clearance": true
+    }
+  ]
+}

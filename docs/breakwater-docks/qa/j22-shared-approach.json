@@ -1,0 +1,890 @@
+{
+  "at_registered_junction": [
+    -385,
+    -10
+  ],
+  "branch_crossing_chainages_m": {
+    "PC36": 7.097,
+    "PC40": 10.138
+  },
+  "crossing_separation_m": 3.041,
+  "grade_probe": {
+    "caveat": "Grade probe only: smoothstep ordinates use an R401 edge witness and R402 survey crown, not authored junction floor or accessible crossing kerbs.",
+    "flat_centre_pin_plane": {
+      "grade_pct": 0.0783,
+      "max_portal_errors_mm": {
+        "carriageway": 72.94799,
+        "kerb_footway": 82.57522
+      }
+    },
+    "retained_spine_branch_edge_blend": [
+      {
+        "edge_chainage_m": 4.03093,
+        "r402_offset_m": -3.5,
+        "transitions": [
+          {
+            "blend_m": 4.0,
+            "sampled_max_longitudinal_pct": 0.35971,
+            "settles_before_pc36": false,
+            "settles_before_pc40": true
+          },
+          {
+            "blend_m": 8.0,
+            "sampled_max_longitudinal_pct": 0.22453,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          },
+          {
+            "blend_m": 12.0,
+            "sampled_max_longitudinal_pct": 0.18249,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          }
+        ],
+        "unblended_seam_step_mm": 7.43001
+      },
+      {
+        "edge_chainage_m": 3.84715,
+        "r402_offset_m": -1.75,
+        "transitions": [
+          {
+            "blend_m": 4.0,
+            "sampled_max_longitudinal_pct": 1.63661,
+            "settles_before_pc36": false,
+            "settles_before_pc40": true
+          },
+          {
+            "blend_m": 8.0,
+            "sampled_max_longitudinal_pct": 0.85763,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          },
+          {
+            "blend_m": 12.0,
+            "sampled_max_longitudinal_pct": 0.59395,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          }
+        ],
+        "unblended_seam_step_mm": 41.61576
+      },
+      {
+        "edge_chainage_m": 3.66336,
+        "r402_offset_m": 0.0,
+        "transitions": [
+          {
+            "blend_m": 4.0,
+            "sampled_max_longitudinal_pct": 2.82122,
+            "settles_before_pc36": false,
+            "settles_before_pc40": true
+          },
+          {
+            "blend_m": 8.0,
+            "sampled_max_longitudinal_pct": 1.44914,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          },
+          {
+            "blend_m": 12.0,
+            "sampled_max_longitudinal_pct": 0.9922,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          }
+        ],
+        "unblended_seam_step_mm": 73.21846
+      },
+      {
+        "edge_chainage_m": 3.47958,
+        "r402_offset_m": 1.75,
+        "transitions": [
+          {
+            "blend_m": 4.0,
+            "sampled_max_longitudinal_pct": 1.55561,
+            "settles_before_pc36": false,
+            "settles_before_pc40": true
+          },
+          {
+            "blend_m": 8.0,
+            "sampled_max_longitudinal_pct": 0.81723,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          },
+          {
+            "blend_m": 12.0,
+            "sampled_max_longitudinal_pct": 0.58538,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          }
+        ],
+        "unblended_seam_step_mm": 39.4526
+      },
+      {
+        "edge_chainage_m": 3.2958,
+        "r402_offset_m": 3.5,
+        "transitions": [
+          {
+            "blend_m": 4.0,
+            "sampled_max_longitudinal_pct": 0.20932,
+            "settles_before_pc36": false,
+            "settles_before_pc40": true
+          },
+          {
+            "blend_m": 8.0,
+            "sampled_max_longitudinal_pct": 0.15254,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          },
+          {
+            "blend_m": 12.0,
+            "sampled_max_longitudinal_pct": 0.13612,
+            "settles_before_pc36": false,
+            "settles_before_pc40": false
+          }
+        ],
+        "unblended_seam_step_mm": 3.28674
+      }
+    ]
+  },
+  "limits": "Virtual centreline turns and plan/crossfall calculations, no built swept paths, independent lane turns, protective timing, law/standards approval or native runtime changes. Every J22 portal stays closed.",
+  "portal_chords": [
+    {
+      "arms": [
+        "south",
+        "north"
+      ],
+      "chord_grade_pct": 0.045,
+      "chord_m": 24.99898,
+      "level_gap_mm": 11.25
+    },
+    {
+      "arms": [
+        "south",
+        "west"
+      ],
+      "chord_grade_pct": 0.02999,
+      "chord_m": 22.67395,
+      "level_gap_mm": 6.8
+    },
+    {
+      "arms": [
+        "north",
+        "west"
+      ],
+      "chord_grade_pct": 0.07828,
+      "chord_m": 23.05686,
+      "level_gap_mm": 18.05
+    }
+  ],
+  "projected": {
+    "R401": {
+      "plan_projection_offset_m": 0.009454,
+      "s_m": 108.64827388,
+      "y_m": 0.985811
+    },
+    "R402": {
+      "plan_projection_offset_m": 0.0,
+      "s_m": 0.0,
+      "y_m": 0.986
+    }
+  },
+  "r401_only_options": [
+    {
+      "formation_area_m2": 312.990218,
+      "hard_gap_m": 25.0,
+      "intersection_m2": {
+        "K5-02": 0.0,
+        "PC36": 83.455945,
+        "PC40": 29.185471,
+        "W404": 6.994311
+      },
+      "nearest_m": {
+        "K5-02": 1.4358,
+        "L4-03": 3.400894,
+        "PC36": 0.0,
+        "PC40": 0.0,
+        "W401": 0.0,
+        "W404": 0.0,
+        "X71-039": 0.0,
+        "X71-043": 2.980623
+      },
+      "reserved_junction_overlap_m2": 177.311484,
+      "section": "dual"
+    },
+    {
+      "formation_area_m2": 268.581332,
+      "hard_gap_m": 25.0,
+      "intersection_m2": {
+        "K5-02": 0.0,
+        "PC36": 83.455945,
+        "PC40": 29.185471,
+        "W404": 6.994311
+      },
+      "nearest_m": {
+        "K5-02": 1.4358,
+        "L4-03": 5.180894,
+        "PC36": 0.0,
+        "PC40": 0.0,
+        "W401": 0.0,
+        "W404": 0.0,
+        "X71-039": 0.0,
+        "X71-043": 2.980623
+      },
+      "reserved_junction_overlap_m2": 156.451143,
+      "section": "left"
+    },
+    {
+      "formation_area_m2": 268.401885,
+      "hard_gap_m": 25.0,
+      "intersection_m2": {
+        "K5-02": 0.0,
+        "PC36": 50.51136,
+        "PC40": 3.995374,
+        "W404": 0.0
+      },
+      "nearest_m": {
+        "K5-02": 3.212885,
+        "L4-03": 3.400894,
+        "PC36": 0.0,
+        "PC40": 0.0,
+        "W401": 0.917,
+        "W404": 0.917,
+        "X71-039": 1.735404,
+        "X71-043": 4.760623
+      },
+      "reserved_junction_overlap_m2": 156.273712,
+      "section": "right"
+    }
+  ],
+  "shared_6m_crossing_buffer_overlap_m2": 140.800656,
+  "status": "HOLD_J22_PC36_PC40_AS_ONE_DESIGN_NO_NEW_ASPHALT",
+  "surveyed_portals": {
+    "north": {
+      "inward_xz": [
+        -0.06657993088258315,
+        -0.9977810946313176
+      ],
+      "road": "R401",
+      "s_m": 123.75,
+      "status": "existing southern end of R401LongClosed",
+      "xz": [
+        -383.9951796875,
+        5.06775
+      ],
+      "y_centre_m": 0.9795
+    },
+    "south": {
+      "inward_xz": [
+        0.05721129029230448,
+        0.9983620927614838
+      ],
+      "road": "R401",
+      "s_m": 98.75,
+      "status": "proposed industrial batch",
+      "xz": [
+        -385.564453125,
+        -19.8819296875
+      ],
+      "y_centre_m": 0.99075
+    },
+    "west": {
+      "inward_xz": [
+        0.9589189607045591,
+        -0.2836801487613968
+      ],
+      "road": "R402",
+      "s_m": 19.25,
+      "status": "proposed industrial batch",
+      "xz": [
+        -403.90832443749997,
+        -6.554868
+      ],
+      "y_centre_m": 0.99755
+    }
+  },
+  "t_options": [
+    {
+      "formation_m2": 474.085263,
+      "margins": {
+        "K5-02": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 44.602309,
+          "paving_overlap_m2": 25.549604
+        },
+        "PC36": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 167.865392,
+          "paving_overlap_m2": 103.875311
+        },
+        "PC40": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 151.604857,
+          "paving_overlap_m2": 87.031881
+        },
+        "W401": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 7.084386,
+          "paving_overlap_m2": 0.0
+        },
+        "W404": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 32.202135,
+          "paving_overlap_m2": 18.249717
+        }
+      },
+      "paving_m2": 293.443858,
+      "radius_m": 0.0,
+      "turns": [
+        {
+          "arms": [
+            "south",
+            "west"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2210
+        },
+        {
+          "arms": [
+            "south",
+            "west"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 8.591264
+          },
+          "proxy": "rigid_freight",
+          "samples": 2174
+        },
+        {
+          "arms": [
+            "west",
+            "south"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2210
+        },
+        {
+          "arms": [
+            "west",
+            "south"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 7.353775
+          },
+          "proxy": "rigid_freight",
+          "samples": 2174
+        },
+        {
+          "arms": [
+            "north",
+            "west"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2565
+        },
+        {
+          "arms": [
+            "north",
+            "west"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 8.099392
+          },
+          "proxy": "rigid_freight",
+          "samples": 2458
+        },
+        {
+          "arms": [
+            "west",
+            "north"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2565
+        },
+        {
+          "arms": [
+            "west",
+            "north"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 7.353775
+          },
+          "proxy": "rigid_freight",
+          "samples": 2458
+        }
+      ]
+    },
+    {
+      "formation_m2": 473.989421,
+      "margins": {
+        "K5-02": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 44.602309,
+          "paving_overlap_m2": 25.549604
+        },
+        "PC36": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 167.795369,
+          "paving_overlap_m2": 105.76717
+        },
+        "PC40": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 151.548784,
+          "paving_overlap_m2": 87.6852
+        },
+        "W401": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 7.084386,
+          "paving_overlap_m2": 0.0
+        },
+        "W404": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 32.165855,
+          "paving_overlap_m2": 18.250007
+        }
+      },
+      "paving_m2": 295.335717,
+      "radius_m": 2.0,
+      "turns": [
+        {
+          "arms": [
+            "south",
+            "west"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2210
+        },
+        {
+          "arms": [
+            "south",
+            "west"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 8.591264
+          },
+          "proxy": "rigid_freight",
+          "samples": 2174
+        },
+        {
+          "arms": [
+            "west",
+            "south"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2210
+        },
+        {
+          "arms": [
+            "west",
+            "south"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 7.353775
+          },
+          "proxy": "rigid_freight",
+          "samples": 2174
+        },
+        {
+          "arms": [
+            "north",
+            "west"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2565
+        },
+        {
+          "arms": [
+            "north",
+            "west"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 8.099392
+          },
+          "proxy": "rigid_freight",
+          "samples": 2458
+        },
+        {
+          "arms": [
+            "west",
+            "north"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2565
+        },
+        {
+          "arms": [
+            "west",
+            "north"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 7.353775
+          },
+          "proxy": "rigid_freight",
+          "samples": 2458
+        }
+      ]
+    },
+    {
+      "formation_m2": 475.006732,
+      "margins": {
+        "K5-02": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 44.602309,
+          "paving_overlap_m2": 25.549636
+        },
+        "PC36": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 168.78686,
+          "paving_overlap_m2": 111.594768
+        },
+        "PC40": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 152.478233,
+          "paving_overlap_m2": 91.229717
+        },
+        "W401": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 7.312224,
+          "paving_overlap_m2": 0.0
+        },
+        "W404": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 33.11293,
+          "paving_overlap_m2": 19.068759
+        }
+      },
+      "paving_m2": 301.202798,
+      "radius_m": 4.0,
+      "turns": [
+        {
+          "arms": [
+            "south",
+            "west"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2210
+        },
+        {
+          "arms": [
+            "south",
+            "west"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 8.591264
+          },
+          "proxy": "rigid_freight",
+          "samples": 2174
+        },
+        {
+          "arms": [
+            "west",
+            "south"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2210
+        },
+        {
+          "arms": [
+            "west",
+            "south"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 7.353775
+          },
+          "proxy": "rigid_freight",
+          "samples": 2174
+        },
+        {
+          "arms": [
+            "north",
+            "west"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2565
+        },
+        {
+          "arms": [
+            "north",
+            "west"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 8.099392
+          },
+          "proxy": "rigid_freight",
+          "samples": 2458
+        },
+        {
+          "arms": [
+            "west",
+            "north"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2565
+        },
+        {
+          "arms": [
+            "west",
+            "north"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 7.353775
+          },
+          "proxy": "rigid_freight",
+          "samples": 2458
+        }
+      ]
+    },
+    {
+      "formation_m2": 479.553593,
+      "margins": {
+        "K5-02": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 44.916966,
+          "paving_overlap_m2": 25.982535
+        },
+        "PC36": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 173.300844,
+          "paving_overlap_m2": 120.94589
+        },
+        "PC40": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 156.528285,
+          "paving_overlap_m2": 97.74337
+        },
+        "W401": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 8.090582,
+          "paving_overlap_m2": 0.0
+        },
+        "W404": {
+          "formation_clearance_m": 0.0,
+          "formation_overlap_m2": 36.856929,
+          "paving_overlap_m2": 22.103794
+        }
+      },
+      "paving_m2": 310.70451,
+      "radius_m": 6.0,
+      "turns": [
+        {
+          "arms": [
+            "south",
+            "west"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2210
+        },
+        {
+          "arms": [
+            "south",
+            "west"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 8.591264
+          },
+          "proxy": "rigid_freight",
+          "samples": 2174
+        },
+        {
+          "arms": [
+            "west",
+            "south"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2210
+        },
+        {
+          "arms": [
+            "west",
+            "south"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 7.353775
+          },
+          "proxy": "rigid_freight",
+          "samples": 2174
+        },
+        {
+          "arms": [
+            "north",
+            "west"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2565
+        },
+        {
+          "arms": [
+            "north",
+            "west"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 8.099392
+          },
+          "proxy": "rigid_freight",
+          "samples": 2458
+        },
+        {
+          "arms": [
+            "west",
+            "north"
+          ],
+          "fits_paving": true,
+          "max_outside_paving_m2": 0.0,
+          "max_path_intrusion_m2": {
+            "K5-02": 8.655984,
+            "W404": 6.182846
+          },
+          "proxy": "service_van",
+          "samples": 2565
+        },
+        {
+          "arms": [
+            "west",
+            "north"
+          ],
+          "fits_paving": false,
+          "max_outside_paving_m2": 0.373792,
+          "max_path_intrusion_m2": {
+            "K5-02": 10.295286,
+            "W404": 7.353775
+          },
+          "proxy": "rigid_freight",
+          "samples": 2458
+        }
+      ]
+    }
+  ]
+}

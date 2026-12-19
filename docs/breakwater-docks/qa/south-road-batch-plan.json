@@ -1,0 +1,323 @@
+{
+  "status": "VALIDATED_PLAN_ONLY_NO_OPENING",
+  "new_hard_length_m": 180.5,
+  "formation_bounds_validated": 11,
+  "source_feature_count": 851,
+  "minimum_clearance_m": 0.4,
+  "rows": [
+    {
+      "id": "N05CampusSouthEdge",
+      "road": "N05",
+      "start_m": 10.0,
+      "end_m": 22.25,
+      "section": "right",
+      "length_m": 12.25,
+      "width_m": 5.5,
+      "formation_m2": 131.865,
+      "formation_m": [
+        8.75,
+        23.5
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "LB01",
+          "clearance_m": 0.7
+        },
+        {
+          "id": "J02",
+          "clearance_m": 0.75
+        },
+        {
+          "id": "L-N05-01",
+          "clearance_m": 1.02
+        }
+      ]
+    },
+    {
+      "id": "N05CampusMidApproach",
+      "road": "N05",
+      "start_m": 92.25,
+      "end_m": 101.0,
+      "section": "left",
+      "length_m": 8.75,
+      "width_m": 5.5,
+      "formation_m2": 100.6029,
+      "formation_m": [
+        91.0,
+        102.25
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "PC48:1",
+          "clearance_m": 0.798192
+        },
+        {
+          "id": "J13",
+          "clearance_m": 0.887858
+        },
+        {
+          "id": "W6-P04",
+          "clearance_m": 1.575441
+        }
+      ]
+    },
+    {
+      "id": "N05CampusVerge",
+      "road": "N05",
+      "start_m": 121.25,
+      "end_m": 139.0,
+      "section": "maintenance",
+      "length_m": 17.75,
+      "width_m": 5.5,
+      "formation_m2": 144.9918,
+      "formation_m": [
+        120.0,
+        140.25
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "J13",
+          "clearance_m": 0.863258
+        },
+        {
+          "id": "W6-B03",
+          "clearance_m": 0.92488
+        },
+        {
+          "id": "ACC-B03",
+          "clearance_m": 0.925451
+        }
+      ]
+    },
+    {
+      "id": "N05StoresApproach",
+      "road": "N05",
+      "start_m": 148.0,
+      "end_m": 158.0,
+      "section": "left",
+      "length_m": 10.0,
+      "width_m": 5.5,
+      "formation_m2": 111.2814,
+      "formation_m": [
+        146.75,
+        159.25
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "W6-B03",
+          "clearance_m": 0.418389
+        },
+        {
+          "id": "W6-B04",
+          "clearance_m": 1.023727
+        },
+        {
+          "id": "ACC-B04",
+          "clearance_m": 1.02462
+        }
+      ]
+    },
+    {
+      "id": "N05ShedApproach",
+      "road": "N05",
+      "start_m": 169.0,
+      "end_m": 177.0,
+      "section": "left",
+      "length_m": 8.0,
+      "width_m": 5.5,
+      "formation_m2": 93.8702,
+      "formation_m": [
+        167.75,
+        178.25
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "W6-B04",
+          "clearance_m": 0.438171
+        },
+        {
+          "id": "J11",
+          "clearance_m": 1.108643
+        },
+        {
+          "id": "PROP04",
+          "clearance_m": 1.665297
+        }
+      ]
+    },
+    {
+      "id": "N06ServiceBeforeJ14",
+      "road": "N06",
+      "start_m": 81.75,
+      "end_m": 90.25,
+      "section": "left",
+      "length_m": 8.5,
+      "width_m": 7.0,
+      "formation_m2": 114.8391,
+      "formation_m": [
+        80.5,
+        91.5
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "K3-13",
+          "clearance_m": 0.592075
+        },
+        {
+          "id": "J14",
+          "clearance_m": 0.805096
+        },
+        {
+          "id": "N02",
+          "clearance_m": 1.326276
+        }
+      ]
+    },
+    {
+      "id": "N06ServiceBeyondJ14",
+      "road": "N06",
+      "start_m": 110.5,
+      "end_m": 117.0,
+      "section": "maintenance",
+      "length_m": 6.5,
+      "width_m": 7.0,
+      "formation_m2": 77.9438,
+      "formation_m": [
+        109.25,
+        118.25
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "PC13:1",
+          "clearance_m": 0.749859
+        },
+        {
+          "id": "J14",
+          "clearance_m": 0.94993
+        },
+        {
+          "id": "K3-12",
+          "clearance_m": 1.461219
+        }
+      ]
+    },
+    {
+      "id": "N07StoreLaneWest",
+      "road": "N07",
+      "start_m": 16.25,
+      "end_m": 72.0,
+      "section": "maintenance",
+      "length_m": 55.75,
+      "width_m": 6.0,
+      "formation_m2": 446.1839,
+      "formation_m": [
+        15.0,
+        73.25
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "W6-B05",
+          "clearance_m": 0.775165
+        },
+        {
+          "id": "ACC-B05",
+          "clearance_m": 0.890629
+        },
+        {
+          "id": "PC07:1",
+          "clearance_m": 0.999649
+        }
+      ]
+    },
+    {
+      "id": "N07TransitShedReturn",
+      "road": "N07",
+      "start_m": 78.25,
+      "end_m": 101.5,
+      "section": "left",
+      "length_m": 23.25,
+      "width_m": 6.0,
+      "formation_m2": 241.6397,
+      "formation_m": [
+        77.0,
+        102.75
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "W6-B05",
+          "clearance_m": 0.954696
+        },
+        {
+          "id": "ACC-B05",
+          "clearance_m": 1.05646
+        },
+        {
+          "id": "W3-02",
+          "clearance_m": 1.264376
+        }
+      ]
+    },
+    {
+      "id": "R403IndustryMiddle",
+      "road": "R403",
+      "start_m": 10.0,
+      "end_m": 29.75,
+      "section": "left",
+      "length_m": 19.75,
+      "width_m": 7.3,
+      "formation_m2": 239.679,
+      "formation_m": [
+        8.75,
+        31.0
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "J23",
+          "clearance_m": 0.753431
+        },
+        {
+          "id": "PC42:1",
+          "clearance_m": 0.885592
+        },
+        {
+          "id": "K5-03",
+          "clearance_m": 1.281223
+        }
+      ]
+    },
+    {
+      "id": "R405RepairTerraceApproach",
+      "road": "R405",
+      "start_m": 57.75,
+      "end_m": 67.75,
+      "section": "dual",
+      "length_m": 10.0,
+      "width_m": 6.0,
+      "formation_m2": 140.25,
+      "formation_m": [
+        56.5,
+        69.0
+      ],
+      "closest_plan_reserves": [
+        {
+          "id": "K5-06",
+          "clearance_m": 0.58939
+        },
+        {
+          "id": "Y44",
+          "clearance_m": 0.926
+        },
+        {
+          "id": "ENV-WT5-07",
+          "clearance_m": 0.984
+        }
+      ]
+    }
+  ],
+  "unplaced": {
+    "R404": "Combined driveway bend and protected entrance reservations failed the screened full asphalt and shoulders.",
+    "R406": "No matching survey or traffic register ID.",
+    "N05CampusExisting": "s47.75–69.50 excluded as previously staged.",
+    "N06": "Remaining extents behind surveyed crossings, junctions and protected ribbons; both new windows remain isolated."
+  }
+}

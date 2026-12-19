@@ -1,0 +1,41 @@
+{
+  "scope": "isolated native carriageway faces; one interior mesh row split only",
+  "before": {
+    "failed_first": [
+      [
+        30.5,
+        2.37249994277954,
+        0.045
+      ],
+      [
+        30.5,
+        2.37249994277954,
+        0.045
+      ]
+    ],
+    "failures": 2,
+    "max_delta_mm": 0.262534882314508,
+    "rays": 860,
+    "seam_rows": [
+      30.5
+    ],
+    "span_m": [
+      22.25,
+      31.0
+    ]
+  },
+  "after": {
+    "failed_first": [],
+    "failures": 0,
+    "max_delta_mm": 0.262549783475702,
+    "rays": 860,
+    "seam_rows": [
+      30.375,
+      30.625
+    ],
+    "span_m": [
+      22.25,
+      31.0
+    ]
+  }
+}

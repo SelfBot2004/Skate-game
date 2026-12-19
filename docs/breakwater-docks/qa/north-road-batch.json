@@ -1,0 +1,270 @@
+{
+  "state": "PLAN_CLEARANCE_ONLY_CLOSED_ROAD_CANDIDATES",
+  "kept_plan_feature_count": 851,
+  "required_clearance_m": 0.4,
+  "required_coastline_clearance_m": 0.5,
+  "ribbon_count": 8,
+  "total_hard_m": 151.25,
+  "spans": [
+    {
+      "id": "NorthN01S00300",
+      "road": "N01",
+      "hard_s_m": [
+        3.0,
+        10.25
+      ],
+      "formation_s_m": [
+        1.75,
+        11.5
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 2.61,
+      "positive_shoulder_m": 2.61,
+      "length_m": 7.25,
+      "formation_m2": 122.07075,
+      "coastline_clearance_m": 0.69706,
+      "nearest_reserves": [
+        {
+          "id": "W6-GATE",
+          "clearance_m": 0.49903
+        },
+        {
+          "id": "ACC-B01",
+          "clearance_m": 1.64048
+        },
+        {
+          "id": "W6-B01",
+          "clearance_m": 1.64144
+        },
+        {
+          "id": "L-N01-01",
+          "clearance_m": 2.8533
+        }
+      ]
+    },
+    {
+      "id": "NorthN01S19550",
+      "road": "N01",
+      "hard_s_m": [
+        195.5,
+        211.0
+      ],
+      "formation_s_m": [
+        194.25,
+        212.25
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 2.61,
+      "positive_shoulder_m": 0.83,
+      "length_m": 15.5,
+      "formation_m2": 191.84004,
+      "coastline_clearance_m": 169.54001,
+      "nearest_reserves": [
+        {
+          "id": "L-N01-07",
+          "clearance_m": 1.02011
+        }
+      ]
+    },
+    {
+      "id": "NorthN02S01975",
+      "road": "N02",
+      "hard_s_m": [
+        19.75,
+        72.25
+      ],
+      "formation_s_m": [
+        18.5,
+        73.5
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 0.83,
+      "positive_shoulder_m": 2.61,
+      "length_m": 52.5,
+      "formation_m2": 591.51022,
+      "coastline_clearance_m": 193.04102,
+      "nearest_reserves": [
+        {
+          "id": "L-N02-03",
+          "clearance_m": 0.85114
+        },
+        {
+          "id": "L-N02-02",
+          "clearance_m": 1.01648
+        },
+        {
+          "id": "L-N06-03",
+          "clearance_m": 2.60498
+        },
+        {
+          "id": "L-N02-01",
+          "clearance_m": 2.84747
+        }
+      ]
+    },
+    {
+      "id": "NorthN02S20775",
+      "road": "N02",
+      "hard_s_m": [
+        207.75,
+        217.25
+      ],
+      "formation_s_m": [
+        206.5,
+        218.5
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 2.61,
+      "positive_shoulder_m": 0.83,
+      "length_m": 9.5,
+      "formation_m2": 128.88001,
+      "coastline_clearance_m": 55.25525,
+      "nearest_reserves": [
+        {
+          "id": "PC19:1",
+          "clearance_m": 0.494
+        },
+        {
+          "id": "K3-19",
+          "clearance_m": 1.04651
+        },
+        {
+          "id": "W3-05",
+          "clearance_m": 1.54651
+        }
+      ]
+    },
+    {
+      "id": "NorthN03S03100",
+      "road": "N03",
+      "hard_s_m": [
+        31.0,
+        39.0
+      ],
+      "formation_s_m": [
+        29.75,
+        40.25
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 2.61,
+      "positive_shoulder_m": 2.61,
+      "length_m": 8.0,
+      "formation_m2": 130.82171,
+      "coastline_clearance_m": 165.76623,
+      "nearest_reserves": [
+        {
+          "id": "PC11:1",
+          "clearance_m": 0.7499
+        },
+        {
+          "id": "K3-14",
+          "clearance_m": 2.13756
+        },
+        {
+          "id": "L-N03-02",
+          "clearance_m": 3.71174
+        }
+      ]
+    },
+    {
+      "id": "NorthN03S16500",
+      "road": "N03",
+      "hard_s_m": [
+        165.0,
+        192.25
+      ],
+      "formation_s_m": [
+        163.75,
+        193.5
+      ],
+      "width_m": 7.3,
+      "negative_shoulder_m": 0.83,
+      "positive_shoulder_m": 2.61,
+      "length_m": 27.25,
+      "formation_m2": 323.25604,
+      "coastline_clearance_m": 24.72696,
+      "nearest_reserves": [
+        {
+          "id": "PC21:1",
+          "clearance_m": 0.67539
+        },
+        {
+          "id": "L-N03-06",
+          "clearance_m": 1.02183
+        },
+        {
+          "id": "L-N03-07",
+          "clearance_m": 1.42939
+        },
+        {
+          "id": "K3-21",
+          "clearance_m": 2.91259
+        }
+      ]
+    },
+    {
+      "id": "NorthN04S06775",
+      "road": "N04",
+      "hard_s_m": [
+        67.75,
+        73.25
+      ],
+      "formation_s_m": [
+        66.5,
+        74.5
+      ],
+      "width_m": 7.0,
+      "negative_shoulder_m": 2.61,
+      "positive_shoulder_m": 0.83,
+      "length_m": 5.5,
+      "formation_m2": 83.54362,
+      "coastline_clearance_m": 28.27548,
+      "nearest_reserves": [
+        {
+          "id": "L-N04-03",
+          "clearance_m": 1.09242
+        },
+        {
+          "id": "Y05",
+          "clearance_m": 2.27548
+        }
+      ]
+    },
+    {
+      "id": "NorthN08S09350",
+      "road": "N08",
+      "hard_s_m": [
+        93.5,
+        119.25
+      ],
+      "formation_s_m": [
+        92.25,
+        120.5
+      ],
+      "width_m": 7.0,
+      "negative_shoulder_m": 0.83,
+      "positive_shoulder_m": 2.61,
+      "length_m": 25.75,
+      "formation_m2": 294.93,
+      "coastline_clearance_m": 80.514,
+      "nearest_reserves": [
+        {
+          "id": "K3-23",
+          "clearance_m": 0.47866
+        },
+        {
+          "id": "K5-12",
+          "clearance_m": 0.47866
+        },
+        {
+          "id": "W6-B14",
+          "clearance_m": 0.67
+        },
+        {
+          "id": "FL04",
+          "clearance_m": 0.87372
+        }
+      ]
+    }
+  ]
+}

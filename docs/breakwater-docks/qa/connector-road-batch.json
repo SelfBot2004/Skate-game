@@ -1,0 +1,88 @@
+{
+  "state": "PLAN_CLEARANCE_ONLY_CLOSED_ROAD_CANDIDATES",
+  "kept_plan_feature_count": 851,
+  "required_clearance_m": 0.4,
+  "ribbon_count": 2,
+  "pass4_asset_masks": 50,
+  "excluded_two_driveways": {
+    "N10": "Entire 33.75m blocked even for kerbs-only by J12/P01 eastern lot reservation; requires vehicle aisle/parking and junction rework",
+    "N11": "Entire 12.50m blocked even for kerbs-only by J13/P02 visitor parking; requires adjoining aisle redesign"
+  },
+  "total_hard_m": 39.5,
+  "spans": [
+    {
+      "id": "ConnectorN12S01675",
+      "road": "N12",
+      "hard_s_m": [
+        16.75,
+        39.5
+      ],
+      "formation_s_m": [
+        15.5,
+        40.75
+      ],
+      "width_m": 6.0,
+      "negative_shoulder_m": 0.83,
+      "positive_shoulder_m": 2.61,
+      "length_m": 22.75,
+      "nearest_live_pass4": {
+        "id": "Pass4Quarter",
+        "clearance_m": 144.3618
+      },
+      "formation_m2": 230.92901,
+      "nearest_reserves": [
+        {
+          "id": "L-N03-12",
+          "clearance_m": 0.73782
+        },
+        {
+          "id": "W6-B08",
+          "clearance_m": 0.85545
+        },
+        {
+          "id": "ACC-B08",
+          "clearance_m": 1.0667
+        },
+        {
+          "id": "L-N08-06",
+          "clearance_m": 2.19715
+        }
+      ]
+    },
+    {
+      "id": "ConnectorN12S04625",
+      "road": "N12",
+      "hard_s_m": [
+        46.25,
+        63.0
+      ],
+      "formation_s_m": [
+        45.0,
+        64.25
+      ],
+      "width_m": 6.0,
+      "negative_shoulder_m": 2.61,
+      "positive_shoulder_m": 0.83,
+      "length_m": 16.75,
+      "nearest_live_pass4": {
+        "id": "Pass4Quarter",
+        "clearance_m": 163.97896
+      },
+      "formation_m2": 184.3606,
+      "nearest_reserves": [
+        {
+          "id": "N03",
+          "clearance_m": 0.58793
+        },
+        {
+          "id": "W6-B08",
+          "clearance_m": 0.78924
+        },
+        {
+          "id": "ACC-B08",
+          "clearance_m": 1.28651
+        }
+      ]
+    }
+  ]
+}
