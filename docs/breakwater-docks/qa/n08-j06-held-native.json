@@ -1,0 +1,168 @@
+{
+  "independent_native_plan": {
+    "status": "ALTERNATE_HELD_DOCK_ROAD_ONLY_J06_J15_PC15_UNBUILT",
+    "total_hard_s_m": [
+      13.75,
+      72.25
+    ],
+    "additional_hard_s_m": [
+      13.75,
+      17.75
+    ],
+    "added_m": 4.0,
+    "formation_s_m": [
+      12.5,
+      73.5
+    ],
+    "registered_chainage_clearance_before_formation_m": 0.071,
+    "planned_cluster_clearance_m": {
+      "J06": 4.073763,
+      "J15": 4.729845,
+      "PC15:1": 16.200924
+    },
+    "planned_nearest_m": {
+      "L-N08-02": 0.7,
+      "L-N08-03": 0.854,
+      "L-N08-01": 1.015493,
+      "PC49:1": 1.514,
+      "Y08": 2.561148,
+      "ENV-T28": 2.800035,
+      "stunt:T28": 2.890034,
+      "J06": 4.073763,
+      "J15": 4.729845,
+      "H03": 4.887926,
+      "K3-16": 19.079242,
+      "N03": 98.254311
+    },
+    "unmodified_full_width_approach_lamp_overlap_m2": 0.810874,
+    "held_j09_post_pc24_available_before_clearance_m": 0.529,
+    "native_nearest_m": {
+      "L-N08-02": 0.700006,
+      "L-N08-03": 0.854023,
+      "L-N08-01": 1.01549,
+      "PC49:1": 1.514023,
+      "Y08": 2.563306,
+      "ENV-T28": 2.800035,
+      "stunt:T28": 2.890033,
+      "J06": 4.073762,
+      "J15": 4.729961,
+      "H03": 4.887939,
+      "K3-16": 19.079217,
+      "N03": 98.254333
+    },
+    "native_cluster_clearance_m": {
+      "J06": 4.073762,
+      "J15": 4.729961,
+      "PC15:1": 16.200926
+    },
+    "native_formation_area_m2": 721.304349,
+    "native_caps": {
+      "N08J06EndHold": {
+        "nearest_m": {
+          "L-N08-03": 2.174015,
+          "PC49:1": 2.834015,
+          "ENV-T28": 3.047802,
+          "stunt:T28": 3.137702,
+          "H03": 4.839996,
+          "K3-16": 71.175415,
+          "N03": 99.548925
+        },
+        "cluster_m": {
+          "J06": 63.556992,
+          "J15": 64.012443,
+          "PC15:1": 75.665124
+        }
+      },
+      "N08J06StartHold": {
+        "nearest_m": {
+          "L-N08-01": 1.251701,
+          "Y08": 3.232437,
+          "K3-16": 20.399251,
+          "N03": 150.388919
+        },
+        "cluster_m": {
+          "J06": 5.393723,
+          "J15": 6.042781,
+          "PC15:1": 17.520878
+        }
+      }
+    }
+  },
+  "terrain_regression": {
+    "checks": 6210,
+    "coplanar_top_order_witnesses": [
+      {
+        "candidate": "R74Terrain:Y08WeighHardstand:Collision",
+        "candidate_layers": [
+          [
+            "MacroFormationCollision",
+            0.642049789428711
+          ],
+          [
+            "R74Terrain:Y08WeighHardstand:Collision",
+            0.642049789428711
+          ]
+        ],
+        "index": 200,
+        "prior": "MacroFormationCollision",
+        "prior_layers": [
+          [
+            "MacroFormationCollision",
+            0.642050266265869
+          ],
+          [
+            "R74Terrain:Y08WeighHardstand:Collision",
+            0.642049789428711
+          ]
+        ]
+      },
+      {
+        "candidate": "MacroFormationCollision",
+        "candidate_layers": [
+          [
+            "MacroFormationCollision",
+            0.641280174255371
+          ],
+          [
+            "R74Terrain:Y08WeighHardstand:Collision",
+            0.641279220581055
+          ]
+        ],
+        "index": 202,
+        "prior": "R74Terrain:Y08WeighHardstand:Collision",
+        "prior_layers": [
+          [
+            "MacroFormationCollision",
+            0.641279220581055
+          ],
+          [
+            "R74Terrain:Y08WeighHardstand:Collision",
+            0.641279220581055
+          ]
+        ]
+      }
+    ],
+    "exact_support_columns": 1925,
+    "failures": [],
+    "hard_chainage_m": [
+      13.75,
+      72.25
+    ],
+    "increment_over_prior_m": 4.0,
+    "max_protected_drift_mm": 0.00143051147460938,
+    "max_y_error_mm": 0.00603590011594157,
+    "native_prior_shapes": 640,
+    "protected_floor_columns": 396,
+    "status": "CLOSED_N08_APPROACH_ONLY"
+  },
+  "physical_caps": {
+    "approved_spans": 1,
+    "checks": 151,
+    "failures": [],
+    "guards": 2,
+    "minimum_guard_inside_hard_end_m": 0.0699889993667603,
+    "physical_rays": 104,
+    "status": "PHYSICAL_CLOSED_PREVIEW",
+    "swept_capsule_stops": 44
+  }
+}

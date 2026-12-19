@@ -161,10 +161,18 @@ func _e05_east_apron(_s:float) -> float:
 func _e05_east_cut(s:float) -> float:
 	return _e05_east_apron(s)+(E05_CUT-E05_PAVE)
 
+## Opt-in road trials can also limit the positive-u verge locally.
+## These defaults preserve every previously authored fixture.
+func _e05_positive_apron(_s:float) -> float:
+	return E05_PAVE
+
+func _e05_positive_cut(s:float) -> float:
+	return E05_CUT if _e05_positive_apron(s)==E05_PAVE else _e05_positive_apron(s)+(E05_CUT-E05_PAVE)
+
 func _e05_west_surface_span(s:float,u:float,span:Vector2)->float:
 	var a:=absf(u)
 	var edge:=e05_west_center_at(s).y-_n02_crown_at(E05_HALF)
-	var apron:=_e05_east_apron(s) if u<0. else E05_PAVE
+	var apron:=_e05_east_apron(s) if u<0. else _e05_positive_apron(s)
 	var at:=_e05_west_xz(s,u)
 	var floor_y:=0.
 	if a <= E05_HALF:
@@ -177,7 +185,7 @@ func _e05_west_surface_span(s:float,u:float,span:Vector2)->float:
 		floor_y=edge+N02_UPSTAND_M+(a-E05_HALF-N02_KERB_M)*N02_SUPELEV
 	else:
 		var apron_y:=edge+N02_UPSTAND_M+(apron-E05_HALF-N02_KERB_M)*N02_SUPELEV
-		var extent:=_e05_east_cut(s) if u<0. else E05_CUT
+		var extent:=_e05_east_cut(s) if u<0. else _e05_positive_cut(s)
 		floor_y=lerpf(apron_y,macro_y(_e05_west_xz(s,signf(u)*extent)),clampf(inverse_lerp(apron,extent,a),0.,1.))
 	var excess := maxf(span.x-s,s-span.y)
 	if excess>0.:
@@ -205,8 +213,8 @@ func _e05_west_stations(span:Vector2) -> Array[float]:
 		var a:=breaks[i-1]
 		var b:=breaks[i]
 		for side:float in [-1.,1.]:
-			var p:=_e05_west_xz(a,-_e05_east_cut(a) if side<0. else E05_CUT)
-			var q:=_e05_west_xz(b,-_e05_east_cut(b) if side<0. else E05_CUT)
+			var p:=_e05_west_xz(a,-_e05_east_cut(a) if side<0. else _e05_positive_cut(a))
+			var q:=_e05_west_xz(b,-_e05_east_cut(b) if side<0. else _e05_positive_cut(b))
 			for triple in [[p.x,q.x,grid.x_origin],[p.y,q.y,grid.z_origin],[p.x+p.y,q.x+q.y,grid.x_origin+grid.z_origin]]:
 				var x0:=float(triple[0])
 				var x1:=float(triple[1])
@@ -244,10 +252,10 @@ func _e05_west_build(span:Vector2) -> Dictionary:
 	for i in range(1,breaks.size()):
 		var a:=breaks[i-1]
 		var b:=breaks[i]
-		var ca:=E05_CUT
-		var cb:=E05_CUT
-		var ap:=E05_PAVE
-		var bp:=E05_PAVE
+		var ca:=_e05_positive_cut(a)
+		var cb:=_e05_positive_cut(b)
+		var ap:=_e05_positive_apron(a)
+		var bp:=_e05_positive_apron(b)
 		var left_a := _e05_east_cut(a)
 		var left_b := _e05_east_cut(b)
 		var ax: Array[float]=[-left_a,-_e05_east_apron(a),-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]

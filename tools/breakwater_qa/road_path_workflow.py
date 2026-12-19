@@ -31,7 +31,10 @@ def summarize():
     for entry in road["junctions"]:
         name=entry["native"]
         assert Path(name).name==name and name.endswith(".json")
-        native_clean(read(QA/name),name)
+        raw=read(QA/name)
+        for k in entry.get("native_object","").split("."):
+            if k: raw=raw[k]
+        native_clean(raw,name)
         preview[entry["id"]]=entry["scope"]
     junctions=[dict(id=r["id"],roads=r["roads"],closed_preview=preview.get(r["id"]),
                     ordinary_access="held") for r in plan["junctions"]]

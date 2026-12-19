@@ -83,6 +83,22 @@
         "pass_field": "closed",
         "count_field": "stops"
       }
+    },
+    {
+      "road": "N08",
+      "new_s_m": [
+        13.75,
+        17.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n08-j06-held-native.json",
+        "object": "terrain_regression",
+        "metres_field": "increment_over_prior_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n08-j06-held-native.json",
+        "object": "physical_caps"
+      }
     }
   ],
   "junctions": [
@@ -121,6 +137,13 @@
       "scope": "E06 workshop ties to a shared grade pad; the two E03 portal faces and the E06 far end remain capped",
       "native": "j20-workshop-native.json",
       "new_road_metres": 0
+    },
+    {
+      "id": "J06",
+      "scope": "Capped N08 southern approach extended 4m; J06/J15 and the nearby PC15 stay closed",
+      "native": "n08-j06-held-native.json",
+      "native_object": "terrain_regression",
+      "new_road_metres": 4
     }
   ]
 }

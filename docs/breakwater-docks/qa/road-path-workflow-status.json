@@ -2,8 +2,8 @@
   "scope": "Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",
   "roads": {
     "count": 22,
-    "screened_preview_m": 1966.9,
-    "outstanding_m": 1866.107,
+    "screened_preview_m": 1970.9,
+    "outstanding_m": 1862.107,
     "by_road": [
       {
         "road": "N01",
@@ -232,12 +232,12 @@
       },
       {
         "road": "N08",
-        "tested_closed_preview_m": 119.0,
-        "unbuilt_m": 59.029,
+        "tested_closed_preview_m": 123.0,
+        "unbuilt_m": 55.029,
         "unbuilt_intervals_s_m": [
           [
             0.0,
-            17.75
+            13.75
           ],
           [
             72.25,
@@ -1347,7 +1347,7 @@
   },
   "junctions": {
     "count": 25,
-    "closed_preview_evidence_count": 6,
+    "closed_preview_evidence_count": 7,
     "by_site": [
       {
         "id": "J01",
@@ -1402,7 +1402,7 @@
           "N02",
           "N08"
         ],
-        "closed_preview": null,
+        "closed_preview": "Capped N08 southern approach extended 4m; J06/J15 and the nearby PC15 stay closed",
         "ordinary_access": "held"
       },
       {

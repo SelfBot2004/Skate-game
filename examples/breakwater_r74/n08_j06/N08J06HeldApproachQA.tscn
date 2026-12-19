@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n08_j06/n08_j06_approach.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n08_j06/n08_j06_caps.gd" id="3"]
+
+[node name="N08J06HeldApproachQA" instance=ExtResource("1")]
+metadata/status = "CLOSED_STANDALONE_N08_APPROACH_J06_J15_PC15_UNOPENED"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="RoadBatchHolds" type="Node3D" parent="."]
+script = ExtResource("3")

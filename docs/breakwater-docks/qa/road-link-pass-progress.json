@@ -1,10 +1,10 @@
 {
   "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
   "scope": "Native closed-test mileage across distinct optional fixtures; not a single open network.",
-  "verified_added_road_m": 29.5,
+  "verified_added_road_m": 33.5,
   "old_tested_closed_preview_total_m": 1937.4,
-  "tested_closed_preview_total_m": 1966.9,
-  "still_unbuilt_m": 1866.107,
+  "tested_closed_preview_total_m": 1970.9,
+  "still_unbuilt_m": 1862.107,
   "still_unbuilt_inside_registered_holds_m": 663.157,
   "counted_rows": [
     {
@@ -61,6 +61,17 @@
       "geometry": "docs/breakwater-docks/qa/e01-customs-join-native.json",
       "barrier_evidence": "docs/breakwater-docks/qa/e01-customs-join-native.json",
       "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N08",
+      "new_s_m": [
+        13.75,
+        17.75
+      ],
+      "unique_new_m": 4.0,
+      "geometry": "docs/breakwater-docks/qa/n08-j06-held-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n08-j06-held-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
     }
   ],
   "junctions": [
@@ -99,6 +110,13 @@
       "scope": "E06 workshop ties to a shared grade pad; the two E03 portal faces and the E06 far end remain capped",
       "native": "j20-workshop-native.json",
       "new_road_metres": 0
+    },
+    {
+      "id": "J06",
+      "scope": "Capped N08 southern approach extended 4m; J06/J15 and the nearby PC15 stay closed",
+      "native": "n08-j06-held-native.json",
+      "native_object": "terrain_regression",
+      "new_road_metres": 4
     }
   ],
   "remaining_by_road": [
@@ -329,12 +347,12 @@
     },
     {
       "road": "N08",
-      "tested_closed_preview_m": 119.0,
-      "unbuilt_m": 59.029,
+      "tested_closed_preview_m": 123.0,
+      "unbuilt_m": 55.029,
       "unbuilt_intervals_s_m": [
         [
           0.0,
-          17.75
+          13.75
         ],
         [
           72.25,
