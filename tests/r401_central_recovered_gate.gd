@@ -16,6 +16,9 @@ var far_pass := "--far" in OS.get_cmdline_user_args()
 var north_pass := OS.get_cmdline_user_args().has("--north")
 const E06_WORKSHOP="res://examples/breakwater_r74/BreakwaterR74E06WorkshopClosedQA.tscn"
 var e06_pass := "--e06-workshop" in OS.get_cmdline_user_args()
+const N05_CAMPUS="res://examples/breakwater_r74/BreakwaterR74N05CampusClosedQA.tscn"
+var n05_pass := "--n05-campus" in OS.get_cmdline_user_args()
+var narrow_pass := e06_pass or n05_pass
 var long_pass := OS.get_cmdline_user_args().has("--long")
 var errs:Array=[]
 var checks:=0
@@ -27,10 +30,10 @@ func ray(a:Vector3,b:Vector3,ex:Array[RID]=[])->Dictionary:
  return root.world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(a,b,1,ex))
 func protected()->Array:
  var found:Array=[]
- for i in range(94 if e06_pass or far_pass or north_pass or n01_pass else 83):
+ for i in range(94 if narrow_pass or far_pass or north_pass or n01_pass else 83):
   for j in range(105):
-   var x:float=(-53.17 if e06_pass else -377.17 if far_pass else -349.17 if n01_pass else -403.17)+(.60 if far_pass else .492)*i
-   var z:float=((-36.89 if n01_approach else -8.89 if n01_south else 51.11 if n01_north else 21.11)+.50*j) if n01_pass else ((16.11+.50*j) if e06_pass else (259.11+.50*j) if far_pass else (143.11+.60*j) if north_pass else (82.11+.439*j))
+   var x:float=(-306.17 if n05_pass else -53.17 if e06_pass else -377.17 if far_pass else -349.17 if n01_pass else -403.17)+(.60 if far_pass else .492)*i
+   var z:float=((-36.89 if n01_approach else -8.89 if n01_south else 51.11 if n01_north else 21.11)+.50*j) if n01_pass else ((-57.11+.50*j) if n05_pass else (16.11+.50*j) if e06_pass else (259.11+.50*j) if far_pass else (143.11+.60*j) if north_pass else (82.11+.439*j))
    var h:=ray(Vector3(x,7,z),Vector3(x,-5,z))
    found.append([Vector2(x,z),str(h.collider.name),h.position.y] if not h.is_empty() else [Vector2(x,z)])
  return found
@@ -52,7 +55,7 @@ func run()->void:
  var before:=protected()
  var old_shapes:=shape_locks(prev)
  prev.free()
- var w:Node3D=load((N01_APPROACH if n01_approach else N01_SOUTH if n01_south else N01_NORTH if n01_north else N01) if n01_pass else (E06_WORKSHOP if e06_pass else FAR if far_pass else NORTH if north_pass else (LONG if long_pass else NEW))).instantiate()
+ var w:Node3D=load((N01_APPROACH if n01_approach else N01_SOUTH if n01_south else N01_NORTH if n01_north else N01) if n01_pass else (N05_CAMPUS if n05_pass else E06_WORKSHOP if e06_pass else FAR if far_pass else NORTH if north_pass else (LONG if long_pass else NEW))).instantiate()
  root.add_child(w)
  for i in 8:await physics_frame
  var t:Node=w.get_node("R74Terrain")
@@ -88,12 +91,12 @@ func run()->void:
   var expected:Array=old_shapes[key]
   var actual:Array=new_shapes.get(key,[])
   ck(actual.size()==3 and actual[0].is_equal_approx(expected[0]) and actual[1]==expected[1] and actual[2]==expected[2],["old body",key,expected,actual])
- var prefix := ("N01Approach" if n01_approach else "N01South" if n01_south else "N01North" if n01_north else "N01Freight") if n01_pass else "E06Workshop" if e06_pass else "R401Central"
+ var prefix := ("N01Approach" if n01_approach else "N01South" if n01_south else "N01North" if n01_north else "N01Freight") if n01_pass else "N05Campus" if n05_pass else "E06Workshop" if e06_pass else "R401Central"
  var max_floor:=0.
- var floor_steps := (243 if n01_south or n01_approach else 273 if n01_north else 280) if n01_pass else (293 if e06_pass else 428 if far_pass else 500 if north_pass else (820 if long_pass else 141))
+ var floor_steps := (243 if n01_south or n01_approach else 273 if n01_north else 280) if n01_pass else (243 if n05_pass else 293 if e06_pass else 428 if far_pass else 500 if north_pass else (820 if long_pass else 141))
  for i in range(floor_steps):
-  var s:=(79.26 if n01_approach else 106.26 if n01_south else 166.51 if n01_north else 135.26)+.1000*i if n01_pass else (8.51+.10*i if e06_pass else 411.26+.10*i if far_pass else 270.01+.10015*i if north_pass else (122.51+.09997*i if long_pass else 219.01+.0998*i))
-  for u:float in ([-5.30,-4.82,-4.58,-3.21,-2.69,-1.81,-.21,0.,.21,1.81,2.69,3.21,4.58,4.82,5.30] if e06_pass else [-6.20,-5.72,-5.48,-4.11,-3.59,-1.81,-.21,0.,.21,1.81,3.59,4.11,5.48,5.72,6.20]):
+  var s:=(79.26 if n01_approach else 106.26 if n01_south else 166.51 if n01_north else 135.26)+.1000*i if n01_pass else (46.51+.10*i if n05_pass else 8.51+.10*i if e06_pass else 411.26+.10*i if far_pass else 270.01+.10015*i if north_pass else (122.51+.09997*i if long_pass else 219.01+.0998*i))
+  for u:float in ([-5.30,-4.82,-4.58,-3.21,-2.69,-1.81,-.21,0.,.21,1.81,2.69,3.21,4.58,4.82,5.30] if narrow_pass else [-6.20,-5.72,-5.48,-4.11,-3.59,-1.81,-.21,0.,.21,1.81,3.59,4.11,5.48,5.72,6.20]):
    var p:Vector2=t._r401_central_xz(s,u)
    var y:float=t.r401_central_surface_y(s,u)
    var a:=Vector3(p.x,y+.03,p.y)
@@ -107,18 +110,18 @@ func run()->void:
     ck(d<.0041,["grade",s,u,d])
     var other:=ray(Vector3(p.x,y+.025,p.y),Vector3(p.x,-4,p.y),[h.rid])
     ck(other.is_empty(),["underlay",s,u,str(other.collider.name) if not other.is_empty() else ""])
- for pair:Vector2 in (([Vector2(80.66,1.),Vector2(102.09,-1.)] if n01_approach else [Vector2(107.66,1.),Vector2(129.09,-1.)] if n01_south else [Vector2(167.91,1.),Vector2(192.34,-1.)] if n01_north else [Vector2(136.66,1.),Vector2(161.84,-1.)]) if n01_pass else [Vector2(9.91,1.),Vector2(36.34,-1.)] if e06_pass else [Vector2(412.66,1.),Vector2(452.59,-1.)] if far_pass else [Vector2(271.41,1.),Vector2(318.59,-1.)] if north_pass else [Vector2(123.91,1.),Vector2(203.09,-1.)] if long_pass else [Vector2(220.41,1.),Vector2(231.59,-1.)]):
+ for pair:Vector2 in (([Vector2(80.66,1.),Vector2(102.09,-1.)] if n01_approach else [Vector2(107.66,1.),Vector2(129.09,-1.)] if n01_south else [Vector2(167.91,1.),Vector2(192.34,-1.)] if n01_north else [Vector2(136.66,1.),Vector2(161.84,-1.)]) if n01_pass else [Vector2(47.91,1.),Vector2(69.34,-1.)] if n05_pass else [Vector2(9.91,1.),Vector2(36.34,-1.)] if e06_pass else [Vector2(412.66,1.),Vector2(452.59,-1.)] if far_pass else [Vector2(271.41,1.),Vector2(318.59,-1.)] if north_pass else [Vector2(123.91,1.),Vector2(203.09,-1.)] if long_pass else [Vector2(220.41,1.),Vector2(231.59,-1.)]):
   var n:Vector2=t.r401_central_right_at(pair.x)
   var q:=Vector3(-n.y,0,n.x)
-  for u:float in ([-4.6,-3.55,-2.5,-1.4,0.,1.4,2.5,3.55,4.6] if e06_pass else [-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5]):
+  for u:float in ([-4.6,-3.55,-2.5,-1.4,0.,1.4,2.5,3.55,4.6] if narrow_pass else [-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5]):
    var p:Vector2=t._r401_central_xz(pair.x,u)
    var y:float=t.r401_central_surface_y(pair.x,u)
    var base:=Vector3(p.x,y+.46,p.y)
    for d:float in [-1.,1.]:
     var h:=ray(base+q*.7*d,base-q*.7*d)
-    ck(not h.is_empty() and (h.collider.is_in_group("r401_central_terminal_guard") if n01_pass or e06_pass else str(h.collider.name).begins_with("R401")),["cap",pair.x,u,d,str(h.collider.name) if not h.is_empty() else ""])
+    ck(not h.is_empty() and (h.collider.is_in_group("r401_central_terminal_guard") if n01_pass or narrow_pass else str(h.collider.name).begins_with("R401")),["cap",pair.x,u,d,str(h.collider.name) if not h.is_empty() else ""])
  ck(w.find_children("MacroFormationCollision","StaticBody3D",true,false).size()==1,"one macro")
- var seams:=n01_native_seams(t,prefix) if n01_pass or far_pass or e06_pass else {}
+ var seams:=n01_native_seams(t,prefix) if n01_pass or far_pass or narrow_pass else {}
  var footprint:Dictionary={"formation":[],"asphalt":[],"caps":[]}
  for tag:String in ["formation","asphalt"]:
   for region:String in t.P75_REGIONS:
@@ -145,6 +148,7 @@ func run()->void:
  if n01_pass:result["n01_seams"]=seams
  if far_pass:result["r401_seams"]=seams
  if e06_pass:result["e06_seams"]=seams
+ if n05_pass:result["n05_seams"]=seams
  print(JSON.stringify(result))
  quit(int(not errs.is_empty()))
 

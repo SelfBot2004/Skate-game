@@ -300,5 +300,15 @@
       "status": "isolated_native_preview",
       "evidence": "docs/breakwater-docks/qa/e06-workshop-native.json"
     }
+  ],
+  "N05": [
+    {
+      "s_m": [
+        47.75,
+        69.5
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/n05-campus-native.json"
+    }
   ]
 }

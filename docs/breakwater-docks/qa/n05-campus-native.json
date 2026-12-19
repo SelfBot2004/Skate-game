@@ -1,0 +1,79 @@
+{
+  "road": "N05",
+  "hard_s_m": [
+    47.75,
+    69.5
+  ],
+  "formation_s_m": [
+    46.5,
+    70.75
+  ],
+  "asphalt_width_m": 5.5,
+  "footway_widths_m": [
+    1.8,
+    1.8
+  ],
+  "status": "isolated_native_preview",
+  "native": {
+    "bidirectional_cap_rays": 36,
+    "checks": 20814,
+    "exterior_columns": 8805,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 3645,
+    "last": [],
+    "max_exterior_drift_mm": 0.0019073486328125,
+    "max_floor_delta_mm": 1.53686530974972,
+    "n05_seams": {
+      "delta_mm": 0.0,
+      "shared_vertices": 384
+    },
+    "retained_shapes": 640
+  },
+  "footprints": {
+    "formation_m2": 259.96347539397493,
+    "asphalt_m2": 119.62825277872636,
+    "caps": 2,
+    "protected_footprints": 774,
+    "nearest_m": {
+      "L-N05-02": 0.8483138515076161,
+      "J12": 0.8759746720687762,
+      "PC01-0": 1.3218604518081478,
+      "K3-01": 2.152687578777952,
+      "L-N05-03": 3.4763290794729143,
+      "P01": 3.6979408264160014,
+      "N10": 6.378945952908206,
+      "W6-B02": 6.561570811786268,
+      "PC48-0": 7.234938840045072,
+      "W3-01": 7.955988437677072,
+      "PC28-0": 8.262513005254162,
+      "X71-001": 8.819382233970737
+    },
+    "below_040m": [],
+    "crossing_junction_clearances_m": {
+      "J12": 0.8759746720687762,
+      "PC01-0": 1.3218604518081478,
+      "PC48-0": 7.234938840045072,
+      "PC28-0": 8.262513005254162,
+      "J13": 32.370141391943335,
+      "J02": 38.37938563357581,
+      "J11": 108.10661880800343
+    }
+  },
+  "e06_regression_without_export": {
+    "bidirectional_cap_rays": 36,
+    "checks": 22969,
+    "e06_seams": {
+      "delta_mm": 0.0,
+      "shared_vertices": 510
+    },
+    "exterior_columns": 8585,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 4395,
+    "last": [],
+    "max_exterior_drift_mm": 0.0133514404296875,
+    "max_floor_delta_mm": 1.78876828526742,
+    "retained_shapes": 640
+  }
+}
