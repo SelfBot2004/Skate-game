@@ -282,6 +282,38 @@
       "barriers": {
         "file": "docs/breakwater-docks/qa/p74-held-access-native.json"
       }
+    },
+    {
+      "road": "N02",
+      "new_s_m": [
+        345,
+        347.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n02-lamp12-join-native.json",
+        "object": "native",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n02-lamp12-join-native.json",
+        "object": "native"
+      }
+    },
+    {
+      "road": "E04",
+      "new_s_m": [
+        15.5,
+        20.5
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/e04-p71-approach-native.json",
+        "object": "native",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/e04-p71-approach-native.json",
+        "object": "native"
+      }
     }
   ],
   "junctions": [

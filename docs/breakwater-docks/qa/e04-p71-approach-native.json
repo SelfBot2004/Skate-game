@@ -1,0 +1,87 @@
+{
+  "status": "CLOSED_NATIVE_SOURCE_APPROACH",
+  "fixture": "res://examples/breakwater_r74/e04_p71_approach/EastP71RoadApproachQA.tscn",
+  "new_hard_m": 5.0,
+  "joined_e04_hard_m": 25.75,
+  "native": {
+    "cap_capsules": 20,
+    "cap_rays": 20,
+    "checks": 3868,
+    "failure_count": 0,
+    "failures": [],
+    "floor_rays": 3421,
+    "joined_hard_m": 25.75,
+    "max_floor_delta_mm": 0.279068946838379,
+    "new_hard_m": 5.0,
+    "single_support_rays": 311
+  },
+  "exact_ogr": {
+    "new_hard_s_m": [
+      15.5,
+      20.5
+    ],
+    "joined_hard_s_m": [
+      15.5,
+      41.25
+    ],
+    "guard_count": 770,
+    "checks": {
+      "new": {
+        "closest_id": "P71",
+        "min_clearance_m": 0.662584,
+        "area_m2": 45.008588,
+        "closest_m": {
+          "P71": 0.662584,
+          "P71-D": 1.999724,
+          "P71-01": 6.596692,
+          "P71-02": 6.782584,
+          "P71-03": 7.297498,
+          "J16": 7.502093,
+          "E02-native-formation": 7.687991,
+          "E02-native-caps": 7.745163,
+          "P71-04": 8.544209,
+          "P71-05": 10.259315
+        },
+        "passes": true
+      },
+      "whole": {
+        "closest_id": "P71",
+        "min_clearance_m": 0.662584,
+        "area_m2": 262.414867,
+        "closest_m": {
+          "P71": 0.662584,
+          "P71-D": 0.749772,
+          "W6-B18": 1.332558,
+          "ACC-B18": 1.644665,
+          "K3-04": 1.679124,
+          "J16": 6.252131,
+          "E02-native-formation": 6.471283,
+          "P71-01": 6.596692,
+          "E02-native-caps": 6.601623,
+          "P71-02": 6.779572
+        },
+        "passes": true
+      },
+      "caps": {
+        "closest_id": "P71",
+        "min_clearance_m": 0.729634,
+        "area_m2": 3.324604,
+        "closest_m": {
+          "P71": 0.729634,
+          "P71-D": 2.069727,
+          "K3-04": 2.417653,
+          "W6-B18": 2.765946,
+          "ACC-B18": 3.055019,
+          "P71-01": 6.729634,
+          "P71-02": 6.735047,
+          "P71-03": 7.277409,
+          "B18": 7.565311,
+          "J16": 7.572094
+        },
+        "passes": true
+      }
+    },
+    "passes": true
+  },
+  "scope": "East E01/E02 remains co-mounted and closed. An E04 approach only; no changes to landscape assets, stock-rider approval, phone builds or the ordinary game."
+}

@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch_followup/BreakwaterRoadReserveCompanionQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n02_lamp12_join/n02_lamp12_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n02_lamp12_join/n02_lamp12_batch_holds.gd" id="3"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n02_lamp12_join/n02_lamp12_old_holds.gd" id="4"]
+
+[node name="N02Lamp12JoinQA" instance=ExtResource("1")]
+metadata/status = "CLOSED_N02_LAMP12_JOIN_NO_PROTECTED_ROUTES_OPENED"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="RoadBatchHolds" parent="."]
+script = ExtResource("3")
+
+[node name="N02EastRoadHolds" type="Node3D" parent="."]
+script = ExtResource("4")

@@ -1,0 +1,61 @@
+{
+  "base": "00b5a40",
+  "continuous_hard_s_m": [
+    288,
+    355.25
+  ],
+  "entry": "res://examples/breakwater_r74/n02_lamp12_join/N02Lamp12JoinQA.tscn",
+  "exit_warning": "One ObjectDB instance leaked during Godot shutdown; no native gate failures or startup/resource errors.",
+  "independent_plan": {
+    "checked_reserves": 850,
+    "footprint_sha256": "3193ff8569bbdb30b5e04f1c486eb7b208182743680c2b9be4ba9f597ae624c1",
+    "minimum_clearance_gate_m": 0.4,
+    "passes": true,
+    "regions": {
+      "native_join": {
+        "accepted": true,
+        "area_m2": 24.622279,
+        "count": 12,
+        "nearest_m": {
+          "K3-07": 4.042267,
+          "K3-20": 1.692732,
+          "L-N02-12": 1.024644
+        }
+      },
+      "reprofiled_existing": {
+        "accepted": true,
+        "area_m2": 28.274752,
+        "count": 15,
+        "nearest_m": {
+          "ENV-FT09": 7.204565,
+          "K3-07": 2.444565,
+          "K3-20": 1.730452,
+          "L-N02-12": 1.02444,
+          "R74:FT09": 7.294565
+        }
+      }
+    },
+    "status": "N02_REAL_JOIN_AND_REPROFILE_FOOTPRINT_ONLY"
+  },
+  "native": {
+    "checks": 3078,
+    "continuous_hard_m": 67.25,
+    "failure_count": 0,
+    "failures": [],
+    "max_floor_delta_mm": 0.562697649002075,
+    "native_floor_samples": 1518,
+    "new_hard_m": 2.5,
+    "old_batch_caps_retained": 85,
+    "outside_cap_rays": 20,
+    "seam_pair_max_mm": 0.264767557382584
+  },
+  "new_hard_s_m": [
+    345,
+    347.5
+  ],
+  "reprofiled_existing_edge_s_m": [
+    342.5,
+    345
+  ],
+  "status": "CAPPED_NATIVE_N02_LAMP12_JOIN_NO_PROTECTED_OPENINGS"
+}

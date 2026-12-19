@@ -1,10 +1,10 @@
 {
   "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
   "scope": "Native closed-test mileage across distinct optional fixtures; not a single open network.",
-  "verified_added_road_m": 116.0,
+  "verified_added_road_m": 123.5,
   "old_tested_closed_preview_total_m": 1937.4,
-  "tested_closed_preview_total_m": 2053.4,
-  "still_unbuilt_m": 1779.607,
+  "tested_closed_preview_total_m": 2060.9,
+  "still_unbuilt_m": 1772.107,
   "still_unbuilt_inside_registered_holds_m": 663.157,
   "counted_rows": [
     {
@@ -204,6 +204,28 @@
       "geometry": "docs/breakwater-docks/qa/p74-held-access-native.json",
       "barrier_evidence": "docs/breakwater-docks/qa/p74-held-access-native.json",
       "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N02",
+      "new_s_m": [
+        345,
+        347.5
+      ],
+      "unique_new_m": 2.5,
+      "geometry": "docs/breakwater-docks/qa/n02-lamp12-join-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n02-lamp12-join-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "E04",
+      "new_s_m": [
+        15.5,
+        20.5
+      ],
+      "unique_new_m": 5.0,
+      "geometry": "docs/breakwater-docks/qa/e04-p71-approach-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/e04-p71-approach-native.json",
+      "status": "closed native preview; not a default/ride-ready route"
     }
   ],
   "junctions": [
@@ -281,8 +303,8 @@
     },
     {
       "road": "N02",
-      "tested_closed_preview_m": 248.0,
-      "unbuilt_m": 146.01,
+      "tested_closed_preview_m": 250.5,
+      "unbuilt_m": 143.51,
       "unbuilt_intervals_s_m": [
         [
           0.0,
@@ -303,10 +325,6 @@
         [
           239.0,
           263.0
-        ],
-        [
-          345.0,
-          347.5
         ],
         [
           355.25,
@@ -620,12 +638,12 @@
     },
     {
       "road": "E04",
-      "tested_closed_preview_m": 37.0,
-      "unbuilt_m": 57.449,
+      "tested_closed_preview_m": 42.0,
+      "unbuilt_m": 52.449,
       "unbuilt_intervals_s_m": [
         [
           0.0,
-          20.5
+          15.5
         ],
         [
           41.25,
