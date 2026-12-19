@@ -16,12 +16,14 @@ def union(parts):
     return geoms.UnionCascaded()
 
 
-def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=None):
+def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=None, n01_south=False):
     formation, asphalt, caps = (union(shapes[k]) for k in ("formation", "asphalt", "caps"))
     assert all(g.IsValid() and not g.IsEmpty() for g in (formation, asphalt, caps))
     assert formation.GetGeometryName() == "POLYGON"
     assert len(shapes["caps"]) == 2
-    if route == "N01" and previous_n01 is not None:
+    if n01_south:
+        assert route == "N01" and 300 < formation.GetArea() < 308 and 156 < asphalt.GetArea() < 162
+    elif route == "N01" and previous_n01 is not None:
         assert 338 < formation.GetArea() < 345 and 178 < asphalt.GetArea() < 184
     elif route == "N01":
         assert 347 < formation.GetArea() < 355 and 183 < asphalt.GetArea() < 189
@@ -81,6 +83,7 @@ def main():
     fixture.add_argument("--n01-freight", action="store_true")
     fixture.add_argument("--n01-north", type=Path, metavar="PRIOR_N01_FOOTPRINT",
                          help="Audit N01 North and its separation from the first native N01 fixture")
+    fixture.add_argument("--n01-south", type=Path, metavar="PRIOR_N01_FOOTPRINT")
     args = parser.parse_args()
 
     def load(name):
@@ -91,9 +94,10 @@ def main():
         load("Breakwater_Docks_Masterplan_R7_1.json"),
         load("R7_2_Traffic_and_Detail_Register.json"),
         load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid,
-        route=("N01" if args.n01_freight or args.n01_north else "N08" if args.n08_south
+        route=("N01" if args.n01_freight or args.n01_north or args.n01_south else "N08" if args.n08_south
                else "E05" if args.e05_east else "E03"),
-        previous_n01=json.loads(args.n01_north.read_text()) if args.n01_north else None))
+        previous_n01=json.loads((args.n01_north or args.n01_south).read_text())
+        if args.n01_north or args.n01_south else None, n01_south=args.n01_south is not None))
 
 
 if __name__ == "__main__":

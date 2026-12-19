@@ -1,0 +1,81 @@
+{
+  "road": "N01",
+  "hard_s_m": [
+    107.5,
+    129.25
+  ],
+  "formation_s_m": [
+    106.25,
+    130.5
+  ],
+  "asphalt_width_m": 7.3,
+  "footway_widths_m": [
+    1.8,
+    1.8
+  ],
+  "status": "isolated_native_preview",
+  "native": {
+    "bidirectional_cap_rays": 36,
+    "checks": 20679,
+    "exterior_columns": 8628,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 3645,
+    "last": [],
+    "max_exterior_drift_mm": 0.0314712524414062,
+    "max_floor_delta_mm": 1.54530150244159,
+    "n01_seams": {
+      "delta_mm": 0.0,
+      "shared_vertices": 426
+    },
+    "retained_shapes": 640
+  },
+  "footprints": {
+    "formation_m2": 303.49021404934433,
+    "asphalt_m2": 158.90331983885125,
+    "caps": 2,
+    "protected_footprints": 774,
+    "nearest_m": {
+      "L-N01-04": 0.6330591240311714,
+      "L-N01-05": 0.7705148684466838,
+      "B13": 10.946650235085459,
+      "H06": 12.90562205511809,
+      "K7-01": 13.202880859375,
+      "B05": 18.401424487219693,
+      "H05": 18.401424487219693,
+      "T7-02-access": 20.006555190122562,
+      "ENV-T7-02": 21.773196301807353,
+      "T7-02-actual": 21.86315392496552,
+      "ENV-T7-01": 23.704678113795413,
+      "T7-01-actual": 23.794676457738248
+    },
+    "below_040m": [],
+    "crossing_junction_clearances_m": {
+      "J02": 27.128262016970794,
+      "PC38-0": 44.16351743776932,
+      "J01": 71.94928985329764,
+      "J03": 83.06888067052303,
+      "PC43-0": 103.2948809375451,
+      "PC10-0": 105.70942168138356,
+      "J04": 111.76502906814956
+    },
+    "separation_from_prior_n01_m": 2.474199560194327
+  },
+  "n01_first_fixture_regression": {
+    "bidirectional_cap_rays": 36,
+    "checks": 22179,
+    "exterior_columns": 8433,
+    "fail": 0,
+    "first": [],
+    "floor_rays": 4200,
+    "last": [],
+    "max_exterior_drift_mm": 0.00476837158203125,
+    "max_floor_delta_mm": 1.43513745806068,
+    "n01_seams": {
+      "delta_mm": 0.0,
+      "shared_vertices": 456
+    },
+    "retained_shapes": 640
+  },
+  "stock_rider": "see n01-south-stock.json; no through access"
+}
