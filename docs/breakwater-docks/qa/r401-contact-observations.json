@@ -1,0 +1,302 @@
+{
+  "stock_results_matched": 48,
+  "strict_pass": 22,
+  "by_phase": {
+    "coast": {
+      "flags": 3,
+      "following_grounded_tick": 3,
+      "wall_or_ceiling": 0,
+      "previous_upward_velocity": 2,
+      "max_world_up_travel_mm": 0.0095367431640625,
+      "prior_plane_normal_travel_mm_range": [
+        -8.71186784934253e-05,
+        0.00416207694797777
+      ],
+      "same_pavement_within_3mm": 3
+    },
+    "brake_approach": {
+      "flags": 120,
+      "following_grounded_tick": 120,
+      "wall_or_ceiling": 0,
+      "previous_upward_velocity": 96,
+      "max_world_up_travel_mm": 0.0374317169189453,
+      "prior_plane_normal_travel_mm_range": [
+        -0.000309242750518024,
+        0.0216637199628167
+      ],
+      "same_pavement_within_3mm": 120
+    },
+    "brake_applied": {
+      "flags": 2,
+      "following_grounded_tick": 2,
+      "wall_or_ceiling": 0,
+      "previous_upward_velocity": 0,
+      "max_world_up_travel_mm": 0.000238418579101562,
+      "prior_plane_normal_travel_mm_range": [
+        0.000187904788617743,
+        0.000224290033656871
+      ],
+      "same_pavement_within_3mm": 2
+    },
+    "held": {
+      "flags": 9,
+      "following_grounded_tick": 9,
+      "wall_or_ceiling": 1,
+      "previous_upward_velocity": 7,
+      "max_world_up_travel_mm": 0.0102519989013672,
+      "prior_plane_normal_travel_mm_range": [
+        -0.000176900357473642,
+        0.00744022327126004
+      ],
+      "same_pavement_within_3mm": 9
+    }
+  },
+  "trials": [
+    {
+      "name": "coast higher s 2.17 side -1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 2.17 side -1.57",
+      "flags_by_phase": {
+        "brake_approach": 8
+      }
+    },
+    {
+      "name": "coast higher s 2.17 side +0.00",
+      "flags_by_phase": {
+        "coast": 1
+      }
+    },
+    {
+      "name": "brake higher s 2.17 side +0.00",
+      "flags_by_phase": {
+        "brake_approach": 6
+      }
+    },
+    {
+      "name": "coast higher s 2.17 side +1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 2.17 side +1.57",
+      "flags_by_phase": {
+        "brake_approach": 4
+      }
+    },
+    {
+      "name": "coast higher s 3.32 side -1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 3.32 side -1.57",
+      "flags_by_phase": {
+        "brake_approach": 1
+      }
+    },
+    {
+      "name": "coast higher s 3.32 side +0.00",
+      "flags_by_phase": {
+        "coast": 1
+      }
+    },
+    {
+      "name": "brake higher s 3.32 side +0.00",
+      "flags_by_phase": {
+        "brake_approach": 5
+      }
+    },
+    {
+      "name": "coast higher s 3.32 side +1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 3.32 side +1.57",
+      "flags_by_phase": {
+        "brake_approach": 6
+      }
+    },
+    {
+      "name": "coast higher s 4.82 side -1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 4.82 side -1.57",
+      "flags_by_phase": {
+        "brake_approach": 2
+      }
+    },
+    {
+      "name": "coast higher s 4.82 side +0.00",
+      "flags_by_phase": {
+        "coast": 1
+      }
+    },
+    {
+      "name": "brake higher s 4.82 side +0.00",
+      "flags_by_phase": {
+        "brake_approach": 10,
+        "brake_applied": 1
+      }
+    },
+    {
+      "name": "coast higher s 4.82 side +1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake higher s 4.82 side +1.57",
+      "flags_by_phase": {
+        "brake_approach": 5,
+        "brake_applied": 1
+      }
+    },
+    {
+      "name": "held higher s 2.24 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held higher s 2.24 side +0.00",
+      "flags_by_phase": {
+        "held": 3
+      }
+    },
+    {
+      "name": "held higher s 2.24 side +1.50",
+      "flags_by_phase": {
+        "held": 1
+      }
+    },
+    {
+      "name": "held higher s 4.15 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held higher s 4.15 side +0.00",
+      "flags_by_phase": {
+        "held": 2
+      }
+    },
+    {
+      "name": "held higher s 4.15 side +1.50",
+      "flags_by_phase": {
+        "held": 2
+      }
+    },
+    {
+      "name": "coast lower s 2.17 side -1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 2.17 side -1.57",
+      "flags_by_phase": {
+        "brake_approach": 5
+      }
+    },
+    {
+      "name": "coast lower s 2.17 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 2.17 side +0.00",
+      "flags_by_phase": {
+        "brake_approach": 2
+      }
+    },
+    {
+      "name": "coast lower s 2.17 side +1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 2.17 side +1.57",
+      "flags_by_phase": {
+        "brake_approach": 15
+      }
+    },
+    {
+      "name": "coast lower s 3.32 side -1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 3.32 side -1.57",
+      "flags_by_phase": {
+        "brake_approach": 13
+      }
+    },
+    {
+      "name": "coast lower s 3.32 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 3.32 side +0.00",
+      "flags_by_phase": {
+        "brake_approach": 8
+      }
+    },
+    {
+      "name": "coast lower s 3.32 side +1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 3.32 side +1.57",
+      "flags_by_phase": {
+        "brake_approach": 6
+      }
+    },
+    {
+      "name": "coast lower s 4.82 side -1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 4.82 side -1.57",
+      "flags_by_phase": {
+        "brake_approach": 10
+      }
+    },
+    {
+      "name": "coast lower s 4.82 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 4.82 side +0.00",
+      "flags_by_phase": {
+        "brake_approach": 12
+      }
+    },
+    {
+      "name": "coast lower s 4.82 side +1.57",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "brake lower s 4.82 side +1.57",
+      "flags_by_phase": {
+        "brake_approach": 2
+      }
+    },
+    {
+      "name": "held lower s 2.24 side -1.50",
+      "flags_by_phase": {
+        "held": 1
+      }
+    },
+    {
+      "name": "held lower s 2.24 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held lower s 2.24 side +1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held lower s 4.15 side -1.50",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held lower s 4.15 side +0.00",
+      "flags_by_phase": {}
+    },
+    {
+      "name": "held lower s 4.15 side +1.50",
+      "flags_by_phase": {}
+    }
+  ]
+}

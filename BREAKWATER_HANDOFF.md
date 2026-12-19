@@ -75,6 +75,24 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   r401_central_terminal_guard 123.75 203.25 3.65 --unbraked-hold
 ```
 
+The [stock contact trace](docs/breakwater-docks/qa/r401-contact-observations.json)
+matched the recorded outcome of all 48 trials, including all 10 cap rays.
+Of the 122 floor flags in braking trials, **120 occurred before the brake
+was applied**, and only two with negative throttle. Across all 134 flags,
+each previous tick was grounded and each 3 mm capsule sweep found the same
+pavement; one unbraked barrier flag coincided with a wall. The largest motion
+away from the prior floor plane was 0.022 mm. This evidence does not prove
+the Godot contact root cause, but does not support tuning brake force as
+the main fix. The stock rider, gate and caps are unchanged.
+
+To reproduce, append `--trace-contact-inputs` to the stock command above and
+save stdout to `/tmp/r401-observations.log` (exit 1 is the unchanged strict
+failure). Then run:
+
+```sh
+python3 tools/breakwater_qa/r401_contact_observations.py /tmp/r401-observations.log
+```
+
 ### E03 Central (separate fixture)
 
 The capped E03 section adds 36.25 m of 7 m-wide hard carriageway with a south footway and a narrower north maintenance shoulder. It does not connect to the combined preview or open either protected crossing.

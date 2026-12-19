@@ -18,6 +18,7 @@ var right_method: StringName
 var guard_group: StringName
 var unbraked_hold := false
 var qa_contact_assist := false
+var trace_contact_inputs := false
 
 func _initialize() -> void:
 	call_deferred("run")
@@ -29,6 +30,7 @@ func step() -> void:
 func run() -> void:
 	var args := OS.get_cmdline_user_args()
 	unbraked_hold = "--unbraked-hold" in args
+	trace_contact_inputs = "--trace-contact-inputs" in args
 	if args.size()<7:
 		printerr("required: scene center_method right_method pavement_node guard_group [start_s end_s or start_prop end_prop or vector_span -] [half_width] [--wide]")
 		quit(2)
@@ -229,6 +231,11 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 			r.steer=clampf(r.heading.signed_angle_to(guide.normalized(),Vector3.UP)*2.25,-.80,.80)
 		if kind=="coast" or (kind=="held" and guard and unbraked_hold): r.throttle=0.
 		else: r.throttle=-1.0 if braking else (.13 if r.velocity.length()<speed-.025 else 0.)
+		var before := r.global_position
+		var was_grounded := r.is_on_floor()
+		var prior_normal := r.get_floor_normal() if was_grounded else Vector3.ZERO
+		var velocity_before := r.velocity
+		var throttle_before := r.throttle
 		await step()
 		finish=r.global_position
 		if not finish.is_finite():
@@ -253,6 +260,18 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 				trace.append({"tick":i,"station":s,"side":p.y,"xyz":[finish.x,finish.y,finish.z],
 					"support":body_label(support.collider) if not support.is_empty() else "missing",
 					"capsule_sweep":capsule(r)})
+				if trace_contact_inputs:
+					var move := finish-before
+					trace.back()["contact_inputs"] = {
+						"brake_applied": throttle_before<0., "previous_floor":was_grounded,
+						"previous_floor_normal_y":prior_normal.y,
+						"previous_speed_mps":velocity_before.length(),
+						"previous_velocity_y_mps":velocity_before.y,
+						"current_velocity_y_mps":r.velocity.y,
+						"world_vertical_travel_mm":1000.*move.y,
+						"prior_plane_normal_travel_mm":1000.*move.dot(prior_normal) if was_grounded else null,
+						"wall":r.is_on_wall(), "ceiling":r.is_on_ceiling(),
+					}
 		if i%4==0 and wheels.size()==4:
 			var hits := 0
 			var closest_tread := INF
