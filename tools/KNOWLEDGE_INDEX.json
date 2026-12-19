@@ -125,5 +125,11 @@
       "exists": true
     }
   ],
-  "status_note": "Existence verified at indexing time only; blob changes invalidate cached summaries. Specifications are not evidence of implementation."
+  "status_note": "Existence verified at indexing time only; blob changes invalidate cached summaries. Specifications are not evidence of implementation.",
+  "active_world": {
+    "name": "newer dockyard map",
+    "confirmed_by_user": true,
+    "path_verified": false
+  },
+  "status_path": "tools/PROJECT_STATUS.md"
 }
