@@ -1,0 +1,828 @@
+{
+  "alternatives": [
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 200.0251,
+      "blend_m": 4.0,
+      "fillet_m": 0.0,
+      "grade": {
+        "columns": 4935,
+        "max_grade_pct": 3.982424,
+        "p95_grade_pct": 2.409905,
+        "x_z_at_max_pct": [
+          -110.8,
+          86.2
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.0049718,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 200.0251,
+      "blend_m": 6.0,
+      "fillet_m": 0.0,
+      "grade": {
+        "columns": 4935,
+        "max_grade_pct": 2.858471,
+        "p95_grade_pct": 2.099264,
+        "x_z_at_max_pct": [
+          -110.6,
+          85.4
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.002206,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 200.0251,
+      "blend_m": 8.0,
+      "fillet_m": 0.0,
+      "grade": {
+        "columns": 4935,
+        "max_grade_pct": 2.340217,
+        "p95_grade_pct": 2.032969,
+        "x_z_at_max_pct": [
+          -95.6,
+          80.0
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.0012398,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 201.5761,
+      "blend_m": 4.0,
+      "fillet_m": 2.0,
+      "grade": {
+        "columns": 4975,
+        "max_grade_pct": 3.982424,
+        "p95_grade_pct": 2.394996,
+        "x_z_at_max_pct": [
+          -110.8,
+          86.2
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.0049718,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 201.5761,
+      "blend_m": 6.0,
+      "fillet_m": 2.0,
+      "grade": {
+        "columns": 4975,
+        "max_grade_pct": 2.858471,
+        "p95_grade_pct": 2.098558,
+        "x_z_at_max_pct": [
+          -110.6,
+          85.4
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.002206,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 201.5761,
+      "blend_m": 8.0,
+      "fillet_m": 2.0,
+      "grade": {
+        "columns": 4975,
+        "max_grade_pct": 2.340217,
+        "p95_grade_pct": 2.032802,
+        "x_z_at_max_pct": [
+          -95.6,
+          80.0
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.0012398,
+      "refined_grade_100mm": {
+        "columns": 19874,
+        "max_grade_pct": 2.340217,
+        "p95_grade_pct": 2.032823,
+        "x_z_at_max_pct": [
+          -95.6,
+          80.0
+        ]
+      },
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 206.2292,
+      "blend_m": 4.0,
+      "fillet_m": 4.0,
+      "grade": {
+        "columns": 5093,
+        "max_grade_pct": 3.982424,
+        "p95_grade_pct": 2.38222,
+        "x_z_at_max_pct": [
+          -110.8,
+          86.2
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.0049718,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 206.2292,
+      "blend_m": 6.0,
+      "fillet_m": 4.0,
+      "grade": {
+        "columns": 5093,
+        "max_grade_pct": 2.858471,
+        "p95_grade_pct": 2.095157,
+        "x_z_at_max_pct": [
+          -110.6,
+          85.4
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.002206,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 206.2292,
+      "blend_m": 8.0,
+      "fillet_m": 4.0,
+      "grade": {
+        "columns": 5093,
+        "max_grade_pct": 2.340217,
+        "p95_grade_pct": 2.032274,
+        "x_z_at_max_pct": [
+          -95.6,
+          80.0
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.0012398,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 213.9844,
+      "blend_m": 4.0,
+      "fillet_m": 6.0,
+      "grade": {
+        "columns": 5289,
+        "max_grade_pct": 3.982424,
+        "p95_grade_pct": 2.38222,
+        "x_z_at_max_pct": [
+          -110.8,
+          86.2
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.0049718,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 213.9844,
+      "blend_m": 6.0,
+      "fillet_m": 6.0,
+      "grade": {
+        "columns": 5289,
+        "max_grade_pct": 2.858471,
+        "p95_grade_pct": 2.086726,
+        "x_z_at_max_pct": [
+          -110.6,
+          85.4
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.002206,
+      "seam_height_max_mm": 3.57e-06
+    },
+    {
+      "alternative_prior_turns_pass": 8,
+      "asphalt_area_m2": 213.9844,
+      "blend_m": 8.0,
+      "fillet_m": 6.0,
+      "grade": {
+        "columns": 5289,
+        "max_grade_pct": 2.340217,
+        "p95_grade_pct": 2.031628,
+        "x_z_at_max_pct": [
+          -95.6,
+          80.0
+        ]
+      },
+      "nearest_reservations": [
+        {
+          "distance_m": 1.551163,
+          "id": "K3-10",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 7.642872,
+          "id": "ENV-RT18",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 9.761327,
+          "id": "ENV-CV26",
+          "layer": "stunt_envelopes"
+        },
+        {
+          "distance_m": 11.240214,
+          "id": "K3-08",
+          "layer": "skate_routes"
+        },
+        {
+          "distance_m": 11.739995,
+          "id": "W3-09",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 16.5679,
+          "id": "B23",
+          "layer": "buildings"
+        },
+        {
+          "distance_m": 21.67556,
+          "id": "ACC-B23",
+          "layer": "paths"
+        },
+        {
+          "distance_m": 21.701683,
+          "id": "K3-18",
+          "layer": "skate_routes"
+        }
+      ],
+      "portal_grade_error_at_10mm_pct_points": 0.0012398,
+      "seam_height_max_mm": 3.57e-06
+    }
+  ],
+  "asphalt_domain": "one owner bounded by the previous exact portal half-planes",
+  "constraints": "Only asphalt height was fitted. Native kerb/walk pins (11 rays per portal including asphalt and walks) and plan envelopes remain independent. Complete return-ring walk grades, drainage saddle inspection, real vehicle wheel sweeps and native no-double-floor witnesses before building/opening any junction.",
+  "held_pedestrian_interface_pins": {
+    "east": {
+      "kerb_and_walk_portal_y_m": {
+        "-3.67": 0.67344987,
+        "-4.56": 0.68679988,
+        "-5.45": 0.70014995,
+        "3.67": 0.67345005,
+        "4.56": 0.6868,
+        "5.45": 0.70014995
+      },
+      "signed_portal_centre_inward_slope_pct": 0.3600121
+    },
+    "north": {
+      "kerb_and_walk_portal_y_m": {
+        "-3.67": 0.70115006,
+        "-4.56": 0.71450001,
+        "-5.45": 0.72785002,
+        "3.67": 0.70114994,
+        "4.56": 0.71450007,
+        "5.45": 0.72785002
+      },
+      "signed_portal_centre_inward_slope_pct": 0.1599789
+    },
+    "south": {
+      "kerb_and_walk_portal_y_m": {
+        "-3.67": 0.73084998,
+        "-4.56": 0.74420005,
+        "-5.45": 0.75755012,
+        "3.67": 0.73084992,
+        "4.56": 0.74420005,
+        "5.45": 0.75755006
+      },
+      "signed_portal_centre_inward_slope_pct": -0.1399517
+    }
+  },
+  "preferred": {
+    "alternative_prior_turns_pass": 8,
+    "asphalt_area_m2": 201.5761,
+    "blend_m": 8.0,
+    "fillet_m": 2.0,
+    "grade": {
+      "columns": 4975,
+      "max_grade_pct": 2.340217,
+      "p95_grade_pct": 2.032802,
+      "x_z_at_max_pct": [
+        -95.6,
+        80.0
+      ]
+    },
+    "nearest_reservations": [
+      {
+        "distance_m": 1.551163,
+        "id": "K3-10",
+        "layer": "skate_routes"
+      },
+      {
+        "distance_m": 7.642872,
+        "id": "ENV-RT18",
+        "layer": "stunt_envelopes"
+      },
+      {
+        "distance_m": 9.761327,
+        "id": "ENV-CV26",
+        "layer": "stunt_envelopes"
+      },
+      {
+        "distance_m": 11.240214,
+        "id": "K3-08",
+        "layer": "skate_routes"
+      },
+      {
+        "distance_m": 11.739995,
+        "id": "W3-09",
+        "layer": "paths"
+      },
+      {
+        "distance_m": 16.5679,
+        "id": "B23",
+        "layer": "buildings"
+      },
+      {
+        "distance_m": 21.67556,
+        "id": "ACC-B23",
+        "layer": "paths"
+      },
+      {
+        "distance_m": 21.701683,
+        "id": "K3-18",
+        "layer": "skate_routes"
+      }
+    ],
+    "portal_grade_error_at_10mm_pct_points": 0.0012398,
+    "refined_grade_100mm": {
+      "columns": 19874,
+      "max_grade_pct": 2.340217,
+      "p95_grade_pct": 2.032823,
+      "x_z_at_max_pct": [
+        -95.6,
+        80.0
+      ]
+    },
+    "seam_height_max_mm": 3.57e-06
+  },
+  "prior_plan_and_native_evidence": "docs/breakwater-docks/qa/j19-mini-preflight.json",
+  "status": "ANALYTIC_ASPHALT_SURFACE_OUTLINE_KEEP_ALL_J19_HOLDS"
+}
