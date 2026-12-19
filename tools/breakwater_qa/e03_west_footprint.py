@@ -16,12 +16,14 @@ def union(parts):
     return geoms.UnionCascaded()
 
 
-def audit(shapes, plan, traffic, overlay, mid=False, route="E03"):
+def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=None):
     formation, asphalt, caps = (union(shapes[k]) for k in ("formation", "asphalt", "caps"))
     assert all(g.IsValid() and not g.IsEmpty() for g in (formation, asphalt, caps))
     assert formation.GetGeometryName() == "POLYGON"
     assert len(shapes["caps"]) == 2
-    if route == "N01":
+    if route == "N01" and previous_n01 is not None:
+        assert 338 < formation.GetArea() < 345 and 178 < asphalt.GetArea() < 184
+    elif route == "N01":
         assert 347 < formation.GetArea() < 355 and 183 < asphalt.GetArea() < 189
     elif route == "N08":
         assert 330 < formation.GetArea() < 336 and 171 < asphalt.GetArea() < 176
@@ -57,8 +59,15 @@ def audit(shapes, plan, traffic, overlay, mid=False, route="E03"):
     if route == "N01":
         result["crossing_junction_clearances_m"] = {key: distance for distance, key in ordered
                                                     if key.startswith("PC") or key.startswith("J")}
+    if previous_n01 is not None:
+        assert route == "N01" and len(previous_n01["caps"]) == 2
+        previous_formation, previous_caps = (union(previous_n01[k]) for k in ("formation", "caps"))
+        assert all(g.IsValid() and not g.IsEmpty() for g in (previous_formation, previous_caps))
+        previous_separation = min(a.Distance(b) for a in (formation, caps)
+                                  for b in (previous_formation, previous_caps))
+        result["separation_from_prior_n01_m"] = previous_separation
     print(json.dumps(result, indent=2))
-    return not result["below_040m"]
+    return not result["below_040m"] and (previous_n01 is None or previous_separation >= .40)
 
 
 def main():
@@ -70,6 +79,8 @@ def main():
     fixture.add_argument("--e05-east", action="store_true")
     fixture.add_argument("--n08-south", action="store_true")
     fixture.add_argument("--n01-freight", action="store_true")
+    fixture.add_argument("--n01-north", type=Path, metavar="PRIOR_N01_FOOTPRINT",
+                         help="Audit N01 North and its separation from the first native N01 fixture")
     args = parser.parse_args()
 
     def load(name):
@@ -80,7 +91,9 @@ def main():
         load("Breakwater_Docks_Masterplan_R7_1.json"),
         load("R7_2_Traffic_and_Detail_Register.json"),
         load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid,
-        route=("N01" if args.n01_freight else "N08" if args.n08_south else "E05" if args.e05_east else "E03")))
+        route=("N01" if args.n01_freight or args.n01_north else "N08" if args.n08_south
+               else "E05" if args.e05_east else "E03"),
+        previous_n01=json.loads(args.n01_north.read_text()) if args.n01_north else None))
 
 
 if __name__ == "__main__":

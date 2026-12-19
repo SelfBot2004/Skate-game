@@ -12,7 +12,7 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 993.15 m in 29 documented spans across 10 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 1,017.90 m in 30 documented spans across 10 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
@@ -141,6 +141,34 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   res://examples/breakwater_r74/BreakwaterR74N01FreightClosedQA.tscn \
   r401_central_center_at r401_central_right_at N01FreightCarriageway/Collision \
   r401_central_terminal_guard 136.5 162 3.65 --unbraked-hold
+```
+
+### N01 north freight section (separate fixture)
+
+Another **24.75 m** of N01 at s167.75–192.50, with 7.3 m of asphalt and
+two 1.8 m footways. The formation (s166.50–193.75) and caps are about
+2.94 m from the previous fixture in plan. The two nearest lamp reserves
+stay 0.857 m and 0.950 m clear. No crossing or connection opens.
+
+[Native geometry](docs/breakwater-docks/qa/n01-north-native.json) passed
+21,906 checks, including 456 exact shared seam vertices, and 774 native
+footprint clearances. The first N01 fixture repeated all previous geometry
+results. [Stock rider](docs/breakwater-docks/qa/n01-north-stock.json)
+passed **33/48** strict trials, all 18 coasts and 30 physical stops,
+with no missed wheel rays. All 20 brief floor-state losses found the same
+asphalt within 2.043 mm. The strict gate still fails and the ends stay capped.
+
+```sh
+# First export /tmp/n01-freight.json with the first N01 command above.
+R401_NATIVE_FOOTPRINT=/tmp/n01-north.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . -s tests/r401_central_recovered_gate.gd -- --n01-north
+/usr/bin/python3 tools/breakwater_qa/e03_west_footprint.py \
+  /tmp/n01-north.json docs/breakwater-docks/R7.1 --n01-north /tmp/n01-freight.json
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74N01NorthClosedQA.tscn \
+  r401_central_center_at r401_central_right_at N01NorthCarriageway/Collision \
+  r401_central_terminal_guard 167.75 192.50 3.65 --unbraked-hold
 ```
 
 ### N08 south central link (separate fixture)
