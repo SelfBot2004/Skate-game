@@ -1,0 +1,27 @@
+{
+  "scope": "Closed native source-only link; local controlled centre shift. No player/access release approval.",
+  "base": "c2342d9",
+  "verification": {
+    "altered_existing_interval_upper_bound_s_m": [
+      64.5,
+      86.0
+    ],
+    "asphalt_rays": 774,
+    "caps_after": 78,
+    "checks": 1474,
+    "closed_hard_m": 85.25,
+    "errors": [],
+    "exact_outer_cap_rays": 20,
+    "kerb_rays": 258,
+    "max_pedestrian_drift_mm": 0.00238418579101562,
+    "max_profile_delta_mm": 0.624756240844682,
+    "new_m": 6.25,
+    "new_s_m": [
+      72.0,
+      78.25
+    ],
+    "other_shapes_exact": 1277,
+    "protected_pedestrian_witnesses": 405,
+    "untouched_hard_vertices": 6372
+  }
+}

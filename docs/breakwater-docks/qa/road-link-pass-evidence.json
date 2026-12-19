@@ -484,6 +484,22 @@
         "file": "docs/breakwater-docks/qa/e04-service-join-native.json",
         "object": "native_full_mount"
       }
+    },
+    {
+      "road": "N07",
+      "new_s_m": [
+        72.0,
+        78.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n07-b05-link-native.json",
+        "object": "verification",
+        "metres_field": "new_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n07-b05-link-native.json",
+        "object": "verification"
+      }
     }
   ],
   "junctions": [

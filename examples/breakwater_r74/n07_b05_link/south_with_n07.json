@@ -1,0 +1,74 @@
+{
+  "spans": [
+    {
+      "id": "N05CampusSouthEdge",
+      "road": "N05",
+      "start_m": 10.0,
+      "end_m": 22.25,
+      "section": "right"
+    },
+    {
+      "id": "N05CampusMidApproach",
+      "road": "N05",
+      "start_m": 92.25,
+      "end_m": 101.0,
+      "section": "left"
+    },
+    {
+      "id": "N05CampusVerge",
+      "road": "N05",
+      "start_m": 121.25,
+      "end_m": 139.0,
+      "section": "maintenance"
+    },
+    {
+      "id": "N05StoresApproach",
+      "road": "N05",
+      "start_m": 148.0,
+      "end_m": 158.0,
+      "section": "left"
+    },
+    {
+      "id": "N05ShedApproach",
+      "road": "N05",
+      "start_m": 169.0,
+      "end_m": 177.0,
+      "section": "left"
+    },
+    {
+      "id": "N06ServiceBeforeJ14",
+      "road": "N06",
+      "start_m": 81.75,
+      "end_m": 90.25,
+      "section": "left"
+    },
+    {
+      "id": "N06ServiceBeyondJ14",
+      "road": "N06",
+      "start_m": 110.5,
+      "end_m": 117.0,
+      "section": "maintenance"
+    },
+    {
+      "id": "R403IndustryMiddle",
+      "road": "R403",
+      "start_m": 10.0,
+      "end_m": 29.75,
+      "section": "left"
+    },
+    {
+      "id": "R405RepairTerraceApproach",
+      "road": "R405",
+      "start_m": 57.75,
+      "end_m": 67.75,
+      "section": "dual"
+    },
+    {
+      "id": "N07B05Continuous",
+      "road": "N07",
+      "start_m": 16.25,
+      "end_m": 101.5,
+      "section": "left"
+    }
+  ]
+}

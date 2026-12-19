@@ -1,0 +1,37 @@
+{
+  "scope": "Opt-in coordinated B05 verge; no pedestrian corridor or registered crossing released.",
+  "new_s_m": [
+    72.0,
+    78.25
+  ],
+  "combined_hard_s_m": [
+    16.25,
+    101.5
+  ],
+  "new_survey_m": 6.25,
+  "retained_asphalt_width_m": 6.0,
+  "local_east_axis_shift_max_m": 0.95,
+  "shift_support_s_m": [
+    65.0,
+    85.5
+  ],
+  "minimum_section_radius_m": 11.389039,
+  "ties_native_outer_pc07_and_access_closed": true,
+  "minimum_west_formation_halfwidth_m": 3.48,
+  "footprint_distance_m": {
+    "W6-B05": 0.469998,
+    "ACC-B05": 0.969998,
+    "PC07:1": 0.999649,
+    "ENV-FT07": 1.175854,
+    "W3-02": 1.264376,
+    "R74:FT07": 1.265852,
+    "K3-13": 1.415037,
+    "K3-02": 2.309353,
+    "K5-10": 2.390472,
+    "R74-link:FT07": 2.762593,
+    "R74-link:T23": 3.905015,
+    "ENV-T23": 3.934907,
+    "R74:T23": 4.024907
+  },
+  "no_shift_W6_B05_intersection_m2": 1.231937
+}
