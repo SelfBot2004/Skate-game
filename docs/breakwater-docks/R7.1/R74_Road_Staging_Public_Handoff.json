@@ -161,6 +161,14 @@
       ],
       "status": "isolated_native_preview",
       "evidence": "tests/e05_west_recovered_gate.gd"
+    },
+    {
+      "s_m": [
+        122,
+        155.25
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/e05-east-native.json"
     }
   ],
   "R401": [

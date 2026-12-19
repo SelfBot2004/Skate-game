@@ -16,6 +16,9 @@ var _e05_west_reservations: Array[Dictionary] = []
 func _recovered_road_mask() -> int:
 	return RECOVERED_E05
 
+func _e05_span_stat() -> String:
+	return "e05_west_closed_span_m"
+
 func _ready() -> void:
 	super._ready()
 	if (_recovered_road_mask() & RECOVERED_E05) == 0 or not generated or _e05_west_parts.size() != 1 or _e05_west_cuts.is_empty():
@@ -26,7 +29,7 @@ func _ready() -> void:
 			_emit_n02_part(name,_e05_west_parts[i][part])
 			if part == "Carriageway":
 				get_node(name).material_override = preload("res://examples/breakwater_r74/streets/n02_art/N02AsphaltFinish.tres")
-	stats["e05_west_closed_span_m"] = 15.5
+	stats[_e05_span_stat()] = e05_west_spans[0].y-e05_west_spans[0].x
 	e05_west_installed = true
 
 func e05_west_surface_y(s:float,u:float)->float:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit the actual west and mid E03 Godot triangle and terminal footprints."""
+"""Audit the actual surveyed E03 and E05 Godot triangle and terminal footprints."""
 import argparse
 import json
 from pathlib import Path
@@ -16,18 +16,20 @@ def union(parts):
     return geoms.UnionCascaded()
 
 
-def audit(shapes, plan, traffic, overlay, mid=False):
+def audit(shapes, plan, traffic, overlay, mid=False, route="E03"):
     formation, asphalt, caps = (union(shapes[k]) for k in ("formation", "asphalt", "caps"))
     assert all(g.IsValid() and not g.IsEmpty() for g in (formation, asphalt, caps))
     assert formation.GetGeometryName() == "POLYGON"
     assert len(shapes["caps"]) == 2
-    if mid:
+    if route == "E05":
+        assert 433 < formation.GetArea() < 441 and 230 < asphalt.GetArea() < 236
+    elif mid:
         assert 438 < formation.GetArea() < 450 and 233 < asphalt.GetArea() < 240
     else:
         assert 537 < formation.GetArea() < 552 and 291 < asphalt.GetArea() < 302
     guards = {}
     for row in plan["items"]:
-        if row["id"] == "E03" or row["layer"] in ADVISORY:
+        if row["id"] == route or row["layer"] in ADVISORY:
             continue
         shape = site(row)
         if shape is not None:
@@ -36,11 +38,11 @@ def audit(shapes, plan, traffic, overlay, mid=False):
         guards[row["id"] + "-actual"] = polygon(row["envelope_polygon_xz"])
         guards[row["id"] + "-access"] = line(row["access_link_xz"]).Buffer(.29)
     for row in traffic["physical_crossing_candidates"]:
-        if row["road"] == "E03":
+        if row["road"] == route:
             for idx, ends in enumerate(row["ends"]):
                 guards[f"{row['id']}-{idx}"] = line(ends).Buffer(6., 24)
     for row in traffic["junctions"]:
-        if "E03" in row["roads"]:
+        if route in row["roads"]:
             guards[row["id"]] = point(row["point_xz"]).Buffer(8., 24)
     ordered = sorted((min(formation.Distance(g), caps.Distance(g)), key)
                      for key, g in guards.items())
@@ -56,7 +58,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("footprint", type=Path)
     parser.add_argument("register", type=Path)
-    parser.add_argument("--mid", action="store_true")
+    fixture = parser.add_mutually_exclusive_group()
+    fixture.add_argument("--mid", action="store_true")
+    fixture.add_argument("--e05-east", action="store_true")
     args = parser.parse_args()
 
     def load(name):
@@ -66,7 +70,8 @@ def main():
         json.loads(args.footprint.read_text()),
         load("Breakwater_Docks_Masterplan_R7_1.json"),
         load("R7_2_Traffic_and_Detail_Register.json"),
-        load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid))
+        load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid,
+        route="E05" if args.e05_east else "E03"))
 
 
 if __name__ == "__main__":

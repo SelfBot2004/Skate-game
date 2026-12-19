@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/e05_east_closed.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/network_holds/network_road_holds.gd" id="3"]
+[node name="BreakwaterR74E05EastClosedQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_CLOSED_E05_EAST_PC50_B09_HELD"
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+[node name="E05WestHolds" type="Node3D" parent="."]
+script = ExtResource("3")
+route = "E05"
+native_prefix = "e05_west"
+approved_spans = Array[Vector2]([Vector2(122.0, 155.25)])
+approved_cut_half = 6.11

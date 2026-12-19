@@ -1,6 +1,8 @@
 extends SceneTree
 const OLD="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn"
 const NEW="res://examples/breakwater_r74/BreakwaterR74E05WestRecoveredQA.tscn"
+const EAST="res://examples/breakwater_r74/BreakwaterR74E05EastClosedQA.tscn"
+var east_pass := "--east" in OS.get_cmdline_user_args()
 var errs:Array=[]
 var checks:=0
 func _initialize()->void:run.call_deferred()
@@ -11,7 +13,7 @@ func ray(a:Vector3,b:Vector3,ex:Array[RID]=[])->Dictionary:
  return root.world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(a,b,1,ex))
 func protected()->Array:
  var found:Array=[]
- for zone:Vector4 in [Vector4(-88.,64.,-81.,74.5),Vector4(-108.,77.,-101.5,83.),Vector4(-70.,87.,-63.,95.)]:
+ for zone:Vector4 in [Vector4(-88.,64.,-81.,74.5),Vector4(-108.,77.,-101.5,83.),Vector4(-70.,87.,-63.,95.)]+([Vector4(4.,85.,9.5,92.),Vector4(15.,78.,47.,82.),Vector4(15.,110.,47.,118.)] if east_pass else []):
   for i in range(17):
    for j in range(15):
     var x:float=lerpf(zone.x,zone.z,float(i)/16.)
@@ -37,7 +39,7 @@ func run()->void:
  var before:=protected()
  var old_shapes:=shape_locks(prev)
  prev.free()
- var w:Node3D=load(NEW).instantiate()
+ var w:Node3D=load(EAST if east_pass else NEW).instantiate()
  root.add_child(w)
  for i in 8:await physics_frame
  var t:Node=w.get_node("R74Terrain")
@@ -58,8 +60,8 @@ func run()->void:
   var actual:Array=new_shapes.get(key,[])
   ck(actual.size()==3 and actual[0].is_equal_approx(expected[0]) and actual[1]==expected[1] and actual[2]==expected[2],["old body",key,expected,actual])
  var max_floor:=0.
- for i in range(180):
-  var s:=11.01+.0999*i
+ for i in range(358 if east_pass else 180):
+  var s:=120.76+.10008*i if east_pass else 11.01+.0999*i
   for u:float in [-6.05,-5.59,-5.31,-4.11,-3.44,-1.81,-.21,0.,.21,1.81,3.44,4.11,5.31,5.59,6.05]:
    var p:Vector2=t._e05_west_xz(s,u)
    var y:float=t.e05_west_surface_y(s,u)
@@ -74,15 +76,38 @@ func run()->void:
     ck(d<.0041,["grade",s,u,d])
     var other:=ray(Vector3(p.x,y+.025,p.y),Vector3(p.x,-4,p.y),[h.rid])
     ck(other.is_empty(),["underlay",s,u,str(other.collider.name) if not other.is_empty() else ""])
- for pair:Vector2 in [Vector2(12.41,1.),Vector2(27.59,-1.)]:
+ for pair:Vector2 in ([Vector2(122.16,1.),Vector2(155.09,-1.)] if east_pass else [Vector2(12.41,1.),Vector2(27.59,-1.)]):
   var n:Vector2=t.e05_west_right_at(pair.x)
   var q:=Vector3(-n.y,0,n.x)
-  for u:float in [-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5]:
+  for u:float in ([-6.05,-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5,6.05] if east_pass else [-5.5,-4.1,-3.,-2.,0.,2.,3.,4.1,5.5]):
    var p:Vector2=t._e05_west_xz(pair.x,u)
    var y:float=t.e05_west_surface_y(pair.x,u)
    var base:=Vector3(p.x,y+.46,p.y)
-   var h:=ray(base+q*.7,base-q*.7)
-   ck(not h.is_empty() and str(h.collider.name).begins_with("E05"),["cap",pair.x,u,str(h.collider.name) if not h.is_empty() else ""])
+   for d:float in ([-1.,1.] if east_pass else [1.]):
+    var h:=ray(base+q*.7*d,base-q*.7*d)
+    ck(not h.is_empty() and str(h.collider.name).begins_with("E05"),["cap",pair.x,u,str(h.collider.name) if not h.is_empty() else ""])
  ck(w.find_children("MacroFormationCollision","StaticBody3D",true,false).size()==1,"one macro")
+ if east_pass and not OS.get_environment("E05_NATIVE_FOOTPRINT").is_empty():
+  var footprint:Dictionary={"formation":[],"asphalt":[],"caps":[]}
+  for tag:String in ["formation","asphalt"]:
+   for region:String in t.P75_REGIONS:
+    if tag=="asphalt" and region!="Carriageway":continue
+    var collider:CollisionShape3D=t.get_node("E05West"+region+"/Collision").get_child(0)
+    var verts:PackedVector3Array=collider.shape.get_faces()
+    for j:int in range(0,verts.size(),3):
+     var tri:Array=[]
+     for k:int in 3:
+      var p:=collider.to_global(verts[j+k])
+      tri.append([p.x,p.z])
+     footprint[tag].append(tri)
+  for spec:Dictionary in caps.installed.values():
+   var cap_points:Array=[]
+   for p:Vector2 in spec.footprint:cap_points.append([p.x,p.y])
+   footprint.caps.append(cap_points)
+  var export_dir:String=OS.get_environment("E05_NATIVE_FOOTPRINT")
+  if not export_dir.is_empty():
+   var f:=FileAccess.open(export_dir,FileAccess.WRITE)
+   ck(f!=null,"opened native footprint output")
+   if f!=null:f.store_string(JSON.stringify(footprint))
  print(JSON.stringify({"checks":checks,"fail":errs.size(),"first":errs.slice(0,5),"last":errs.slice(-12),"max_protected_floor_drift_mm":1000.*max_old,"max_floor_delta_mm":1000.*max_floor,"retained_shapes":old_shapes.size()}))
  quit(int(not errs.is_empty()))

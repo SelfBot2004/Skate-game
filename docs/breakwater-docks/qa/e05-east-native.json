@@ -1,0 +1,70 @@
+{
+  "road": "E05",
+  "hard_s_m": [
+    122,
+    155.25
+  ],
+  "formation_s_m": [
+    120.75,
+    156.5
+  ],
+  "status": "isolated_native_preview",
+  "native": {
+    "checks": 18328,
+    "fail": 0,
+    "first": [],
+    "last": [],
+    "max_floor_delta_mm": 1.82265044264074,
+    "max_protected_floor_drift_mm": 0.00095367431640625,
+    "retained_shapes": 640
+  },
+  "footprints": {
+    "formation_m2": 436.8685409601126,
+    "asphalt_m2": 232.75109784474253,
+    "caps": 2,
+    "protected_footprints": 774,
+    "nearest_m": {
+      "B09": 0.4534912109379974,
+      "PC50-0": 0.8424818532028469,
+      "W6-B24": 4.465414092340005,
+      "X71-056": 4.711798649833476,
+      "W3-10": 4.810381664127199,
+      "ACC-B24": 5.809487347590457,
+      "ACC-B09": 9.475983999160691,
+      "ENV-RT25": 11.182747435578325,
+      "RT25-actual": 11.27274492163925,
+      "RT25-access": 13.080245026130623,
+      "E02": 14.23502514423192,
+      "B24": 16.731101989746094
+    },
+    "below_040m": []
+  },
+  "rejected_plan": {
+    "start_s_m": 118.5,
+    "overlapping_crossing_reserve": "PC50"
+  },
+  "probe_audit": {
+    "protected_PC50_probe_grid_m": [
+      4,
+      85,
+      9.5,
+      92
+    ],
+    "max_distance_to_PC50_line_m": 5.358113106252395,
+    "retired_outside_reserve_probe_m": [
+      11,
+      93
+    ],
+    "retired_probe_distance_to_PC50_line_m": 7.135740528061301,
+    "exported_footprints_unchanged": true
+  },
+  "west_regression": {
+    "checks": 9526,
+    "fail": 0,
+    "first": [],
+    "last": [],
+    "max_floor_delta_mm": 1.68707000434309,
+    "max_protected_floor_drift_mm": 0.0,
+    "retained_shapes": 640
+  }
+}
