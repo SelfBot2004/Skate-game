@@ -1,4 +1,5 @@
 # Project knowledge index
+Active production world: newer dockyard map (user confirmed). Exact saved path/state pending inspection. Five-lane lab is a test fixture.
 Read AGENTS.md and its mandatory handoff and development plan first. Existing instructions retain precedence. Target Galaxy A15 5G, Godot 4 Compatibility, landscape, 30 FPS baseline / 60 stretch, offline, private, zero mandatory cost. Protect 30% session budget for QA and handoff per AGENTS.md.
 
 After mandatory reads, load only task-relevant research. Do not reread overlapping documents unless resolving conflicts or changed content.
