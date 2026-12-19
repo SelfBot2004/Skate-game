@@ -48,5 +48,5 @@
     "PC41_buffer_clearance_m": 0.0813992,
     "required_m": 0.4
   },
-  "stock_rider": "pending"
+  "stock_rider": "strict gate failed; see r401-long-stock.json"
 }

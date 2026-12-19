@@ -57,14 +57,22 @@ The [native result](docs/breakwater-docks/qa/r401-long-native.json) records
 640 retained collision shapes. Actual formation and cap footprints
 miss all 256 audited reservations; closest is W404 at 0.425 m. The first
 endpoint left only 0.081 m to the six-metre PC41 exclusion, so the built
-candidate ends 0.50 m earlier and now leaves 0.563 m. No stock-rider
-or Android approval is implied by the geometry pass.
+candidate ends 0.50 m earlier and now leaves 0.563 m. The [stock-rider run](docs/breakwater-docks/qa/r401-long-stock.json) passed
+22/48 strict trials. All 18 commanded stops and all 12 unbraked barrier
+stops succeeded, but 134 ground-state losses failed the gate. Each still
+swept to the same pavement (maximum 1.512 mm); no wheel rays missed.
+The span stays capped and Android remains untested.
 
 ```sh
 R401_NATIVE_FOOTPRINT=/tmp/r401-long.json godot --headless --disable-render-loop \
   --fixed-fps 60 --path . --script res://tests/r401_central_recovered_gate.gd -- --long
 /usr/bin/python3 tools/breakwater_qa/r401_central_recovered_footprint.py \
   /tmp/r401-long.json docs/breakwater-docks/R7.1 --long
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  --script res://tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74R401LongClosedQA.tscn \
+  r401_central_center_at r401_central_right_at R401CentralCarriageway/Collision \
+  r401_central_terminal_guard 123.75 203.25 3.65 --unbraked-hold
 ```
 
 ### E03 Central (separate fixture)
