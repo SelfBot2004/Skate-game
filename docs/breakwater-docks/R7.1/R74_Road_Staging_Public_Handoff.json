@@ -1,0 +1,194 @@
+{
+  "E01": [
+    {
+      "s_m": [
+        19,
+        49.4
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP05 expanded E01 closed geometry retained; PC02 held"
+    },
+    {
+      "s_m": [
+        154.25,
+        170.25
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "tests/e01_east_recovered_gate.gd"
+    }
+  ],
+  "N02": [
+    {
+      "s_m": [
+        75,
+        136
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP15 cross-port road geometry and caps"
+    },
+    {
+      "s_m": [
+        220,
+        239
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP18 P75 west approach"
+    },
+    {
+      "s_m": [
+        263,
+        280
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP18 corrected east approach clear of P75"
+    },
+    {
+      "s_m": [
+        288,
+        345
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP19 eastern N02 held before K3-20 / J07"
+    }
+  ],
+  "E02": [
+    {
+      "s_m": [
+        52,
+        79
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP20 south E02 curved section"
+    },
+    {
+      "s_m": [
+        96,
+        145
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP20 north E02 curved section; WST15 and J18 held"
+    }
+  ],
+  "N03": [
+    {
+      "s_m": [
+        42,
+        107
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP21 South perimeter native arm 1; independent static check; held"
+    },
+    {
+      "s_m": [
+        118,
+        132
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP21 South perimeter native arm 2; independent static check; held"
+    },
+    {
+      "s_m": [
+        195,
+        247
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP21 South perimeter native arm 3; independent static check; held"
+    },
+    {
+      "s_m": [
+        348,
+        384
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP21 South perimeter native arm 4; independent static check; held"
+    },
+    {
+      "s_m": [
+        429,
+        496
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP21 South perimeter native arm 5; independent static check; held"
+    },
+    {
+      "s_m": [
+        299.25,
+        309.25
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "tests/n03_p03_cp22_gate.gd"
+    }
+  ],
+  "N04": [
+    {
+      "s_m": [
+        17,
+        26
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP22 native basin arm 1; confirmed original reservations; no through connection"
+    },
+    {
+      "s_m": [
+        35,
+        65
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP22 native basin arm 2; confirmed original reservations; no through connection"
+    },
+    {
+      "s_m": [
+        76,
+        110
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP22 native basin arm 3; confirmed original reservations; no through connection"
+    },
+    {
+      "s_m": [
+        139,
+        165
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "CP22 native basin arm 4; confirmed original reservations; no through connection"
+    }
+  ],
+  "E05": [
+    {
+      "s_m": [
+        12.25,
+        27.75
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "tests/e05_west_recovered_gate.gd"
+    }
+  ],
+  "R401": [
+    {
+      "s_m": [
+        220.25,
+        231.75
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "tests/r401_central_recovered_gate.gd"
+    }
+  ],
+  "E03": [
+    {
+      "s_m": [
+        140.25,
+        176.5
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "tests/e03_central_recovered_gate.gd"
+    },
+    {
+      "s_m": [
+        198.75,
+        223.25
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "tests/e03_j17_approach_recovered_gate.gd"
+    }
+  ]
+}

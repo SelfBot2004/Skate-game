@@ -1,6 +1,6 @@
 # Breakwater Docks road handoff
 
-This branch contains the complete recovered Checkpoint 22 source and the three subsequent closed road infills. It is a continuation point for development, not a release. The separate `development` branch has two newer isolated hero-ramp prototypes; they are not part of this recovered test baseline.
+This branch contains the complete recovered Checkpoint 22 source and subsequent closed road infills. It is a continuation point for development, not a release. The separate `development` branch has two newer isolated hero-ramp prototypes; they are not part of this recovered test baseline.
 
 ## Run from the repository root
 
@@ -12,7 +12,9 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-See [combined fixture and test scope](examples/breakwater_r74/RECOVERED_THREE_QA.md) and the [road staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json). The ledger records 593.4 m staged at CP22, plus 41.5 m reconstructed afterward (N03 P03, E01 East, E05 West). The 3.83 km survey is not a finished network. Junctions and crossings remain closed. The 41,596-assertion combined gate covers geometry/collision, not stock-rider acceptance or Android performance.
+The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 707.15 m in 22 documented spans across 8 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+
+The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
 ## Continue here
 
@@ -34,4 +36,18 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 python3 tools/breakwater_qa/e03_central_recovered_survey.py # GDAL/OGR Python bindings
 ```
 
-The [native gate result](docs/breakwater-docks/qa/e03-central-native.json) records 31,039 passing assertions. This is not a stock-rider or Android test.
+The [native gate result](docs/breakwater-docks/qa/e03-central-native.json) records 31,039 passing assertions. That count covers geometry, not riding.
+
+The [stock-rider run](docs/breakwater-docks/qa/e03-central-stock-ride.json) passed 29/48 strict trials. All 18 commanded stops and all 12 unbraked barrier stops passed, with no wheel-ray misses. The 139 ground-state flags still hit the same pavement in an independent capsule sweep (up to 1.219 mm travel). The strict rider gate failed; keep E03 capped. Android testing is still outstanding.
+
+```sh
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  --script res://tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74E03CentralRecoveredQA.tscn \
+  e03_central_center_at e03_central_right_at E03CentralCarriageway/Collision \
+  e03_central_terminal_guard 140.25 176.5 3.5 --unbraked-hold
+```
+
+### E03 east approach toward J17 (separate fixture)
+
+The [capped approach](examples/breakwater_r74/E03_J17_APPROACH_QA.md) adds 24.5 m of hard road and preserves the pedestrian reserve. It is not a shortcut through the J20 hold or a connection to J17. Its 22,189 native geometry checks passed; the stock rider passed 15/30 strict trials, so it stays capped. The remaining J17 throat needs a coordinated E02/E03 design, including the E02 held interval s33.063–49.063 and E03 terminal hold s258.217–266.217.

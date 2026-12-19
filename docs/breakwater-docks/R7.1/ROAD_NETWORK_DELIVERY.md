@@ -42,7 +42,7 @@ because their diagram endpoints nearly meet.
 
 ## Repeatable ledger
 ```sh
-python tools/breakwater_qa/road_network_ledger.py docs/breakwater-docks/R7.1 docs/breakwater-docks/R7.1/R74_Road_Staging_CP21.json /tmp/breakwater-network.json
+python tools/breakwater_qa/road_network_ledger.py docs/breakwater-docks/R7.1 docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json /tmp/breakwater-network.json
 python tools/breakwater_qa/render_road_network_ledger.py /tmp/breakwater-network.json /tmp/breakwater-network.png
 /usr/bin/python3 tools/breakwater_qa/road_risk_screen.py docs/breakwater-docks/R7.1 >/tmp/breakwater-road-risks.json
 ```
