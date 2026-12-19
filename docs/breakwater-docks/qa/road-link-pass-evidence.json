@@ -620,6 +620,20 @@
       "barriers": {
         "file": "docs/breakwater-docks/qa/e02-held-extension-native.json"
       }
+    },
+    {
+      "road": "N05",
+      "new_s_m": [
+        166.25,
+        169.0
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n05-shed-link-native.json",
+        "proof_chainage_field": "new_s_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n05-shed-link-native.json"
+      }
     }
   ],
   "junctions": [

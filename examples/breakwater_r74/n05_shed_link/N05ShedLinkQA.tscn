@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n05_welfare_bounded/BreakwaterN05WelfareBoundedQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n05_shed_link/terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n05_shed_link/caps.gd" id="3"]
+
+[node name="N05ShedLinkQA" instance=ExtResource("1")]
+metadata/status = "OPT_IN_N05_SHED_LINK_ORIGINAL_OUTER_HOLDS"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="RoadBatchHolds" parent="."]
+script = ExtResource("3")
