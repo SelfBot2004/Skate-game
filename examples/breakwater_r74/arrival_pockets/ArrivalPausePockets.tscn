@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/arrival_pockets/arrival_pause_pockets.gd" id="1"]
+[node name="ArrivalPausePockets" type="Node3D"]
+script = ExtResource("1")

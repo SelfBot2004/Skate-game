@@ -1,0 +1,27 @@
+{
+    "caps_unchanged": true,
+    "errors": [],
+    "selected_parts": 9,
+    "tested_caps": 14,
+    "units": [
+        {
+            "id": "FeederInspectionMast",
+            "native_supports": 9,
+            "premade_parts": 5,
+            "support_relief_mm": 1.53636932373047
+        },
+        {
+            "id": "SpareTerminationMast",
+            "native_supports": 9,
+            "premade_parts": 4,
+            "support_relief_mm": 1.53541564941406
+        },
+        {
+            "id": "IsolatedTestCabinet",
+            "native_supports": 9,
+            "premade_parts": 0,
+            "support_relief_mm": 1.73187255859375
+        }
+    ],
+    "untouched_route_columns": 3306
+}

@@ -1,0 +1,107 @@
+{
+  "status": "OPT_IN_B02_B09_SIDE_POCKETS_NO_NEW_ACCESS",
+  "native": {
+    "checks": 47,
+    "errors": [],
+    "placements": {
+      "B02VisitorWaitingBin": {
+        "bounds_xz": [
+          -201.373443603516,
+          -73.8917846679688,
+          -200.483139038086,
+          -73.0905303955078
+        ],
+        "host": "B02",
+        "maximum_mount_mm": 15.5934691429138,
+        "old_floor_probes": 9,
+        "source": "res://art/bd04/roadside/service_verges/metal-trash-can.glb",
+        "type": "bin"
+      },
+      "B02VisitorWaitingSeat": {
+        "bounds_xz": [
+          -204.563064575195,
+          -73.3818817138672,
+          -201.936935424805,
+          -72.4181213378906
+        ],
+        "host": "B02",
+        "maximum_mount_mm": 17.5215005874634,
+        "old_floor_probes": 9,
+        "source": "res://art/bd04/premade_shared/modular-street-seat-lod.glb",
+        "type": "seat"
+      },
+      "B09StaffLookoutBin": {
+        "bounds_xz": [
+          34.6450233459473,
+          114.954681396484,
+          35.5786399841309,
+          115.808982849121
+        ],
+        "host": "B09",
+        "maximum_mount_mm": 19.4606631994247,
+        "old_floor_probes": 9,
+        "source": "res://art/bd04/roadside/service_verges/metal-trash-can.glb",
+        "type": "bin"
+      },
+      "B09StaffLookoutSeat": {
+        "bounds_xz": [
+          34.167106628418,
+          111.636665344238,
+          35.1328964233398,
+          114.263328552246
+        ],
+        "host": "B09",
+        "maximum_mount_mm": 30.2710235118866,
+        "old_floor_probes": 9,
+        "source": "res://art/bd04/premade_shared/modular-street-seat-lod.glb",
+        "type": "seat"
+      }
+    },
+    "preserved_collision_shapes": 844
+  },
+  "protected_footprints": 851,
+  "minimum_clearance_m": 0.4,
+  "register_accuracy": "A141 bins; backed waiting seats are supporting scenery, not the A131 picnic table assembly.",
+  "fitted": {
+    "B02VisitorWaitingBin": {
+      "nearest_plan_guards_m": {
+        "WST01": 5.31917,
+        "ACC-B03": 5.38316,
+        "B02": 5.62656,
+        "B03": 6.48314,
+        "ENV-T03": 9.61784
+      },
+      "nearest_other_furniture_m": 0.56349
+    },
+    "B02VisitorWaitingSeat": {
+      "nearest_plan_guards_m": {
+        "B02": 2.43694,
+        "WST01": 6.33947,
+        "ACC-B03": 6.81965,
+        "B03": 7.93694,
+        "ENV-T03": 8.42812
+      },
+      "nearest_other_furniture_m": 0.56349
+    },
+    "B09StaffLookoutBin": {
+      "nearest_plan_guards_m": {
+        "B09": 1.42136,
+        "W3-10": 5.44102,
+        "ACC-B09": 7.07842,
+        "ENV-FT09": 9.27133,
+        "FT09-actual": 9.36131
+      },
+      "nearest_other_furniture_m": 0.69135
+    },
+    "B09StaffLookoutSeat": {
+      "nearest_plan_guards_m": {
+        "B09": 1.8671,
+        "W3-10": 6.98667,
+        "E05": 8.05134,
+        "ACC-B09": 8.18418,
+        "ENV-FT09": 10.76725
+      },
+      "nearest_other_furniture_m": 0.69135
+    }
+  }
+}

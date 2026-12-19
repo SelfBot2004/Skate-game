@@ -1,0 +1,4 @@
+# Breakwater Y44 Marine Repair Terrace
+- **Rigid inflatable boat** — Tevy, [Rigid Inflatable Boat v1](https://tevy.dev/models/rigid-inflatable-boat), CC0 1.0. Acquired Pack 22 compatible LOD2 is copied unchanged. Original meshopt GLB source hashes and license are in adjacent rigid-inflatable-boat-SOURCE.json. Committed compatible file: 282,160 bytes, SHA-256 7beae598997ce73616b40344e41e26ce19da73856f4f7af9763f43798968af3d; textures remain embedded.
+- **Portable welding cart, metal tool chest, industrial storage cart and plastic crate** — existing documented CC0 Poly Haven game assets, from Acquired Pack 08. Contributor/source URL, license and packaging are recorded in the existing adjacent ASSET_SOURCE.json files. Existing binaries unchanged.
+- Timber, steel and rubber maintenance crib and workbench are original scene-native meshes.

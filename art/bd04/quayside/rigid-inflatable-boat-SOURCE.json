@@ -1,0 +1,44 @@
+{
+  "asset": "rigid-inflatable-boat",
+  "source": "https://tevy.dev/models/rigid-inflatable-boat",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/rigid-inflatable-boat/v1/lod0.glb",
+      "sha256": "4dc8727582d975ffd93dfdc1ee94daf2f9e1522a027d21a7ca402dbd39988f11",
+      "bytes": 1323580,
+      "mesh_count": 9,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/rigid-inflatable-boat/v1/lod1.glb",
+      "sha256": "51abf38617ebb8e2c28b6536f20f5cf9aff6ce87d5fe37a9544c720d147a04b4",
+      "bytes": 691896,
+      "mesh_count": 9,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/rigid-inflatable-boat/v1/lod2.glb",
+      "sha256": "6fc927996a7662a156b10de431429f63328c1a4eb0e8a8bd8f5f6024239bcb73",
+      "bytes": 150792,
+      "mesh_count": 9,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+    "assertions": 13133,
+    "failure_count": 0,
+    "failures": [],
+    "lanes": {
+        "Pass4Arrival": {
+            "active_collision_shapes": 8,
+            "visible_mesh_instances": 32
+        },
+        "Pass4MarineRepair": {
+            "active_collision_shapes": 18,
+            "visible_mesh_instances": 30
+        },
+        "Pass4Pump": {
+            "active_collision_shapes": 11,
+            "visible_mesh_instances": 22
+        },
+        "Pass4Quarter": {
+            "active_collision_shapes": 3,
+            "visible_mesh_instances": 67
+        },
+        "Pass4Rail": {
+            "active_collision_shapes": 14,
+            "visible_mesh_instances": 24
+        }
+    },
+    "max_floor_drift_mm": 0.0,
+    "new_collision_shapes": 54,
+    "reserved_access_probe_columns": 747,
+    "retained_collision_shapes": 844,
+    "road_probe_columns": 11525
+}

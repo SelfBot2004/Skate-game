@@ -1,0 +1,388 @@
+{
+  "host": "Y44",
+  "native": {
+    "added_static_bodies": 18,
+    "checks": 1017,
+    "control_probes": 108,
+    "errors": [],
+    "max_support_delta_m": 0.00406241416931152,
+    "native_bounds": {
+      "AftCradleCrossbeam": [
+        [
+          -464.869995117188,
+          1.45099997520447,
+          249.885009765625
+        ],
+        [
+          -464.22998046875,
+          1.5349999666214,
+          251.315002441406
+        ]
+      ],
+      "AftKeelRubber": [
+        [
+          -464.799987792969,
+          1.53499948978424,
+          250.490005493164
+        ],
+        [
+          -464.299987792969,
+          1.57090246677399,
+          250.710006713867
+        ]
+      ],
+      "AftTimberFootA": [
+        [
+          -464.949981689453,
+          1.09100008010864,
+          249.869995117188
+        ],
+        [
+          -464.149993896484,
+          1.45100009441376,
+          250.25
+        ]
+      ],
+      "AftTimberFootB": [
+        [
+          -464.949981689453,
+          1.09100008010864,
+          250.949996948242
+        ],
+        [
+          -464.149993896484,
+          1.45100009441376,
+          251.330001831055
+        ]
+      ],
+      "BowCradleCrossbeam": [
+        [
+          -462.200012207031,
+          1.45099997520447,
+          249.885009765625
+        ],
+        [
+          -461.559997558594,
+          1.5349999666214,
+          251.315002441406
+        ]
+      ],
+      "BowKeelRubber": [
+        [
+          -462.130004882812,
+          1.53499948978424,
+          250.490005493164
+        ],
+        [
+          -461.630004882812,
+          1.57090246677399,
+          250.710006713867
+        ]
+      ],
+      "BowTimberFootA": [
+        [
+          -462.279998779297,
+          1.09100008010864,
+          249.869995117188
+        ],
+        [
+          -461.480010986328,
+          1.45100009441376,
+          250.25
+        ]
+      ],
+      "BowTimberFootB": [
+        [
+          -462.279998779297,
+          1.09100008010864,
+          250.949996948242
+        ],
+        [
+          -461.480010986328,
+          1.45100009441376,
+          251.330001831055
+        ]
+      ],
+      "HauledOutInspectionRIB": [
+        [
+          -466.993957519531,
+          1.22700023651123,
+          249.010025024414
+        ],
+        [
+          -457.033081054688,
+          6.25909996032715,
+          252.189987182617
+        ]
+      ],
+      "HullBowSolid": [
+        [
+          -459.899993896484,
+          1.84100008010864,
+          249.880004882812
+        ],
+        [
+          -457.339996337891,
+          3.30100011825562,
+          251.320007324219
+        ]
+      ],
+      "HullMidSolid": [
+        [
+          -465.300018310547,
+          1.83100008964539,
+          249.260009765625
+        ],
+        [
+          -459.900024414062,
+          3.43100023269653,
+          251.940002441406
+        ]
+      ],
+      "MaintenanceToolChest": [
+        [
+          -460.978424072266,
+          2.10180902481079,
+          255.424163818359
+        ],
+        [
+          -460.277465820312,
+          2.75364470481873,
+          255.850234985352
+        ]
+      ],
+      "OutboardsSolid": [
+        [
+          -466.890014648438,
+          1.12100005149841,
+          249.945007324219
+        ],
+        [
+          -465.990020751953,
+          2.48099994659424,
+          251.255004882812
+        ]
+      ],
+      "ServiceStorageCart": [
+        [
+          -465.259796142578,
+          1.09184992313385,
+          255.053207397461
+        ],
+        [
+          -463.540191650391,
+          2.47196054458618,
+          256.346771240234
+        ]
+      ],
+      "ServiceWeldingTrolley": [
+        [
+          -467.252166748047,
+          1.08910393714905,
+          255.06413269043
+        ],
+        [
+          -466.34033203125,
+          2.6522741317749,
+          255.816314697266
+        ]
+      ],
+      "SpareCrateSolid": [
+        [
+          -462.880004882812,
+          1.09099996089935,
+          255.650009155273
+        ],
+        [
+          -462.619995117188,
+          1.34099996089935,
+          255.990005493164
+        ]
+      ],
+      "SpareLineCrate": [
+        [
+          -462.942138671875,
+          1.09099721908569,
+          255.585556030273
+        ],
+        [
+          -462.557861328125,
+          1.35517036914825,
+          256.054473876953
+        ]
+      ],
+      "StorageCartSolid": [
+        [
+          -465.095001220703,
+          1.09100008010864,
+          255.259994506836
+        ],
+        [
+          -463.704986572266,
+          2.39100003242493,
+          256.139984130859
+        ]
+      ],
+      "ToolChestSolid": [
+        [
+          -460.919982910156,
+          2.1010000705719,
+          255.524993896484
+        ],
+        [
+          -460.319976806641,
+          2.62100005149841,
+          255.814987182617
+        ]
+      ],
+      "WeldingTrolleySolid": [
+        [
+          -467.184997558594,
+          1.09100008010864,
+          255.175003051758
+        ],
+        [
+          -466.434997558594,
+          2.51100015640259,
+          255.725006103516
+        ]
+      ],
+      "WorkbenchLeg0": [
+        [
+          -461.309997558594,
+          1.09100008010864,
+          255.404998779297
+        ],
+        [
+          -461.130004882812,
+          1.96100008487701,
+          256.035003662109
+        ]
+      ],
+      "WorkbenchLeg1": [
+        [
+          -459.910003662109,
+          1.09100008010864,
+          255.404998779297
+        ],
+        [
+          -459.730010986328,
+          1.96100008487701,
+          256.035003662109
+        ]
+      ],
+      "WorkbenchTop": [
+        [
+          -461.394989013672,
+          1.96099984645844,
+          255.339996337891
+        ],
+        [
+          -459.644989013672,
+          2.10099983215332,
+          256.100006103516
+        ]
+      ]
+    },
+    "original_static_bodies": 826,
+    "placed_triangles": 49628,
+    "premade_count": 5
+  },
+  "audited_reserves": 593,
+  "actual_bounds_reserve_pairs": 13639,
+  "clearances": {
+    "AftCradleCrossbeam": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 8.08828
+    },
+    "AftKeelRubber": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 8.695182
+    },
+    "AftTimberFootA": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 8.071389
+    },
+    "AftTimberFootB": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 9.151226
+    },
+    "BowCradleCrossbeam": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 8.265509
+    },
+    "BowKeelRubber": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 8.872493
+    },
+    "BowTimberFootA": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 8.235231
+    },
+    "BowTimberFootB": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 9.297842
+    },
+    "HauledOutInspectionRIB": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 7.210025
+    },
+    "HullBowSolid": {
+      "nearest_protected_reserve": "Y43",
+      "clearance_m": 8.880005
+    },
+    "HullMidSolid": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 7.46001
+    },
+    "MaintenanceToolChest": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 11.758044
+    },
+    "OutboardsSolid": {
+      "nearest_protected_reserve": "PR4-03",
+      "clearance_m": 8.36392
+    },
+    "ServiceStorageCart": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 8.056608
+    },
+    "ServiceWeldingTrolley": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 7.230783
+    },
+    "SpareCrateSolid": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 10.102196
+    },
+    "SpareLineCrate": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 10.013911
+    },
+    "StorageCartSolid": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 8.319182
+    },
+    "ToolChestSolid": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 11.82629
+    },
+    "WeldingTrolleySolid": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 7.343691
+    },
+    "WorkbenchLeg0": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 11.378811
+    },
+    "WorkbenchLeg1": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 12.592426
+    },
+    "WorkbenchTop": {
+      "nearest_protected_reserve": "WST18",
+      "clearance_m": 11.272363
+    }
+  },
+  "limit": "Native static fit only; no opening, traversable vessel, change to H03D or operating hardware."
+}

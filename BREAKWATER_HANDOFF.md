@@ -100,6 +100,11 @@ The [third asset pass](docs/breakwater-docks/qa/PREMADE_ASSET_PASS_3.md)
 adds loading-shed facades, marine and welfare fixtures, B27 plant and a
 closed H02 halfpipe prototype. All prior routes and holds stay unchanged.
 
+The [fourth asset pass](docs/breakwater-docks/qa/PREMADE_ASSET_PASS_4.md)
+adds Y41 rail freight, B02/B09 waiting pockets, B26 inspection equipment,
+Y44 marine repair and a closed H01 quarterpipe trial, plus a separate
+N05 service-verge preview. The published game and route holds are unchanged.
+
 ## Continue here
 
 1. Stage only source-valid road sections against the ledger and surveyed reserves. R401 Central and E03 Central now have independent capped fixtures; neither is an accepted connection.

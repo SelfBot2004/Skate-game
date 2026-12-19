@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadePass3QA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/plant_b26/B26IsolatedElectrical.tscn" id="2"]
+
+[node name="B26IsolatedElectricalQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_B26_NON_LIVE_ELECTRICAL_INSPECTION_ALL_HOLDS_RETAINED"
+
+[node name="B26IsolatedElectrical" parent="." instance=ExtResource("2")]

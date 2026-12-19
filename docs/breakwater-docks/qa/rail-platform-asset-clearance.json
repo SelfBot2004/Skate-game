@@ -1,0 +1,178 @@
+{
+  "status": "FREIGHT_PROPS_ONLY_NO_TRAFFIC_SWEEP_OR_ACCESS_APPROVAL",
+  "group_count": 14,
+  "model_instance_count": 24,
+  "minimum_to_mapped_RL02_footprint_m": 5.8001,
+  "minimum_unrelated_reserve_clearance_m": 1.48,
+  "minimum_kept_lane_clearance_m": 0.45,
+  "placements": {
+    "HoldBox1": {
+      "yard": "Y41",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -468.8,
+        13.5
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 1.58,
+      "kept_lane_clearance_m": 0.98
+    },
+    "HoldBox2": {
+      "yard": "Y41",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -468.8,
+        21.6
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 1.58,
+      "kept_lane_clearance_m": 0.98
+    },
+    "HoldBox3": {
+      "yard": "Y41",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -468.8,
+        42.0
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 1.58,
+      "kept_lane_clearance_m": 0.98
+    },
+    "HoldBox4": {
+      "yard": "Y41",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -468.8,
+        50.2
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 1.58,
+      "kept_lane_clearance_m": 0.98
+    },
+    "HoldBox5": {
+      "yard": "Y41",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -468.8,
+        58.4
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 1.58,
+      "kept_lane_clearance_m": 0.98
+    },
+    "HandlingPallets1": {
+      "yard": "Y41",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -469.85,
+        8.5
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 3.22986,
+      "kept_lane_clearance_m": 0.52986
+    },
+    "HandlingPallets2": {
+      "yard": "Y41",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -469.85,
+        17.55
+      ],
+      "model_instances": 3,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 3.22352,
+      "kept_lane_clearance_m": 0.52352
+    },
+    "HandlingPallets3": {
+      "yard": "Y41",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -469.85,
+        25.85
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 3.2001,
+      "kept_lane_clearance_m": 0.5001
+    },
+    "HandlingPallets4": {
+      "yard": "Y41",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -469.85,
+        38.0
+      ],
+      "model_instances": 3,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 3.22352,
+      "kept_lane_clearance_m": 0.52352
+    },
+    "HandlingPallets5": {
+      "yard": "Y41",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -469.85,
+        46.1
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 3.25,
+      "kept_lane_clearance_m": 0.55
+    },
+    "HandlingPallets6": {
+      "yard": "Y41",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -469.85,
+        54.3
+      ],
+      "model_instances": 3,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 3.21738,
+      "kept_lane_clearance_m": 0.51738
+    },
+    "HandlingPallets7": {
+      "yard": "Y41",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -469.85,
+        62.7
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 3.22986,
+      "kept_lane_clearance_m": 0.52986
+    },
+    "TwistlockStorage1": {
+      "yard": "Y41",
+      "asset_register": "supports A162; not direct register coverage",
+      "centre_xz_m": [
+        -468.13,
+        8.1
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 1.48,
+      "kept_lane_clearance_m": 0.8
+    },
+    "TwistlockStorage2": {
+      "yard": "Y41",
+      "asset_register": "supports A162; not direct register coverage",
+      "centre_xz_m": [
+        -468.13,
+        27.0
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "B25",
+      "protected_clearance_m": 1.48,
+      "kept_lane_clearance_m": 0.45
+    }
+  }
+}

@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadePass3QA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/arrival_pockets/ArrivalPausePockets.tscn" id="2"]
+[node name="BreakwaterR74ArrivalPocketsQA" instance=ExtResource("1")]
+metadata/status = "OPT_IN_ARRIVAL_DRESSING_NO_NEW_ACCESS"
+[node name="ArrivalPausePockets" parent="." instance=ExtResource("2")]

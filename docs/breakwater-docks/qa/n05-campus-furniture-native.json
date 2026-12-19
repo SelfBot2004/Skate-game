@@ -1,0 +1,176 @@
+{
+  "native": {
+    "caps": 2,
+    "checks": 882,
+    "errors": [],
+    "failures": 0,
+    "last": [],
+    "models": [
+      {
+        "bounds": [
+          -284.8017578125,
+          -24.8788433074951,
+          -284.187255859375,
+          -24.3922176361084
+        ],
+        "centre_xz": [
+          -284.494506835938,
+          -24.6355266571045
+        ],
+        "id": "CampusOuterInspectionCover",
+        "key": "A015",
+        "kind": "cover",
+        "side_offset_m": 6.8,
+        "solid": false,
+        "station_m": 52.0
+      },
+      {
+        "bounds": [
+          -281.363372802734,
+          -25.3063507080078,
+          -280.679321289062,
+          -24.7049770355225
+        ],
+        "centre_xz": [
+          -281.013000488281,
+          -25.0056838989258
+        ],
+        "id": "CampusPedestrianLitterBin",
+        "key": "A141",
+        "kind": "bin",
+        "side_offset_m": 6.72,
+        "solid": true,
+        "station_m": 55.5
+      },
+      {
+        "bounds": [
+          -280.447448730469,
+          -38.8684310913086,
+          -279.832946777344,
+          -38.3817901611328
+        ],
+        "centre_xz": [
+          -280.140197753906,
+          -38.6251029968262
+        ],
+        "id": "CampusMaintenanceCover",
+        "key": "A015",
+        "kind": "cover",
+        "side_offset_m": -6.78,
+        "solid": false,
+        "station_m": 57.5
+      },
+      {
+        "bounds": [
+          -276.529357910156,
+          -25.5551662445068,
+          -274.501281738281,
+          -24.9706211090088
+        ],
+        "centre_xz": [
+          -275.515258789062,
+          -25.2628574371338
+        ],
+        "id": "CampusOuterVergeChannel",
+        "key": "A013",
+        "kind": "channel",
+        "side_offset_m": 6.92,
+        "solid": false,
+        "station_m": 61.0
+      },
+      {
+        "bounds": [
+          -274.704132080078,
+          -39.7758331298828,
+          -272.675933837891,
+          -39.191162109375
+        ],
+        "centre_xz": [
+          -273.689910888672,
+          -39.4834251403809
+        ],
+        "id": "CampusInnerVergeChannel",
+        "key": "A013",
+        "kind": "channel",
+        "side_offset_m": -7.1,
+        "solid": false,
+        "station_m": 64.0
+      }
+    ],
+    "pavement_columns": 205,
+    "retained_collision_shapes": 651,
+    "route": "N05",
+    "status": "installed"
+  },
+  "reserved_shapes": 776,
+  "worst_separation_within_group_m": 2.823883,
+  "geometry_policy": "Conservative whole model AABBs projected to XZ against actual native cut and cap polygons.",
+  "layout": [
+    {
+      "id": "CampusOuterInspectionCover",
+      "pavement_clearance_m": 1.172025,
+      "caps_clearance_m": 3.878669,
+      "nearest_m": {
+        "native_road": 1.172025,
+        "native_caps": 3.878669,
+        "K3-01": 5.031479,
+        "PC01:1": 7.093653,
+        "W3-01": 10.83478
+      },
+      "passes": true
+    },
+    {
+      "id": "CampusPedestrianLitterBin",
+      "pavement_clearance_m": 1.031288,
+      "caps_clearance_m": 7.241713,
+      "nearest_m": {
+        "native_road": 1.031288,
+        "native_caps": 7.241713,
+        "K3-01": 7.683939,
+        "PC01:1": 10.406197,
+        "W3-01": 13.48724
+      },
+      "passes": true
+    },
+    {
+      "id": "CampusMaintenanceCover",
+      "pavement_clearance_m": 1.152025,
+      "caps_clearance_m": 9.247716,
+      "nearest_m": {
+        "native_road": 1.152025,
+        "P01": 3.131569,
+        "native_caps": 9.247716,
+        "L-N05-02": 11.594701,
+        "PC01:1": 14.264961
+      },
+      "passes": true
+    },
+    {
+      "id": "CampusOuterVergeChannel",
+      "pavement_clearance_m": 1.184535,
+      "caps_clearance_m": 7.274411,
+      "nearest_m": {
+        "native_road": 1.184535,
+        "native_caps": 7.274411,
+        "W6-B02": 10.647394,
+        "J12": 10.657594,
+        "K3-01": 11.289942
+      },
+      "passes": true
+    },
+    {
+      "id": "CampusInnerVergeChannel",
+      "pavement_clearance_m": 1.364512,
+      "caps_clearance_m": 4.51712,
+      "nearest_m": {
+        "native_road": 1.364512,
+        "P01": 2.224167,
+        "native_caps": 4.51712,
+        "J12": 8.307349,
+        "N10": 12.675934
+      },
+      "passes": true
+    }
+  ],
+  "passes": true
+}

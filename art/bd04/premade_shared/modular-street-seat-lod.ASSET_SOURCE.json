@@ -1,0 +1,14 @@
+{
+  "asset": "Modular Street Seating",
+  "authors": [
+    "Stuart Attenborrow"
+  ],
+  "source": "https://polyhaven.com/a/modular_street_seating",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "acquired_pack": "Breakwater Docks Pack 07",
+  "derivative": "One authored straight seat assembled from ten source mesh nodes; loose corner connectors and separate backless variant excluded. Recentered to grounded pivot and embedded 512px source material maps.",
+  "triangles": 12500,
+  "bytes": 678788,
+  "sha256": "4e699b805afb51756152eeb98eb9668215884fde56162c4364852336449aa41f"
+}

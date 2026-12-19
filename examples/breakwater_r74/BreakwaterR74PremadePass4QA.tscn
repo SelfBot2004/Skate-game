@@ -1,0 +1,21 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadePass3QA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/rail_platform_assets/Y41RailPlatformAssets.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/arrival_pockets/ArrivalPausePockets.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/plant_b26/B26IsolatedElectrical.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/quarter_precinct/H01QuarterTrial.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/marine_repair/MarineRepairTerrace.tscn" id="6"]
+
+[node name="BreakwaterR74PremadePass4QA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_DOCKSIDE_DETAILS_CLOSURES_UNCHANGED"
+
+[node name="Pass4Rail" parent="." instance=ExtResource("2")]
+
+[node name="Pass4Arrival" parent="." instance=ExtResource("3")]
+
+[node name="Pass4Pump" parent="." instance=ExtResource("4")]
+
+[node name="Pass4Quarter" parent="." instance=ExtResource("5")]
+
+[node name="Pass4MarineRepair" parent="." instance=ExtResource("6")]

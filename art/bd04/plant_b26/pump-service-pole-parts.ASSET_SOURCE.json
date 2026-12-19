@@ -1,0 +1,149 @@
+{
+  "asset": "modular_electricity_poles",
+  "type": "models",
+  "source": "https://polyhaven.com/a/modular_electricity_poles",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 103,
+    "materials": 2,
+    "textures": 6
+  },
+  "files": [
+    {
+      "path": "models/modular_electricity_poles/modular_electricity_poles_4k.gltf",
+      "bytes": 149324,
+      "sha256": "a4651f126747c4a71e5f144ace2726bbfd252f71f7f54987df78a8eb2d00d713",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/modular_electricity_poles/modular_electricity_poles_4k.gltf"
+    },
+    {
+      "path": "models/modular_electricity_poles/textures/modular_electricity_poles_pieces_diff_4k.jpg",
+      "bytes": 8482227,
+      "sha256": "3ae3c20de121123e2035ed0985954219a9ff8230180000a13480093ee6b84049",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_electricity_poles/modular_electricity_poles_pieces_diff_4k.jpg"
+    },
+    {
+      "path": "models/modular_electricity_poles/modular_electricity_poles.bin",
+      "bytes": 7215652,
+      "sha256": "143bc8cd007674c74a6bac784a24fd4181234c07498b3a2bbdbf6abcd8a5897f",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_electricity_poles/modular_electricity_poles.bin"
+    },
+    {
+      "path": "models/modular_electricity_poles/textures/modular_electricity_poles_pieces_arm_4k.jpg",
+      "bytes": 11183966,
+      "sha256": "e267a9033b0b4bd53f68fd83b40cdb4d7df682a2364349a5f8d92622f37bfbf0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_electricity_poles/modular_electricity_poles_pieces_arm_4k.jpg"
+    },
+    {
+      "path": "models/modular_electricity_poles/textures/modular_electricity_poles_diff_4k.jpg",
+      "bytes": 10066538,
+      "sha256": "a630bbafc637d38db1472c88fffbd6b8202ffa1c7c22d9575a73b325fc3e1ad7",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_electricity_poles/modular_electricity_poles_diff_4k.jpg"
+    },
+    {
+      "path": "models/modular_electricity_poles/textures/modular_electricity_poles_nor_gl_4k.jpg",
+      "bytes": 14567934,
+      "sha256": "1c278ad56b392fc53d91a56b764796c0317bd03a1c4fd6c10c4d6af932b53b7d",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_electricity_poles/modular_electricity_poles_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/modular_electricity_poles/textures/modular_electricity_poles_pieces_nor_gl_4k.jpg",
+      "bytes": 9531579,
+      "sha256": "cbdf933477e2f4a2ac36cc6c29aff2b332a68174bbeb4ed7b594f02c35bd3df4",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_electricity_poles/modular_electricity_poles_pieces_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/modular_electricity_poles/textures/modular_electricity_poles_arm_4k.jpg",
+      "bytes": 10141508,
+      "sha256": "f1f12346bb01b1e9bc374e94a9933dd822d035039add49859bd63ab6a5623fd5",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/modular_electricity_poles/modular_electricity_poles_arm_4k.jpg"
+    }
+  ],
+  "runtime": {
+    "file": "pump-service-pole-parts.glb",
+    "bytes": 1296440,
+    "sha256": "5b2ef69ed1af902b61596144feeb900c9adb81df622e3cf60393f37d218dc0b6",
+    "archive": "Breakwater_Docks_Acquired_06_Industrial_Utilities_and_Lighting_4K.zip",
+    "triangles": 2558,
+    "conversion": "Only pole_small, cap, connection_single_01, ring_large and transformer_02 selected out of the Pack06 preset atlas. Uses the original pole and hardware materials. Source vertex/UV/index streams unchanged. Each node recentered to its own origin for modular placement. Embedded normal, diffuse and ARM downgraded to 768px maximum using Lanczos, JPEG quality 83 with original channel layout.",
+    "textures": [
+      {
+        "file": "textures/modular_electricity_poles_pieces_nor_gl_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "bytes": 243838
+      },
+      {
+        "file": "textures/modular_electricity_poles_pieces_diff_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "bytes": 170836
+      },
+      {
+        "file": "textures/modular_electricity_poles_pieces_arm_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "bytes": 311787
+      },
+      {
+        "file": "textures/modular_electricity_poles_nor_gl_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "bytes": 204069
+      },
+      {
+        "file": "textures/modular_electricity_poles_diff_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "bytes": 106666
+      },
+      {
+        "file": "textures/modular_electricity_poles_arm_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "bytes": 148873
+      }
+    ]
+  }
+}

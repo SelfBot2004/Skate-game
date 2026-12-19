@@ -398,7 +398,7 @@
     },
     {
       "id": "A096",
-      "anchor": "B05/B06 freight fa\u00e7ades",
+      "anchor": "B05/B06 freight façades",
       "state": "native_preview",
       "repository_evidence": [
         "docs/breakwater-docks/qa/freight-facade-footprints.json"
@@ -407,7 +407,7 @@
     },
     {
       "id": "A097",
-      "anchor": "B05/B06 freight fa\u00e7ades",
+      "anchor": "B05/B06 freight façades",
       "state": "native_preview",
       "repository_evidence": [
         "docs/breakwater-docks/qa/freight-facade-footprints.json"
@@ -416,7 +416,7 @@
     },
     {
       "id": "A098",
-      "anchor": "B05/B06 freight fa\u00e7ades",
+      "anchor": "B05/B06 freight façades",
       "state": "native_preview",
       "repository_evidence": [
         "docs/breakwater-docks/qa/freight-facade-footprints.json"
@@ -425,7 +425,7 @@
     },
     {
       "id": "A105",
-      "anchor": "B05/B06 freight fa\u00e7ades",
+      "anchor": "B05/B06 freight façades",
       "state": "native_preview",
       "repository_evidence": [
         "docs/breakwater-docks/qa/freight-facade-footprints.json"
@@ -494,6 +494,69 @@
         "docs/breakwater-docks/qa/h02-vert-trial-native.json"
       ],
       "note": "Dedicated ride collision measured separately with all 20 contained stock trials"
+    },
+    {
+      "id": "A150",
+      "anchor": "Y41 rail platform",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/rail-platform-asset-clearance.json"
+      ],
+      "note": "17 pallets grouped in seven handling buffers behind the cleared rail-front strip."
+    },
+    {
+      "id": "A157",
+      "anchor": "Y41 rail platform",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/rail-platform-asset-clearance.json"
+      ],
+      "note": "Five transfer consignments behind the cleared rail-front strip."
+    },
+    {
+      "id": "A141",
+      "anchor": "B02/B09 arrival pause pockets",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/arrival-pause-pockets.json"
+      ],
+      "note": "Two supported metal litter bins at off-route seating pockets."
+    },
+    {
+      "id": "A013",
+      "anchor": "N05 campus service verge",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/n05-campus-furniture-native.json"
+      ],
+      "note": "Two covered linear-channel castings, not operating drainage."
+    },
+    {
+      "id": "A015",
+      "anchor": "N05 campus service verge",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/n05-campus-furniture-native.json"
+      ],
+      "note": "Two inspection-chamber surface covers only; no under-surface chamber claim."
+    },
+    {
+      "id": "A141",
+      "anchor": "N05 campus service verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/n05-campus-furniture-native.json"
+      ],
+      "note": "One supported litter bin with an independent body outside the pavement."
+    },
+    {
+      "id": "A259",
+      "anchor": "H01 vert precinct",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/h01-quarter-trial-native.json"
+      ],
+      "note": "Closed Pack20 quarterpipe prototype, not full H01 hero or deck access."
     }
   ]
 }

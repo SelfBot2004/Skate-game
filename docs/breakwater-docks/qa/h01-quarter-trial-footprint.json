@@ -1,0 +1,40 @@
+{
+  "status": "CLOSED_PLAN_ENVELOPE_ONLY",
+  "parcel_xz_m": [
+    -263,
+    169,
+    -239,
+    226
+  ],
+  "trial_xz_m": [
+    -258,
+    179,
+    -244,
+    215
+  ],
+  "frame_blender_sizes_m": [
+    13.665,
+    12.05,
+    7.575
+  ],
+  "nearest_reserves_m": {
+    "H02": 11.0,
+    "K3-16": 12.25,
+    "ENV-T40": 13.496,
+    "T40": 13.586,
+    "K5-16": 15.744962,
+    "FL02": 16.81438,
+    "K5-15": 16.98833,
+    "K3-15": 17.109807,
+    "K5-11": 17.151481,
+    "K3-23": 17.152117,
+    "T40-link": 17.154186,
+    "H03": 18.0,
+    "K5-14": 19.440476,
+    "ENV-T39": 23.739833,
+    "T39": 23.829813
+  },
+  "minimum_clearance_m": 0.4,
+  "reserves_checked": 850,
+  "note": "No public venue opening, external approach approval, or replacement of planned H01 12 m by 18 m quarter."
+}

@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/quarter_precinct/h01_quarter_trial.gd" id="1"]
+
+[node name="H01QuarterTrial" type="Node3D"]
+position = Vector3(-251, 0, 203)
+rotation = Vector3(0, -1.57079632679, 0)
+script = ExtResource("1")
