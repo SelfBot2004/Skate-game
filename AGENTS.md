@@ -17,3 +17,6 @@ Target Galaxy A15 5G, Godot 4 Compatibility, landscape, 30 FPS baseline and 60 F
 8. Generate private Android debug APK with Godot export templates and SDK. Verify available emulators, record actual device/performance evidence separately. Do not deploy to user's phone without permission. No paid services, public releases or unrelated work.
 
 Exit criterion for first milestone: a playable, stable mega-ramp build with real engine QA results and an APK where environment permits. Document unresolved issues and exact reproducible build steps.
+
+# Research navigation and active map clarification
+The user's latest clarification selects the newer dockyard map as production world. Preserve its latest saved roads and stunts; the five-lane lab is a test fixture, not a replacement map. Locate actual saved map before editing. After mandatory handoff and plan reads, use [PROJECT_INDEX.md](PROJECT_INDEX.md) for task-specific research and [tools/PROJECT_STATUS.md](tools/PROJECT_STATUS.md) for research status. Do not reread unrelated research or repeat completed work.
