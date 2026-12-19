@@ -1,0 +1,43 @@
+{
+  "scope": "Plan-authorized narrow P01 driveway margin only. Both ends and actual central aisle remain held.",
+  "row": {
+    "id": "N10StaffParkingHeld",
+    "road": "N10",
+    "start_m": 9.75,
+    "end_m": 28.75,
+    "section": "maintenance"
+  },
+  "formation_s_m": [
+    8.5,
+    30.0
+  ],
+  "full_asphalt_width_m": 5,
+  "nominal_kerb_m": 0.16,
+  "outer_formation_m": 0.54,
+  "parking_bays_preserved_in_plan": 44,
+  "parking_outline_overlap_m2": 117.725,
+  "conservative_cap_clearance_m": {
+    "W6-B02": 0.41
+  },
+  "nearest_reserved_m": {
+    "P01-44": 0.46,
+    "W6-B02": 0.46,
+    "J12": 0.52,
+    "P01_6m_aisle": 0.75,
+    "W6-P02": 1.279115,
+    "R74-link:T01": 2.16,
+    "P01-43": 2.96
+  },
+  "negative_controls": {
+    "standard_feather": {
+      "W6-B02": 0.17,
+      "P01-44": 0.17
+    },
+    "north_extra_25cm": {
+      "J12": 0.27
+    },
+    "south_extra_50cm": {
+      "P01_6m_aisle": 0.25
+    }
+  }
+}

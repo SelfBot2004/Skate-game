@@ -1,0 +1,25 @@
+{
+  "scope": "Source-only exact native new capped driveway; not playable or stock/device approval.",
+  "base": "cf825f8 + finalized N12 west approach",
+  "verification": {
+    "added_unique_m": 19.0,
+    "asphalt_rays": 438,
+    "checks": 1856,
+    "errors": [],
+    "exact_cap_rays": 20,
+    "exact_cap_sweeps": 20,
+    "hard_s_m": [
+      9.75,
+      28.75
+    ],
+    "kerb_rays": 146,
+    "max_grade_delta_mm": 0.497069104512526,
+    "max_protected_floor_delta_mm": 0.0019073486328125,
+    "native_before_witnesses": 21,
+    "old_shapes_exact": 1297,
+    "preserved_bay_rays": 396,
+    "preserved_parking_aisle_walk_rays": 764,
+    "single_owner_asphalt_rays": 438,
+    "total_caps": 82
+  }
+}

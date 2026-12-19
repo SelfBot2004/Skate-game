@@ -55,6 +55,11 @@ func _batch_reject(id: String, reason: String) -> void:
 func _batch_overlap(a: Vector2,b: Vector2) -> bool:
 	return a.x < b.y-.00001 and a.y > b.x+.00001
 
+## Optional fixture hook; independent replacement scenes can retain every
+## unrelated manifest row without republishing divergent copies.
+func _batch_manifest_entries(path:String)->Variant:
+	return load_json(path).get("spans")
+
 func _batch_load() -> void:
 	var traffic := load_json(P75_TRAFFIC)
 	var ledger := load_json(BATCH_LEDGER)
@@ -81,11 +86,11 @@ func _batch_load() -> void:
 		if not staged.has(k): staged[k]=[]
 		staged[k].append(BATCH_PRIOR_JOIN_FORMATIONS[k])
 	for path: String in _batch_sources():
-		var payload := load_json(path)
-		if not payload.get("spans") is Array:
+		var payload:Variant = _batch_manifest_entries(path)
+		if not payload is Array:
 			_batch_reject(path,"missing span array")
 			continue
-		for entry: Variant in payload.spans:
+		for entry: Variant in payload:
 			if not entry is Dictionary:
 				_batch_reject(path,"bad span format")
 				continue

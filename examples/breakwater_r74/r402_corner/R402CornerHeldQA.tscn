@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch_followup/BreakwaterRoadReserveCompanionQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/r402_corner/r402_corner_terrain.gd" id="terrain"]
+
+[node name="R402CornerHeldQA" instance=ExtResource("base")]
+metadata/status = "R402_CONTINUOUS_CORNER_BOTH_OUTER_HOLDS_RETAINED"
+
+[node name="R74Terrain" parent="." index="4"]
+script=ExtResource("terrain")

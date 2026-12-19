@@ -394,6 +394,36 @@
         "file": "docs/breakwater-docks/qa/n02-lamp03-join-native.json",
         "object": "native"
       }
+    },
+    {
+      "road": "R402",
+      "new_s_m": [
+        32.75,
+        40.25
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/r402-corner-native.json",
+        "metres_field": "new_hard_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/r402-corner-native.json"
+      }
+    },
+    {
+      "road": "N10",
+      "new_s_m": [
+        9.75,
+        28.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n10-staff-approach-native.json",
+        "object": "verification",
+        "metres_field": "added_unique_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n10-staff-approach-native.json",
+        "object": "verification"
+      }
     }
   ],
   "junctions": [

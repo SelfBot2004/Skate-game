@@ -14,11 +14,13 @@ each independently; do not layer whole fixtures on top of one another.
 | [N02 Lamp 03](examples/breakwater_r74/n02_lamp03_join/README.md) | 2.75 m | 116.25 m separate preview; existing crossing panels retained |
 | [N02 Lamp 12](examples/breakwater_r74/n02_lamp12_join/README.md) | 2.50 m | 67.25 m upper N02; tapered verge |
 | [N03 compact approaches](examples/breakwater_r74/n03_compact_batch/README.md) | 23.00 m | Three separate full-width capped sections |
+| [N10 staff parking](examples/breakwater_r74/n10_parking_approach/README.md) | 19.00 m | New capped access; parking bays, aisle and footway preserved |
 | [N12 west](examples/breakwater_r74/n12_west_approach/README.md) | 5.50 m | 28.25 m capped N12 with a compact verge |
 | [E04 P71](examples/breakwater_r74/e04_p71_approach/README.md) | 5.00 m | 25.75 m E04, stopped before the driveway |
 | [E05 east](examples/breakwater_r74/e05_east_reach/README.md) | 10.00 m | 55.50 m E05, with E02/J18/PC50 held |
 | [E06 P72 entrance](examples/breakwater_r74/e06_p72_shared_grade/README.md) | 4.25 m | 46 m of closed geometry, including 6 m of separately recorded shared-grade pad |
 | [R401 P74 entrance](examples/breakwater_r74/p74_held_access/README.md) | 12.75 m | Separate carriageway and flush driveway throat, all three ends closed |
+| [R402 eased corner](examples/breakwater_r74/r402_corner/README.md) | 7.50 m survey chainage | 25.50 m along the surveyed route, 7 m asphalt with both 1.8 m footways |
 
 The [J25 alternate inbound pad](examples/breakwater_r74/j25_inbound/README.md)
 adds a 2.25 m approach inside an independently reviewed shared-pad
