@@ -1,0 +1,14 @@
+{
+  "spans": [
+    {
+      "id": "N04BasinNorthOffset",
+      "road": "N04",
+      "start_m": 113.0,
+      "end_m": 122.0,
+      "section": "maintenance",
+      "offset_m": 2.15,
+      "positive_edge_m": 0.54,
+      "negative_edge_m": 0.4
+    }
+  ]
+}

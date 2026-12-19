@@ -500,6 +500,22 @@
         "file": "docs/breakwater-docks/qa/n07-b05-link-native.json",
         "object": "verification"
       }
+    },
+    {
+      "road": "N04",
+      "new_s_m": [
+        113,
+        122
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/district-extra-roads-native.json",
+        "object": "native",
+        "metres_field": "native_claimed_metres"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/district-extra-roads-native.json",
+        "object": "native"
+      }
     }
   ],
   "junctions": [

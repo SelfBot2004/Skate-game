@@ -1,0 +1,88 @@
+{
+  "baseline": "c2342d9d871d2fb2c02967060a51c60414c189c7",
+  "status": "PASS_NATIVE_CLOSED_GEOMETRY_ONLY",
+  "canonical_available_range_m": [
+    110.0,
+    139.0
+  ],
+  "excluded_legacy_chainage_m": [
+    28.5,
+    32.5
+  ],
+  "native": {
+    "assertions": 14925,
+    "carriageway_columns": 70,
+    "edge_support_columns": 18,
+    "errors": [],
+    "failure_count": 0,
+    "failure_groups": {},
+    "formation_profile_tolerance_mm": 8.0,
+    "max_profile_delta_mm": 0.00695985555649453,
+    "max_protected_floor_drift_mm": 0.003814697265625,
+    "native_claimed_metres": 9.0,
+    "pavement_ray_terminal_exclusions": 88,
+    "protected_floor_columns": 13342,
+    "replaced_road_probe_columns": 21,
+    "retained_baseline_shapes": 1327,
+    "scope": "opt-in closed prototype; not stock or device acceptance",
+    "spans": {
+      "N04BasinNorthOffset": {
+        "from_m": 113.0,
+        "max_profile_delta_mm": 0.00695985555649453,
+        "paving_collision_shapes": 8,
+        "road": "N04",
+        "sampled_carriageway_columns": 70,
+        "span_m": 9.0,
+        "to_m": 122.0,
+        "width_m": 7.0
+      }
+    },
+    "terrain_rejections": []
+  },
+  "caps": {
+    "cap_rays": 28,
+    "cap_sweeps": 28,
+    "footprints": {
+      "N04BasinNorthOffset": [
+        [
+          [
+            -68.3093109130859,
+            256.249359130859
+          ],
+          [
+            -76.2118530273438,
+            257.729705810547
+          ],
+          [
+            -76.1787109375,
+            257.906646728516
+          ],
+          [
+            -68.2761688232422,
+            256.426300048828
+          ]
+        ],
+        [
+          [
+            -66.7078170776367,
+            264.777435302734
+          ],
+          [
+            -74.6076431274414,
+            266.272186279297
+          ],
+          [
+            -74.5741806030273,
+            266.449066162109
+          ],
+          [
+            -66.6743545532227,
+            264.954315185547
+          ]
+        ]
+      ]
+    },
+    "protected_panels": 88
+  },
+  "scope": "N04 s113\u2013122 only; no route, rider or device acceptance."
+}

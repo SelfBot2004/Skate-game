@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n05_welfare_bounded/BreakwaterN05WelfareBoundedQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/district_extra_roads/extra_roads_terrain.gd" id="2"]
+
+[node name="DistrictExtraClosedRoadsQA" instance=ExtResource("1")]
+metadata/status = "OPT_IN_CAPPED_N04_EXTRA_ROADS_NO_LINKS_OPEN"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
