@@ -1,0 +1,82 @@
+{
+  "entries": [
+    {
+      "aabb_xz": [
+        8.38078689575195,
+        32.2031555175781,
+        9.33718013763428,
+        33.0184211730957
+      ],
+      "id": "MobileWeldingCart",
+      "mesh_count": 1,
+      "native_support_count": 9,
+      "relief_mm": 5.53750991821289
+    },
+    {
+      "aabb_xz": [
+        11.2577486038208,
+        31.4318103790283,
+        12.9422521591187,
+        32.6681861877441
+      ],
+      "id": "BenchStorageCart",
+      "mesh_count": 1,
+      "native_support_count": 9,
+      "relief_mm": 9.02605056762695
+    },
+    {
+      "aabb_xz": [
+        14.8324613571167,
+        32.1113090515137,
+        15.1675386428833,
+        32.5486946105957
+      ],
+      "id": "PartsCrateFull",
+      "mesh_count": 1,
+      "native_support_count": 9,
+      "relief_mm": 1.81150436401367
+    },
+    {
+      "aabb_xz": [
+        15.3276968002319,
+        31.8497409820557,
+        15.7323026657104,
+        32.3302612304688
+      ],
+      "id": "PartsCrateReturn",
+      "mesh_count": 1,
+      "native_support_count": 9,
+      "relief_mm": 2.47716903686523
+    },
+    {
+      "aabb_xz": [
+        15.7967939376831,
+        32.0276756286621,
+        16.3032054901123,
+        32.4923210144043
+      ],
+      "id": "PartsCrateReserve",
+      "mesh_count": 1,
+      "native_support_count": 9,
+      "relief_mm": 2.76708602905273
+    },
+    {
+      "aabb_xz": [
+        17.4439334869385,
+        31.349494934082,
+        18.756067276001,
+        32.3305053710938
+      ],
+      "id": "SpareShopPallet",
+      "mesh_count": 1,
+      "native_support_count": 9,
+      "relief_mm": 7.74383544921875
+    }
+  ],
+  "errors": [],
+  "max_support_relief_mm": 9.02605056762695,
+  "tested_caps": 14,
+  "unchanged_outer_caps": true,
+  "untouched_columns": 2970,
+  "visible_mesh_count": 6
+}

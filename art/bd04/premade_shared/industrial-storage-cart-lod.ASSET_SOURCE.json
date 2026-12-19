@@ -1,0 +1,57 @@
+{
+  "asset": "industrial_storage_cart",
+  "type": "models",
+  "source": "https://polyhaven.com/a/industrial_storage_cart",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "Jule Bielitz": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 1,
+    "materials": 1,
+    "textures": 3
+  },
+  "files": [
+    {
+      "path": "models/industrial_storage_cart/industrial_storage_cart_4k.gltf",
+      "bytes": 2878,
+      "sha256": "46bbefbe62bbdd27529518cc413eb77fe261c1bc8e072a71af5be5d41aa5ea27",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/industrial_storage_cart/industrial_storage_cart_4k.gltf"
+    },
+    {
+      "path": "models/industrial_storage_cart/textures/industrial_storage_cart_nor_gl_4k.jpg",
+      "bytes": 8354209,
+      "sha256": "2954921f14bc869c2e15808cc34e982b2d96a49c80dbf9b1f91ba88ed64693b8",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/industrial_storage_cart/industrial_storage_cart_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/industrial_storage_cart/textures/industrial_storage_cart_diff_4k.jpg",
+      "bytes": 8185595,
+      "sha256": "42a5d8a8e449f4fc2227f2009ad349fa206b8d158b77c6c73a6afcb15647ec33",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/industrial_storage_cart/industrial_storage_cart_diff_4k.jpg"
+    },
+    {
+      "path": "models/industrial_storage_cart/textures/industrial_storage_cart_arm_4k.jpg",
+      "bytes": 10752614,
+      "sha256": "e2ee6572aa1384c2decc744efe2881d31792367dd06e94bb2b51b52bf950f1d0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/industrial_storage_cart/industrial_storage_cart_arm_4k.jpg"
+    },
+    {
+      "path": "models/industrial_storage_cart/industrial_storage_cart.bin",
+      "bytes": 664580,
+      "sha256": "ae46bc3aceda8234515054b3b4595db14e7eb72148100b5c2cafe1de7393410c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/industrial_storage_cart/industrial_storage_cart.bin"
+    }
+  ],
+  "pack": "Breakwater_Docks_Acquired_08_Workshop_and_Logistics_Props_4K.zip",
+  "derivative": {
+    "file": "industrial-storage-cart-lod.glb",
+    "bytes": 134000,
+    "sha256": "b7e6be7c89b820df13933f10444c0f5ae389883feaf4d30f233f1541b7d7d0f4",
+    "triangles": 1833,
+    "changes": "Static mobile derivative: preserved author shape, decimated, original UV retained, diffuse downscaled to 512px embedded JPEG, roughness authored; original 4K master retained in user pack. Collision in separate QA scene."
+  }
+}

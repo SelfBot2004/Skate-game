@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/skate_expansion/courtyard_practice.gd" id="1"]
+
+[node name="T07RT25PracticeDressing" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "CLOSED_AUTHORED_SOURCE_ASSET_QA_NO_ROUTE_CHANGE"

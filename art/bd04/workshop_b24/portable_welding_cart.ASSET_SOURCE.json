@@ -1,0 +1,95 @@
+{
+  "asset": "portable_welding_cart",
+  "type": "models",
+  "source": "https://polyhaven.com/a/portable_welding_cart",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "Georgii Gorbunov": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 1,
+    "materials": 2,
+    "textures": 6
+  },
+  "files": [
+    {
+      "path": "models/portable_welding_cart/portable_welding_cart_4k.gltf",
+      "bytes": 4797,
+      "sha256": "43e8c1d17bfcff44ae3fca7845d6421c2448b6493996979ae3c2abbe7109ea0c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/portable_welding_cart/portable_welding_cart_4k.gltf"
+    },
+    {
+      "path": "models/portable_welding_cart/textures/portable_welding_cart_nor_gl_4k.jpg",
+      "bytes": 9972472,
+      "sha256": "c0440cbd4742045a8c8357c63c24c780f8401cb11ae5d5e7ce238812cbf1fde6",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/portable_welding_cart/portable_welding_cart_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/portable_welding_cart/textures/portable_welding_cart_diff_4k.jpg",
+      "bytes": 9499553,
+      "sha256": "cecfa55438cd45c44f20496b20e572e64d1cbc6869bf873bea3cd217bdebe57d",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/portable_welding_cart/portable_welding_cart_diff_4k.jpg"
+    },
+    {
+      "path": "models/portable_welding_cart/textures/portable_welding_cart_arm_4k.jpg",
+      "bytes": 10152438,
+      "sha256": "46c4010fb646b8e8f94f6ed9dac9a5a90de7c3ea2fc6eb4252406387026b6f40",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/portable_welding_cart/portable_welding_cart_arm_4k.jpg"
+    },
+    {
+      "path": "models/portable_welding_cart/portable_welding_cart.bin",
+      "bytes": 864348,
+      "sha256": "b5b073932eeb1d39f9b33893d5b96432e24a067000db8a15e53a0508516700a6",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/portable_welding_cart/portable_welding_cart.bin"
+    }
+  ],
+  "runtime": {
+    "file": "portable_welding_cart_review.glb",
+    "archive": "Breakwater_Docks_Acquired_08_Workshop_and_Logistics_Props_4K.zip",
+    "bytes": 1250672,
+    "sha256": "bffc4c6307d83e504aea0823d24ed2622e5f13e06d281441fe66f363e51acb44",
+    "conversion": "Source glTF geometry and mesh transforms unmodified. Verified original files against supplied SHA-256 manifest; repacked as single GLB, embedded unique maps downsampled to 768 px maximum using Lanczos and recompressed as quality 83 JPEG 4:4:4.",
+    "triangles": 29418,
+    "textures": [
+      {
+        "file": "textures/portable_welding_cart_nor_gl_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "packed_bytes": 60290
+      },
+      {
+        "file": "textures/portable_welding_cart_diff_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "packed_bytes": 141492
+      },
+      {
+        "file": "textures/portable_welding_cart_arm_4k.jpg",
+        "source_px": [
+          4096,
+          4096
+        ],
+        "runtime_px": [
+          768,
+          768
+        ],
+        "packed_bytes": 181587
+      }
+    ]
+  }
+}

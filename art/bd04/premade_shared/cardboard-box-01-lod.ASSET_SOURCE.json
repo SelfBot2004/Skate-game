@@ -1,0 +1,57 @@
+{
+  "asset": "cardboard_box_01",
+  "type": "models",
+  "source": "https://polyhaven.com/a/cardboard_box_01",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "Rahul Chaudhary": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 1,
+    "materials": 1,
+    "textures": 3
+  },
+  "files": [
+    {
+      "path": "models/cardboard_box_01/cardboard_box_01_4k.gltf",
+      "bytes": 2903,
+      "sha256": "0ffb7dad9c66b48d1ab0d02ffef63ae3cc890b18c5aa02873e6d7d3ba7e1288c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01_4k.gltf"
+    },
+    {
+      "path": "models/cardboard_box_01/cardboard_box_01.bin",
+      "bytes": 381936,
+      "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin"
+    },
+    {
+      "path": "models/cardboard_box_01/textures/cardboard_box_01_diff_4k.jpg",
+      "bytes": 6809662,
+      "sha256": "a8fbd62deb25c6d540ab01341a71e608ba1fd0d6af4faad5bf8a0d02b3321c1d",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/cardboard_box_01/cardboard_box_01_diff_4k.jpg"
+    },
+    {
+      "path": "models/cardboard_box_01/textures/cardboard_box_01_nor_gl_4k.jpg",
+      "bytes": 10898654,
+      "sha256": "83108a5c7e76726a2783009d12100a1ca0cbfaecad4861f9b48ee6ef0141ffd6",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/cardboard_box_01/cardboard_box_01_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/cardboard_box_01/textures/cardboard_box_01_arm_4k.jpg",
+      "bytes": 4738751,
+      "sha256": "aae24f88879781fc791251f3700570df35087bcecb2d09956adecfc845264e7b",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/cardboard_box_01/cardboard_box_01_arm_4k.jpg"
+    }
+  ],
+  "pack": "Breakwater_Docks_Acquired_08_Workshop_and_Logistics_Props_4K.zip",
+  "derivative": {
+    "file": "cardboard-box-01-lod.glb",
+    "bytes": 64744,
+    "sha256": "f8e216b8aabd065428e4b0b9841b6cf98417f06efea5f3e84ebe65cf25421ec9",
+    "triangles": 813,
+    "changes": "Static mobile derivative: preserved author shape, decimated, original UV retained, diffuse downscaled to 512px embedded JPEG, roughness authored; original 4K master retained in user pack. Collision in separate QA scene."
+  }
+}

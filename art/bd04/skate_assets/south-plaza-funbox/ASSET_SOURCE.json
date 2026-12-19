@@ -1,0 +1,44 @@
+{
+  "asset": "skate-funbox",
+  "source": "https://tevy.dev/models/skate-funbox",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/skate-funbox/v1/lod0.glb",
+      "sha256": "1fca6466577a7b736558553afaec6bffa42c989ad7e9618288319066b37d4756",
+      "bytes": 566728,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/skate-funbox/v1/lod1.glb",
+      "sha256": "5203e13d008bc5a4b6557244e6c9c600b5fd881b16d0cd358c3a9d6bce0fbd65",
+      "bytes": 176156,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/skate-funbox/v1/lod2.glb",
+      "sha256": "d4598c5744f264d669d24cf3b6a54dfe4737962f58e1dab25b20c76cb7c11ca0",
+      "bytes": 54840,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}

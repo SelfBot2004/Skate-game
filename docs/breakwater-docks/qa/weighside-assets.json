@@ -1,0 +1,191 @@
+{
+  "status": "OPT_IN_B10_WEIGHSIDE_PROPS_NO_ACCESS_CHANGE",
+  "protected_footprints": 851,
+  "minimum_clearance_m": 0.4,
+  "native": {
+    "checks": 112,
+    "errors": [],
+    "groups": {
+      "EastRecordsTransfer": {
+        "bounds_xz": [
+          -184.138977050781,
+          159.921493530273,
+          -182.494049072266,
+          161.11669921875
+        ],
+        "placements": {
+          "StationeryTransitTote": {
+            "bottom": 0.71111398935318,
+            "bounds_xz": [
+              -182.885955810547,
+              160.643310546875,
+              -182.494049072266,
+              161.11669921875
+            ],
+            "source": "res://art/bd04/premade_shared/plastic-crate-01-lod.glb",
+            "underlay_range_y": [
+              0.716367244720459,
+              0.717860698699951
+            ]
+          },
+          "TransferRecordsA": {
+            "bottom": 0.715057969093323,
+            "bounds_xz": [
+              -184.138977050781,
+              159.921493530273,
+              -183.714233398438,
+              160.464157104492
+            ],
+            "source": "res://art/bd04/premade_shared/cardboard-box-01-lod.glb",
+            "underlay_range_y": [
+              0.720192909240723,
+              0.721855163574219
+            ]
+          },
+          "TransferRecordsB": {
+            "bottom": 0.713223934173584,
+            "bounds_xz": [
+              -183.521347045898,
+              160.080749511719,
+              -183.066024780273,
+              160.644836425781
+            ],
+            "source": "res://art/bd04/premade_shared/cardboard-box-01-lod.glb",
+            "underlay_range_y": [
+              0.718327045440674,
+              0.720075130462646
+            ]
+          }
+        }
+      },
+      "RearConsumablesPocket": {
+        "bounds_xz": [
+          -196.529724121094,
+          164.213775634766,
+          -195.502075195312,
+          164.771514892578
+        ],
+        "placements": {
+          "ShelteredConsumablesBox": {
+            "bottom": 0.740145921707153,
+            "bounds_xz": [
+              -195.948211669922,
+              164.213775634766,
+              -195.502075195312,
+              164.771514892578
+            ],
+            "source": "res://art/bd04/premade_shared/cardboard-box-01-lod.glb",
+            "underlay_range_y": [
+              0.745333194732666,
+              0.746872901916504
+            ]
+          },
+          "ShelteredConsumablesTote": {
+            "bottom": 0.741493940353394,
+            "bounds_xz": [
+              -196.529724121094,
+              164.306701660156,
+              -196.210266113281,
+              164.733306884766
+            ],
+            "source": "res://art/bd04/premade_shared/plastic-crate-01-lod.glb",
+            "underlay_range_y": [
+              0.746928691864014,
+              0.748058319091797
+            ]
+          }
+        }
+      },
+      "WestInspectionStowage": {
+        "bounds_xz": [
+          -204.786483764648,
+          159.126235961914,
+          -203.593521118164,
+          161.748458862305
+        ],
+        "placements": {
+          "OutboundInspectionTote": {
+            "bottom": 0.765474021434784,
+            "bounds_xz": [
+              -204.660980224609,
+              159.126235961914,
+              -204.279022216797,
+              159.593765258789
+            ],
+            "source": "res://art/bd04/premade_shared/plastic-crate-01-lod.glb",
+            "underlay_range_y": [
+              0.770820140838623,
+              0.772128105163574
+            ]
+          },
+          "ParkedInspectionCart": {
+            "bottom": 0.763298094272614,
+            "bounds_xz": [
+              -204.786483764648,
+              160.091537475586,
+              -203.593521118164,
+              161.748458862305
+            ],
+            "source": "res://art/bd04/premade_shared/industrial-storage-cart-lod.glb",
+            "underlay_range_y": [
+              0.767157077789307,
+              0.771438121795654
+            ]
+          },
+          "ReturnInspectionTote": {
+            "bottom": 0.764307916164398,
+            "bounds_xz": [
+              -204.163223266602,
+              159.247497558594,
+              -203.816787719727,
+              159.692504882812
+            ],
+            "source": "res://art/bd04/premade_shared/plastic-crate-01-lod.glb",
+            "underlay_range_y": [
+              0.769703388214111,
+              0.77091121673584
+            ]
+          }
+        }
+      }
+    },
+    "retained_collision_shapes": 493,
+    "sources": {
+      "res://art/bd04/premade_shared/cardboard-box-01-lod.glb": 3,
+      "res://art/bd04/premade_shared/industrial-storage-cart-lod.glb": 1,
+      "res://art/bd04/premade_shared/plastic-crate-01-lod.glb": 4
+    },
+    "support_probes": 72,
+    "unchanged_native_y08_holds": 4
+  },
+  "groups": {
+    "EastRecordsTransfer": {
+      "nearest": {
+        "B10": 0.86102,
+        "Y08": 1.49405,
+        "ACC-B10": 1.92149,
+        "PC37-1": 3.26449,
+        "H03": 4.8833
+      }
+    },
+    "RearConsumablesPocket": {
+      "nearest": {
+        "B10": 1.21378,
+        "H03": 1.22849,
+        "ACC-B10": 11.74105,
+        "PC37-1": 12.44414,
+        "Y08": 14.50365
+      }
+    },
+    "WestInspectionStowage": {
+      "nearest": {
+        "B10": 1.59352,
+        "H03": 4.25154,
+        "K3-16": 6.62197,
+        "PC12-1": 6.79438,
+        "N02": 11.97412
+      }
+    }
+  },
+  "limits": "Conservative axis-aligned runtime mesh/collision envelopes against mapped roads, paths, stunt envelopes, fixtures and reservations. Not game/device or turn approval."
+}

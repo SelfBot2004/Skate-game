@@ -1,0 +1,44 @@
+{
+  "asset": "quay-crane-rail-strip",
+  "source": "https://tevy.dev/models/quay-crane-rail-strip",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/quay-crane-rail-strip/v1/lod0.glb",
+      "sha256": "cda7741ee96161af2804a96f490b6848b37bf57e3221ff977c6a65c634722880",
+      "bytes": 133456,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/quay-crane-rail-strip/v1/lod1.glb",
+      "sha256": "908bc1eb2a37d954bfedd61afa087a375a88c52a103308dbe6be6ff976338726",
+      "bytes": 46148,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/quay-crane-rail-strip/v1/lod2.glb",
+      "sha256": "7b68136fa5b342ccbfbb7e6047bf75bbabd9332767d65b2ea8caa29e427503e6",
+      "bytes": 19356,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}

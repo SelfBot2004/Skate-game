@@ -1,0 +1,118 @@
+{
+    "checks": 207,
+    "failures": [],
+    "prefabs": {
+        "RT25": {
+            "approach": "(-4.48, 4.48)",
+            "floor_owners": 1,
+            "max_ground_range_m": 0.0215768814086914,
+            "max_toe_delta_m": 0.0107893371582031,
+            "top_height_m": 0.335313988804817
+        },
+        "T07": {
+            "approach": "(-3.55, 5.15)",
+            "floor_owners": 1,
+            "max_ground_range_m": 0.00237178802490234,
+            "max_toe_delta_m": 0.0012486267089844,
+            "top_height_m": 0.896534969508648
+        }
+    },
+    "rt25_stock_trials": [
+        {
+            "deck_ticks": 17,
+            "direction": -1.0,
+            "max_root_height_above_origin": 0.366041541099548,
+            "offset": -0.28,
+            "speed_mps": 3.4,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 18,
+            "direction": -1.0,
+            "max_root_height_above_origin": 0.384033203125,
+            "offset": 0.0,
+            "speed_mps": 3.4,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 24,
+            "direction": -1.0,
+            "max_root_height_above_origin": 0.673776686191559,
+            "offset": 0.28,
+            "speed_mps": 3.4,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 11,
+            "direction": -1.0,
+            "max_root_height_above_origin": 0.366465985774994,
+            "offset": -0.28,
+            "speed_mps": 4.8,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 6,
+            "direction": -1.0,
+            "max_root_height_above_origin": 0.430629014968872,
+            "offset": 0.0,
+            "speed_mps": 4.8,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 0,
+            "direction": -1.0,
+            "max_root_height_above_origin": 0.799676537513733,
+            "offset": 0.28,
+            "speed_mps": 4.8,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 17,
+            "direction": 1.0,
+            "max_root_height_above_origin": 0.36632513999939,
+            "offset": -0.28,
+            "speed_mps": 3.4,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 17,
+            "direction": 1.0,
+            "max_root_height_above_origin": 0.400070786476135,
+            "offset": 0.0,
+            "speed_mps": 3.4,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 18,
+            "direction": 1.0,
+            "max_root_height_above_origin": 0.692005574703217,
+            "offset": 0.28,
+            "speed_mps": 3.4,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 11,
+            "direction": 1.0,
+            "max_root_height_above_origin": 0.36620968580246,
+            "offset": -0.28,
+            "speed_mps": 4.8,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 5,
+            "direction": 1.0,
+            "max_root_height_above_origin": 0.439300715923309,
+            "offset": 0.0,
+            "speed_mps": 4.8,
+            "traversed": true
+        },
+        {
+            "deck_ticks": 0,
+            "direction": 1.0,
+            "max_root_height_above_origin": 0.822429180145264,
+            "offset": 0.28,
+            "speed_mps": 4.8,
+            "traversed": true
+        }
+    ]
+}

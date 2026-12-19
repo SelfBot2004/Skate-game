@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74E06WorkshopClosedQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/streets/service_verges/ServiceVergeFurniture.tscn" id="2"]
+
+[node name="BreakwaterR74E06ServiceVergeQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_E06_SERVICE_VERGE_ORIGINAL_HOLDS_AND_TERRAIN"
+
+[node name="ServiceVergeFurniture" parent="." instance=ExtResource("2")]
+route = "E06"

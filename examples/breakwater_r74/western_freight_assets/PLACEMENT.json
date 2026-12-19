@@ -1,0 +1,345 @@
+{
+  "status": "opt_in_native_closed_western_freight_dressing",
+  "required_yards": {
+    "Y01": [
+      -302,
+      83,
+      -244,
+      123
+    ],
+    "Y02": [
+      -221,
+      87,
+      -158,
+      123
+    ]
+  },
+  "kept_unoccupied": {
+    "Y01": [
+      [
+        -293.8,
+        83,
+        -244,
+        123
+      ],
+      [
+        -302,
+        114.75,
+        -293.8,
+        123
+      ]
+    ],
+    "Y02": [
+      [
+        -212.9,
+        87,
+        -166,
+        123
+      ],
+      [
+        -221,
+        118.1,
+        -212.9,
+        123
+      ],
+      [
+        -166,
+        110,
+        -158,
+        123
+      ]
+    ]
+  },
+  "types": {
+    "container": {
+      "asset": "res://art/bd04/sketchfab/container.glb",
+      "register": "A157",
+      "size_xyz": [
+        2.44,
+        2.59,
+        6.06
+      ]
+    },
+    "forklift": {
+      "asset": "res://art/bd04/sketchfab/forklift.glb",
+      "register": "A153",
+      "size_xyz": [
+        1.176,
+        2.123,
+        3.712
+      ]
+    },
+    "pallet": {
+      "asset": "res://art/bd04/freight/despatch/wooden-pallet.glb",
+      "register": "A150",
+      "size_xyz": [
+        1.2,
+        0.15147,
+        0.801
+      ]
+    },
+    "rack": {
+      "asset": "res://art/bd04/freight/western_pallet_rack/steel-pallet-rack-lod2.glb",
+      "register": "supports A150; no claimed direct register match",
+      "size_xyz": [
+        8.7,
+        5.0,
+        1.5
+      ]
+    }
+  },
+  "placements": [
+    {
+      "id": "Y01TransitBox1",
+      "host": "Y01",
+      "type": "container",
+      "xz": [
+        -299.15,
+        88.0
+      ],
+      "yaw_deg": 0,
+      "count": 1,
+      "purpose": "Marked outbound 20 ft consignment row"
+    },
+    {
+      "id": "Y01TransitBox2",
+      "host": "Y01",
+      "type": "container",
+      "xz": [
+        -299.15,
+        95.5
+      ],
+      "yaw_deg": 0,
+      "count": 1,
+      "purpose": "Marked outbound 20 ft consignment row"
+    },
+    {
+      "id": "Y01TransitBox3",
+      "host": "Y01",
+      "type": "container",
+      "xz": [
+        -299.15,
+        103.0
+      ],
+      "yaw_deg": 180,
+      "count": 1,
+      "purpose": "Marked outbound 20 ft consignment row"
+    },
+    {
+      "id": "Y02GoodsBox1",
+      "host": "Y02",
+      "type": "container",
+      "xz": [
+        -217.5,
+        92.5
+      ],
+      "yaw_deg": 0,
+      "count": 1,
+      "purpose": "Marked goods-in container waiting row"
+    },
+    {
+      "id": "Y02GoodsBox2",
+      "host": "Y02",
+      "type": "container",
+      "xz": [
+        -217.5,
+        100.0
+      ],
+      "yaw_deg": 0,
+      "count": 1,
+      "purpose": "Marked goods-in container waiting row"
+    },
+    {
+      "id": "Y02GoodsBox3",
+      "host": "Y02",
+      "type": "container",
+      "xz": [
+        -217.5,
+        107.5
+      ],
+      "yaw_deg": 180,
+      "count": 1,
+      "purpose": "Marked goods-in container waiting row"
+    },
+    {
+      "id": "Y01ParkedForklift",
+      "host": "Y01",
+      "type": "forklift",
+      "xz": [
+        -299.05,
+        111.0
+      ],
+      "yaw_deg": 0.0,
+      "count": 1,
+      "purpose": "Parked materials handler, side equipment bay"
+    },
+    {
+      "id": "Y02ParkedForklift",
+      "host": "Y02",
+      "type": "forklift",
+      "xz": [
+        -218.15,
+        115.0
+      ],
+      "yaw_deg": 0.0,
+      "count": 1,
+      "purpose": "Parked materials handler, side equipment bay"
+    },
+    {
+      "id": "Y01Pallet1",
+      "host": "Y01",
+      "type": "pallet",
+      "xz": [
+        -295.6,
+        87.6
+      ],
+      "yaw_deg": -6.0,
+      "count": 2,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y01Pallet2",
+      "host": "Y01",
+      "type": "pallet",
+      "xz": [
+        -295.6,
+        92.4
+      ],
+      "yaw_deg": 3.0,
+      "count": 3,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y01Pallet3",
+      "host": "Y01",
+      "type": "pallet",
+      "xz": [
+        -295.6,
+        97.2
+      ],
+      "yaw_deg": 8.0,
+      "count": 2,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y01Pallet4",
+      "host": "Y01",
+      "type": "pallet",
+      "xz": [
+        -295.6,
+        102.0
+      ],
+      "yaw_deg": 0.0,
+      "count": 2,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y01Pallet5",
+      "host": "Y01",
+      "type": "pallet",
+      "xz": [
+        -295.6,
+        106.8
+      ],
+      "yaw_deg": -4.0,
+      "count": 3,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y01Pallet6",
+      "host": "Y01",
+      "type": "pallet",
+      "xz": [
+        -295.6,
+        111.6
+      ],
+      "yaw_deg": 5.0,
+      "count": 2,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y02Pallet1",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -214.7,
+        91.0
+      ],
+      "yaw_deg": -6.0,
+      "count": 2,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y02Pallet2",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -214.7,
+        96.0
+      ],
+      "yaw_deg": 3.0,
+      "count": 3,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y02Pallet3",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -214.7,
+        101.0
+      ],
+      "yaw_deg": 8.0,
+      "count": 2,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y02Pallet4",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -214.7,
+        106.0
+      ],
+      "yaw_deg": 0.0,
+      "count": 2,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y02Pallet5",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -214.7,
+        111.0
+      ],
+      "yaw_deg": -4.0,
+      "count": 3,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y02Pallet6",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -214.7,
+        116.0
+      ],
+      "yaw_deg": 5.0,
+      "count": 2,
+      "purpose": "Small grouped empty-pallet buffers outside turning lane"
+    },
+    {
+      "id": "Y02SteelPalletRack",
+      "host": "Y02",
+      "type": "rack",
+      "xz": [
+        -162.85,
+        102.0
+      ],
+      "yaw_deg": 90,
+      "count": 1,
+      "purpose": "Steel pallet rack at the warehouse-side staging edge; supports A150 stock"
+    }
+  ]
+}

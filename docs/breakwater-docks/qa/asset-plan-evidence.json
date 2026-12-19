@@ -1,0 +1,400 @@
+{
+  "entries": [
+    {
+      "id": "A150",
+      "anchor": "LU02 dispatch",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/premade-asset-pass-native.json"
+      ],
+      "note": "Two pallet stacks"
+    },
+    {
+      "id": "A153",
+      "anchor": "LU02 dispatch",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/premade-asset-pass-native.json"
+      ],
+      "note": "Parked forklift; no driving enabled"
+    },
+    {
+      "id": "A163",
+      "anchor": "LU02 dispatch",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/premade-asset-pass-native.json"
+      ],
+      "note": "Spare lashing-bar storage rack"
+    },
+    {
+      "id": "A157",
+      "anchor": "South Basin quay",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/south-basin-quay-dressing.json"
+      ],
+      "note": "Stores container in dock staging"
+    },
+    {
+      "id": "A217",
+      "anchor": "South Basin quay",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/south-basin-quay-dressing.json"
+      ],
+      "note": "Four mooring modules"
+    },
+    {
+      "id": "A221",
+      "anchor": "South Basin quay",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/south-basin-quay-dressing.json"
+      ],
+      "note": "Recessed water rescue ladder"
+    },
+    {
+      "id": "A227",
+      "anchor": "South Basin quay",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/south-basin-quay-dressing.json"
+      ],
+      "note": "Parked working-berth crane model"
+    },
+    {
+      "id": "A229",
+      "anchor": "South Basin quay",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/south-basin-quay-dressing.json"
+      ],
+      "note": "Tug set dressing; no vessel access"
+    },
+    {
+      "id": "A013",
+      "anchor": "E02 east verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e02-east-furniture-native.json"
+      ],
+      "note": "Two recessed channel props; not an operating drain"
+    },
+    {
+      "id": "A015",
+      "anchor": "E02 east verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e02-east-furniture-native.json"
+      ],
+      "note": "Two inspection covers with no changes to road grade"
+    },
+    {
+      "id": "A284",
+      "anchor": "E02 east verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e02-east-furniture-native.json"
+      ],
+      "note": "Three standing lamp columns; no new street circuits"
+    },
+    {
+      "id": "A075",
+      "anchor": "B01/B02/P01 staff frontage",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/premade-asset-pass-native.json"
+      ],
+      "note": "Security booth, no interior occupancy"
+    },
+    {
+      "id": "A171",
+      "anchor": "B01/B02/P01 staff frontage",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/premade-asset-pass-native.json"
+      ],
+      "note": "Concrete yard barriers in the staff pocket"
+    },
+    {
+      "id": "A051",
+      "anchor": "B01/B02/P01 staff frontage",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/premade-asset-pass-native.json"
+      ],
+      "note": "Staff signs with no traffic directions"
+    },
+    {
+      "id": "A174",
+      "anchor": "B23 workshop pocket",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/b23-service-premade-native.json"
+      ],
+      "note": "Poly Haven tool chest"
+    },
+    {
+      "id": "A150",
+      "anchor": "B23 workshop pocket",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/b23-service-premade-native.json"
+      ],
+      "note": "Repair-stock pallet"
+    },
+    {
+      "id": "A131",
+      "anchor": "H03 perimeter",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/h03-viewing-furniture-native.json"
+      ],
+      "note": "Bench outside the bowl fence"
+    },
+    {
+      "id": "A140",
+      "anchor": "H03 perimeter",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/h03-viewing-furniture-native.json"
+      ],
+      "note": "Planter outside protected entry"
+    },
+    {
+      "id": "A141",
+      "anchor": "H03 perimeter",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/h03-viewing-furniture-native.json"
+      ],
+      "note": "Outdoor litter bin"
+    },
+    {
+      "id": "A268",
+      "anchor": "H07 practice apron",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/h07-practice-rail-native.json"
+      ],
+      "note": "Dedicated practice rail, support and steel-top shape tested"
+    },
+    {
+      "id": "A003",
+      "anchor": "N01 freight join trial",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/n01-join-trial-native.json"
+      ],
+      "note": "Surveyed 7.3m native crowned carriageway; closed trial"
+    },
+    {
+      "id": "A029",
+      "anchor": "N01 freight join trial",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/n01-join-trial-native.json"
+      ],
+      "note": "Native straight-case kerb on both sides"
+    },
+    {
+      "id": "A012",
+      "anchor": "N08 drain centre",
+      "state": "held",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/n08-drain-native-rejection.json"
+      ],
+      "note": "Both investigated drain meshes added stock ground flags; no drain installed"
+    },
+    {
+      "id": "A150",
+      "anchor": "Y01/Y02 western freight aprons",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/western-freight-asset-clearance.json"
+      ],
+      "note": "28 pallets in 12 solid stack groups"
+    },
+    {
+      "id": "A153",
+      "anchor": "Y01/Y02 western freight aprons",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/western-freight-asset-clearance.json"
+      ],
+      "note": "Two parked forklifts, no movement added"
+    },
+    {
+      "id": "A157",
+      "anchor": "Y01/Y02 western freight aprons",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/western-freight-asset-clearance.json"
+      ],
+      "note": "Six 20 ft containers along side staging; central loading lanes left unobstructed"
+    },
+    {
+      "id": "A220",
+      "anchor": "H04 cargo berth",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/basin-cargo-east-wharf.json"
+      ],
+      "note": "Fore and aft visual mooring lead, no walkable rope"
+    },
+    {
+      "id": "A231",
+      "anchor": "H04 cargo berth",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/basin-cargo-east-wharf.json"
+      ],
+      "note": "Moored freighter bow in H04"
+    },
+    {
+      "id": "A232",
+      "anchor": "H04 cargo berth",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/basin-cargo-east-wharf.json"
+      ],
+      "note": "Moored freighter stern in H04; gangways held"
+    },
+    {
+      "id": "A226",
+      "anchor": "B18 east wharf",
+      "state": "visual_only_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/basin-cargo-east-wharf.json"
+      ],
+      "note": "40 m inactive visual rail line in four modules; not a grind or rolling route"
+    },
+    {
+      "id": "A162",
+      "anchor": "B18 east wharf",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/basin-cargo-east-wharf.json"
+      ],
+      "note": "Twistlock bin beside the work strip"
+    },
+    {
+      "id": "A163",
+      "anchor": "B18 east wharf",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/basin-cargo-east-wharf.json"
+      ],
+      "note": "Lashing rack on shore-side work strip"
+    },
+    {
+      "id": "A165",
+      "anchor": "B18 east wharf",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/basin-cargo-east-wharf.json"
+      ],
+      "note": "Return drum on work-strip pallet"
+    },
+    {
+      "id": "A150",
+      "anchor": "B24 workshop stock",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/b24-service-stock-native.json"
+      ],
+      "note": "Pallet in supported inspection and storage pocket"
+    },
+    {
+      "id": "A259",
+      "anchor": "T07 courtyard practice",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/T07-RT25-practice-native.json"
+      ],
+      "note": "Quarter-pipe module with independent supported ride surface; geometry checks only"
+    },
+    {
+      "id": "A266",
+      "anchor": "RT25 south plaza",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/T07-RT25-practice-native.json"
+      ],
+      "note": "Funbox/manual surface; all twelve crossed, two high-speed runs did not preserve grounded deck contact"
+    },
+    {
+      "id": "A013",
+      "anchor": "E03 service verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e03-service-verge-native.json"
+      ],
+      "note": "One recessed channel dressing, not an open drain"
+    },
+    {
+      "id": "A015",
+      "anchor": "E03 service verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e03-service-verge-native.json"
+      ],
+      "note": "One inspection cover at the verge, existing road untouched"
+    },
+    {
+      "id": "A141",
+      "anchor": "E03 service verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e03-service-verge-native.json"
+      ],
+      "note": "Two Poly Haven bin placements out of routes"
+    },
+    {
+      "id": "A285",
+      "anchor": "E03 service verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e03-service-verge-native.json"
+      ],
+      "note": "Two pedestrian lamps outside actual pavement and caps"
+    },
+    {
+      "id": "A013",
+      "anchor": "E06 service verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e06-service-verge-native.json"
+      ],
+      "note": "One recessed channel dressing, not an open drain"
+    },
+    {
+      "id": "A015",
+      "anchor": "E06 service verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e06-service-verge-native.json"
+      ],
+      "note": "One inspection cover at the verge, existing road untouched"
+    },
+    {
+      "id": "A141",
+      "anchor": "E06 service verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e06-service-verge-native.json"
+      ],
+      "note": "Two Poly Haven bin placements out of routes"
+    },
+    {
+      "id": "A285",
+      "anchor": "E06 service verge",
+      "state": "native_preview",
+      "repository_evidence": [
+        "docs/breakwater-docks/qa/e06-service-verge-native.json"
+      ],
+      "note": "Two pedestrian lamps outside actual pavement and caps"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/weighside_assets/b10_weighside_assets.gd" id="kit"]
+[node name="B10WeighsideAssets" type="Node3D"]
+script = ExtResource("kit")

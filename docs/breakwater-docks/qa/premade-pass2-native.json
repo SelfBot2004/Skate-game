@@ -1,0 +1,32 @@
+{
+  "assertions": 13036,
+  "failure_count": 0,
+  "failures": [],
+  "lanes": {
+    "Pass2BasinWharf": {
+      "active_collision_shapes": 3,
+      "visible_mesh_instances": 28
+    },
+    "Pass2SkatePractice": {
+      "active_collision_shapes": 2,
+      "visible_mesh_instances": 2
+    },
+    "Pass2Weighside": {
+      "active_collision_shapes": 8,
+      "visible_mesh_instances": 8
+    },
+    "Pass2WesternFreight": {
+      "active_collision_shapes": 21,
+      "visible_mesh_instances": 37
+    },
+    "Pass2Workshop": {
+      "active_collision_shapes": 6,
+      "visible_mesh_instances": 6
+    }
+  },
+  "max_floor_drift_mm": 0.0,
+  "new_collision_shapes": 40,
+  "reserved_access_probe_columns": 747,
+  "retained_collision_shapes": 747,
+  "road_probe_columns": 11525
+}

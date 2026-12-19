@@ -1,0 +1,112 @@
+{
+  "native": {
+    "checks": 610,
+    "errors": [],
+    "existing_bodies": 463,
+    "max_rail_to_ground_delta_mm": 15.8670246601105,
+    "premade_instances": 10,
+    "premade_triangles": 12334,
+    "rails": [
+      [
+        [
+          88.6798706054688,
+          0.0158670246601105,
+          -89.0
+        ],
+        [
+          89.9201354980469,
+          0.142762988805771,
+          -79.0
+        ]
+      ],
+      [
+        [
+          88.6798706054688,
+          0.0158670246601105,
+          -79.0
+        ],
+        [
+          89.9201354980469,
+          0.142762988805771,
+          -69.0
+        ]
+      ],
+      [
+        [
+          88.6798706054688,
+          0.0158670246601105,
+          -69.0
+        ],
+        [
+          89.9201354980469,
+          0.142762988805771,
+          -59.0
+        ]
+      ],
+      [
+        [
+          88.6798706054688,
+          0.0158670246601105,
+          -59.0
+        ],
+        [
+          89.9201354980469,
+          0.142762988805771,
+          -49.0
+        ]
+      ]
+    ],
+    "solid_equipment": 3,
+    "unchanged_gangway_rays": 60,
+    "vessel_bounds": [
+      [
+        -27.3436088562012,
+        -7.89848804473877,
+        170.328887939453
+      ],
+      [
+        -10.2563896179199,
+        18.7384872436523,
+        277.671081542969
+      ]
+    ]
+  },
+  "audited_reserves": 721,
+  "native_wharf_bounds": {
+    "MarineLashingStow/ServiceSolid": {
+      "nearest_reserve": "WST09",
+      "clearance_m": 7.29947
+    },
+    "MarineTwistlockStow/ServiceSolid": {
+      "nearest_reserve": "B18",
+      "clearance_m": 6.15865
+    },
+    "ReturnDrumPallet/ServiceSolid": {
+      "nearest_reserve": "B18",
+      "clearance_m": 5.36906
+    },
+    "rail_1": {
+      "nearest_reserve": "WST09",
+      "clearance_m": 0.67987
+    },
+    "rail_2": {
+      "nearest_reserve": "WST09",
+      "clearance_m": 0.67987
+    },
+    "rail_3": {
+      "nearest_reserve": "WST09",
+      "clearance_m": 2.1124
+    },
+    "rail_4": {
+      "nearest_reserve": "K3-04",
+      "clearance_m": 5.61076
+    }
+  },
+  "visual_hull_to_held_gangways_m": {
+    "G01": 0.65639,
+    "G02": 0.65639,
+    "G03": 10.65639,
+    "G04": 10.65639
+  },
+  "limits": "No boarding, gangway, shoreline, default scene or original collision changes."
+}

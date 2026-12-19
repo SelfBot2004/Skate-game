@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadeAssetPassQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/skate_expansion/T07RT25PracticeDressing.tscn" id="2"]
+
+[node name="BreakwaterR74T07RT25PracticeQA" instance=ExtResource("1")]
+metadata/status = "CLOSED_ASSET_QA_ONLY"
+
+[node name="T07RT25PracticeDressing" parent="." instance=ExtResource("2")]
+
+[node name="T07Review" type="Camera3D" parent="."]
+position = Vector3(-203,6,20)
+rotation_degrees = Vector3(-31,42,0)
+projection = 1
+size = 11
+current = true
+
+[node name="RT25Review" type="Camera3D" parent="."]
+position = Vector3(18,6,120)
+rotation_degrees = Vector3(-32,36,0)
+projection = 1
+size = 11
+current = false

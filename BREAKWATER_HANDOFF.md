@@ -86,6 +86,16 @@ native freight, waterfront, street, gate, workshop and skate dressing.
 Both the district assembly and separate dressed E02 trial are opt-in;
 the default game and existing closures remain unchanged.
 
+The [full 315-type asset checklist](docs/breakwater-docks/qa/ASSET_PLAN_COVERAGE.md)
+tracks which plan rows have native or visual-only evidence and which ones
+still need a verified location, source or design check.
+
+The [second asset pass](docs/breakwater-docks/qa/PREMADE_ASSET_PASS_2.md)
+adds 75 placements, including the H04 freighter and western side
+staging. Its district and two separate verge previews keep the original
+roads, crossings, and barriers in place. The 315-type checklist records
+plan coverage without equating a preview with a released feature.
+
 ## Continue here
 
 1. Stage only source-valid road sections against the ledger and surveyed reserves. R401 Central and E03 Central now have independent capped fixtures; neither is an accepted connection.

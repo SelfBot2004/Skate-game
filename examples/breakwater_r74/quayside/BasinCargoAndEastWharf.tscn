@@ -1,0 +1,150 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="PackedScene" path="res://art/bd04/quayside/container-ship-lod2.glb" id="ship"]
+[ext_resource type="PackedScene" path="res://art/bd04/quayside/quay-crane-rail-strip-lod2.glb" id="rail"]
+[ext_resource type="PackedScene" path="res://art/bd04/quayside/quay-wall-straight-bollard-lod2.glb" id="bollard"]
+[ext_resource type="PackedScene" path="res://art/bd04/freight/container-twistlock-bin.glb" id="twist"]
+[ext_resource type="PackedScene" path="res://art/bd04/sketchfab/drum.glb" id="drums"]
+[ext_resource type="PackedScene" path="res://art/bd04/freight/container-lashing-bar-rack.glb" id="rack"]
+
+[sub_resource type="StandardMaterial3D" id="rope"]
+albedo_color = Color(0.28, 0.19, 0.11, 1)
+roughness = 0.94
+
+[sub_resource type="BoxMesh" id="ForeMoorLead"]
+size = Vector3(0.048, 8.524687199, 0.048)
+material = SubResource("rope")
+
+[sub_resource type="BoxMesh" id="ForeMoorTail"]
+size = Vector3(0.048, 6.756978899, 0.048)
+material = SubResource("rope")
+
+[sub_resource type="BoxMesh" id="AftMoorLead"]
+size = Vector3(0.048, 8.121106486, 0.048)
+material = SubResource("rope")
+
+[sub_resource type="BoxMesh" id="AftMoorTail"]
+size = Vector3(0.048, 6.435170438, 0.048)
+material = SubResource("rope")
+
+[sub_resource type="BoxShape3D" id="rack_s"]
+size = Vector3(1.19, 3.5, 0.7)
+
+[sub_resource type="BoxShape3D" id="twist_s"]
+size = Vector3(1.23, 0.72, 1.0)
+
+[sub_resource type="BoxShape3D" id="drum_s"]
+size = Vector3(0.5, 0.34, 1.16)
+
+[node name="BasinCargoAndEastWharf" type="Node3D"]
+metadata/status = "OPT_IN_NO_SHIP_BOARDING_NO_GANGWAY"
+
+[node name="H04CoastalCargoFreighter" parent="." instance=ExtResource("ship")]
+position = Vector3(-18.8, -2.5, 223.0058)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(0.74, 0.72, 0.74)
+metadata/register_anchor = "H04"
+metadata/placement_role = "scenery_only_no_deck_or_boarding"
+
+[node name="PROP12ForeBollard" parent="." instance=ExtResource("bollard")]
+position = Vector3(-39.58, -0.2, 181)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(0.65, 1, 1)
+metadata/register_anchor = "PROP12"
+metadata/placement_role = "wall_spare_no_approach_geometry"
+
+[node name="PROP14AftBollard" parent="." instance=ExtResource("bollard")]
+position = Vector3(-39.58, -0.2, 271)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(0.65, 1, 1)
+metadata/register_anchor = "PROP14"
+metadata/placement_role = "wall_spare_no_approach_geometry"
+
+[node name="ForeMoorLead" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.029689876, -0.0, 0.999559158, 0.995227133, 0.09300048, -0.029561202, -0.092959481, 0.995666064, 0.002761173, -36.108, 0.7664, 180.874)
+mesh = SubResource("ForeMoorLead")
+
+[node name="ForeMoorTail" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.029689876, -0.0, 0.999559158, 0.986535566, 0.16090031, -0.029303037, -0.160829379, 0.986970663, 0.00477711, -28.533, 1.7064, 180.649)
+mesh = SubResource("ForeMoorTail")
+
+[node name="AftMoorLead" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.024214351, 0.0, 0.99970679, 0.996415946, 0.081072696, 0.024134642, -0.081048925, 0.996708191, -0.001963123, -36.304, 0.6992, 271.098)
+mesh = SubResource("AftMoorLead")
+
+[node name="AftMoorTail" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.024214351, 0.0, 0.99970679, 0.98800802, 0.152536752, 0.02393099, -0.152492027, 0.988297799, -0.003693579, -29.079, 1.5192, 271.273)
+mesh = SubResource("AftMoorTail")
+
+[node name="BerthRailStrip01" parent="." instance=ExtResource("rail")]
+position = Vector3(89.3, 0.016, -84)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(1, 0.63, 1)
+metadata/register_anchor = "B18-side waterfront"
+metadata/placement_role = "inactive_rail_surface_visual_only"
+
+[node name="BerthRailStrip02" parent="." instance=ExtResource("rail")]
+position = Vector3(89.3, 0.016, -74)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(1, 0.63, 1)
+metadata/register_anchor = "B18-side waterfront"
+metadata/placement_role = "inactive_rail_surface_visual_only"
+
+[node name="BerthRailStrip03" parent="." instance=ExtResource("rail")]
+position = Vector3(89.3, 0.016, -64)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(1, 0.63, 1)
+metadata/register_anchor = "B18-side waterfront"
+metadata/placement_role = "inactive_rail_surface_visual_only"
+
+[node name="BerthRailStrip04" parent="." instance=ExtResource("rail")]
+position = Vector3(89.3, 0.016, -54)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(1, 0.63, 1)
+metadata/register_anchor = "B18-side waterfront"
+metadata/placement_role = "inactive_rail_surface_visual_only"
+
+[node name="MarineLashingStow" parent="." instance=ExtResource("rack")]
+position = Vector3(85.05, 0.055, -89.7)
+rotation_degrees = Vector3(0, -5, 0)
+scale = Vector3(1, 1, 1)
+metadata/register_anchor = "B18-side waterfront"
+metadata/placement_role = "static_marine_service_rack"
+
+[node name="ServiceSolid" type="StaticBody3D" parent="MarineLashingStow"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Bounds" type="CollisionShape3D" parent="MarineLashingStow/ServiceSolid"]
+position = Vector3(0, 1.75, 0)
+shape = SubResource("rack_s")
+
+[node name="MarineTwistlockStow" parent="." instance=ExtResource("twist")]
+position = Vector3(85.83, 0.055, -63.9)
+rotation_degrees = Vector3(0, 7, 0)
+scale = Vector3(1, 1, 1)
+metadata/register_anchor = "B18-side waterfront"
+metadata/placement_role = "static_lashing_spares"
+
+[node name="ServiceSolid" type="StaticBody3D" parent="MarineTwistlockStow"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Bounds" type="CollisionShape3D" parent="MarineTwistlockStow/ServiceSolid"]
+position = Vector3(0, 0.36, 0)
+shape = SubResource("twist_s")
+
+[node name="ReturnDrumPallet" parent="." instance=ExtResource("drums")]
+position = Vector3(85.01, 0.055, -62.16)
+rotation_degrees = Vector3(0, 36, 0)
+scale = Vector3(1.18, 1.18, 1.18)
+metadata/register_anchor = "B18-side waterfront"
+metadata/placement_role = "contained_return_fluids"
+
+[node name="ServiceSolid" type="StaticBody3D" parent="ReturnDrumPallet"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Bounds" type="CollisionShape3D" parent="ReturnDrumPallet/ServiceSolid"]
+position = Vector3(0, 0.17, 0)
+shape = SubResource("drum_s")

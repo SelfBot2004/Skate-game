@@ -1,0 +1,261 @@
+{
+  "status": "FREIGHT_PROPS_ONLY_NO_TRAFFIC_SWEEP_OR_ACCESS_APPROVAL",
+  "group_count": 21,
+  "model_instance_count": 37,
+  "minimum_unrelated_reserve_clearance_m": 0.48,
+  "minimum_kept_lane_clearance_m": 1.1501,
+  "placements": {
+    "Y01TransitBox1": {
+      "yard": "Y01",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -299.15,
+        88.0
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "PROP05",
+      "protected_clearance_m": 5.29921,
+      "kept_lane_clearance_m": 4.13
+    },
+    "Y01TransitBox2": {
+      "yard": "Y01",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -299.15,
+        95.5
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "PROP05",
+      "protected_clearance_m": 11.56926,
+      "kept_lane_clearance_m": 4.13
+    },
+    "Y01TransitBox3": {
+      "yard": "Y01",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -299.15,
+        103.0
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "K3-12",
+      "protected_clearance_m": 18.40596,
+      "kept_lane_clearance_m": 4.13
+    },
+    "Y02GoodsBox1": {
+      "yard": "Y02",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -217.5,
+        92.5
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "PROP07",
+      "protected_clearance_m": 2.89934,
+      "kept_lane_clearance_m": 3.38
+    },
+    "Y02GoodsBox2": {
+      "yard": "Y02",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -217.5,
+        100.0
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "PROP07",
+      "protected_clearance_m": 0.48,
+      "kept_lane_clearance_m": 3.38
+    },
+    "Y02GoodsBox3": {
+      "yard": "Y02",
+      "asset_register": "A157",
+      "centre_xz_m": [
+        -217.5,
+        107.5
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "PROP07",
+      "protected_clearance_m": 4.81829,
+      "kept_lane_clearance_m": 3.38
+    },
+    "Y01ParkedForklift": {
+      "yard": "Y01",
+      "asset_register": "A153",
+      "centre_xz_m": [
+        -299.05,
+        111.0
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "PC08:1",
+      "protected_clearance_m": 10.2582,
+      "kept_lane_clearance_m": 1.894
+    },
+    "Y02ParkedForklift": {
+      "yard": "Y02",
+      "asset_register": "A153",
+      "centre_xz_m": [
+        -218.15,
+        115.0
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "FT07-access",
+      "protected_clearance_m": 6.062,
+      "kept_lane_clearance_m": 1.244
+    },
+    "Y01Pallet1": {
+      "yard": "Y01",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -295.6,
+        87.6
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "B05",
+      "protected_clearance_m": 9.13898,
+      "kept_lane_clearance_m": 1.16142
+    },
+    "Y01Pallet2": {
+      "yard": "Y01",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -295.6,
+        92.4
+      ],
+      "model_instances": 3,
+      "nearest_protected_plan_id": "PROP05",
+      "protected_clearance_m": 13.29899,
+      "kept_lane_clearance_m": 1.17986
+    },
+    "Y01Pallet3": {
+      "yard": "Y01",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -295.6,
+        97.2
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "PROP05",
+      "protected_clearance_m": 17.33726,
+      "kept_lane_clearance_m": 1.1501
+    },
+    "Y01Pallet4": {
+      "yard": "Y01",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -295.6,
+        102.0
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "N06",
+      "protected_clearance_m": 25.56269,
+      "kept_lane_clearance_m": 1.2
+    },
+    "Y01Pallet5": {
+      "yard": "Y01",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -295.6,
+        106.8
+      ],
+      "model_instances": 3,
+      "nearest_protected_plan_id": "PC08:1",
+      "protected_clearance_m": 16.86655,
+      "kept_lane_clearance_m": 1.17352
+    },
+    "Y01Pallet6": {
+      "yard": "Y01",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -295.6,
+        111.6
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "PC08:1",
+      "protected_clearance_m": 12.61905,
+      "kept_lane_clearance_m": 1.16738
+    },
+    "Y02Pallet1": {
+      "yard": "Y02",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -214.7,
+        91.0
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "PROP07",
+      "protected_clearance_m": 8.17142,
+      "kept_lane_clearance_m": 1.16142
+    },
+    "Y02Pallet2": {
+      "yard": "Y02",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -214.7,
+        96.0
+      ],
+      "model_instances": 3,
+      "nearest_protected_plan_id": "PROP07",
+      "protected_clearance_m": 4.57526,
+      "kept_lane_clearance_m": 1.17986
+    },
+    "Y02Pallet3": {
+      "yard": "Y02",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -214.7,
+        101.0
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "PROP07",
+      "protected_clearance_m": 4.14754,
+      "kept_lane_clearance_m": 1.1501
+    },
+    "Y02Pallet4": {
+      "yard": "Y02",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -214.7,
+        106.0
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "PROP07",
+      "protected_clearance_m": 7.30246,
+      "kept_lane_clearance_m": 1.2
+    },
+    "Y02Pallet5": {
+      "yard": "Y02",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -214.7,
+        111.0
+      ],
+      "model_instances": 3,
+      "nearest_protected_plan_id": "ENV-FT07",
+      "protected_clearance_m": 9.68352,
+      "kept_lane_clearance_m": 1.17352
+    },
+    "Y02Pallet6": {
+      "yard": "Y02",
+      "asset_register": "A150",
+      "centre_xz_m": [
+        -214.7,
+        116.0
+      ],
+      "model_instances": 2,
+      "nearest_protected_plan_id": "K3-12",
+      "protected_clearance_m": 6.79873,
+      "kept_lane_clearance_m": 1.16738
+    },
+    "Y02SteelPalletRack": {
+      "yard": "Y02",
+      "asset_register": "supports A150; no claimed direct register match",
+      "centre_xz_m": [
+        -162.85,
+        102.0
+      ],
+      "model_instances": 1,
+      "nearest_protected_plan_id": "PROP08",
+      "protected_clearance_m": 2.3,
+      "kept_lane_clearance_m": 2.4
+    }
+  }
+}

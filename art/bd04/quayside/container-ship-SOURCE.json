@@ -1,0 +1,44 @@
+{
+  "asset": "container-ship",
+  "source": "https://tevy.dev/models/container-ship",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/container-ship/v1/lod0.glb",
+      "sha256": "300fea5533700464ff9cc9d0ef8fb0a8e177033ea9be78ccd1d80a6ac8214d0d",
+      "bytes": 2530504,
+      "mesh_count": 15,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/container-ship/v1/lod1.glb",
+      "sha256": "4b5e4e819c4a307990eef4b5c7b0fe1c26102ce4b8f8858cbf1d709cfe32c03d",
+      "bytes": 1184284,
+      "mesh_count": 15,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/container-ship/v1/lod2.glb",
+      "sha256": "bb35e86d84e8002c14addacb46e7692b5291e4d9e8f47ad79f044f43a5716726",
+      "bytes": 223032,
+      "mesh_count": 15,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}

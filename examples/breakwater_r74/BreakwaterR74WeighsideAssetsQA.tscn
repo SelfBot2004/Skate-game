@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74WeighbridgeDetailQA.tscn" id="base"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/weighside_assets/B10WeighsideAssets.tscn" id="kit"]
+[node name="BreakwaterR74WeighsideAssetsQA" instance=ExtResource("base")]
+metadata/status = "QA_ONLY_B10_EXTERIOR_PROPS_NO_Y08_PC37_ACCESS_OR_TRAFFIC"
+[node name="B10WeighsideAssets" parent="." instance=ExtResource("kit")]

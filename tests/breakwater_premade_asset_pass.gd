@@ -104,19 +104,41 @@ func geometry(scene: Node3D) -> Dictionary:
 		shapes[stable_path(scene,shape)]=[shape.global_transform,collider.collision_layer,shape.disabled,model.get_class(),digest.finish()]
 	return shapes
 
+func _valid_scene(path: String) -> bool:
+	return (path.begins_with("res://examples/breakwater_r74/")
+		and path.ends_with(".tscn") and ".." not in path and ResourceLoader.exists(path,"PackedScene"))
+
 func run() -> void:
 	var paths := OS.get_cmdline_user_args()
 	# Pass the standalone E02 dressing scene path to audit against the
 	# existing E02 realignment rather than overlaying a second terrain.
 	var candidate := ""
+	var baseline := ""
+	var mounts := PackedStringArray()
 	for value: String in paths:
-		if value.begins_with("res://"):
+		if value.begins_with("--against="):
+			baseline=value.trim_prefix("--against=")
+		elif value.begins_with("--mount="):
+			mounts.append(value.trim_prefix("--mount="))
+		elif value.begins_with("res://"):
 			candidate = value
-	var east_only := not candidate.is_empty()
-	var names: Array = ["EastRoadFurniture"] if east_only else LANES
+	if baseline.is_empty() != mounts.is_empty() or (not baseline.is_empty() and candidate.is_empty()):
+		push_error("Batch usage: scene.tscn --against=baseline.tscn --mount=DirectChild repeated")
+		quit(2)
+		return
+	var custom := not baseline.is_empty()
+	var east_only := not candidate.is_empty() and not custom
+	var names: Array = Array(mounts) if custom else ["EastRoadFurniture"] if east_only else LANES
+	if not custom:
+		baseline=EAST_BASE if east_only else BASE
+		candidate=candidate if east_only else PASS
+	if not _valid_scene(baseline) or not _valid_scene(candidate):
+		push_error("Only defined Breakwater test scenes may be checked")
+		quit(2)
+		return
 	var grid := probes()
 	check(grid.roads.size()>4000 and grid.reserved_access.size()>400,"registered road and access coverage")
-	var old := load(EAST_BASE if east_only else BASE).instantiate() as Node3D
+	var old := load(baseline).instantiate() as Node3D
 	root.add_child(old)
 	for i in range(8):
 		await physics_frame
@@ -125,7 +147,7 @@ func run() -> void:
 	# Read the actual assembly's direct children without adding a second
 	# world. Transfer them to the already-generated host at the transforms
 	# declared in the preview. This also makes the before/after exact.
-	var layout := load(candidate if east_only else PASS).instantiate() as Node3D
+	var layout := load(candidate).instantiate() as Node3D
 	var added: Node3D
 	if "--fresh" in paths:
 		old.free()

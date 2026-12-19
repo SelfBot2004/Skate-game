@@ -1,0 +1,206 @@
+{
+  "native": {
+    "caps": 2,
+    "checks": 1030,
+    "errors": [],
+    "failures": 0,
+    "last": [],
+    "models": [
+      {
+        "bounds": [
+          -70.5086517333984,
+          29.7672214508057,
+          -69.7093963623047,
+          30.3976078033447
+        ],
+        "centre_xz": [
+          -70.1090240478516,
+          30.0824146270752
+        ],
+        "id": "E03_LowerVergeLamp",
+        "key": "A285",
+        "kind": "lamp",
+        "side_offset_m": 7.7,
+        "solid": true,
+        "station_m": 148.0
+      },
+      {
+        "bounds": [
+          -68.2092056274414,
+          28.9533061981201,
+          -67.473274230957,
+          29.646146774292
+        ],
+        "centre_xz": [
+          -67.8412475585938,
+          29.2997074127197
+        ],
+        "id": "E03_WestVergeBin",
+        "key": "A141",
+        "kind": "bin",
+        "side_offset_m": 7.72,
+        "solid": true,
+        "station_m": 151.5
+      },
+      {
+        "bounds": [
+          -64.5346145629883,
+          27.7239608764648,
+          -62.4930305480957,
+          28.640007019043
+        ],
+        "centre_xz": [
+          -63.5135345458984,
+          28.1823425292969
+        ],
+        "id": "E03_VergeChannel",
+        "key": "A013",
+        "kind": "channel",
+        "side_offset_m": 7.68,
+        "solid": false,
+        "station_m": 156.0
+      },
+      {
+        "bounds": [
+          -56.2994232177734,
+          25.8405799865723,
+          -55.5958976745605,
+          26.4885139465332
+        ],
+        "centre_xz": [
+          -55.9448089599609,
+          26.1645278930664
+        ],
+        "id": "E03_EastVergeBin",
+        "key": "A141",
+        "kind": "bin",
+        "side_offset_m": 7.74,
+        "solid": true,
+        "station_m": 164.5
+      },
+      {
+        "bounds": [
+          -54.6818428039551,
+          25.8873767852783,
+          -53.9548377990723,
+          26.3169193267822
+        ],
+        "centre_xz": [
+          -54.3183403015137,
+          26.1021480560303
+        ],
+        "id": "E03_UpperVergeLamp",
+        "key": "A285",
+        "kind": "lamp",
+        "side_offset_m": 7.7,
+        "solid": true,
+        "station_m": 168.0
+      },
+      {
+        "bounds": [
+          -51.7633895874023,
+          26.207181930542,
+          -51.1081962585449,
+          26.7526187896729
+        ],
+        "centre_xz": [
+          -51.4357643127441,
+          26.4799404144287
+        ],
+        "id": "E03_InspectionCover",
+        "key": "A015",
+        "kind": "cover",
+        "side_offset_m": 7.72,
+        "solid": false,
+        "station_m": 172.0
+      }
+    ],
+    "retained_collision_shapes": 651,
+    "route": "E03",
+    "status": "installed"
+  },
+  "reserved_shapes": 778,
+  "worst_separation_within_group_m": 0.914055,
+  "geometry_policy": "Conservative whole model AABBs projected to XZ against actual native cut and cap polygons.",
+  "layout": [
+    {
+      "id": "E03_LowerVergeLamp",
+      "pavement_clearance_m": 1.142128,
+      "caps_clearance_m": 5.276913,
+      "nearest_m": {
+        "native_road": 1.142128,
+        "ENV-CV24": 4.506402,
+        "CV24-actual": 4.596312,
+        "PC05:1": 5.059221,
+        "native_caps": 5.276913
+      },
+      "passes": true
+    },
+    {
+      "id": "E03_WestVergeBin",
+      "pavement_clearance_m": 1.177239,
+      "caps_clearance_m": 7.695171,
+      "nearest_m": {
+        "native_road": 1.177239,
+        "ENV-CV24": 6.782943,
+        "CV24-actual": 6.872942,
+        "PC05:1": 7.472124,
+        "native_caps": 7.695171
+      },
+      "passes": true
+    },
+    {
+      "id": "E03_VergeChannel",
+      "pavement_clearance_m": 0.866795,
+      "caps_clearance_m": 11.504125,
+      "nearest_m": {
+        "native_road": 0.866795,
+        "ENV-CV24": 10.461309,
+        "CV24-actual": 10.551302,
+        "PC05:1": 11.281101,
+        "native_caps": 11.504125
+      },
+      "passes": true
+    },
+    {
+      "id": "E03_EastVergeBin",
+      "pavement_clearance_m": 1.238955,
+      "caps_clearance_m": 8.702197,
+      "nearest_m": {
+        "native_road": 1.238955,
+        "native_caps": 8.702197,
+        "W6-B21": 12.84058,
+        "J20": 13.937348,
+        "B23": 17.511486
+      },
+      "passes": true
+    },
+    {
+      "id": "E03_UpperVergeLamp",
+      "pavement_clearance_m": 1.349869,
+      "caps_clearance_m": 7.061469,
+      "nearest_m": {
+        "native_road": 1.349869,
+        "native_caps": 7.061469,
+        "J20": 12.330062,
+        "W6-B21": 12.887377,
+        "E06": 17.57836
+      },
+      "passes": true
+    },
+    {
+      "id": "E03_InspectionCover",
+      "pavement_clearance_m": 1.276705,
+      "caps_clearance_m": 4.232651,
+      "nearest_m": {
+        "native_road": 1.276705,
+        "native_caps": 4.232651,
+        "J20": 9.620913,
+        "W6-B21": 13.207182,
+        "E06": 14.834843
+      },
+      "passes": true
+    }
+  ],
+  "passes": true
+}

@@ -1,0 +1,48 @@
+{
+  "asset": "steel-pallet-rack",
+  "source": "https://tevy.dev/models/steel-pallet-rack",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/steel-pallet-rack/v1/lod0.glb",
+      "sha256": "43e89070a08b122c58a79513231927cf8bed05d58b14ef968151ada4ece252af",
+      "bytes": 1874364,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/steel-pallet-rack/v1/lod1.glb",
+      "sha256": "c677f890f38aba316d3e220888e22f8085861dbec8dbf05399dcd17b4f621b8b",
+      "bytes": 760048,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/steel-pallet-rack/v1/lod2.glb",
+      "sha256": "3e5bb8a0d149fe3f3e2f73183d1d95d7912076bed4119d3bc6487e4c3f94b7f4",
+      "bytes": 166392,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ],
+  "placed_file": "steel-pallet-rack-lod2.glb",
+  "placed_payload_compatible_sha256": "abf57e3c60d9b8fff156d3d0c1c0acdaee4fe82250c570290a9b1ff5faadb235",
+  "placed_payload_compatible_bytes": 381532,
+  "placed_payload_pack_path": "tevy/steel-pallet-rack/compatible/lod2.glb"
+}

@@ -1,0 +1,206 @@
+{
+  "native": {
+    "caps": 2,
+    "checks": 935,
+    "errors": [],
+    "failures": 0,
+    "last": [],
+    "models": [
+      {
+        "bounds": [
+          -38.439338684082,
+          36.6092491149902,
+          -37.9331130981445,
+          37.3713493347168
+        ],
+        "centre_xz": [
+          -38.1862258911133,
+          36.9902992248535
+        ],
+        "id": "E06_ApproachLamp",
+        "key": "A285",
+        "kind": "lamp",
+        "side_offset_m": 6.8,
+        "solid": true,
+        "station_m": 14.0
+      },
+      {
+        "bounds": [
+          -37.993335723877,
+          39.9305458068848,
+          -37.3538246154785,
+          40.6298332214355
+        ],
+        "centre_xz": [
+          -37.6735610961914,
+          40.2845611572266
+        ],
+        "id": "E06_WestLitterBin",
+        "key": "A141",
+        "kind": "bin",
+        "side_offset_m": 6.82,
+        "solid": true,
+        "station_m": 17.5
+      },
+      {
+        "bounds": [
+          -23.8613834381104,
+          40.3008651733398,
+          -23.2446308135986,
+          40.9990997314453
+        ],
+        "centre_xz": [
+          -23.552978515625,
+          40.650032043457
+        ],
+        "id": "E06_InspectionCover",
+        "key": "A015",
+        "kind": "cover",
+        "side_offset_m": -6.84,
+        "solid": false,
+        "station_m": 21.5
+      },
+      {
+        "bounds": [
+          -33.0987701416016,
+          51.8639793395996,
+          -32.2916564941406,
+          52.6847648620605
+        ],
+        "centre_xz": [
+          -32.695198059082,
+          52.2743606567383
+        ],
+        "id": "E06_ServiceLitterBin",
+        "key": "A141",
+        "kind": "bin",
+        "side_offset_m": 6.85,
+        "solid": true,
+        "station_m": 27.5
+      },
+      {
+        "bounds": [
+          -31.0919036865234,
+          54.5893783569336,
+          -30.3743476867676,
+          55.3887252807617
+        ],
+        "centre_xz": [
+          -30.7331256866455,
+          54.9890518188477
+        ],
+        "id": "E06_RetreatLamp",
+        "key": "A285",
+        "kind": "lamp",
+        "side_offset_m": 6.83,
+        "solid": true,
+        "station_m": 31.0
+      },
+      {
+        "bounds": [
+          -19.0218353271484,
+          47.3028678894043,
+          -17.5419883728027,
+          49.1898307800293
+        ],
+        "centre_xz": [
+          -18.2816257476807,
+          48.2468872070312
+        ],
+        "id": "E06_VergeChannel",
+        "key": "A013",
+        "kind": "channel",
+        "side_offset_m": -7.25,
+        "solid": false,
+        "station_m": 32.5
+      }
+    ],
+    "retained_collision_shapes": 651,
+    "route": "E06",
+    "status": "installed"
+  },
+  "reserved_shapes": 771,
+  "worst_separation_within_group_m": 2.250991,
+  "geometry_policy": "Conservative whole model AABBs projected to XZ against actual native cut and cap polygons.",
+  "layout": [
+    {
+      "id": "E06_ApproachLamp",
+      "pavement_clearance_m": 1.122833,
+      "caps_clearance_m": 3.823231,
+      "nearest_m": {
+        "native_road": 1.122833,
+        "native_caps": 3.823231,
+        "J20": 7.129438,
+        "B23": 9.326376,
+        "E03": 11.587162
+      },
+      "passes": true
+    },
+    {
+      "id": "E06_WestLitterBin",
+      "pavement_clearance_m": 1.091146,
+      "caps_clearance_m": 7.123608,
+      "nearest_m": {
+        "native_road": 1.091146,
+        "native_caps": 7.123608,
+        "B23": 7.775048,
+        "J20": 10.24244,
+        "WST14": 10.370167
+      },
+      "passes": true
+    },
+    {
+      "id": "E06_InspectionCover",
+      "pavement_clearance_m": 1.065633,
+      "caps_clearance_m": 9.903715,
+      "nearest_m": {
+        "native_road": 1.065633,
+        "native_caps": 9.903715,
+        "J20": 12.923624,
+        "E03": 14.800865,
+        "WST14": 15.72781
+      },
+      "passes": true
+    },
+    {
+      "id": "E06_ServiceLitterBin",
+      "pavement_clearance_m": 0.922651,
+      "caps_clearance_m": 8.499829,
+      "nearest_m": {
+        "native_road": 0.922651,
+        "WST14": 2.90123,
+        "P72": 7.344786,
+        "P72-REAR": 7.353551,
+        "P72-01": 8.144786
+      },
+      "passes": true
+    },
+    {
+      "id": "E06_RetreatLamp",
+      "pavement_clearance_m": 0.947911,
+      "caps_clearance_m": 5.251863,
+      "nearest_m": {
+        "native_road": 0.947911,
+        "P72": 4.726717,
+        "WST14": 4.908096,
+        "native_caps": 5.251863,
+        "P72-REAR": 5.336239
+      },
+      "passes": true
+    },
+    {
+      "id": "E06_VergeChannel",
+      "pavement_clearance_m": 0.745797,
+      "caps_clearance_m": 2.915546,
+      "nearest_m": {
+        "native_road": 0.745797,
+        "native_caps": 2.915546,
+        "P72": 11.883805,
+        "P72-01": 15.345324,
+        "P72-D": 16.522721
+      },
+      "passes": true
+    }
+  ],
+  "passes": true
+}

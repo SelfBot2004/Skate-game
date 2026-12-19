@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadeAssetPassQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/workshop_b24/B24ServiceStock.tscn" id="2"]
+
+[node name="B24ServiceStockQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_B24_SERVICE_STOCK_NO_ACCESS_OPENINGS"
+
+[node name="B24ServiceStock" parent="." instance=ExtResource("2")]

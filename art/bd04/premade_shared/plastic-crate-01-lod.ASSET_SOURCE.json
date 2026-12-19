@@ -1,0 +1,57 @@
+{
+  "asset": "plastic_crate_01",
+  "type": "models",
+  "source": "https://polyhaven.com/a/plastic_crate_01",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "PierreB3D": "All"
+  },
+  "resolution": "4K",
+  "format": "glTF 2.0",
+  "info": {
+    "meshes": 1,
+    "materials": 1,
+    "textures": 3
+  },
+  "files": [
+    {
+      "path": "models/plastic_crate_01/plastic_crate_01_4k.gltf",
+      "bytes": 2793,
+      "sha256": "7b426d1dd02832e41a335dd6253fc323904237c2490bb4d3d306bd00cef3b9dd",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/plastic_crate_01/plastic_crate_01_4k.gltf"
+    },
+    {
+      "path": "models/plastic_crate_01/textures/plastic_crate_01_nor_gl_4k.jpg",
+      "bytes": 8653775,
+      "sha256": "afed4055e49c8db128375c2901ba7388f84d7f01eb282871e334c958c3d7a87c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/plastic_crate_01/plastic_crate_01_nor_gl_4k.jpg"
+    },
+    {
+      "path": "models/plastic_crate_01/textures/plastic_crate_01_diff_4k.jpg",
+      "bytes": 7183018,
+      "sha256": "040541c52771bdf89f035518ba268dad87f672edf1d1ade64005df47d5bfdef5",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/plastic_crate_01/plastic_crate_01_diff_4k.jpg"
+    },
+    {
+      "path": "models/plastic_crate_01/textures/plastic_crate_01_arm_4k.jpg",
+      "bytes": 12788544,
+      "sha256": "6e5a65746cae7bcb23ee290d019a4d42dd486906e92bdad96b55cefa5e578086",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/plastic_crate_01/plastic_crate_01_arm_4k.jpg"
+    },
+    {
+      "path": "models/plastic_crate_01/plastic_crate_01.bin",
+      "bytes": 789920,
+      "sha256": "59b307238a27f304739aeef0b1c9622d1e4efb31a96d805d2cfc0c461f9bb06d",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/plastic_crate_01/plastic_crate_01.bin"
+    }
+  ],
+  "pack": "Breakwater_Docks_Acquired_08_Workshop_and_Logistics_Props_4K.zip",
+  "derivative": {
+    "file": "plastic-crate-01-lod.glb",
+    "bytes": 141080,
+    "sha256": "a26b9cd25a6f51ab5736b09a3a3d3f7170ca1844b2e74632cef4a6cd10e4bdc1",
+    "triangles": 1538,
+    "changes": "Static mobile derivative: preserved author shape, decimated, original UV retained, diffuse downscaled to 512px embedded JPEG, roughness authored; original 4K master retained in user pack. Collision in separate QA scene."
+  }
+}

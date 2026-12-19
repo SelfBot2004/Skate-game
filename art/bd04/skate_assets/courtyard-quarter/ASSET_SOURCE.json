@@ -1,0 +1,44 @@
+{
+  "asset": "skate-quarter-pipe",
+  "source": "https://tevy.dev/models/skate-quarter-pipe",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/skate-quarter-pipe/v1/lod0.glb",
+      "sha256": "ca2e9db44eca25364de4311ece5b575f233e6705f514e6358927cae891dad4b7",
+      "bytes": 573036,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/skate-quarter-pipe/v1/lod1.glb",
+      "sha256": "dd237ba8d230044538a9831dcd74897e69145144f3f238fbdb46bd297e9b4ff4",
+      "bytes": 179228,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/skate-quarter-pipe/v1/lod2.glb",
+      "sha256": "15df53fe837cb40287c061aa59ff3b74a2a1918ba970520bd0f2cd58995d6c82",
+      "bytes": 55864,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}
