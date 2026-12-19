@@ -1,0 +1,46 @@
+{
+  "asset": "wooden-pallet",
+  "source": "https://tevy.dev/models/wooden-pallet",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/wooden-pallet/v1/lod0.glb",
+      "sha256": "82f806fc3c90e4b4256b6aa2a8b151e4149fec9aea71727c49322fb64272968c",
+      "bytes": 752032,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/wooden-pallet/v1/lod1.glb",
+      "sha256": "0aff6570f08f773100ffd9d24ec7f14bb051552235d4de2df562e1f866540e57",
+      "bytes": 226788,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/wooden-pallet/v1/lod2.glb",
+      "sha256": "d21bcf18526b6c422574c9a0a713a22bbe1c76dca5b0e6f141169e715a80018e",
+      "bytes": 74512,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ],
+  "converted_lod0_sha256": "23be5fa68cfce88abca386bd99838f19f786e97c97b254a045c657b7de4d7816",
+  "conversion": "Imported as provided by Breakwater pack 11; compatible GLB decoded from upstream LOD0, source payload checksum separately verified."
+}

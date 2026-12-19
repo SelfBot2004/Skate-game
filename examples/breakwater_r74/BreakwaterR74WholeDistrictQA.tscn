@@ -1,0 +1,40 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74FreightDistrictQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/whole_district_terrain.gd" id="2"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/h03_perimeter/H03ClosedPerimeter.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/h03_perimeter/H03SumpDetail.tscn" id="4"]
+
+[ext_resource type="Environment" path="res://examples/breakwater_r74/lighting/WholeDistrictCoastalDay.tres" id="coastal_day"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/district_details/DistrictInspectionMarkers.tscn" id="inspection_art"]
+
+[node name="BreakwaterR74WholeDistrictQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_DISTRICT_QA_NO_ACCESS_OPENINGS"
+
+[node name="Environment" parent="." index="0"]
+environment = ExtResource("coastal_day")
+
+[node name="KeyLight" parent="." index="1"]
+rotation_degrees = Vector3(-33.64, -146.91, 0)
+light_color = Color(1, 0.905, 0.80, 1)
+light_energy = 1.06
+shadow_enabled = true
+directional_shadow_max_distance = 155.0
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+enable_w6_tie_qa = true
+
+[node name="H03Review" type="Camera3D" parent="."]
+position = Vector3(-149,31,240)
+rotation_degrees = Vector3(-29,46,0)
+projection = 1
+size = 82.0
+current = false
+
+[node name="H03ClosedPerimeter" parent="." instance=ExtResource("3")]
+
+[node name="H03SumpDetail" parent="." instance=ExtResource("4")]
+
+[node name="DistrictInspectionMarkers" parent="." instance=ExtResource("inspection_art")]

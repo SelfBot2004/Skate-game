@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/bend_art/bend_guard_art.gd" id="1"]
+
+[node name="K316BendGuardArt" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "QA ONLY, ORIGINAL VISIBLE DRESSING INSIDE PHYSICAL GUARDS"

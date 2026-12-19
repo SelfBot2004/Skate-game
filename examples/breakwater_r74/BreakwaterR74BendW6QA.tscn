@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74BendQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_native/street_w6.gd" id="2"]
+
+[node name="BreakwaterR74BendW6QA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_W6_BEND_TEST_NO_ROUTE_OPENING"
+
+[node name="Street" parent="." index="2"]
+script = ExtResource("2")
+schedule_file = "../streets/e01_pc02_expanded.json"
+
+[node name="R74Terrain" parent="." index="4"]
+enable_w6_tie_qa = true

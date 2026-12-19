@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/review/BreakwaterDistrictReview.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74WeighbridgeQA.tscn" id="2"]
+
+[node name="BreakwaterWeighbridgeReview" instance=ExtResource("1")]
+district = ExtResource("2")
+enable_bend_station = true
+enable_h03_station = true
+enable_freight_stations = true
+enable_n02_station = true
+enable_weighbridge_station = true
+metadata/status = "PRIVATE_CLOSED_VIEW_ONLY_NO_TRAFFIC_OR_RIDER"

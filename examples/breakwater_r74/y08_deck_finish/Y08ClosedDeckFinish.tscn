@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/y08_deck_finish/y08_closed_deck_finish.gd" id="1"]
+
+[node name="Y08ClosedDeckFinish" type="Node3D"]
+script = ExtResource("1")

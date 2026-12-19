@@ -1,0 +1,128 @@
+{
+  "braking": {
+    "catch_contact": true,
+    "catch_x_m": 2.17808055877686,
+    "front_hits": 0,
+    "ground_bypass": false,
+    "grounded_exit": false,
+    "last_x_m": 6.72880220413208,
+    "spawn_mps": 5.0,
+    "stopped_inside": true,
+    "z_m": 0.0
+  },
+  "bypass": {
+    "catch_contact": false,
+    "catch_x_m": 0.0,
+    "front_hits": 0,
+    "ground_bypass": true,
+    "grounded_exit": true,
+    "last_x_m": 7.96775579452515,
+    "spawn_mps": 3.0,
+    "stopped_inside": false,
+    "z_m": 2.5
+  },
+  "issues": [],
+  "max_error_m": 0.000430260465353882,
+  "rays": 327,
+  "runs": [
+    {
+      "catch_contact": true,
+      "catch_x_m": 2.18113684654236,
+      "front_hits": 0,
+      "ground_bypass": false,
+      "grounded_exit": true,
+      "last_x_m": 7.95325660705566,
+      "spawn_mps": 4.0,
+      "stopped_inside": false,
+      "z_m": -0.7
+    },
+    {
+      "catch_contact": true,
+      "catch_x_m": 2.18133139610291,
+      "front_hits": 0,
+      "ground_bypass": false,
+      "grounded_exit": true,
+      "last_x_m": 7.95482778549194,
+      "spawn_mps": 4.0,
+      "stopped_inside": false,
+      "z_m": 0.0
+    },
+    {
+      "catch_contact": true,
+      "catch_x_m": 2.18217611312866,
+      "front_hits": 0,
+      "ground_bypass": false,
+      "grounded_exit": true,
+      "last_x_m": 7.95594215393066,
+      "spawn_mps": 4.0,
+      "stopped_inside": false,
+      "z_m": 0.7
+    },
+    {
+      "catch_contact": true,
+      "catch_x_m": 1.79706156253815,
+      "front_hits": 0,
+      "ground_bypass": false,
+      "grounded_exit": true,
+      "last_x_m": 7.98847389221191,
+      "spawn_mps": 4.5,
+      "stopped_inside": false,
+      "z_m": -0.7
+    },
+    {
+      "catch_contact": true,
+      "catch_x_m": 1.7971111536026,
+      "front_hits": 0,
+      "ground_bypass": false,
+      "grounded_exit": true,
+      "last_x_m": 7.98823022842407,
+      "spawn_mps": 4.5,
+      "stopped_inside": false,
+      "z_m": 0.0
+    },
+    {
+      "catch_contact": true,
+      "catch_x_m": 1.79718840122223,
+      "front_hits": 0,
+      "ground_bypass": false,
+      "grounded_exit": true,
+      "last_x_m": 7.99169588088989,
+      "spawn_mps": 4.5,
+      "stopped_inside": false,
+      "z_m": 0.7
+    },
+    {
+      "catch_contact": true,
+      "catch_x_m": 2.17801189422607,
+      "front_hits": 0,
+      "ground_bypass": false,
+      "grounded_exit": true,
+      "last_x_m": 7.96858024597168,
+      "spawn_mps": 5.0,
+      "stopped_inside": false,
+      "z_m": -0.7
+    },
+    {
+      "catch_contact": true,
+      "catch_x_m": 2.17808055877686,
+      "front_hits": 0,
+      "ground_bypass": false,
+      "grounded_exit": true,
+      "last_x_m": 7.96880388259888,
+      "spawn_mps": 5.0,
+      "stopped_inside": false,
+      "z_m": 0.0
+    },
+    {
+      "catch_contact": true,
+      "catch_x_m": 2.17808628082275,
+      "front_hits": 0,
+      "ground_bypass": false,
+      "grounded_exit": true,
+      "last_x_m": 7.96886587142944,
+      "spawn_mps": 5.0,
+      "stopped_inside": false,
+      "z_m": 0.7
+    }
+  ]
+}

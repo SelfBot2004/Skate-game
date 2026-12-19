@@ -1,0 +1,46 @@
+{
+  "asset": "covered-drain-channel-2-m",
+  "source": "https://tevy.dev/models/covered-drain-channel-2-m",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/covered-drain-channel-2-m/v1/lod0.glb",
+      "sha256": "9f8e352896c1ffd530990d99048d42a851806ff4564ea020c91bc49006eac591",
+      "bytes": 256700,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/covered-drain-channel-2-m/v1/lod1.glb",
+      "sha256": "95a100d8a1e54d30c5d9513b2c518eda2857a03b5990b538b2182ea09230628b",
+      "bytes": 130360,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/covered-drain-channel-2-m/v1/lod2.glb",
+      "sha256": "c52ee5f744beb1993e97102fab3b967948fc8e3ba2b704b7b16fd06e5e03f365",
+      "bytes": 45568,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ],
+  "converted_lod0_sha256": "e214349ac9e2d0f59a6a89c709e9cd1c565f011f39f7004e50e6aa51e3f1132c",
+  "conversion": "Imported as provided by Breakwater pack 11; compatible GLB decoded from upstream LOD0, source payload checksum separately verified."
+}

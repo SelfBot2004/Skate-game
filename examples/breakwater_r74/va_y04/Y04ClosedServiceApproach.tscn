@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/y04_closed/Y04ClosedWorkshop.tscn" id="1_base"]
+[ext_resource type="Script" path="va_y04_ground.gd" id="2_ground"]
+
+[node name="Y04ClosedServiceApproach" instance=ExtResource("1_base")]
+metadata/status = "CLOSED_TEST_ONLY_VA_Y04_HOLD_SHORT_OF_N04"
+
+[node name="Y04Terrain" parent="." index="0"]
+script = ExtResource("2_ground")
+
+[node name="Y04WorkshopReviewCamera" parent="." index="5"]
+position = Vector3(-72, 19, 197)
+rotation_degrees = Vector3(-39, 139, 0)
+projection = 1
+size = 31.0
+current = true

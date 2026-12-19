@@ -1,0 +1,44 @@
+{
+  "asset": "reefer-container-plug-rack",
+  "source": "https://tevy.dev/models/reefer-container-plug-rack",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/reefer-container-plug-rack/v1/lod0.glb",
+      "sha256": "ec12d5f1b9bc1c5938b2f404c13a071dafb02860e817d4263daf47e337636467",
+      "bytes": 320660,
+      "mesh_count": 2,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/reefer-container-plug-rack/v1/lod1.glb",
+      "sha256": "42004d0adbec116b603452d9da591f4de6bc54a60253e61bdb6721b247b1e3fc",
+      "bytes": 445108,
+      "mesh_count": 2,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/reefer-container-plug-rack/v1/lod2.glb",
+      "sha256": "909ff4010512db3f0108d75f9d3380e10eed62dff149440130a00a0a5c3d8b09",
+      "bytes": 122528,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}

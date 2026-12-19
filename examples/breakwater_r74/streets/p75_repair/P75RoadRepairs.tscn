@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/streets/p75_repair/p75_road_repairs.gd" id="1"]
+
+[node name="P75RoadRepairs" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "CLOSED_SHOWCASE_EXISTING_MATERIAL_ONLY_NO_MARKINGS"

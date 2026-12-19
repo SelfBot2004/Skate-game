@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74ClosedSectorsQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/k316_bend_terrain.gd" id="2"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/bend_closure/K316BendClosure.tscn" id="3"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/bend_art/K316BendGuardArt.tscn" id="4"]
+
+[node name="BreakwaterR74BendQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_BEND_TEST_STOP_BEFORE_N02"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="BendClosure" parent="." instance=ExtResource("3")]
+
+[node name="BendGuardArt" parent="." instance=ExtResource("4")]

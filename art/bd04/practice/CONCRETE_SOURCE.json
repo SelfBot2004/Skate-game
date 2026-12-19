@@ -1,0 +1,39 @@
+{
+  "asset": "smooth_concrete_floor",
+  "type": "materials",
+  "source": "https://polyhaven.com/a/smooth_concrete_floor",
+  "license": "CC0-1.0",
+  "license_source": "https://polyhaven.com/license",
+  "authors": {
+    "Dimitrios Savva": "All"
+  },
+  "resolution": "4K",
+  "format": "4K texture maps",
+  "info": {},
+  "files": [
+    {
+      "path": "materials/smooth_concrete_floor/smooth_concrete_floor_diff_4k.jpg",
+      "bytes": 13621107,
+      "sha256": "bb93c409d7908ee0bf4e97f6d02a028ffa4b06d3345138ebc38e4c7d38591ff1",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/smooth_concrete_floor/smooth_concrete_floor_diff_4k.jpg"
+    },
+    {
+      "path": "materials/smooth_concrete_floor/smooth_concrete_floor_nor_gl_4k.jpg",
+      "bytes": 13861542,
+      "sha256": "e94f4eb8d19c3eb6a52ee000980cfd91586d39ccfabb267b5aec205cbc1fae6b",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/smooth_concrete_floor/smooth_concrete_floor_nor_gl_4k.jpg"
+    },
+    {
+      "path": "materials/smooth_concrete_floor/smooth_concrete_floor_arm_4k.jpg",
+      "bytes": 13125764,
+      "sha256": "cc2e904f74d5c2902da3e854ca835b8874039b038e58c3b803eb559dd059af9f",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/smooth_concrete_floor/smooth_concrete_floor_arm_4k.jpg"
+    },
+    {
+      "path": "materials/smooth_concrete_floor/smooth_concrete_floor_disp_4k.png",
+      "bytes": 23818315,
+      "sha256": "3b69b016c301e4f5ef0d626ecf60d3333ad32c3cf72eb462825d899c9c95c153",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/smooth_concrete_floor/smooth_concrete_floor_disp_4k.png"
+    }
+  ]
+}

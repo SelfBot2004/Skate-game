@@ -1,0 +1,5 @@
+[
+  {"name":"whole","eye":[-205,110,125],"width":670,"resolution":[1490,1125]},
+  {"name":"bowl","eye":[-152,64,158],"look":[-194,-1.8,194],"width":91,"resolution":[725,500]},
+  {"name":"yard","eye":[-91,26,278],"look":[-111,1.15,232],"width":69,"resolution":[725,500]}
+]

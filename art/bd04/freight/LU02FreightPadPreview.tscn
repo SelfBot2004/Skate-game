@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/bd04/freight/LU02FreightPadPreview.gd" id="1"]
+[sub_resource type="Environment" id="Environment_lu02"]
+background_mode = 1
+background_color = Color(0.3, 0.39, 0.46, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.76, 0.81, 0.86, 1)
+ambient_light_energy = 0.7
+
+[node name="LU02FreightPadCoordinationPreview" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "NOT_APPROVED_FOR_PRODUCTION"
+
+[node name="PreviewEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_lu02")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-49, -26, 0)
+shadow_enabled = true
+
+[node name="SurveyView" type="Camera3D" parent="."]
+position = Vector3(17, 12, 15)
+rotation_degrees = Vector3(-25, 48.6, 0)
+projection = 1
+size = 18.0
+current = true

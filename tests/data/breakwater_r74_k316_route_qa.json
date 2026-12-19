@@ -1,0 +1,810 @@
+{
+  "scene": "res://examples/breakwater_r74/BreakwaterR74K316QAPreview.tscn",
+  "origin": ".",
+  "trials": [
+    {
+      "name": "K316 N 1.75mps x-0.65",
+      "start": [
+        -230.65,
+        0.79,
+        215.0
+      ],
+      "goal": [
+        -230.65,
+        0.79,
+        181.7
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 N 1.75mps x+0.00",
+      "start": [
+        -230,
+        0.79,
+        215.0
+      ],
+      "goal": [
+        -230,
+        0.79,
+        181.7
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 N 1.75mps x+0.65",
+      "start": [
+        -229.35,
+        0.79,
+        215.0
+      ],
+      "goal": [
+        -229.35,
+        0.79,
+        181.7
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 N 2.75mps x-0.65",
+      "start": [
+        -230.65,
+        0.79,
+        215.0
+      ],
+      "goal": [
+        -230.65,
+        0.79,
+        181.7
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 N 2.75mps x+0.00",
+      "start": [
+        -230,
+        0.79,
+        215.0
+      ],
+      "goal": [
+        -230,
+        0.79,
+        181.7
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 N 2.75mps x+0.65",
+      "start": [
+        -229.35,
+        0.79,
+        215.0
+      ],
+      "goal": [
+        -229.35,
+        0.79,
+        181.7
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 N brake x-0.65",
+      "start": [
+        -230.65,
+        0.79,
+        215.0
+      ],
+      "goal": [
+        -230.65,
+        0.79,
+        181.7
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 920,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 30.5,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 N brake x+0.00",
+      "start": [
+        -230,
+        0.79,
+        215.0
+      ],
+      "goal": [
+        -230,
+        0.79,
+        181.7
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 920,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 30.5,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 N brake x+0.65",
+      "start": [
+        -229.35,
+        0.79,
+        215.0
+      ],
+      "goal": [
+        -229.35,
+        0.79,
+        181.7
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 920,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 30.5,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 S 1.75mps x-0.65",
+      "start": [
+        -230.65,
+        0.79,
+        181.5
+      ],
+      "goal": [
+        -230.65,
+        0.79,
+        215.05
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 S 1.75mps x+0.00",
+      "start": [
+        -230,
+        0.79,
+        181.5
+      ],
+      "goal": [
+        -230,
+        0.79,
+        215.05
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 S 1.75mps x+0.65",
+      "start": [
+        -229.35,
+        0.79,
+        181.5
+      ],
+      "goal": [
+        -229.35,
+        0.79,
+        215.05
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 S 2.75mps x-0.65",
+      "start": [
+        -230.65,
+        0.79,
+        181.5
+      ],
+      "goal": [
+        -230.65,
+        0.79,
+        215.05
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 S 2.75mps x+0.00",
+      "start": [
+        -230,
+        0.79,
+        181.5
+      ],
+      "goal": [
+        -230,
+        0.79,
+        215.05
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 S 2.75mps x+0.65",
+      "start": [
+        -229.35,
+        0.79,
+        181.5
+      ],
+      "goal": [
+        -229.35,
+        0.79,
+        215.05
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 1700,
+      "drift_max_m": 0.65,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 S brake x-0.65",
+      "start": [
+        -230.65,
+        0.79,
+        181.5
+      ],
+      "goal": [
+        -230.65,
+        0.79,
+        215.05
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 920,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 31.5,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 S brake x+0.00",
+      "start": [
+        -230,
+        0.79,
+        181.5
+      ],
+      "goal": [
+        -230,
+        0.79,
+        215.05
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 920,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 31.5,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "K316 S brake x+0.65",
+      "start": [
+        -229.35,
+        0.79,
+        181.5
+      ],
+      "goal": [
+        -229.35,
+        0.79,
+        215.05
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 920,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 31.5,
+      "required_surfaces": [
+        "K316"
+      ]
+    },
+    {
+      "name": "H03 closed branch 1.75mps z215.45",
+      "start": [
+        -229.5,
+        0.79,
+        215.45
+      ],
+      "goal": [
+        -226.25,
+        0.79,
+        215.45
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 350,
+      "drift_max_m": 0.25,
+      "kind": "obstruction",
+      "obstruction": "BowlClosure",
+      "required_surfaces": [
+        "K316Path",
+        "K316Approach"
+      ]
+    },
+    {
+      "name": "H03 closed branch 1.75mps z216",
+      "start": [
+        -229.5,
+        0.79,
+        216
+      ],
+      "goal": [
+        -226.25,
+        0.79,
+        216
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 350,
+      "drift_max_m": 0.25,
+      "kind": "obstruction",
+      "obstruction": "BowlClosure",
+      "required_surfaces": [
+        "K316Path",
+        "K316Approach"
+      ]
+    },
+    {
+      "name": "H03 closed branch 1.75mps z216.55",
+      "start": [
+        -229.5,
+        0.79,
+        216.55
+      ],
+      "goal": [
+        -226.25,
+        0.79,
+        216.55
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 350,
+      "drift_max_m": 0.25,
+      "kind": "obstruction",
+      "obstruction": "BowlClosure",
+      "required_surfaces": [
+        "K316Path",
+        "K316Approach"
+      ]
+    },
+    {
+      "name": "H03 closed branch 2.75mps z215.45",
+      "start": [
+        -229.5,
+        0.79,
+        215.45
+      ],
+      "goal": [
+        -226.25,
+        0.79,
+        215.45
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 350,
+      "drift_max_m": 0.25,
+      "kind": "obstruction",
+      "obstruction": "BowlClosure",
+      "required_surfaces": [
+        "K316Path",
+        "K316Approach"
+      ]
+    },
+    {
+      "name": "H03 closed branch 2.75mps z216",
+      "start": [
+        -229.5,
+        0.79,
+        216
+      ],
+      "goal": [
+        -226.25,
+        0.79,
+        216
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 350,
+      "drift_max_m": 0.25,
+      "kind": "obstruction",
+      "obstruction": "BowlClosure",
+      "required_surfaces": [
+        "K316Path",
+        "K316Approach"
+      ]
+    },
+    {
+      "name": "H03 closed branch 2.75mps z216.55",
+      "start": [
+        -229.5,
+        0.79,
+        216.55
+      ],
+      "goal": [
+        -226.25,
+        0.79,
+        216.55
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 350,
+      "drift_max_m": 0.25,
+      "kind": "obstruction",
+      "obstruction": "BowlClosure",
+      "required_surfaces": [
+        "K316Path",
+        "K316Approach"
+      ]
+    }
+  ],
+  "surface_probes": [
+    {
+      "local": [
+        -230,
+        0.8,
+        181.5
+      ],
+      "label": "K316",
+      "y_m": 0.803748,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.8,
+        185
+      ],
+      "label": "K316",
+      "y_m": 0.8012480000000001,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.8,
+        191
+      ],
+      "label": "K316",
+      "y_m": 0.7952480000000001,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.8,
+        200
+      ],
+      "label": "K316",
+      "y_m": 0.7872480000000001,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.8,
+        208
+      ],
+      "label": "K316",
+      "y_m": 0.779248,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.8,
+        214.5
+      ],
+      "label": "K316",
+      "y_m": 0.772748,
+      "tol_m": 0.008
+    }
+  ],
+  "obstruction_probes": [
+    {
+      "from": [
+        -227.5,
+        0.9,
+        181.0
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        181.0
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        0.9,
+        197.0
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        197.0
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        0.9,
+        215.4
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        215.4
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        0.9,
+        216.0
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        216.0
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        0.9,
+        216.6
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        216.6
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        181.0
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        181.0
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        197.0
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        197.0
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        215.4
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        215.4
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        216.0
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        216.0
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        216.6
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        216.6
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        181.0
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        181.0
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        197.0
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        197.0
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        215.4
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        215.4
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        216.0
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        216.0
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        216.6
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        216.6
+      ],
+      "label": "BowlClosure"
+    }
+  ],
+  "held_empty_probes": [
+    [
+      -224.8,
+      0.79,
+      182
+    ],
+    [
+      -224.8,
+      0.79,
+      216
+    ],
+    [
+      -195,
+      0.79,
+      190
+    ]
+  ]
+}

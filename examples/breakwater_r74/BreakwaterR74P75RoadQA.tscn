@@ -1,0 +1,23 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74WeighbridgeDetailQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/p75_court_terrain.gd" id="2"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/p75_approach_holds/P75ApproachHolds.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/p75_signage/P75StaffCourtID.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/p75_assets/P75OrdinaryBayStops.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/streets/p75_repair/P75RoadRepairs.tscn" id="6"]
+
+[node name="BreakwaterR74P75RoadQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_N02_APPROACHES_J05_AND_P75_D_HOLD"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="P75ApproachHolds" parent="." instance=ExtResource("3")]
+
+[node name="P75StaffCourtID" parent="." instance=ExtResource("4")]
+
+[node name="P75OrdinaryBayStops" parent="." instance=ExtResource("5")]
+
+[node name="P75RoadRepairs" parent="." instance=ExtResource("6")]

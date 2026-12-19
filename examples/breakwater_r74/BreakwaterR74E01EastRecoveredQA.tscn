@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/e01_east_recovered.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/network_holds/network_road_holds.gd" id="3"]
+[node name="BreakwaterR74E01EastRecoveredQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_E01_EAST_RT04_J16_HELD"
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+[node name="E01EastHolds" type="Node3D" parent="."]
+script = ExtResource("3")
+route = "E01"
+native_prefix = "e01_east"
+approved_spans = Array[Vector2]([Vector2(154.25, 170.25)])

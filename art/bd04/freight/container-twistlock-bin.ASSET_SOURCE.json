@@ -1,0 +1,44 @@
+{
+  "asset": "container-twistlock-bin",
+  "source": "https://tevy.dev/models/container-twistlock-bin",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/container-twistlock-bin/v1/lod0.glb",
+      "sha256": "4b23be35f144c5dc8d55cefc1cff24938f9358689f2b5052724905bca70216e1",
+      "bytes": 141756,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/container-twistlock-bin/v1/lod1.glb",
+      "sha256": "4ed55a889a23cafcb16407d0cfb2e615af601c10a045e1060dacdd732e8e7a9a",
+      "bytes": 92896,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/container-twistlock-bin/v1/lod2.glb",
+      "sha256": "377191b0afb01e3074b67b414a7eee9fe7ea11c6204cb104b7319e402d571cf3",
+      "bytes": 33100,
+      "mesh_count": 1,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ]
+}

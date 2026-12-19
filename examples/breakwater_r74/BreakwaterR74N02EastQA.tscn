@@ -1,0 +1,21 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74P75RoadQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/n02_east_terrain.gd" id="2"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n02_east_holds/N02EastRoadHolds.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n02_east_art/N02EastHeldLamp.tscn" id="4"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/streets/east_utility/N02EastUtilityArt.tscn" id="5"]
+
+[node name="BreakwaterR74N02EastQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_N02_EAST_CLOSED_NORTH_AND_SOUTH_FOOTWAYS_NO_J07_ACCESS"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="N02EastRoadHolds" parent="." instance=ExtResource("3")]
+
+[node name="N02EastHeldLamp" parent="." instance=ExtResource("4")]
+
+[node name="N02EastUtilityArt" parent="." instance=ExtResource("5")]

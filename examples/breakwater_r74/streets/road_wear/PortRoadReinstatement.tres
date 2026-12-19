@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3]
+[ext_resource type="Shader" path="res://examples/breakwater_r74/streets/road_wear/n03_n04_wear.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://art/bd04/asphalt033/surface_4k.webp" id="2"]
+[ext_resource type="Texture2D" path="res://art/bd04/asphalt033/normal_roughness_4k.webp" id="3"]
+
+[resource]
+resource_name = "South Freight Perimeter & Basin Service Wearing Course"
+shader = ExtResource("1")
+shader_parameter/aggregate = ExtResource("2")
+shader_parameter/packed_normal_rough = ExtResource("3")

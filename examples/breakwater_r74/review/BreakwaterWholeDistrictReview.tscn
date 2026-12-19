@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/review/BreakwaterDistrictReview.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74WholeDistrictQA.tscn" id="2"]
+
+[node name="BreakwaterWholeDistrictReview" instance=ExtResource("1")]
+district = ExtResource("2")
+enable_bend_station = true
+enable_h03_station = true
+enable_freight_stations = true
+metadata/status = "PRIVATE_CLOSED_WHOLE_DISTRICT_REVIEW_NOT_GAMEPLAY"

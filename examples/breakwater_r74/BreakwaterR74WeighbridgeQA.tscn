@@ -1,0 +1,22 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N02QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/weighbridge_frontage_terrain.gd" id="2"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/weighbridge_signage/B10StaffIsolationPlate.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/y08_holds/Y08ClosedYardHolds.tscn" id="4"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/weigh_art/B10Y08Finish.tscn" id="5"]
+
+[node name="BreakwaterR74WeighbridgeQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_B10_Y08_QA_NO_OPERATING_WEIGHBRIDGE_OR_PC37"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+
+[node name="B10StaffIsolationPlate" parent="." instance=ExtResource("3")]
+
+[node name="Y08ClosedYardHolds" parent="." instance=ExtResource("4")]
+
+[node name="B10Y08Finish" parent="." instance=ExtResource("5")]

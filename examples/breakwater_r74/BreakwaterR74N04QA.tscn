@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N03QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/n04_basin_terrain.gd" id="2"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n04_holds/N04BasinHolds.tscn" id="3"]
+
+[node name="BreakwaterR74N04QA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_N04_J05_J08_VA_Y04_PC20_PC30_PC26_HELD_Y05_EXCLUDED"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="N04BasinHolds" parent="." instance=ExtResource("3")]

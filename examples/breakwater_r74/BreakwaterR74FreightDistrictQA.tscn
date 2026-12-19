@@ -1,0 +1,22 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74BendW6QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/lu02_native/lu02_native_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/lu02_native/lu02_native_dressing.gd" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/y04_scaffold/Y04ScaffoldStaging.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/y04_markings/Y04WorkMarkings.tscn" id="5"]
+
+[node name="BreakwaterR74FreightDistrictQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_FREIGHT_DISTRICT_NO_ROUTE_OPENING"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+enable_w6_tie_qa = true
+
+[node name="LU02DispatchDressing" type="Node3D" parent="."]
+position = Vector3(-458, 1.045, -9)
+script = ExtResource("3")
+
+[node name="Y04ScaffoldStaging" parent="." instance=ExtResource("4")]
+
+[node name="Y04WorkMarkings" parent="." instance=ExtResource("5")]

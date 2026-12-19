@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/review/BreakwaterDistrictReview.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74H03BowlQA.tscn" id="2"]
+
+[node name="BreakwaterH03Review" instance=ExtResource("1")]
+district = ExtResource("2")
+enable_bend_station = true
+enable_h03_station = true
+metadata/status = "PRIVATE_CLOSED_BOWL_VIEW_NO_RIDE"

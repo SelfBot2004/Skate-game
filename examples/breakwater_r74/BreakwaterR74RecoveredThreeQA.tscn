@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N04QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/cp22_recovered_three.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/network_holds/network_road_holds.gd" id="3"]
+
+[node name="BreakwaterR74RecoveredThreeQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_CP22_N03_P03_E01_EAST_E05_WEST"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="P03Holds" type="Node3D" parent="."]
+script = ExtResource("3")
+native_prefix = "p03"
+approved_spans = Array[Vector2]([Vector2(299.25, 309.25)])
+
+[node name="E01EastHolds" type="Node3D" parent="."]
+script = ExtResource("3")
+route = "E01"
+native_prefix = "e01_east"
+approved_spans = Array[Vector2]([Vector2(154.25, 170.25)])
+
+[node name="E05WestHolds" type="Node3D" parent="."]
+script = ExtResource("3")
+route = "E05"
+native_prefix = "e05_west"
+approved_spans = Array[Vector2]([Vector2(12.25, 27.75)])
+approved_cut_half = 6.11

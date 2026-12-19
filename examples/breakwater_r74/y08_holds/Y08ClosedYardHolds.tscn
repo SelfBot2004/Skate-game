@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/y08_holds/y08_closed_yard_holds.gd" id="1"]
+
+[node name="Y08ClosedYardHolds" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "PRIVATE_HELD_NO_TRAFFIC_NO_STAFF_CROSSING"

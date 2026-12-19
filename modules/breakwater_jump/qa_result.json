@@ -1,0 +1,198 @@
+{
+  "failures": [],
+  "gap_m": 6.73243,
+  "max_error_m": 8.38637351989746e-05,
+  "missing": 0,
+  "rays": 945,
+  "trials": [
+    {
+      "actual_catch": true,
+      "airborne_watch_samples": 75,
+      "catch_face_contacts": 0,
+      "catch_xyz_m": [
+        15.6240406036377,
+        1.307288646698,
+        -0.999999821186066
+      ],
+      "controller_reported_airtime_s": 1.26666666666667,
+      "grounded_runout": true,
+      "landing_quality": "clean",
+      "start_x_m": -14.0,
+      "takeoff_speed_mps": 10.5066366195679,
+      "takeoff_v": [
+        8.98269557952881,
+        5.44982481002808,
+        0.0
+      ],
+      "z_m": -1.0
+    },
+    {
+      "actual_catch": true,
+      "airborne_watch_samples": 75,
+      "catch_face_contacts": 0,
+      "catch_xyz_m": [
+        15.6241102218628,
+        1.30737376213074,
+        5.41104282092419e-06
+      ],
+      "controller_reported_airtime_s": 1.26666666666667,
+      "grounded_runout": true,
+      "landing_quality": "clean",
+      "start_x_m": -14.0,
+      "takeoff_speed_mps": 10.5066366195679,
+      "takeoff_v": [
+        8.98269557952881,
+        5.44982528686523,
+        0.0
+      ],
+      "z_m": 0.0
+    },
+    {
+      "actual_catch": true,
+      "airborne_watch_samples": 75,
+      "catch_face_contacts": 0,
+      "catch_xyz_m": [
+        15.6239709854126,
+        1.30732488632202,
+        0.999995946884155
+      ],
+      "controller_reported_airtime_s": 1.26666666666667,
+      "grounded_runout": true,
+      "landing_quality": "clean",
+      "start_x_m": -14.0,
+      "takeoff_speed_mps": 10.5066366195679,
+      "takeoff_v": [
+        8.98269557952881,
+        5.44982481002808,
+        0.0
+      ],
+      "z_m": 1.0
+    },
+    {
+      "actual_catch": true,
+      "airborne_watch_samples": 79,
+      "catch_face_contacts": 0,
+      "catch_xyz_m": [
+        16.6608333587646,
+        1.10424721240997,
+        -0.999999761581421
+      ],
+      "controller_reported_airtime_s": 1.33333333333333,
+      "grounded_runout": true,
+      "landing_quality": "clean",
+      "start_x_m": -15.0,
+      "takeoff_speed_mps": 10.861442565918,
+      "takeoff_v": [
+        9.28360843658447,
+        5.63786649703979,
+        0.0
+      ],
+      "z_m": -1.0
+    },
+    {
+      "actual_catch": true,
+      "airborne_watch_samples": 79,
+      "catch_face_contacts": 0,
+      "catch_xyz_m": [
+        16.6609516143799,
+        1.1043004989624,
+        7.89646946941502e-06
+      ],
+      "controller_reported_airtime_s": 1.33333333333333,
+      "grounded_runout": true,
+      "landing_quality": "clean",
+      "start_x_m": -15.0,
+      "takeoff_speed_mps": 10.861442565918,
+      "takeoff_v": [
+        9.28360843658447,
+        5.63786697387695,
+        0.0
+      ],
+      "z_m": 0.0
+    },
+    {
+      "actual_catch": true,
+      "airborne_watch_samples": 79,
+      "catch_face_contacts": 0,
+      "catch_xyz_m": [
+        16.660795211792,
+        1.10418236255646,
+        0.999998271465302
+      ],
+      "controller_reported_airtime_s": 1.33333333333333,
+      "grounded_runout": true,
+      "landing_quality": "clean",
+      "start_x_m": -15.0,
+      "takeoff_speed_mps": 10.861442565918,
+      "takeoff_v": [
+        9.28360843658447,
+        5.63786649703979,
+        0.0
+      ],
+      "z_m": 1.0
+    },
+    {
+      "actual_catch": true,
+      "airborne_watch_samples": 83,
+      "catch_face_contacts": 0,
+      "catch_xyz_m": [
+        17.5635509490967,
+        0.927443027496338,
+        -0.999999940395355
+      ],
+      "controller_reported_airtime_s": 1.38333333333333,
+      "grounded_runout": true,
+      "landing_quality": "clean",
+      "start_x_m": -16.0,
+      "takeoff_speed_mps": 11.2880611419678,
+      "takeoff_v": [
+        9.57266902923584,
+        5.98200178146362,
+        0.0
+      ],
+      "z_m": -1.0
+    },
+    {
+      "actual_catch": true,
+      "airborne_watch_samples": 83,
+      "catch_face_contacts": 0,
+      "catch_xyz_m": [
+        17.5636882781982,
+        0.927493333816528,
+        8.23145001049852e-06
+      ],
+      "controller_reported_airtime_s": 1.38333333333333,
+      "grounded_runout": true,
+      "landing_quality": "clean",
+      "start_x_m": -16.0,
+      "takeoff_speed_mps": 11.2880620956421,
+      "takeoff_v": [
+        9.57266902923584,
+        5.98200225830078,
+        0.0
+      ],
+      "z_m": 0.0
+    },
+    {
+      "actual_catch": true,
+      "airborne_watch_samples": 83,
+      "catch_face_contacts": 0,
+      "catch_xyz_m": [
+        17.5635242462158,
+        0.927444934844971,
+        0.999998271465302
+      ],
+      "controller_reported_airtime_s": 1.38333333333333,
+      "grounded_runout": true,
+      "landing_quality": "clean",
+      "start_x_m": -16.0,
+      "takeoff_speed_mps": 11.2880611419678,
+      "takeoff_v": [
+        9.57266902923584,
+        5.98200178146362,
+        0.0
+      ],
+      "z_m": 1.0
+    }
+  ]
+}

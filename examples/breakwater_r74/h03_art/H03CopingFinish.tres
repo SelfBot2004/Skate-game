@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3]
+
+[ext_resource type="Shader" path="res://examples/breakwater_r74/h03_art/h03_bowl_finish.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://art/bd04/phase22/concrete_Diffuse.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://art/bd04/phase22/rusty_painted_metal_Diffuse.jpg" id="3"]
+
+[resource]
+resource_name = "H03 surveyed coping finish"
+shader = ExtResource("1")
+shader_parameter/aggregate_scan = ExtResource("2")
+shader_parameter/weathered_metal_scan = ExtResource("3")
+shader_parameter/finish_class_coping = true
+shader_parameter/enable_vertex_coping = false

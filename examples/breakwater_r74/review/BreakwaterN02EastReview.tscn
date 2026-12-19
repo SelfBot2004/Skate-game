@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/review/BreakwaterDistrictReview.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N02EastQA.tscn" id="2"]
+
+[node name="BreakwaterN02EastReview" instance=ExtResource("1")]
+district = ExtResource("2")
+enable_bend_station = true
+enable_h03_station = true
+enable_freight_stations = true
+enable_n02_station = true
+enable_weighbridge_station = true
+enable_weighbridge_detail_stations = true
+enable_p75_station = true
+east_road_surface_paths = Array[NodePath]([NodePath("R74Terrain/N02EastCarriageway"), NodePath("R74Terrain/N02EastLeftKerb"), NodePath("R74Terrain/N02EastRightKerb"), NodePath("R74Terrain/N02EastLeftFootway"), NodePath("R74Terrain/N02EastRightFootway"), NodePath("R74Terrain/N02EastLeftFeather"), NodePath("R74Terrain/N02EastRightFeather"), NodePath("R74Terrain/N02EastTieInCaps")])
+metadata/status = "PRIVATE_CLOSED_VIEW_ONLY_NO_TRAFFIC_OR_RIDER"

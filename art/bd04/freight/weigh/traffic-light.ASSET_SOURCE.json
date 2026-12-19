@@ -1,0 +1,46 @@
+{
+  "asset": "traffic-light",
+  "source": "https://tevy.dev/models/traffic-light",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/traffic-light/v1/lod0.glb",
+      "sha256": "55137e75d784fb2cbc1b24832da86472a5f3f9b117de7ee2b9cf2926fc762397",
+      "bytes": 643256,
+      "mesh_count": 4,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/traffic-light/v1/lod1.glb",
+      "sha256": "9e28c0d70645b72df5cb5c69965c89dda24a36b07abf69dcbc613a8801ccd5fb",
+      "bytes": 226464,
+      "mesh_count": 4,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/traffic-light/v1/lod2.glb",
+      "sha256": "423cdca5ff589af67ddbfe2f65a0325e26f22f4e17cd7057e96cd7d9f7d31181",
+      "bytes": 76208,
+      "mesh_count": 4,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ],
+  "compatible_lod0_sha256": "f6646ecba21f160ed59d6537974773130fa40effc44f00bec04fe9fa3aa663ed",
+  "use": "Static yard process mast; original lens color/emission overridden dull and inactive. Not a road signal or operational component."
+}

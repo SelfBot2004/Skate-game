@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N02EastQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/e02_closed_road_terrain.gd" id="2"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/e02_holds/E02ClosedRoadHolds.tscn" id="3"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/streets/e02_surface/E02RoadWear.tscn" id="4"]
+
+[node name="BreakwaterR74E02QA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_E02_HOLD_J17_WST15_J18_PC03_PC35_J07_NO_THROUGH_ACCESS"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="E02ClosedRoadHolds" parent="." instance=ExtResource("3")]
+
+[node name="E02RoadWear" parent="." instance=ExtResource("4")]

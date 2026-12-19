@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://art/bd04/freight/LU02FreightPadPreview.tscn" id="1"]
+[ext_resource type="Script" path="res://art/bd04/freight/despatch/dispatch_dressing.gd" id="2"]
+
+[node name="LU02DispatchClosedPreview" instance=ExtResource("1")]
+
+[node name="DispatchDressing" type="Node3D" parent="."]
+script = ExtResource("2")

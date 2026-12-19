@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/bend_closure/k316_bend_closure.gd" id="1"]
+
+[node name="BendClosure" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "CLOSED_QA_ONLY_N02_H03"

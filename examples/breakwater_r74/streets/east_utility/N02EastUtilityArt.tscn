@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/streets/east_utility/n02_east_utility_art.gd" id="1"]
+
+[node name="N02EastUtilityArt" type="Node3D"]
+script = ExtResource("1")

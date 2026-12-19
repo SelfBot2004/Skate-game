@@ -1,0 +1,573 @@
+{
+  "scene": "res://examples/breakwater_r74/BreakwaterR74H03BowlQA.tscn",
+  "holds": [
+    {
+      "name": "HA-H03-1: 1.00m direction 1",
+      "from": [
+        -227.0,
+        1.0,
+        166.2
+      ],
+      "to": [
+        -225.45,
+        1.0,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.00m direction -1",
+      "from": [
+        -225.45,
+        1.0,
+        166.2
+      ],
+      "to": [
+        -227.0,
+        1.0,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.35m direction 1",
+      "from": [
+        -227.0,
+        1.35,
+        166.2
+      ],
+      "to": [
+        -225.45,
+        1.35,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.35m direction -1",
+      "from": [
+        -225.45,
+        1.35,
+        166.2
+      ],
+      "to": [
+        -227.0,
+        1.35,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.60m direction 1",
+      "from": [
+        -227.0,
+        1.6,
+        166.2
+      ],
+      "to": [
+        -225.45,
+        1.6,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.60m direction -1",
+      "from": [
+        -225.45,
+        1.6,
+        166.2
+      ],
+      "to": [
+        -227.0,
+        1.6,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.00m direction 1",
+      "from": [
+        -227.0,
+        1.0,
+        216.0
+      ],
+      "to": [
+        -225.45,
+        1.0,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.00m direction -1",
+      "from": [
+        -225.45,
+        1.0,
+        216.0
+      ],
+      "to": [
+        -227.0,
+        1.0,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.35m direction 1",
+      "from": [
+        -227.0,
+        1.35,
+        216.0
+      ],
+      "to": [
+        -225.45,
+        1.35,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.35m direction -1",
+      "from": [
+        -225.45,
+        1.35,
+        216.0
+      ],
+      "to": [
+        -227.0,
+        1.35,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.60m direction 1",
+      "from": [
+        -227.0,
+        1.6,
+        216.0
+      ],
+      "to": [
+        -225.45,
+        1.6,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.60m direction -1",
+      "from": [
+        -225.45,
+        1.6,
+        216.0
+      ],
+      "to": [
+        -227.0,
+        1.6,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "name": "shallow east 2.00 at z192",
+      "start": [
+        -213.0,
+        192.0
+      ],
+      "goal": [
+        -201.0,
+        192.0
+      ],
+      "speed_mps": 2.0,
+      "pace_mps": 2.0,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "brake_at": 11.4,
+      "stop_before": 13.0,
+      "line_steer": true,
+      "peak_cap_mps": 3.4,
+      "max_cross_m": 0.75
+    },
+    {
+      "name": "shallow east 2.00 at z196",
+      "start": [
+        -213.0,
+        196.0
+      ],
+      "goal": [
+        -201.0,
+        196.0
+      ],
+      "speed_mps": 2.0,
+      "pace_mps": 2.0,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "brake_at": 11.4,
+      "stop_before": 13.0,
+      "line_steer": true,
+      "peak_cap_mps": 3.4,
+      "max_cross_m": 0.75
+    },
+    {
+      "name": "shallow east 3.15 at z192",
+      "start": [
+        -213.0,
+        192.0
+      ],
+      "goal": [
+        -201.0,
+        192.0
+      ],
+      "speed_mps": 3.15,
+      "pace_mps": 3.15,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "brake_at": 11.4,
+      "stop_before": 13.0,
+      "line_steer": true,
+      "peak_cap_mps": 3.4,
+      "max_cross_m": 0.75
+    },
+    {
+      "name": "shallow east 3.15 at z196",
+      "start": [
+        -213.0,
+        196.0
+      ],
+      "goal": [
+        -201.0,
+        196.0
+      ],
+      "speed_mps": 3.15,
+      "pace_mps": 3.15,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "brake_at": 11.4,
+      "stop_before": 13.0,
+      "line_steer": true,
+      "peak_cap_mps": 3.4,
+      "max_cross_m": 0.75
+    },
+    {
+      "name": "shallow west 2.00 at z192",
+      "start": [
+        -198.0,
+        192.0
+      ],
+      "goal": [
+        -210.0,
+        192.0
+      ],
+      "speed_mps": 2.0,
+      "pace_mps": 2.0,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "brake_at": 11.4,
+      "stop_before": 13.0,
+      "line_steer": true,
+      "peak_cap_mps": 3.4,
+      "max_cross_m": 0.75
+    },
+    {
+      "name": "shallow west 2.00 at z196",
+      "start": [
+        -198.0,
+        196.0
+      ],
+      "goal": [
+        -210.0,
+        196.0
+      ],
+      "speed_mps": 2.0,
+      "pace_mps": 2.0,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "brake_at": 11.4,
+      "stop_before": 13.0,
+      "line_steer": true,
+      "peak_cap_mps": 3.4,
+      "max_cross_m": 0.75
+    },
+    {
+      "name": "shallow west 3.15 at z192",
+      "start": [
+        -198.0,
+        192.0
+      ],
+      "goal": [
+        -210.0,
+        192.0
+      ],
+      "speed_mps": 3.15,
+      "pace_mps": 3.15,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "brake_at": 11.4,
+      "stop_before": 13.0,
+      "line_steer": true,
+      "peak_cap_mps": 3.4,
+      "max_cross_m": 0.75
+    },
+    {
+      "name": "shallow west 3.15 at z196",
+      "start": [
+        -198.0,
+        196.0
+      ],
+      "goal": [
+        -210.0,
+        196.0
+      ],
+      "speed_mps": 3.15,
+      "pace_mps": 3.15,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "brake_at": 11.4,
+      "stop_before": 13.0,
+      "line_steer": true,
+      "peak_cap_mps": 3.4,
+      "max_cross_m": 0.75
+    },
+    {
+      "name": "roll from shallow into deep 2.00 at z193.65",
+      "start": [
+        -200.0,
+        193.65
+      ],
+      "goal": [
+        -184.0,
+        193.65
+      ],
+      "speed_mps": 2.0,
+      "pace_mps": 2.0,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "line_steer": true,
+      "min_run_m": 15.9,
+      "brake_at": 16.0,
+      "stop_before": 21.0,
+      "peak_cap_mps": 12.5,
+      "max_cross_m": 1.25,
+      "lowest_rider_y": -4.7
+    },
+    {
+      "name": "roll from shallow into deep 2.00 at z194.35",
+      "start": [
+        -200.0,
+        194.35
+      ],
+      "goal": [
+        -184.0,
+        194.35
+      ],
+      "speed_mps": 2.0,
+      "pace_mps": 2.0,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "line_steer": true,
+      "min_run_m": 15.9,
+      "brake_at": 16.0,
+      "stop_before": 21.0,
+      "peak_cap_mps": 12.5,
+      "max_cross_m": 1.25,
+      "lowest_rider_y": -4.7
+    },
+    {
+      "name": "roll from shallow into deep 3.15 at z193.65",
+      "start": [
+        -200.0,
+        193.65
+      ],
+      "goal": [
+        -184.0,
+        193.65
+      ],
+      "speed_mps": 3.15,
+      "pace_mps": 3.15,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "line_steer": true,
+      "min_run_m": 15.9,
+      "brake_at": 16.0,
+      "stop_before": 21.0,
+      "peak_cap_mps": 12.5,
+      "max_cross_m": 1.25,
+      "lowest_rider_y": -4.7
+    },
+    {
+      "name": "roll from shallow into deep 3.15 at z194.35",
+      "start": [
+        -200.0,
+        194.35
+      ],
+      "goal": [
+        -184.0,
+        194.35
+      ],
+      "speed_mps": 3.15,
+      "pace_mps": 3.15,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "line_steer": true,
+      "min_run_m": 15.9,
+      "brake_at": 16.0,
+      "stop_before": 21.0,
+      "peak_cap_mps": 12.5,
+      "max_cross_m": 1.25,
+      "lowest_rider_y": -4.7
+    },
+    {
+      "name": "deep natural rollback toward x-178 2.20",
+      "start": [
+        -183.0,
+        194.0
+      ],
+      "goal": [
+        -178.0,
+        194.0
+      ],
+      "speed_mps": 2.2,
+      "floor": [
+        "H03"
+      ],
+      "mode": "expected_rollback",
+      "min_run_m": 0.6,
+      "return_m": 0.85,
+      "stop_before": 5.2,
+      "peak_cap_mps": 6.0,
+      "max_cross_m": 0.85
+    },
+    {
+      "name": "deep natural rollback toward x-188 2.20",
+      "start": [
+        -183.0,
+        194.0
+      ],
+      "goal": [
+        -188.0,
+        194.0
+      ],
+      "speed_mps": 2.2,
+      "floor": [
+        "H03"
+      ],
+      "mode": "expected_rollback",
+      "min_run_m": 0.6,
+      "return_m": 0.85,
+      "stop_before": 5.2,
+      "peak_cap_mps": 6.0,
+      "max_cross_m": 0.85
+    },
+    {
+      "name": "deep natural rollback toward x-178 3.00",
+      "start": [
+        -183.0,
+        194.0
+      ],
+      "goal": [
+        -178.0,
+        194.0
+      ],
+      "speed_mps": 3.0,
+      "floor": [
+        "H03"
+      ],
+      "mode": "expected_rollback",
+      "min_run_m": 0.6,
+      "return_m": 0.85,
+      "stop_before": 5.2,
+      "peak_cap_mps": 6.0,
+      "max_cross_m": 0.85
+    },
+    {
+      "name": "deep natural rollback toward x-188 3.00",
+      "start": [
+        -183.0,
+        194.0
+      ],
+      "goal": [
+        -188.0,
+        194.0
+      ],
+      "speed_mps": 3.0,
+      "floor": [
+        "H03"
+      ],
+      "mode": "expected_rollback",
+      "min_run_m": 0.6,
+      "return_m": 0.85,
+      "stop_before": 5.2,
+      "peak_cap_mps": 6.0,
+      "max_cross_m": 0.85
+    }
+  ]
+}

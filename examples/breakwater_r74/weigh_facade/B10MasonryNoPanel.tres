@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://examples/breakwater_r74/weigh_facade/b10_no_panel.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://art/bd04/harbour_brick_diffuse.jpg" id="2"]
+
+[resource]
+resource_name = "B10 full masonry with physical render-only window cutout"
+shader = ExtResource("1")
+shader_parameter/brick_albedo = ExtResource("2")

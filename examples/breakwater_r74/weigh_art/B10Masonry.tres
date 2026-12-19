@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+[ext_resource type="Shader" path="res://examples/breakwater_r74/weigh_art/b10_wall.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://art/bd04/harbour_brick_diffuse.jpg" id="2"]
+
+[resource]
+resource_name = "B10 brick and closed transaction panel"
+shader = ExtResource("1")
+shader_parameter/brick_albedo = ExtResource("2")

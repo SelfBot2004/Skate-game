@@ -1,0 +1,767 @@
+{
+  "scene": "res://examples/breakwater_r74/BreakwaterR74K316NorthQAPreview.tscn",
+  "origin": ".",
+  "trials": [
+    {
+      "name": "north coast 1.75 -0.65",
+      "start": [
+        -230.65,
+        0.81,
+        182.8
+      ],
+      "goal": [
+        -230.65,
+        0.81,
+        172.0
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "south coast 1.75 -0.65",
+      "start": [
+        -230.65,
+        0.81,
+        174.0
+      ],
+      "goal": [
+        -230.65,
+        0.81,
+        184.8
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "north brake 1.75 -0.65",
+      "start": [
+        -230.65,
+        0.81,
+        188.0
+      ],
+      "goal": [
+        -230.65,
+        0.81,
+        169.2
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 16.55000000000001,
+      "paced_push": true
+    },
+    {
+      "name": "south brake 1.75 -0.65",
+      "start": [
+        -230.65,
+        0.81,
+        170.0
+      ],
+      "goal": [
+        -230.65,
+        0.81,
+        191.0
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 18.75,
+      "paced_push": true
+    },
+    {
+      "name": "north coast 1.75 +0",
+      "start": [
+        -230,
+        0.81,
+        182.8
+      ],
+      "goal": [
+        -230,
+        0.81,
+        172.0
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "south coast 1.75 +0",
+      "start": [
+        -230,
+        0.81,
+        174.0
+      ],
+      "goal": [
+        -230,
+        0.81,
+        184.8
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "north brake 1.75 +0",
+      "start": [
+        -230,
+        0.81,
+        188.0
+      ],
+      "goal": [
+        -230,
+        0.81,
+        169.2
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 16.55000000000001,
+      "paced_push": true
+    },
+    {
+      "name": "south brake 1.75 +0",
+      "start": [
+        -230,
+        0.81,
+        170.0
+      ],
+      "goal": [
+        -230,
+        0.81,
+        191.0
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 18.75,
+      "paced_push": true
+    },
+    {
+      "name": "north coast 1.75 +0.65",
+      "start": [
+        -229.35,
+        0.81,
+        182.8
+      ],
+      "goal": [
+        -229.35,
+        0.81,
+        172.0
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "south coast 1.75 +0.65",
+      "start": [
+        -229.35,
+        0.81,
+        174.0
+      ],
+      "goal": [
+        -229.35,
+        0.81,
+        184.8
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "north brake 1.75 +0.65",
+      "start": [
+        -229.35,
+        0.81,
+        188.0
+      ],
+      "goal": [
+        -229.35,
+        0.81,
+        169.2
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 16.55000000000001,
+      "paced_push": true
+    },
+    {
+      "name": "south brake 1.75 +0.65",
+      "start": [
+        -229.35,
+        0.81,
+        170.0
+      ],
+      "goal": [
+        -229.35,
+        0.81,
+        191.0
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 18.75,
+      "paced_push": true
+    },
+    {
+      "name": "north coast 2.75 -0.65",
+      "start": [
+        -230.65,
+        0.81,
+        182.8
+      ],
+      "goal": [
+        -230.65,
+        0.81,
+        172.0
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "south coast 2.75 -0.65",
+      "start": [
+        -230.65,
+        0.81,
+        174.0
+      ],
+      "goal": [
+        -230.65,
+        0.81,
+        184.8
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "north brake 2.75 -0.65",
+      "start": [
+        -230.65,
+        0.81,
+        188.0
+      ],
+      "goal": [
+        -230.65,
+        0.81,
+        169.2
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 16.55000000000001,
+      "paced_push": true
+    },
+    {
+      "name": "south brake 2.75 -0.65",
+      "start": [
+        -230.65,
+        0.81,
+        170.0
+      ],
+      "goal": [
+        -230.65,
+        0.81,
+        191.0
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 18.75,
+      "paced_push": true
+    },
+    {
+      "name": "north coast 2.75 +0",
+      "start": [
+        -230,
+        0.81,
+        182.8
+      ],
+      "goal": [
+        -230,
+        0.81,
+        172.0
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "south coast 2.75 +0",
+      "start": [
+        -230,
+        0.81,
+        174.0
+      ],
+      "goal": [
+        -230,
+        0.81,
+        184.8
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "north brake 2.75 +0",
+      "start": [
+        -230,
+        0.81,
+        188.0
+      ],
+      "goal": [
+        -230,
+        0.81,
+        169.2
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 16.55000000000001,
+      "paced_push": true
+    },
+    {
+      "name": "south brake 2.75 +0",
+      "start": [
+        -230,
+        0.81,
+        170.0
+      ],
+      "goal": [
+        -230,
+        0.81,
+        191.0
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 18.75,
+      "paced_push": true
+    },
+    {
+      "name": "north coast 2.75 +0.65",
+      "start": [
+        -229.35,
+        0.81,
+        182.8
+      ],
+      "goal": [
+        -229.35,
+        0.81,
+        172.0
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "south coast 2.75 +0.65",
+      "start": [
+        -229.35,
+        0.81,
+        174.0
+      ],
+      "goal": [
+        -229.35,
+        0.81,
+        184.8
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "coast",
+      "required_surfaces": [
+        "K316Path"
+      ]
+    },
+    {
+      "name": "north brake 2.75 +0.65",
+      "start": [
+        -229.35,
+        0.81,
+        188.0
+      ],
+      "goal": [
+        -229.35,
+        0.81,
+        169.2
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 16.55000000000001,
+      "paced_push": true
+    },
+    {
+      "name": "south brake 2.75 +0.65",
+      "start": [
+        -229.35,
+        0.81,
+        170.0
+      ],
+      "goal": [
+        -229.35,
+        0.81,
+        191.0
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "ticks": 850,
+      "drift_max_m": 0.8,
+      "kind": "brake",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "brake_m": 18.75,
+      "paced_push": true
+    }
+  ],
+  "obstruction_probes": [
+    {
+      "from": [
+        -227,
+        1.14,
+        167
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        167
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        168
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        168
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        169
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        169
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        170
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        170
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        171
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        171
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        172
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        172
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        173
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        173
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        174
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        174
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        175
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        175
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        176
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        176
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        177
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        177
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        178
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        178
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227,
+        1.14,
+        179
+      ],
+      "to": [
+        -225.5,
+        1.14,
+        179
+      ],
+      "label": "BowlClosure"
+    }
+  ],
+  "held_empty_probes": [
+    [
+      -225.7,
+      0.8,
+      168
+    ],
+    [
+      -225.7,
+      0.8,
+      169
+    ],
+    [
+      -225.7,
+      0.8,
+      170
+    ],
+    [
+      -225.7,
+      0.8,
+      171
+    ],
+    [
+      -225.7,
+      0.8,
+      172
+    ],
+    [
+      -225.7,
+      0.8,
+      173
+    ],
+    [
+      -225.7,
+      0.8,
+      174
+    ],
+    [
+      -225.7,
+      0.8,
+      175
+    ],
+    [
+      -225.7,
+      0.8,
+      176
+    ],
+    [
+      -225.7,
+      0.8,
+      177
+    ],
+    [
+      -225.7,
+      0.8,
+      178
+    ],
+    [
+      -225.7,
+      0.8,
+      179
+    ]
+  ]
+}

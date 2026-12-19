@@ -1,0 +1,48 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/h07_terrain_tiein.gd" id="1_terrain"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/architecture/Architecture.tscn" id="2_buildings"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/streets/E01_PC02_Expanded.tscn" id="3_street"]
+
+[ext_resource type="PackedScene" path="res://modules/h07_t34/T34StepUp.tscn" id="4_t34"]
+
+[sub_resource type="Environment" id="Environment_r74"]
+background_mode = 1
+background_color = Color(0.3, 0.39, 0.46, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.74, 0.81, 0.87, 1)
+ambient_light_energy = 0.65
+
+[node name="BreakwaterR74H07QAPreview" type="Node3D"]
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_r74")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -28, 0)
+light_energy = 0.9
+
+[node name="Street" parent="." instance=ExtResource("3_street")]
+
+[node name="T34Site" type="Node3D" parent="."]
+position = Vector3(-171, 0.565, 261.5)
+rotation_degrees = Vector3(0, -90, 0)
+metadata/status = "CLOSED_QA_FINISH_GRADE_NOT_APPROVED"
+
+[node name="T34StepUp" parent="T34Site" instance=ExtResource("4_t34")]
+
+[node name="R74Terrain" type="Node3D" parent="."]
+script = ExtResource("1_terrain")
+road_path = NodePath("../Street")
+t34_site_path = NodePath("../T34Site")
+
+[node name="R71Architecture" parent="." instance=ExtResource("2_buildings")]
+
+[node name="Overview" type="Camera3D" parent="."]
+position = Vector3(-187, 20, 238)
+rotation_degrees = Vector3(-34, 218, 0)
+projection = 1
+size = 22.0
+current = true
+far = 1000.0

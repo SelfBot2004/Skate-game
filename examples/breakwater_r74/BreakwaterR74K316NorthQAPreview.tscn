@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74K316QAPreview.tscn" id="1_base"]
+
+[node name="BreakwaterR74K316NorthQAPreview" instance=ExtResource("1_base")]
+
+[node name="R74Terrain" parent="." index="4"]
+extend_k316_north_qa = true
+k316_continuity_opt_in = true
+
+[node name="Overview" parent="." index="6"]
+position = Vector3(-254, 33, 222)

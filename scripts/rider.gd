@@ -30,6 +30,11 @@ var last_landing_quality: StringName = &""
 var max_impact_speed := 0.0
 var landings := 0
 var spawn_grace := 0.0
+# Closed street QA may explicitly nominate one continuous, shallow surface.
+# Default null: normal SkateRider floor behavior remains untouched.
+var rolling_contact_surface: StaticBody3D
+const ROLLING_CONTACT_GAP := 0.003
+
 
 func _ready() -> void:
 	floor_max_angle = deg_to_rad(78.0)
@@ -149,6 +154,27 @@ static func landing_quality(impact_speed: float, drift_degrees: float) -> String
 		return &"sketchy"
 	return &"clean"
 
+func _restore_rolling_floor(incoming: Vector3, prior_normal: Vector3) -> void:
+	# Sweep the real capsule rather than using a centre ray. Only correct a
+	# millimetre-scale loss of contact with the same shallow roadway.
+	if not is_instance_valid(rolling_contact_surface) or is_on_floor() or is_on_wall() or is_on_ceiling():
+		return
+	if safe_margin > ROLLING_CONTACT_GAP or incoming.length() > 8.0 or incoming.y > 0.060 or prior_normal.dot(up_direction) < 0.998:
+		return
+	var query := PhysicsTestMotionParameters3D.new()
+	query.from = global_transform
+	query.motion = -up_direction * ROLLING_CONTACT_GAP
+	query.margin = safe_margin
+	var result := PhysicsTestMotionResult3D.new()
+	if not PhysicsServer3D.body_test_motion(get_rid(), query, result):
+		return
+	if result.get_collider() != rolling_contact_surface or result.get_collision_normal().dot(up_direction) < 0.998:
+		return
+	var snap := floor_snap_length
+	floor_snap_length = ROLLING_CONTACT_GAP
+	apply_floor_snap()
+	floor_snap_length = snap
+
 func _physics_process(delta: float) -> void:
 	spawn_grace = maxf(0.0, spawn_grace - delta)
 	var grounded := is_on_floor() and spawn_grace <= 0.0
@@ -185,6 +211,8 @@ func _physics_process(delta: float) -> void:
 		floor_snap_length=0.0
 	move_and_slide()
 	floor_snap_length=snap
+	if rolling_contact_surface != null and grounded and not popped:
+		_restore_rolling_floor(incoming, prior_normal)
 	var now_grounded := is_on_floor()
 	# Carry rolling momentum along the changing ramp tangent. Do not
 	# override wall/ceiling response, takeoff, or first landing contact.

@@ -1,0 +1,87 @@
+{
+  "note": "Held VA-Y04 outer service approach; no N04 tie-in or gate opening",
+  "mouth_xz": [
+    -89,
+    215
+  ],
+  "source_road_anchor_xz": [
+    -74.629,
+    214.129
+  ],
+  "width_m": 6.0,
+  "nominal_length_m": 8.64782437566899,
+  "area_m2": 51.88694625401331,
+  "corridor_outline_xz": [
+    [
+      -89.0,
+      211.9944950255246
+    ],
+    [
+      -80.54950042412368,
+      211.4823257171544
+    ],
+    [
+      -80.18653006171154,
+      217.47133669695475
+    ],
+    [
+      -89.0,
+      218.0055049744754
+    ]
+  ],
+  "reserved_n04_baseline": [
+    [
+      -75,
+      208
+    ],
+    [
+      -73,
+      241
+    ]
+  ],
+  "reserved_road_center_buffer_m": 5.75,
+  "clear_road_edge_to_new_cap_m": 2.25,
+  "nearest_mapped_footprint_clear_m": {
+    "roads": [
+      58.5,
+      "N08"
+    ],
+    "buildings": [
+      7.919354907419228,
+      "B07"
+    ],
+    "rail": [
+      409.08406336790046,
+      "RL02"
+    ],
+    "drainage": [
+      6.981683695345194,
+      "UD06"
+    ],
+    "props": [
+      38.74060560546942,
+      "PR4-07"
+    ],
+    "waste": [
+      7.102678010266157,
+      "WST05"
+    ],
+    "skate_routes": [
+      25.936530061711537,
+      "K3-26"
+    ],
+    "paths": [
+      21.436530061711537,
+      "W3-06"
+    ],
+    "stunt_envelopes": [
+      18.38513595553764,
+      "ENV-T47"
+    ],
+    "R7.4 ground stunts": [
+      18.475135955537638,
+      "T47"
+    ]
+  },
+  "road_approach_status": "held at protected cap; no road centerline or verge construction"
+}

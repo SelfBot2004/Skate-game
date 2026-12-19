@@ -1,0 +1,32 @@
+[
+  {
+    "asset": "container-lashing-bar-rack",
+    "source": "tevy/container-lashing-bar-rack/lod0.glb",
+    "converted": "tevy/container-lashing-bar-rack/compatible/lod0.glb",
+    "bytes": 186244,
+    "sha256": "75c51cd71fe973831f19d5deca1e93596f5afcdb6685cd2f2e7f20860ea64334",
+    "extensions_required": [],
+    "log": "warn: Decoded EXT_meshopt_compression. Further compression will be lossy.\ninfo: lod0.glb (102.32 KB) → lod0.tmp.glb (147.54 KB)\n",
+    "result": "PASS"
+  },
+  {
+    "asset": "container-twistlock-bin",
+    "source": "tevy/container-twistlock-bin/lod0.glb",
+    "converted": "tevy/container-twistlock-bin/compatible/lod0.glb",
+    "bytes": 259200,
+    "sha256": "8694089ed8ba1902d43a4575d9e63619394662015c306f4dd2a711e383a2aaa2",
+    "extensions_required": [],
+    "log": "warn: Decoded EXT_meshopt_compression. Further compression will be lossy.\ninfo: lod0.glb (141.76 KB) → lod0.tmp.glb (205.14 KB)\n",
+    "result": "PASS"
+  },
+  {
+    "asset": "reefer-container-plug-rack",
+    "source": "tevy/reefer-container-plug-rack/lod0.glb",
+    "converted": "tevy/reefer-container-plug-rack/compatible/lod0.glb",
+    "bytes": 602148,
+    "sha256": "6af42858ef07553e377ec8e0b22a6581dd23ac0c4de98a392548ed39a83337da",
+    "extensions_required": [],
+    "log": "warn: Decoded EXT_meshopt_compression. Further compression will be lossy.\ninfo: lod0.glb (320.66 KB) → lod0.tmp.glb (483.9 KB)\n",
+    "result": "PASS"
+  }
+]

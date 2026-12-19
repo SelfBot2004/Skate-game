@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_native/street_w6.gd" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_native/terrain_w6.gd" id="2"]
+
+[node name="W6NativeClosed" type="Node3D"]
+metadata/status = "HELD QA ONLY"
+
+[node name="Street" type="Node3D" parent="."]
+script = ExtResource("1")
+schedule_file = "../streets/e01_pc02_expanded.json"
+
+[node name="Terrain" type="Node3D" parent="."]
+script = ExtResource("2")
+road_path = NodePath("../Street")

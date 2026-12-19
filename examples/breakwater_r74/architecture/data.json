@@ -1,0 +1,774 @@
+{
+  "conditional_B28": {
+    "R7_3": {
+      "id": "B28",
+      "name": "Western HGV welfare and check-in cabin",
+      "kind": "rect",
+      "layer": "buildings",
+      "bounds": [
+        -465,
+        261,
+        -451,
+        269
+      ],
+      "height": 3.8,
+      "status": "conditional reserve; swept-path and building/escape design required",
+      "door_xz": [
+        -458,
+        269
+      ],
+      "program": "driver WC, accessible WC, break space, water, dispatch/intercom; shared B04 operational management; no separate public car parking",
+      "structure": "insulated modular steel-framed single storey cabin, shallow pitched 5\u00b0 roof, recessed glazed entry, masonry plinth, service hatch and gutter/downpipe; modest working facility",
+      "servicing": "light service van by booked yard access; WST18 bin-cart transfer subject to detailed design; no truck at doorway"
+    },
+    "R7_4": {
+      "building": "B28",
+      "door_xz": [
+        -458,
+        269
+      ],
+      "macro_ground_at_door_m": 1.089,
+      "proposed_finished_floor_y_m": 1.209,
+      "status": "conditional formation target; check actual cabin and HGV yard crossfall before construction"
+    },
+    "spawn": false
+  },
+  "transform": "[x,z],height -> Vector3(x,height,z), 1m per unit; no offset or flip",
+  "source_sha256": {
+    "Breakwater_Docks_Masterplan_R7_1.json": "e78174e4cfa57e176d13c8b44918926c372afd06943085ca1ee298246ca48d09",
+    "Breakwater_Docks_R7_1_Terrain_and_Levels.json": "9b5df3f43bf7462dd22d6c2b2af538d103bad0abff2eba2ddab28943cd113004",
+    "R7_3_Whole_Map_Corrections.json": "86cac7a5e4a44de9172b9fff43272c9233ff5755eb976d97260479ef5b170052",
+    "R7_4_Integration_and_Stunt_Register.json": "2197904ce88a4c2e2d3cbadb8d3b26d1e9875fa15e24c993ffaade8163564e3b"
+  },
+  "buildings": [
+    {
+      "id": "B01",
+      "label": "Security gatehouse",
+      "bounds": [
+        -323,
+        -94,
+        -309,
+        -82
+      ],
+      "roof": {
+        "roof_type": "mono-pitch",
+        "eaves_height_m": 4.16,
+        "roof_rise_m": 0.84,
+        "height_envelope_m": 5,
+        "roof_pitch_deg": 4
+      },
+      "access_id": "ACC-B01",
+      "face": "west",
+      "door": [
+        -323,
+        -88.0
+      ],
+      "floor": 1.112,
+      "threshold_rise": 0.106,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B02",
+      "label": "Port administration",
+      "bounds": [
+        -248,
+        -88,
+        -207,
+        -66
+      ],
+      "roof": {
+        "roof_type": "parapet flat",
+        "eaves_height_m": 11,
+        "roof_rise_m": 0,
+        "height_envelope_m": 11,
+        "roof_pitch_deg": 0
+      },
+      "access_id": "ACC-B02",
+      "face": "west",
+      "door": [
+        -248,
+        -77.0
+      ],
+      "floor": 1.047,
+      "threshold_rise": 0.105,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B03",
+      "label": "Staff welfare centre",
+      "bounds": [
+        -194,
+        -88,
+        -153,
+        -66
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 4.65,
+        "roof_rise_m": 1.35,
+        "height_envelope_m": 6,
+        "roof_pitch_deg": 7
+      },
+      "access_id": "ACC-B03",
+      "face": "south",
+      "door": [
+        -155,
+        -66
+      ],
+      "floor": 0.996,
+      "threshold_rise": 0.152,
+      "land_min": 1.5,
+      "door_revision": "R7.4"
+    },
+    {
+      "id": "B04",
+      "label": "Driver welfare / dispatch",
+      "bounds": [
+        -190,
+        -57,
+        -160,
+        -42
+      ],
+      "roof": {
+        "roof_type": "mono-pitch",
+        "eaves_height_m": 3.69,
+        "roof_rise_m": 1.31,
+        "height_envelope_m": 5,
+        "roof_pitch_deg": 5
+      },
+      "access_id": "ACC-B04",
+      "face": "south",
+      "door": [
+        -175.0,
+        -42
+      ],
+      "floor": 0.991,
+      "threshold_rise": 0.113,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B05",
+      "label": "Transit shed A",
+      "bounds": [
+        -302,
+        38,
+        -244,
+        78
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 7.9,
+        "roof_rise_m": 2.1,
+        "height_envelope_m": 10,
+        "roof_pitch_deg": 6
+      },
+      "access_id": "ACC-B05",
+      "face": "east",
+      "door": [
+        -244,
+        58.0
+      ],
+      "floor": 1.034,
+      "threshold_rise": 0.132,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B06",
+      "label": "Warehouse B",
+      "bounds": [
+        -221,
+        42,
+        -158,
+        82
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 9.54,
+        "roof_rise_m": 2.46,
+        "height_envelope_m": 12,
+        "roof_pitch_deg": 7
+      },
+      "access_id": "ACC-B06",
+      "face": "east",
+      "door": [
+        -158,
+        62.0
+      ],
+      "floor": 0.992,
+      "threshold_rise": 0.188,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B07",
+      "label": "Maintenance workshop",
+      "bounds": [
+        -134,
+        166,
+        -88,
+        204
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 5.33,
+        "roof_rise_m": 2.67,
+        "height_envelope_m": 8,
+        "roof_pitch_deg": 8
+      },
+      "access_id": "ACC-B07",
+      "face": "north",
+      "door": [
+        -111.0,
+        166
+      ],
+      "floor": 0.653,
+      "threshold_rise": 0.198,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B08",
+      "label": "Engineering stores",
+      "bounds": [
+        -132,
+        270,
+        -91,
+        303
+      ],
+      "roof": {
+        "roof_type": "mono-pitch",
+        "eaves_height_m": 2.53,
+        "roof_rise_m": 3.47,
+        "height_envelope_m": 6,
+        "roof_pitch_deg": 6
+      },
+      "access_id": "ACC-B08",
+      "face": "south",
+      "door": [
+        -111.5,
+        303
+      ],
+      "floor": 0.474,
+      "threshold_rise": 0.223,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B09",
+      "label": "Harbour control annex",
+      "bounds": [
+        37,
+        109,
+        49,
+        119
+      ],
+      "roof": {
+        "roof_type": "parapet flat",
+        "eaves_height_m": 7,
+        "roof_rise_m": 0,
+        "height_envelope_m": 7,
+        "roof_pitch_deg": 0
+      },
+      "access_id": "ACC-B09",
+      "face": "south",
+      "door": [
+        43.0,
+        119
+      ],
+      "floor": 0.367,
+      "threshold_rise": 0.169,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B10",
+      "label": "Weighbridge office",
+      "bounds": [
+        -202,
+        151,
+        -185,
+        163
+      ],
+      "roof": {
+        "roof_type": "mono-pitch",
+        "eaves_height_m": 2.95,
+        "roof_rise_m": 1.05,
+        "height_envelope_m": 4,
+        "roof_pitch_deg": 5
+      },
+      "access_id": "ACC-B10",
+      "face": "east",
+      "door": [
+        -185,
+        157
+      ],
+      "floor": 0.874,
+      "threshold_rise": 0.146,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B11",
+      "label": "Power and pump house",
+      "bounds": [
+        -22,
+        295,
+        8,
+        309
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 4.26,
+        "roof_rise_m": 0.74,
+        "height_envelope_m": 5,
+        "roof_pitch_deg": 6
+      },
+      "access_id": "ACC-B11",
+      "face": "south",
+      "door": [
+        -7.0,
+        309
+      ],
+      "floor": 0.144,
+      "threshold_rise": 0.101,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B12",
+      "label": "Marine stores",
+      "bounds": [
+        20,
+        295,
+        55,
+        309
+      ],
+      "roof": {
+        "roof_type": "mono-pitch",
+        "eaves_height_m": 3.78,
+        "roof_rise_m": 1.22,
+        "height_envelope_m": 5,
+        "roof_pitch_deg": 5
+      },
+      "access_id": "ACC-B12",
+      "face": "south",
+      "door": [
+        37.5,
+        309
+      ],
+      "floor": 0.149,
+      "threshold_rise": 0.102,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B13",
+      "label": "Retired transit annex",
+      "bounds": [
+        -305,
+        4,
+        -263,
+        25
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 4.77,
+        "roof_rise_m": 2.23,
+        "height_envelope_m": 7,
+        "roof_pitch_deg": 12
+      },
+      "access_id": "ACC-B13",
+      "face": "north",
+      "door": [
+        -284.0,
+        4
+      ],
+      "floor": 1.043,
+      "threshold_rise": 0.108,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B14",
+      "label": "Freight office cabin",
+      "bounds": [
+        -207,
+        224,
+        -187,
+        235
+      ],
+      "roof": {
+        "roof_type": "parapet flat",
+        "eaves_height_m": 4,
+        "roof_rise_m": 0,
+        "height_envelope_m": 4,
+        "roof_pitch_deg": 0
+      },
+      "access_id": "ACC-B14",
+      "face": "east",
+      "door": [
+        -187,
+        229.5
+      ],
+      "floor": 0.805,
+      "threshold_rise": 0.164,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B15",
+      "label": "Staff training annex",
+      "bounds": [
+        -193,
+        -17,
+        -156,
+        7
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 4.31,
+        "roof_rise_m": 1.69,
+        "height_envelope_m": 6,
+        "roof_pitch_deg": 8
+      },
+      "access_id": "ACC-B15",
+      "face": "south",
+      "door": [
+        -174.5,
+        7
+      ],
+      "floor": 0.991,
+      "threshold_rise": 0.122,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B16",
+      "label": "Customs and freight records office",
+      "bounds": [
+        -93,
+        -92,
+        -56,
+        -65
+      ],
+      "roof": {
+        "roof_type": "parapet flat",
+        "eaves_height_m": 7,
+        "roof_rise_m": 0,
+        "height_envelope_m": 7,
+        "roof_pitch_deg": 0
+      },
+      "access_id": "ACC-B16",
+      "face": "south",
+      "door": [
+        -74.5,
+        -65
+      ],
+      "floor": 0.81,
+      "threshold_rise": 0.151,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B17",
+      "label": "Quay transit warehouse C",
+      "bounds": [
+        -26,
+        -91,
+        19,
+        -61
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 8.42,
+        "roof_rise_m": 1.58,
+        "height_envelope_m": 10,
+        "roof_pitch_deg": 6
+      },
+      "access_id": "ACC-B17",
+      "face": "south",
+      "door": [
+        -3.5,
+        -61
+      ],
+      "floor": 0.602,
+      "threshold_rise": 0.191,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B18",
+      "label": "Marine workshop and stores",
+      "bounds": [
+        49,
+        -84,
+        79,
+        -58
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 5.17,
+        "roof_rise_m": 1.83,
+        "height_envelope_m": 7,
+        "roof_pitch_deg": 8
+      },
+      "access_id": "ACC-B18",
+      "face": "south",
+      "door": [
+        64.0,
+        -58
+      ],
+      "floor": 0.257,
+      "threshold_rise": 0.167,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B19",
+      "label": "West distribution shed",
+      "bounds": [
+        -139,
+        -10,
+        -101,
+        25
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 6.85,
+        "roof_rise_m": 2.15,
+        "height_envelope_m": 9,
+        "roof_pitch_deg": 7
+      },
+      "access_id": "ACC-B19",
+      "face": "east",
+      "door": [
+        -101,
+        7.5
+      ],
+      "floor": 0.936,
+      "threshold_rise": 0.162,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B20",
+      "label": "Cargo handling annex",
+      "bounds": [
+        -73,
+        -28,
+        -42,
+        0
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 4.53,
+        "roof_rise_m": 2.47,
+        "height_envelope_m": 7,
+        "roof_pitch_deg": 10
+      },
+      "access_id": "ACC-B20",
+      "face": "north",
+      "door": [
+        -57.5,
+        -28
+      ],
+      "floor": 0.844,
+      "threshold_rise": 0.183,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B21",
+      "label": "Freight canteen / rest building",
+      "bounds": [
+        -9,
+        -20,
+        16,
+        2
+      ],
+      "roof": {
+        "roof_type": "mono-pitch",
+        "eaves_height_m": 3.08,
+        "roof_rise_m": 1.92,
+        "height_envelope_m": 5,
+        "roof_pitch_deg": 5
+      },
+      "access_id": "ACC-B21",
+      "face": "south",
+      "door": [
+        3.5,
+        2
+      ],
+      "floor": 0.605,
+      "threshold_rise": 0.16,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B22",
+      "label": "East quay transit shed",
+      "bounds": [
+        53,
+        0,
+        79,
+        27
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 7.63,
+        "roof_rise_m": 1.37,
+        "height_envelope_m": 9,
+        "roof_pitch_deg": 6
+      },
+      "access_id": "ACC-B22",
+      "face": "west",
+      "door": [
+        53,
+        13.5
+      ],
+      "floor": 0.285,
+      "threshold_rise": 0.108,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B23",
+      "label": "Engineering training shed",
+      "bounds": [
+        -78,
+        44,
+        -45,
+        69
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 5.02,
+        "roof_rise_m": 1.98,
+        "height_envelope_m": 7,
+        "roof_pitch_deg": 9
+      },
+      "access_id": "ACC-B23",
+      "face": "west",
+      "door": [
+        -78,
+        56.5
+      ],
+      "floor": 0.777,
+      "threshold_rise": 0.128,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B24",
+      "label": "Port operations workshop",
+      "bounds": [
+        1,
+        37,
+        27,
+        68
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 6.4,
+        "roof_rise_m": 1.6,
+        "height_envelope_m": 8,
+        "roof_pitch_deg": 7
+      },
+      "access_id": "ACC-B24",
+      "face": "south",
+      "door": [
+        14.0,
+        68
+      ],
+      "floor": 0.608,
+      "threshold_rise": 0.165,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B25",
+      "label": "Rail freight stores",
+      "bounds": [
+        -466,
+        0,
+        -432,
+        65
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 4.21,
+        "roof_rise_m": 1.79,
+        "height_envelope_m": 6,
+        "roof_pitch_deg": 6
+      },
+      "access_id": "ACC-B25",
+      "face": "north",
+      "door": [
+        -449,
+        0
+      ],
+      "floor": 1.159,
+      "threshold_rise": 0.124,
+      "land_min": 1.5,
+      "door_revision": "R7.4"
+    },
+    {
+      "id": "B26",
+      "label": "Historic hydraulic pump house",
+      "bounds": [
+        -482,
+        118,
+        -466,
+        136
+      ],
+      "roof": {
+        "roof_type": "dual-pitch",
+        "eaves_height_m": 8.27,
+        "roof_rise_m": 3.73,
+        "height_envelope_m": 12,
+        "roof_pitch_deg": 25
+      },
+      "access_id": "ACC-B26",
+      "face": "east",
+      "door": [
+        -466,
+        127.0
+      ],
+      "floor": 1.198,
+      "threshold_rise": 0.124,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    },
+    {
+      "id": "B27",
+      "label": "Marine waste reception store",
+      "bounds": [
+        -52,
+        97,
+        -36,
+        109
+      ],
+      "roof": {
+        "roof_type": "mono-pitch",
+        "eaves_height_m": 3.95,
+        "roof_rise_m": 1.05,
+        "height_envelope_m": 5,
+        "roof_pitch_deg": 5
+      },
+      "access_id": "ACC-B27",
+      "face": "north",
+      "door": [
+        -44.0,
+        97
+      ],
+      "floor": 0.552,
+      "threshold_rise": 0.122,
+      "land_min": 1.5,
+      "door_revision": "R7.1"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74BendQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/lu02_native/lu02_native_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/lu02_native/lu02_native_dressing.gd" id="3"]
+
+[node name="BreakwaterR74LU02QA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_FREIGHT_REVIEW_NO_EXTERNAL_CONNECTION"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="LU02DispatchDressing" type="Node3D" parent="."]
+position = Vector3(-458,1.045,-9)
+script = ExtResource("3")

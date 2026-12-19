@@ -1,0 +1,4 @@
+# E02 wearing course
+Optional private QA scene child; mount `E02RoadWear.tscn` after R74Terrain.
+Shades both native spans s52–79 and s96–145 in survey metre UV2. Four different maintenance treatments: irregular filled potholes at s60.80 and 130.90, a sawcut reinstatement at 70.00 and an asphalt infill around a sealed private stopcock at s115.40. No centreline, operational drainage, new intersections, or crossing approvals. Stops and unbuilt middle stay intact. The cover is an authored decorative interpretation of R7.2 ordinary-detail vocabulary, not a surveyed utility. New shader and geometry authored here; uses the project's existing attributed ambientCG Asphalt033 images.
+Run `godot --headless --path <project> --script res://tests/breakwater_r74_e02_road_wear_gate.gd`. Native floor checks don't measure visual fidelity or Android performance.

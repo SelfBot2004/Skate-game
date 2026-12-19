@@ -1,0 +1,309 @@
+{
+  "scene": "res://examples/breakwater_r74/BreakwaterR74H03BowlQA.tscn",
+  "holds": [
+    {
+      "name": "HA-H03-1: 1.00m direction 1",
+      "from": [
+        -227.0,
+        1.0,
+        166.2
+      ],
+      "to": [
+        -225.45,
+        1.0,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.00m direction -1",
+      "from": [
+        -225.45,
+        1.0,
+        166.2
+      ],
+      "to": [
+        -227.0,
+        1.0,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.35m direction 1",
+      "from": [
+        -227.0,
+        1.35,
+        166.2
+      ],
+      "to": [
+        -225.45,
+        1.35,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.35m direction -1",
+      "from": [
+        -225.45,
+        1.35,
+        166.2
+      ],
+      "to": [
+        -227.0,
+        1.35,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.60m direction 1",
+      "from": [
+        -227.0,
+        1.6,
+        166.2
+      ],
+      "to": [
+        -225.45,
+        1.6,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-1: 1.60m direction -1",
+      "from": [
+        -225.45,
+        1.6,
+        166.2
+      ],
+      "to": [
+        -227.0,
+        1.6,
+        166.2
+      ],
+      "bodies": [
+        "BowlOldWeld",
+        "BowlNorthReturn",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.00m direction 1",
+      "from": [
+        -227.0,
+        1.0,
+        216.0
+      ],
+      "to": [
+        -225.45,
+        1.0,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.00m direction -1",
+      "from": [
+        -225.45,
+        1.0,
+        216.0
+      ],
+      "to": [
+        -227.0,
+        1.0,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.35m direction 1",
+      "from": [
+        -227.0,
+        1.35,
+        216.0
+      ],
+      "to": [
+        -225.45,
+        1.35,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.35m direction -1",
+      "from": [
+        -225.45,
+        1.35,
+        216.0
+      ],
+      "to": [
+        -227.0,
+        1.35,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.60m direction 1",
+      "from": [
+        -227.0,
+        1.6,
+        216.0
+      ],
+      "to": [
+        -225.45,
+        1.6,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    },
+    {
+      "name": "HA-H03-2: 1.60m direction -1",
+      "from": [
+        -225.45,
+        1.6,
+        216.0
+      ],
+      "to": [
+        -227.0,
+        1.6,
+        216.0
+      ],
+      "bodies": [
+        "BowlClosure",
+        "H03"
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "name": "deep to internal shelf 9.45 at z193.65",
+      "start": [
+        -183.0,
+        193.65
+      ],
+      "goal": [
+        -196.5,
+        193.65
+      ],
+      "speed_mps": 9.45,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "line_steer": true,
+      "min_run_m": 13.4,
+      "brake_at": 13.5,
+      "stop_before": 17.0,
+      "min_finish_y": -1.18,
+      "max_cross_m": 1.2,
+      "peak_cap_mps": 10.5
+    },
+    {
+      "name": "deep to internal shelf 9.45 at z194.35",
+      "start": [
+        -183.0,
+        194.35
+      ],
+      "goal": [
+        -196.5,
+        194.35
+      ],
+      "speed_mps": 9.45,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "line_steer": true,
+      "min_run_m": 13.4,
+      "brake_at": 13.5,
+      "stop_before": 17.0,
+      "min_finish_y": -1.18,
+      "max_cross_m": 1.2,
+      "peak_cap_mps": 10.5
+    },
+    {
+      "name": "deep to internal shelf 10.15 at z193.65",
+      "start": [
+        -183.0,
+        193.65
+      ],
+      "goal": [
+        -196.5,
+        193.65
+      ],
+      "speed_mps": 10.15,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "line_steer": true,
+      "min_run_m": 13.4,
+      "brake_at": 13.5,
+      "stop_before": 17.0,
+      "min_finish_y": -1.18,
+      "max_cross_m": 1.2,
+      "peak_cap_mps": 10.5
+    },
+    {
+      "name": "deep to internal shelf 10.15 at z194.35",
+      "start": [
+        -183.0,
+        194.35
+      ],
+      "goal": [
+        -196.5,
+        194.35
+      ],
+      "speed_mps": 10.15,
+      "floor": [
+        "H03"
+      ],
+      "mode": "traverse_stop",
+      "line_steer": true,
+      "min_run_m": 13.4,
+      "brake_at": 13.5,
+      "stop_before": 17.0,
+      "min_finish_y": -1.18,
+      "max_cross_m": 1.2,
+      "peak_cap_mps": 10.5
+    }
+  ]
+}

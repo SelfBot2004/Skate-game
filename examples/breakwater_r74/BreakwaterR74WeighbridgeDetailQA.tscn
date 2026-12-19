@@ -1,0 +1,26 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74WeighbridgeQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/weighbridge_interior/B10InteriorDetails.tscn" id="2"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/weigh_facade/B10WindowFitout.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/b10_roof/B10RoofKit.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/y08_equipment/Y08IsolationEquipment.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/b10_north_details/B10NorthServiceDetails.tscn" id="6"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/y08_deck_finish/Y08ClosedDeckFinish.tscn" id="7"]
+
+[node name="BreakwaterR74WeighbridgeDetailQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_DETAIL_QA_WITH_NO_ACTIVE_FREIGHT_OR_CROSSINGS"
+
+[node name="B10InteriorDetails" parent="." instance=ExtResource("2")]
+
+[node name="B10WindowFitout" parent="." instance=ExtResource("3")]
+
+[node name="B10RoofKit" parent="." instance=ExtResource("4")]
+
+[node name="Y08IsolationEquipment" parent="." instance=ExtResource("5")]
+
+[node name="B10NorthServiceDetails" parent="." instance=ExtResource("6")]
+
+[node name="Y08ClosedDeckFinish" parent="." instance=ExtResource("7")]

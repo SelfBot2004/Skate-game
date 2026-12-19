@@ -1,0 +1,6 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://examples/breakwater_r74/y04_markings/y04_work_paint.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")

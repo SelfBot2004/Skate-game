@@ -1,0 +1,13 @@
+{
+  "permitted_removed_visual_prefixes":["R71Architecture/B10/east/LeftJamb/"],
+  "visual":[
+    {"path":"B10WindowFitout/","bbox":[[-185.32,0.874,157.7],[-185,3.824,163]]},
+    {"path":"B10RoofKit/","bbox":[[-202.12,1.024,150.69],[-184.88,4.934,163.11]]},
+    {"path":"B10InteriorDetails/","bbox":[[-196,0.874,158],[-185.55,3.824,162.65]]},
+    {"path":"B10NorthServiceDetails/","bbox":[[-199.72,1.86,150.95],[-198.54,3.33,151.007]]},
+    {"path":"Y08IsolationEquipment/","bbox":[[-178.15,0.60,153.46],[-169.65,2.37,156.55]]}
+  ],
+  "collision":[
+    {"path":"Y08IsolationEquipment/","bbox":[[-178.15,0.60,153.46],[-169.65,2.37,156.55]]}
+  ]
+}

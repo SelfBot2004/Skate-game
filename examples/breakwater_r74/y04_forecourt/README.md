@@ -1,0 +1,3 @@
+# Y04 closed workshop fitout
+
+Original model detail, no external downloads: cast swivel vises with leadscrews and handles, steel bench drawers, parts trays with timber offcuts or retaining pins, locker plates and pressed vents, and retained stock in the salvage cage. Workshop coordinates are inherited from the four exact surveyed host bodies. No additional obstacle or collision shape is created. This optional node must only be added to the already locked Y04 workshop: instance Y04WorkshopFitout.tscn after WorkshopDressing. If the workshop is named/positioned differently, set the exported workshop_path. Do not add the whole standalone workshop scene to a combined map.

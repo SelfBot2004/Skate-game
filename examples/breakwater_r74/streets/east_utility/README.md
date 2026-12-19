@@ -1,0 +1,4 @@
+# Eastern N02 closed utility finish
+Optional root sibling after R74Terrain in the closed 288–345 m private road QA.
+Duct s304.50/u−3.22 and inspection chamber s327.25/u+3.19, inset from the kerb and entirely decorative. The civil source is the R7.2 ordinary-detail vocabulary (telecom duct cover and gully inspection chamber), **not exact surveyed utility positions**. D-N02-12 at 345 m is explicitly a candidate and is not installed; no hydraulic/outfall assumptions, new collision, crossing furniture or operation. All metal geometry and colour treatments here are original. Asphalt uses the existing project material and existing attributed ambientCG Asphalt033 maps. No citation implies a new approval.
+Run `godot --headless --path <project> --script res://tests/breakwater_r74_n02_east_utility_gate.gd` for exact native pavement checks across the detail mesh.

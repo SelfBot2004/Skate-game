@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n02_east_holds/n02_east_road_holds.gd" id="1"]
+
+[node name="N02EastRoadHolds" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "PRIVATE_NO_N02_THROUGH_CONNECTION_OR_J07"

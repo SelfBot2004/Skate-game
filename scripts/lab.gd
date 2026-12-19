@@ -4,6 +4,12 @@ const RampScript = preload("res://scripts/ramp.gd")
 const RiderScript = preload("res://scripts/rider.gd")
 const ChasePose = preload("res://scripts/skate_camera_orbit.gd")
 const ChaseClearance = preload("res://scripts/chase_camera_clearance.gd")
+const DockPreview = preload("res://scripts/bd04_preview.gd")
+const DockPractice = preload("res://scripts/bd04_practice_bank.gd")
+const DOCK_SCENE := "res://examples/map_assets/breakwater_practice.tscn"
+@export var dock_practice := false
+var practice_bank: Node3D
+var practice_city: Node3D
 var _chase_pose := ChasePose.new()
 var _chase_clearance := ChaseClearance.new()
 const HEIGHTS := [3.0, 15.0, 35.0, 80.0, 150.0]
@@ -52,7 +58,7 @@ var touch_targets: Dictionary = {}
 var active_fingers: Dictionary = {}
 
 func _ready() -> void:
-	qa = OS.get_cmdline_user_args().has("--qa")
+	qa = not dock_practice and OS.get_cmdline_user_args().has("--qa")
 	var world := WorldEnvironment.new()
 	var env := Environment.new()
 	env.background_mode = Environment.BG_COLOR
@@ -67,12 +73,22 @@ func _ready() -> void:
 	sun.light_energy = 1.1
 	sun.shadow_enabled = false
 	add_child(sun)
-	_make_ground()
-	for i in range(HEIGHTS.size()):
-		var ramp := RampScript.new()
-		ramp.position.x = i * 55.0
-		add_child(ramp)
-		ramp.build(HEIGHTS[i], RUNS[i])
+	if dock_practice:
+		practice_city = DockPreview.new()
+		add_child(practice_city)
+		practice_bank = DockPractice.new()
+		add_child(practice_bank)
+		if not practice_city.build() or not practice_bank.build():
+			push_error("Breakwater Practice could not load; returning to the lab.")
+			get_tree().change_scene_to_file.call_deferred("res://main.tscn")
+			return
+	else:
+		_make_ground()
+		for i in range(HEIGHTS.size()):
+			var ramp := RampScript.new()
+			ramp.position.x = i * 55.0
+			add_child(ramp)
+			ramp.build(HEIGHTS[i], RUNS[i])
 	rider = RiderScript.new()
 	add_child(rider)
 	camera = Camera3D.new()
@@ -88,7 +104,7 @@ func _ready() -> void:
 		_apply_graphics()
 		Engine.max_fps = fps_cap
 		_make_ui()
-	_spawn(0 if qa else saved_spawn)
+	_spawn(0 if qa or dock_practice else saved_spawn)
 
 func _make_ground() -> void:
 	var ground := StaticBody3D.new()
@@ -112,16 +128,21 @@ func _spawn(index: int) -> void:
 	if not qa:
 		_capture_records()
 		_flush_records()
-	selected = clampi(index, 0, HEIGHTS.size() - 1)
+	selected = clampi(index, 0, (DockPractice.SPAWN_NAMES.size() if dock_practice else HEIGHTS.size()) - 1)
 	index = selected
 	_clear_touch()
-	if not qa and saved_spawn != selected:
+	if not qa and not dock_practice and saved_spawn != selected:
 		saved_spawn = selected
 		_save_settings()
 	qa_elapsed = 0.0
 	qa_kicker_pop = false
 	qa_landings_at_pop = 0
-	rider.reset_at(Vector3(index * 55.0, HEIGHTS[index] + 0.37, -7.0))
+	if dock_practice:
+		rider.reset_at(practice_bank.spawn_point(index))
+		rider.heading = Vector3.RIGHT
+		rider.velocity = Vector3.RIGHT * (2.0 if index == 1 else 3.0)
+	else:
+		rider.reset_at(Vector3(index * 55.0, HEIGHTS[index] + 0.37, -7.0))
 	if not qa:
 		_update_records_label()
 	camera_ready = false
@@ -143,9 +164,9 @@ func _make_ui() -> void:
 	stats.visible = show_stats
 	var selectors := HBoxContainer.new()
 	top.add_child(selectors)
-	for i in range(HEIGHTS.size()):
+	for i in range(DockPractice.SPAWN_NAMES.size() if dock_practice else HEIGHTS.size()):
 		var b := Button.new()
-		b.text = "%dm" % int(HEIGHTS[i])
+		b.text = DockPractice.SPAWN_NAMES[i] if dock_practice else "%dm" % int(HEIGHTS[i])
 		b.custom_minimum_size = Vector2(94, 52)
 		b.pressed.connect(_spawn.bind(i))
 		selectors.add_child(b)
@@ -154,6 +175,14 @@ func _make_ui() -> void:
 	reset.custom_minimum_size = Vector2(110, 52)
 	reset.pressed.connect(func(): _spawn(selected))
 	selectors.add_child(reset)
+	var map_button := Button.new()
+	map_button.text = "Ramp lab" if dock_practice else "Dock practice"
+	map_button.custom_minimum_size = Vector2(125, 52)
+	map_button.pressed.connect(func():
+		_clear_touch()
+		_flush_records()
+		get_tree().change_scene_to_file("res://main.tscn" if dock_practice else DOCK_SCENE))
+	selectors.add_child(map_button)
 	var quick := HBoxContainer.new()
 	top.add_child(quick)
 	var settings_toggle := Button.new()
@@ -171,6 +200,7 @@ func _make_ui() -> void:
 	record_toggle.custom_minimum_size = Vector2(120, 52)
 	record_toggle.pressed.connect(_toggle_records)
 	quick.add_child(record_toggle)
+	record_toggle.visible = not dock_practice
 	records_label = Label.new()
 	records_label.add_theme_font_size_override("font_size", 20)
 	records_label.hide()
@@ -343,7 +373,7 @@ func _load_records() -> void:
 		}
 
 func _capture_records() -> void:
-	if qa or not is_instance_valid(rider):
+	if qa or dock_practice or not is_instance_valid(rider):
 		return
 	var key := str(int(HEIGHTS[selected]))
 	var best: Dictionary = records.get(key, {"speed_mps": 0.0, "air_s": 0.0})
@@ -372,7 +402,7 @@ func _flush_records() -> void:
 		push_warning("SkateLab records could not be saved")
 
 func _update_records_label() -> void:
-	if not is_instance_valid(records_label):
+	if dock_practice or not is_instance_valid(records_label):
 		return
 	var best: Dictionary = records.get(str(int(HEIGHTS[selected])), {"speed_mps": 0.0, "air_s": 0.0})
 	var factor := 2.236936 if use_mph else 3.6
@@ -407,7 +437,7 @@ func _set_fps(value: int) -> void:
 	_save_settings()
 
 func _set_paused(value: bool) -> void:
-	if qa or not is_instance_valid(rider):
+	if qa or dock_practice or not is_instance_valid(rider):
 		return
 	paused = value
 	if paused:
@@ -434,7 +464,7 @@ func _touch_action_at(pos: Vector2) -> String:
 	return ""
 
 func _input(event: InputEvent) -> void:
-	if qa or not is_instance_valid(rider):
+	if qa or dock_practice or not is_instance_valid(rider):
 		return
 	if event is InputEventScreenTouch:
 		if event.pressed and not event.canceled:
@@ -545,6 +575,8 @@ func _set_show_stats(value: bool) -> void:
 	_save_settings()
 
 func _outside_lab(p: Vector3) -> bool:
+	if dock_practice:
+		return not p.is_finite() or not practice_city.contains_world(p)
 	# Stay within the ground's footprint; recover from invalid coordinates.
 	return not p.is_finite() or p.y < -10.0 or p.x < -100.0 or p.x > 320.0 or p.z < -140.0 or p.z > 530.0
 
@@ -571,7 +603,8 @@ func _physics_process(delta: float) -> void:
 			var factor := 2.236936 if use_mph else 3.6
 			var unit := "mph" if use_mph else "km/h"
 			if show_stats:
-				stats.text = "SKATELAB   |   %d m ramp\n%.1f %s   •   Peak %.1f %s   •   Air %.2f s" % [int(HEIGHTS[selected]), rider.velocity.length() * factor, unit, rider.peak_speed * factor, unit, rider.max_airtime]
+				var spot: String = "BREAKWATER PRACTICE / " + String(DockPractice.SPAWN_NAMES[selected]) if dock_practice else "%d m ramp" % int(HEIGHTS[selected])
+				stats.text = "SKATELAB   |   %s\n%.1f %s   •   Peak %.1f %s   •   Air %.2f s" % [spot, rider.velocity.length() * factor, unit, rider.peak_speed * factor, unit, rider.max_airtime]
 				var grade := String(rider.last_landing_quality)
 				stats.text += "\nLast landing: %s" % ("—" if grade.is_empty() else grade.capitalize())
 

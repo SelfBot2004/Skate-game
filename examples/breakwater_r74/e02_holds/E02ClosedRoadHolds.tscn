@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e02_holds/e02_closed_road_holds.gd" id="1"]
+[node name="E02ClosedRoadHolds" type="Node3D"]
+script=ExtResource("1")
+metadata/status="PRIVATE_E02_HELD_NO_THROUGH_CONNECTION"

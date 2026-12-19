@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3]
+
+[ext_resource type="Shader" path="res://examples/breakwater_r74/streets/n02_art/n02_asphalt_finish.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://art/bd04/asphalt033/surface_4k.webp" id="2"]
+[ext_resource type="Texture2D" path="res://art/bd04/asphalt033/normal_roughness_4k.webp" id="3"]
+
+[resource]
+resource_name = "N02 surveyed road asphalt"
+shader = ExtResource("1")
+shader_parameter/aggregate_albedo = ExtResource("2")
+shader_parameter/aggregate_packed = ExtResource("3")
+shader_parameter/repair_utility_su = Vector2(92.2, 1.75)
+shader_parameter/repair_edge_su = Vector2(123.8, -1.54)
+shader_parameter/paint_verified_dashes = false

@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74K316NorthQAPreview.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/closed_sectors_terrain.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/y04_closed/y04_dressing.gd" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/y04_forecourt/Y04WorkshopFitout.tscn" id="4"]
+
+[node name="BreakwaterR74ClosedSectorsQA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_CLOSED_QA_NO_ROUTE_OPENING"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="WorkshopDressing" type="Node3D" parent="."]
+script = ExtResource("3")
+terrain_path = NodePath("../R74Terrain")
+
+[node name="Y04Review" type="Camera3D" parent="."]
+position = Vector3(-72, 19, 197)
+rotation_degrees = Vector3(-39, 139, 0)
+projection = 1
+size = 31.0
+current = false
+
+[node name="Y04WorkshopFitout" parent="." instance=ExtResource("4")]

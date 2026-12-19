@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/h03_perimeter/h03_closed_perimeter.gd" id="1"]
+
+[node name="H03ClosedPerimeter" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "PRIVATE_H03_HELD_PROTOTYPE"

@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/b10_north_details/b10_north_service_details.gd" id="1"]
+
+[node name="B10NorthServiceDetails" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "PRIVATE_CLOSED_NON_OPERATIONAL_FACADE_DETAIL"

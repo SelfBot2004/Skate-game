@@ -1,0 +1,745 @@
+{
+  "scene": "res://examples/breakwater_r74/BreakwaterR74K316NorthQAPreview.tscn",
+  "origin": ".",
+  "trials": [
+    {
+      "name": "K3 north N coast 1.75mps offset -0.65",
+      "start": [
+        -230.65,
+        0.8012480000000001,
+        185.0
+      ],
+      "goal": [
+        -230.65,
+        0.812474,
+        169.3
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north N coast 1.75mps offset 0",
+      "start": [
+        -230,
+        0.8012480000000001,
+        185.0
+      ],
+      "goal": [
+        -230,
+        0.812474,
+        169.3
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north N coast 1.75mps offset 0.65",
+      "start": [
+        -229.35,
+        0.8012480000000001,
+        185.0
+      ],
+      "goal": [
+        -229.35,
+        0.812474,
+        169.3
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north N coast 2.75mps offset -0.65",
+      "start": [
+        -230.65,
+        0.8012480000000001,
+        185.0
+      ],
+      "goal": [
+        -230.65,
+        0.812474,
+        169.3
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north N coast 2.75mps offset 0",
+      "start": [
+        -230,
+        0.8012480000000001,
+        185.0
+      ],
+      "goal": [
+        -230,
+        0.812474,
+        169.3
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north N coast 2.75mps offset 0.65",
+      "start": [
+        -229.35,
+        0.8012480000000001,
+        185.0
+      ],
+      "goal": [
+        -229.35,
+        0.812474,
+        169.3
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north N brake offset -0.65",
+      "start": [
+        -230.65,
+        0.8012480000000001,
+        185.0
+      ],
+      "goal": [
+        -230.65,
+        0.812474,
+        169.3
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 14.75,
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north N brake offset 0",
+      "start": [
+        -230,
+        0.8012480000000001,
+        185.0
+      ],
+      "goal": [
+        -230,
+        0.812474,
+        169.3
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 14.75,
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north N brake offset 0.65",
+      "start": [
+        -229.35,
+        0.8012480000000001,
+        185.0
+      ],
+      "goal": [
+        -229.35,
+        0.812474,
+        169.3
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 14.75,
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north S coast 1.75mps offset -0.65",
+      "start": [
+        -230.65,
+        0.812374,
+        169.5
+      ],
+      "goal": [
+        -230.65,
+        0.7980480000000001,
+        188.2
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north S coast 1.75mps offset 0",
+      "start": [
+        -230,
+        0.812374,
+        169.5
+      ],
+      "goal": [
+        -230,
+        0.7980480000000001,
+        188.2
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north S coast 1.75mps offset 0.65",
+      "start": [
+        -229.35,
+        0.812374,
+        169.5
+      ],
+      "goal": [
+        -229.35,
+        0.7980480000000001,
+        188.2
+      ],
+      "mps": 1.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north S coast 2.75mps offset -0.65",
+      "start": [
+        -230.65,
+        0.812374,
+        169.5
+      ],
+      "goal": [
+        -230.65,
+        0.7980480000000001,
+        188.2
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north S coast 2.75mps offset 0",
+      "start": [
+        -230,
+        0.812374,
+        169.5
+      ],
+      "goal": [
+        -230,
+        0.7980480000000001,
+        188.2
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north S coast 2.75mps offset 0.65",
+      "start": [
+        -229.35,
+        0.812374,
+        169.5
+      ],
+      "goal": [
+        -229.35,
+        0.7980480000000001,
+        188.2
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "coast",
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north S brake offset -0.65",
+      "start": [
+        -230.65,
+        0.812374,
+        169.5
+      ],
+      "goal": [
+        -230.65,
+        0.7980480000000001,
+        188.2
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 16.5,
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north S brake offset 0",
+      "start": [
+        -230,
+        0.812374,
+        169.5
+      ],
+      "goal": [
+        -230,
+        0.7980480000000001,
+        188.2
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 16.5,
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    },
+    {
+      "name": "K3 north S brake offset 0.65",
+      "start": [
+        -229.35,
+        0.812374,
+        169.5
+      ],
+      "goal": [
+        -229.35,
+        0.7980480000000001,
+        188.2
+      ],
+      "mps": 2.75,
+      "max_mps": 2.7778,
+      "paced_push": true,
+      "ticks": 880,
+      "drift_max_m": 0.65,
+      "kind": "brake",
+      "brake_m": 16.5,
+      "must_stay_on_surface": "K316Path",
+      "required_surfaces": [
+        "K316Path"
+      ],
+      "check_board": true
+    }
+  ],
+  "surface_probes": [
+    {
+      "local": [
+        -230,
+        0.812374,
+        169.5
+      ],
+      "label": "K316Path",
+      "y_m": 0.812374,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.8111240000000001,
+        172
+      ],
+      "label": "K316Path",
+      "y_m": 0.8111240000000001,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.8092480000000001,
+        174
+      ],
+      "label": "K316Path",
+      "y_m": 0.8092480000000001,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.805749,
+        178.75
+      ],
+      "label": "K316Path",
+      "y_m": 0.805749,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.805134,
+        179.98
+      ],
+      "label": "K316Path",
+      "y_m": 0.805134,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.805114,
+        180.02
+      ],
+      "label": "K316Path",
+      "y_m": 0.805114,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.8032480000000001,
+        182
+      ],
+      "label": "K316Path",
+      "y_m": 0.8032480000000001,
+      "tol_m": 0.008
+    },
+    {
+      "local": [
+        -230,
+        0.8012480000000001,
+        185
+      ],
+      "label": "K316Path",
+      "y_m": 0.8012480000000001,
+      "tol_m": 0.008
+    }
+  ],
+  "obstruction_probes": [
+    {
+      "from": [
+        -227.5,
+        0.9,
+        170
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        170
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        0.9,
+        177
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        177
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        0.9,
+        181
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        181
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        0.9,
+        197
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        197
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        0.9,
+        216
+      ],
+      "to": [
+        -225.5,
+        0.9,
+        216
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        170
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        170
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        177
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        177
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        181
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        181
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        197
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        197
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.25,
+        216
+      ],
+      "to": [
+        -225.5,
+        1.25,
+        216
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        170
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        170
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        177
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        177
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        181
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        181
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        197
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        197
+      ],
+      "label": "BowlClosure"
+    },
+    {
+      "from": [
+        -227.5,
+        1.69,
+        216
+      ],
+      "to": [
+        -225.5,
+        1.69,
+        216
+      ],
+      "label": "BowlClosure"
+    }
+  ],
+  "held_empty_probes": [
+    [
+      -224.8,
+      0.79,
+      171
+    ],
+    [
+      -224.8,
+      0.79,
+      182
+    ],
+    [
+      -224.8,
+      0.79,
+      216
+    ],
+    [
+      -195,
+      0.79,
+      190
+    ]
+  ]
+}

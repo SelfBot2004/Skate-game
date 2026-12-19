@@ -1,0 +1,61 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://art/bd04/freight/container-lashing-bar-rack.glb" id="1"]
+[ext_resource type="PackedScene" path="res://art/bd04/freight/container-twistlock-bin.glb" id="2"]
+[ext_resource type="PackedScene" path="res://art/bd04/freight/reefer-container-plug-rack.glb" id="3"]
+
+[sub_resource type="StandardMaterial3D" id="Paint"]
+albedo_color = Color(0.78, 0.54, 0.16, 1)
+roughness = 0.92
+
+[sub_resource type="BoxMesh" id="ShortPaint"]
+material = SubResource("Paint")
+size = Vector3(1.3, 0.006, 0.08)
+
+[sub_resource type="BoxMesh" id="LongPaint"]
+material = SubResource("Paint")
+size = Vector3(0.08, 0.006, 1.3)
+
+[node name="FreightYardDressing" type="Node3D" groups=["bd04_restricted_visual_dressing"]]
+metadata/placement_envelope_xz_m = Vector2(14, 10)
+
+[node name="LashingBarRack" parent="." instance=ExtResource("1")]
+position = Vector3(-4.8, 0, -2.6)
+
+[node name="TwistlockBin" parent="." instance=ExtResource("2")]
+position = Vector3(-3.2, 0.00004, -2.45)
+rotation = Vector3(0, -0.1, 0)
+
+[node name="ReeferPlugGantry" parent="." instance=ExtResource("3")]
+position = Vector3(3, 0.0074, 0.6)
+
+[node name="EquipmentMarkings" type="Node3D" parent="."]
+
+[node name="CornerFrontWestX" type="MeshInstance3D" parent="EquipmentMarkings"]
+position = Vector3(-5.45, 0.006, -1.4)
+mesh = SubResource("ShortPaint")
+cast_shadow = 0
+
+[node name="CornerFrontWestZ" type="MeshInstance3D" parent="EquipmentMarkings"]
+position = Vector3(-6.06, 0.006, -2.01)
+mesh = SubResource("LongPaint")
+cast_shadow = 0
+
+[node name="CornerFrontEastX" type="MeshInstance3D" parent="EquipmentMarkings"]
+position = Vector3(-2.55, 0.006, -1.4)
+mesh = SubResource("ShortPaint")
+cast_shadow = 0
+
+[node name="CornerFrontEastZ" type="MeshInstance3D" parent="EquipmentMarkings"]
+position = Vector3(-1.94, 0.006, -2.01)
+mesh = SubResource("LongPaint")
+cast_shadow = 0
+
+[node name="EquipmentLabel" type="Label3D" parent="EquipmentMarkings"]
+position = Vector3(-4, 0.012, -0.88)
+rotation = Vector3(-1.5707963, 0, 0)
+text = "LASHING GEAR • KEEP CLEAR"
+font_size = 40
+pixel_size = 0.006
+outline_size = 0
+modulate = Color(0.82, 0.61, 0.24, 1)

@@ -1,0 +1,47 @@
+{
+  "asset": "scaffolding-loading-bay",
+  "source": "https://tevy.dev/models/scaffolding-loading-bay",
+  "version": 1,
+  "license": "CC0-1.0",
+  "lods": [
+    {
+      "file": "lod0.glb",
+      "url": "https://tevy.dev/models/scaffolding-loading-bay/v1/lod0.glb",
+      "sha256": "82b7320be67952c7c309ecabfab648b9dce02b337f08a62526a9990a73860fe3",
+      "bytes": 730188,
+      "mesh_count": 2,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod1.glb",
+      "url": "https://tevy.dev/models/scaffolding-loading-bay/v1/lod1.glb",
+      "sha256": "a1c28b333a206fcd47c887b8a7a58ad7991b72633c6f6a8271c96c4b715934b9",
+      "bytes": 238864,
+      "mesh_count": 2,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    },
+    {
+      "file": "lod2.glb",
+      "url": "https://tevy.dev/models/scaffolding-loading-bay/v1/lod2.glb",
+      "sha256": "010e7b2e14119969911c129b157caf590ba8d70096c4eeb8f2de3ede2045d09e",
+      "bytes": 87940,
+      "mesh_count": 2,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_basisu"
+      ]
+    }
+  ],
+  "compatible_lod0_sha256": "a4ae0f558a50fdd94cf44e42e7203218c60bccafe7a52b85edf0985d7c0c0578",
+  "compatible_lod0_bytes": 1053896,
+  "conversion": "Identical compatible LOD0 from Pack 22; unpacked ordinary GLB buffers/textures, not an additional model remesh."
+}

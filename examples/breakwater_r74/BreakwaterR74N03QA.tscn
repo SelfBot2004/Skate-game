@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74E02QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/n03_perimeter_terrain.gd" id="2"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/network_holds/NetworkRoadHolds.tscn" id="3"]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/streets/road_wear/PortRoadWear.tscn" id="4"]
+
+[node name="BreakwaterR74N03QA" instance=ExtResource("1")]
+metadata/status = "PRIVATE_N03_FIVE_CLOSED_ARMS_NO_THROUGH_ACCESS"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="NetworkRoadHolds" parent="." instance=ExtResource("3")]
+
+[node name="PortRoadWear" parent="." instance=ExtResource("4")]

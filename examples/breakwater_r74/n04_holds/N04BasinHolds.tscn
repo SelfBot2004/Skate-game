@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n04_holds/n04_basin_holds.gd" id="1"]
+[node name="N04BasinHolds" type="Node3D"]
+script=ExtResource("1")
+route = "N04"
+native_prefix = "n04"
+approved_cut_half = 6.11
+approved_spans = Array[Vector2]([Vector2(17, 26), Vector2(35, 65), Vector2(76, 110), Vector2(139, 165)])
+metadata/status = "PRIVATE_CLOSED_BASIN_APPROACHES_NO_ACCESS"

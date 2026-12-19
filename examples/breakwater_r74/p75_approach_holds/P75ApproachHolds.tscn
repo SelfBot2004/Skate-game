@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/p75_approach_holds/p75_approach_holds.gd" id="1"]
+
+[node name="P75ApproachHolds" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "PRIVATE_J05_AND_P75_D_HELD"

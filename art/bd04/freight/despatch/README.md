@@ -1,0 +1,4 @@
+# LU02 restricted dispatch yard
+Optional interior dressing of the existing locked freight pad. Not an exterior connection or a verified delivery-vehicle manoeuvre. Incoming return pallets sit in three hand-placed stacks near the lashing gear. A flush, covered drainage channel skirts the staff entry; the baseline floor collision remains continuous beneath its visual mesh. No drain capacity or connection is implied.
+
+Tevy, CC0 1.0: [wooden pallet](https://tevy.dev/models/wooden-pallet) and [covered drain](https://tevy.dev/models/covered-drain-channel-2-m). Imported the unchanged compatible Pack 11 LOD0 models; per-model records preserve pinned upstream hashes and compatible derivatives. Repeated pallet instances share their source mesh. Each stack has one conservative box collider, all within locked yard. No live map changes.

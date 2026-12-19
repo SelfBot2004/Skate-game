@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/streets/E01_PC02.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/terrain/e01_terrain_tiein.gd" id="2"]
+
+[node name="TerrainAndStreet" type="Node3D"]
+
+[node name="Street" parent="." instance=ExtResource("1")]
+
+[node name="Terrain" type="Node3D" parent="."]
+script = ExtResource("2")
+road_path = NodePath("../Street")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(-122, 48, -21)
+rotation_degrees = Vector3(-72, 0, 0)
+projection = 1
+size = 42.0
+current = true
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -25, 0)
