@@ -12,6 +12,7 @@ each independently; do not layer whole fixtures on top of one another.
 | [N01 north](examples/breakwater_r74/n01_north_join/README.md) | 3.00 m | 130.50 m freight spine; original outer stops |
 | [N02 early](examples/breakwater_r74/n02_early_join/README.md) | 3.00 m | 62.50 m lower N02 |
 | [N02 Lamp 03](examples/breakwater_r74/n02_lamp03_join/README.md) | 2.75 m | 116.25 m separate preview; existing crossing panels retained |
+| [N02 K3-19](examples/breakwater_r74/n02_k319_join/README.md) | 2.75 m | 31.25 m closed connection alongside the protected path |
 | [N02 Lamp 12](examples/breakwater_r74/n02_lamp12_join/README.md) | 2.50 m | 67.25 m upper N02; tapered verge |
 | [N03 compact approaches](examples/breakwater_r74/n03_compact_batch/README.md) | 23.00 m | Three separate full-width capped sections |
 | [N10 staff parking](examples/breakwater_r74/n10_parking_approach/README.md) | 19.00 m | New capped access; parking bays, aisle and footway preserved |

@@ -1,0 +1,45 @@
+{
+  "base": "c2342d9",
+  "entry": "res://examples/breakwater_r74/n02_k319_join/N02K319JoinQA.tscn",
+  "exit_warning": "One ObjectDB instance was leaked at Godot exit; zero native gate, resource, or test errors.",
+  "independent_plan": {
+    "any_new_reprofile_growth_into_protected_m2": {},
+    "checked_reserves": 850,
+    "exact_footprint_sha256": "fe65781e585a7c9e044583819db0d09de8682b4200e5d74f557f5ec773c44442",
+    "legacy_reprofile_overlaps_m2": {
+      "P73": 14.639293,
+      "P73-D": 33.324349
+    },
+    "new_join_area_m2": 29.533714,
+    "new_join_nearest_m": {
+      "ENV-CV25": 7.460392,
+      "K3-19": 1.476593,
+      "L-N02-08": 4.356318,
+      "R74-link:CV25": 4.702602,
+      "R74:CV25": 7.55032,
+      "W3-05": 1.976593
+    },
+    "passes": true,
+    "reprofile_total_numerical_outside_old_m2": 0.0,
+    "status": "N02_K319_BRIDGE_AND_NON_EXPANDING_OLD_EDGE"
+  },
+  "native": {
+    "checks": 5355,
+    "continuous_hard_m": 31.25,
+    "continuous_hard_s_m": [
+      207.75,
+      239.0
+    ],
+    "failure_count": 0,
+    "failures": [],
+    "max_floor_error_mm": 3.44306230545044,
+    "native_columns": 2651,
+    "new_hard_m": 2.75,
+    "new_hard_s_m": [
+      217.25,
+      220.0
+    ],
+    "old_stop_rays": 40
+  },
+  "status": "CAPPED_NATIVE_N02_K319_JOIN_NO_PROTECTED_OPENINGS"
+}
