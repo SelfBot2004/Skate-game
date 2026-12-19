@@ -282,5 +282,15 @@
       "status": "isolated_native_preview",
       "evidence": "docs/breakwater-docks/qa/n01-north-native.json"
     }
+  ],
+  "E06": [
+    {
+      "s_m": [
+        9.75,
+        36.5
+      ],
+      "status": "isolated_native_preview",
+      "evidence": "docs/breakwater-docks/qa/e06-workshop-native.json"
+    }
   ]
 }

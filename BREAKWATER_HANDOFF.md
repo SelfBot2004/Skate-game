@@ -12,7 +12,7 @@ godot --headless --path . --disable-render-loop --fixed-fps 60 --script res://te
 godot --path . res://examples/breakwater_r74/BreakwaterR74RecoveredThreeQA.tscn
 ```
 
-The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 1,101.65 m in 33 documented spans across 10 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
+The [current staging ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_Public_Handoff.json) records 1,128.40 m in 34 documented spans across 11 of the 22 surveyed roads. That is held geometry, not a finished network: the total survey is 3,833.007 m, with no approved junctions or crossings. The [original CP22 ledger](docs/breakwater-docks/R7.1/R74_Road_Staging_CP22.json) remains unchanged at 593.4 m. See the [repeatable ledger command](docs/breakwater-docks/R7.1/ROAD_NETWORK_DELIVERY.md).
 
 The [three-road fixture](examples/breakwater_r74/RECOVERED_THREE_QA.md) adds 41.5 m of held pavement and has passed 41,596 geometry and collision checks. R401 Central and E03 Central remain separate fixtures; the ledger counts their distinct chainage, not a connected preview.
 
@@ -150,6 +150,36 @@ godot --headless --disable-render-loop --fixed-fps 60 --path . \
   res://examples/breakwater_r74/BreakwaterR74R401FarClosedQA.tscn \
   r401_central_center_at r401_central_right_at R401CentralCarriageway/Collision \
   r401_central_terminal_guard 412.5 452.75 3.65 --unbraked-hold
+```
+
+### E06 workshop approach (separate fixture)
+
+**26.75 m** of capped workshop access at s9.75–36.50, with 5.5 m
+of asphalt and two 1.8 m footways. The approach starts outside the J20
+buffer and ends before the P72 staff court; neither is open. The
+actual footprint clears J20 by 0.501 m
+and P72 by 0.516 m. Only this fixture uses the narrower
+cross-section.
+
+[Geometry and reserve checks](docs/breakwater-docks/qa/e06-workshop-native.json):
+22,970 native checks, 510 exact shared
+vertices and 769 checked footprints. The earlier
+R401 terminal result repeated exactly. [Stock rider](docs/breakwater-docks/qa/e06-workshop-stock.json):
+**24/48** strict and all 30 stops, with no missed wheel
+rays or unexpected side hits. All 230 floor flags occurred towards lower
+chainage, including 80 unbraked coasting flags. Every flag still found the
+same pavement within 1.512 mm. The span stays capped; no Android acceptance.
+
+```sh
+R401_NATIVE_FOOTPRINT=/tmp/e06-workshop.json godot --headless --disable-render-loop \
+  --fixed-fps 60 --path . -s tests/r401_central_recovered_gate.gd -- --e06-workshop
+/usr/bin/python3 tools/breakwater_qa/e03_west_footprint.py \
+  /tmp/e06-workshop.json docs/breakwater-docks/R7.1 --e06-workshop
+godot --headless --disable-render-loop --fixed-fps 60 --path . \
+  -s tests/breakwater_r74_e02_native_ride.gd -- \
+  res://examples/breakwater_r74/BreakwaterR74E06WorkshopClosedQA.tscn \
+  r401_central_center_at r401_central_right_at E06WorkshopCarriageway/Collision \
+  r401_central_terminal_guard 9.75 36.5 2.75 --unbraked-hold
 ```
 
 ### N01 lower freight approach (separate fixture)

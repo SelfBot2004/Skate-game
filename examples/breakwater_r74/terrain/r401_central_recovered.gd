@@ -10,6 +10,15 @@ var _r401_central_bounds := Rect2()
 var _r401_central_parts: Array[Dictionary] = []
 var _r401_central_reservations: Array[Dictionary] = []
 
+func _closed_half_width() -> float:
+	return n02_half_width_m
+
+func _closed_pave_half() -> float:
+	return n02_pave_half_m
+
+func _closed_cut_half() -> float:
+	return n02_cut_half_m
+
 func _closed_paving_prefix(i:int) -> String:
 	return R401Central_PREFIXES[i]
 
@@ -57,7 +66,7 @@ func cut_additional(polys: Array, cell: Rect2) -> Array:
 	return _r401_central_apply_cuts(out,cell)
 
 func _r401_central_prepare() -> bool:
-	if r401_central_spans != [Vector2(220.25,231.75)] or not is_equal_approx(n02_half_width_m,3.65) or not is_equal_approx(n02_cut_half_m,6.26):
+	if r401_central_spans != [Vector2(220.25,231.75)] or not is_equal_approx(_closed_half_width(),3.65) or not is_equal_approx(_closed_cut_half(),6.26):
 		return false
 	var planned := false
 	var route_guards := 0
@@ -134,21 +143,21 @@ func _r401_central_xz(s:float,u:float)->Vector2:
 
 func _r401_central_surface_span(s:float,u:float,span:Vector2)->float:
 	var a:=absf(u)
-	var edge:=r401_central_center_at(s).y-_n02_crown_at(n02_half_width_m)
-	var apron:=n02_pave_half_m
+	var edge:=r401_central_center_at(s).y-_n02_crown_at(_closed_half_width())
+	var apron:=_closed_pave_half()
 	var at:=_r401_central_xz(s,u)
 	var floor_y:=0.
-	if a <= n02_half_width_m:
+	if a <= _closed_half_width():
 		floor_y=r401_central_center_at(s).y-_n02_crown_at(a)
-	elif a<=n02_half_width_m+N02_TOE_M:
-		floor_y=edge+N02_UPSTAND_M*(a-n02_half_width_m)/N02_TOE_M
-	elif a<=n02_half_width_m+N02_KERB_M:
+	elif a<=_closed_half_width()+N02_TOE_M:
+		floor_y=edge+N02_UPSTAND_M*(a-_closed_half_width())/N02_TOE_M
+	elif a<=_closed_half_width()+N02_KERB_M:
 		floor_y=edge+N02_UPSTAND_M
 	elif a<=apron:
-		floor_y=edge+N02_UPSTAND_M+(a-n02_half_width_m-N02_KERB_M)*N02_SUPELEV
+		floor_y=edge+N02_UPSTAND_M+(a-_closed_half_width()-N02_KERB_M)*N02_SUPELEV
 	else:
-		var apron_y:=edge+N02_UPSTAND_M+(apron-n02_half_width_m-N02_KERB_M)*N02_SUPELEV
-		var extent:=n02_cut_half_m
+		var apron_y:=edge+N02_UPSTAND_M+(apron-_closed_half_width()-N02_KERB_M)*N02_SUPELEV
+		var extent:=_closed_cut_half()
 		floor_y=lerpf(apron_y,macro_y(_r401_central_xz(s,signf(u)*extent)),clampf(inverse_lerp(apron,extent,a),0.,1.))
 	var excess := maxf(span.x-s,s-span.y)
 	if excess>0.:
@@ -176,8 +185,8 @@ func _r401_central_stations(span:Vector2) -> Array[float]:
 		var a:=breaks[i-1]
 		var b:=breaks[i]
 		for side:float in [-1.,1.]:
-			var p:=_r401_central_xz(a,side*n02_cut_half_m)
-			var q:=_r401_central_xz(b,side*n02_cut_half_m)
+			var p:=_r401_central_xz(a,side*_closed_cut_half())
+			var q:=_r401_central_xz(b,side*_closed_cut_half())
 			for triple in [[p.x,q.x,grid.x_origin],[p.y,q.y,grid.z_origin],[p.x+p.y,q.x+q.y,grid.x_origin+grid.z_origin]]:
 				var x0:=float(triple[0])
 				var x1:=float(triple[1])
@@ -210,17 +219,17 @@ func _r401_central_build(span:Vector2) -> Dictionary:
 	var cuts: Array[Dictionary] = []
 	for name:String in P75_REGIONS:
 		pieces[name]={"faces":PackedVector3Array(),"coords":PackedVector2Array()}
-	var w:=n02_half_width_m
-	var p:=n02_pave_half_m
-	var c:=n02_cut_half_m
+	var w:=_closed_half_width()
+	var p:=_closed_pave_half()
+	var c:=_closed_cut_half()
 	var regions: Array[int]=[0,1,2,2,3,3,3,3,3,3,4,4,5,6]
 	for i in range(1,breaks.size()):
 		var a:=breaks[i-1]
 		var b:=breaks[i]
-		var ca:=n02_cut_half_m
-		var cb:=n02_cut_half_m
-		var ap:=n02_pave_half_m
-		var bp:=n02_pave_half_m
+		var ca:=_closed_cut_half()
+		var cb:=_closed_cut_half()
+		var ap:=_closed_pave_half()
+		var bp:=_closed_pave_half()
 		var ax: Array[float]=[-c,-p,-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
 		var bx: Array[float]=[-c,-p,-w-N02_KERB_M,-w-N02_TOE_M,-w,-1.85,-.24,0.,.24,1.85,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
 		var cut: Array=[_r401_central_xyz(a,ca,span),_r401_central_xyz(a,-c,span),_r401_central_xyz(b,-c,span),_r401_central_xyz(b,cb,span)]

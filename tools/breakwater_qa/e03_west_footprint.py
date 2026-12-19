@@ -21,7 +21,9 @@ def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=N
     assert all(g.IsValid() and not g.IsEmpty() for g in (formation, asphalt, caps))
     assert formation.GetGeometryName() == "POLYGON"
     assert len(shapes["caps"]) == 2
-    if route == "R401":
+    if route == "E06":
+        assert 309 < formation.GetArea() < 317 and 145 < asphalt.GetArea() < 150
+    elif route == "R401":
         assert 532 < formation.GetArea() < 540 and 291 < asphalt.GetArea() < 296
     elif n01_south:
         assert route == "N01" and 300 < formation.GetArea() < 308 and 156 < asphalt.GetArea() < 162
@@ -60,7 +62,7 @@ def audit(shapes, plan, traffic, overlay, mid=False, route="E03", previous_n01=N
                   caps=len(shapes["caps"]), protected_footprints=len(ordered),
                   nearest_m={key: distance for distance, key in ordered[:12]},
                   below_040m=[key for distance, key in ordered if distance < .40])
-    if route in {"N01", "R401"}:
+    if route in {"N01", "R401", "E06"}:
         result["crossing_junction_clearances_m"] = {key: distance for distance, key in ordered
                                                     if key.startswith("PC") or key.startswith("J")}
     if previous_n01 is not None:
@@ -88,6 +90,7 @@ def main():
     fixture.add_argument("--n01-south", type=Path, metavar="PRIOR_N01_FOOTPRINT")
     fixture.add_argument("--r401-far", action="store_true")
     fixture.add_argument("--n01-approach", type=Path, metavar="N01_SOUTH_FOOTPRINT")
+    fixture.add_argument("--e06-workshop", action="store_true")
     args = parser.parse_args()
 
     def load(name):
@@ -99,7 +102,7 @@ def main():
         load("R7_2_Traffic_and_Detail_Register.json"),
         load("R7_4_Integration_and_Stunt_Register.json"), mid=args.mid,
         route=("N01" if args.n01_freight or args.n01_north or args.n01_south or args.n01_approach else "N08" if args.n08_south
-               else "E05" if args.e05_east else "R401" if args.r401_far else "E03"),
+               else "E05" if args.e05_east else "R401" if args.r401_far else "E06" if args.e06_workshop else "E03"),
         previous_n01=json.loads((args.n01_north or args.n01_south or args.n01_approach).read_text())
         if args.n01_north or args.n01_south or args.n01_approach else None, n01_south=bool(args.n01_south or args.n01_approach)))
 
