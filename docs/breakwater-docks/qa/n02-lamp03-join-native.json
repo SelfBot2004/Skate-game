@@ -1,0 +1,55 @@
+{
+  "base": "fb7c335",
+  "entry": "res://examples/breakwater_r74/n02_lamp03_join/N02Lamp03JoinQA.tscn",
+  "independent_plan": {
+    "checked_reserves": 850,
+    "footprint_sha256": "014e557cd8bd894efbbf8bcda0ec5ad777258c6fa00963a7d0c31f82d815bad1",
+    "minimum_clearance_gate_m": 0.4,
+    "passes": true,
+    "regions": {
+      "native_join": {
+        "accepted": true,
+        "area_m2": 28.336566,
+        "count": 15,
+        "nearest_m": {
+          "J14": 4.189421,
+          "L-N02-03": 1.02518,
+          "N06": 0.998661,
+          "N07": 1.942131
+        }
+      },
+      "reprofiled_existing": {
+        "accepted": true,
+        "area_m2": 42.273048,
+        "count": 17,
+        "nearest_m": {
+          "J14": 3.64545,
+          "L-N02-03": 1.02505,
+          "N06": 0.895229,
+          "N07": 1.39612
+        }
+      }
+    },
+    "status": "N02_LAMP03_JOIN_AND_REPROFILE_FOOTPRINT_ONLY"
+  },
+  "native": {
+    "checks": 5350,
+    "continuous_hard_m": 116.25,
+    "continuous_station_m": [
+      19.75,
+      136.0
+    ],
+    "crossing_panels_retained": 4,
+    "failure_count": 0,
+    "failures": [],
+    "maximum_floor_error_mm": 2.9451847076416,
+    "native_floor_columns": 2662,
+    "new_hard_m": 2.75,
+    "new_hard_station_m": [
+      72.25,
+      75.0
+    ],
+    "outside_cap_rays": 20
+  },
+  "status": "CAPPED_NATIVE_N02_LAMP03_JOIN_NO_PROTECTED_OPENINGS"
+}

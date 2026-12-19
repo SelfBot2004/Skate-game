@@ -11,8 +11,10 @@ each independently; do not layer whole fixtures on top of one another.
 | --- | ---: | --- |
 | [N01 north](examples/breakwater_r74/n01_north_join/README.md) | 3.00 m | 130.50 m freight spine; original outer stops |
 | [N02 early](examples/breakwater_r74/n02_early_join/README.md) | 3.00 m | 62.50 m lower N02 |
+| [N02 Lamp 03](examples/breakwater_r74/n02_lamp03_join/README.md) | 2.75 m | 116.25 m separate preview; existing crossing panels retained |
 | [N02 Lamp 12](examples/breakwater_r74/n02_lamp12_join/README.md) | 2.50 m | 67.25 m upper N02; tapered verge |
 | [N03 compact approaches](examples/breakwater_r74/n03_compact_batch/README.md) | 23.00 m | Three separate full-width capped sections |
+| [N12 west](examples/breakwater_r74/n12_west_approach/README.md) | 5.50 m | 28.25 m capped N12 with a compact verge |
 | [E04 P71](examples/breakwater_r74/e04_p71_approach/README.md) | 5.00 m | 25.75 m E04, stopped before the driveway |
 | [E05 east](examples/breakwater_r74/e05_east_reach/README.md) | 10.00 m | 55.50 m E05, with E02/J18/PC50 held |
 | [E06 P72 entrance](examples/breakwater_r74/e06_p72_shared_grade/README.md) | 4.25 m | 46 m of closed geometry, including 6 m of separately recorded shared-grade pad |

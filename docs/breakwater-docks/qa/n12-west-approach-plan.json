@@ -1,0 +1,35 @@
+{
+  "scope": "Exact mirrored station and formation plan screen; native geometry and holds checked independently.",
+  "source_road": {
+    "id": "ConnectorN12S01675",
+    "road": "N12",
+    "start_m": 11.25,
+    "end_m": 39.5,
+    "section": "left"
+  },
+  "full_native_width_m": 6,
+  "formation_s_m": [
+    10.0,
+    40.75
+  ],
+  "added_exact_s_m": [
+    11.25,
+    16.75
+  ],
+  "distance_m": {
+    "N03": 0.645589,
+    "W6-B08": 0.855448,
+    "L-N03-12": 1.012162,
+    "ACC-B08": 1.066698,
+    "L-N08-06": 1.771829,
+    "J09": 2.003592,
+    "N08": 2.633282,
+    "K3-22": 5.437549,
+    "K3-23": 5.43758,
+    "K5-12": 5.43758
+  },
+  "negative_controls": [
+    "Full historic footway conflicts with L-N03-12 near the lower end",
+    "Start advanced by another 0.50m fails N03 clearance"
+  ]
+}

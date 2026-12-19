@@ -1,0 +1,18 @@
+{
+  "spans": [
+    {
+      "id": "ConnectorN12S01675",
+      "road": "N12",
+      "start_m": 11.25,
+      "end_m": 39.5,
+      "section": "left"
+    },
+    {
+      "id": "ConnectorN12S04625",
+      "road": "N12",
+      "start_m": 46.25,
+      "end_m": 63.0,
+      "section": "right"
+    }
+  ]
+}

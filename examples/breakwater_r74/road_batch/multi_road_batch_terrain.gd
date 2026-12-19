@@ -167,6 +167,9 @@ func batch_surface_y(id: String,s: float,u: float) -> float:
 func _batch_half(row: Dictionary) -> float: return row.width_m*.5
 func _batch_pave(row: Dictionary,side: float) -> float: return row.left_pave_m if side>=0. else row.right_pave_m
 func _batch_cut(row: Dictionary,side: float) -> float: return row.left_cut_m if side>=0. else row.right_cut_m
+func _batch_pave_at(row:Dictionary,side:float,_s:float)->float:return _batch_pave(row,side)
+func _batch_cut_at(row:Dictionary,side:float,_s:float)->float:return _batch_cut(row,side)
+
 
 func _batch_cells(bounds: Rect2) -> Array[Vector2i]:
 	var step := float(grid.step)
@@ -222,7 +225,7 @@ func _batch_xz(row:Dictionary,s:float,u:float)->Vector2:
 func _batch_y(row:Dictionary,s:float,u:float,span:Vector2)->float:
 	var a:=absf(u)
 	var edge:=_batch_center(row,s).y-_n02_crown_at(_batch_half(row))
-	var apron:=_batch_pave(row,signf(u))
+	var apron:=_batch_pave_at(row,signf(u),s)
 	var at:=_batch_xz(row,s,u)
 	var floor_y:=0.
 	if a <= _batch_half(row):
@@ -235,7 +238,7 @@ func _batch_y(row:Dictionary,s:float,u:float,span:Vector2)->float:
 		floor_y=edge+N02_UPSTAND_M+(a-_batch_half(row)-N02_KERB_M)*N02_SUPELEV
 	else:
 		var apron_y:=edge+N02_UPSTAND_M+(apron-_batch_half(row)-N02_KERB_M)*N02_SUPELEV
-		var extent:=_batch_cut(row,signf(u))
+		var extent:=_batch_cut_at(row,signf(u),s)
 		floor_y=lerpf(apron_y,macro_y(_batch_xz(row,s,signf(u)*extent)),clampf(inverse_lerp(apron,extent,a),0.,1.))
 	var excess := maxf(span.x-s,s-span.y)
 	if excess>0.:
@@ -273,8 +276,8 @@ func _batch_stations(row:Dictionary,span:Vector2) -> Array[float]:
 		var a:=breaks[i-1]
 		var b:=breaks[i]
 		for side:float in [-1.,1.]:
-			var p:=_batch_xz(row,a,side*_batch_cut(row,side))
-			var q:=_batch_xz(row,b,side*_batch_cut(row,side))
+			var p:=_batch_xz(row,a,side*_batch_cut_at(row,side,a))
+			var q:=_batch_xz(row,b,side*_batch_cut_at(row,side,b))
 			for triple in [[p.x,q.x,grid.x_origin],[p.y,q.y,grid.z_origin],[p.x+p.y,q.x+q.y,grid.x_origin+grid.z_origin]]:
 				var x0:=float(triple[0])
 				var x1:=float(triple[1])
@@ -316,12 +319,12 @@ func _batch_build(row:Dictionary,span:Vector2) -> Dictionary:
 	for i in range(1,breaks.size()):
 		var a:=breaks[i-1]
 		var b:=breaks[i]
-		var ca:=_batch_cut(row,1.)
-		var cb:=_batch_cut(row,1.)
-		var ap:=_batch_pave(row,1.)
-		var bp:=_batch_pave(row,1.)
-		var ax: Array[float]=[-_batch_cut(row,-1.),-_batch_pave(row,-1.),-w-N02_KERB_M,-w-N02_TOE_M,-w,negative_division,-.24,0.,.24,w*.5,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
-		var bx: Array[float]=[-_batch_cut(row,-1.),-_batch_pave(row,-1.),-w-N02_KERB_M,-w-N02_TOE_M,-w,negative_division,-.24,0.,.24,w*.5,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
+		var ca:=_batch_cut_at(row,1.,a)
+		var cb:=_batch_cut_at(row,1.,b)
+		var ap:=_batch_pave_at(row,1.,a)
+		var bp:=_batch_pave_at(row,1.,b)
+		var ax: Array[float]=[-_batch_cut_at(row,-1.,a),-_batch_pave_at(row,-1.,a),-w-N02_KERB_M,-w-N02_TOE_M,-w,negative_division,-.24,0.,.24,w*.5,w,w+N02_TOE_M,w+N02_KERB_M,ap,ca]
+		var bx: Array[float]=[-_batch_cut_at(row,-1.,b),-_batch_pave_at(row,-1.,b),-w-N02_KERB_M,-w-N02_TOE_M,-w,negative_division,-.24,0.,.24,w*.5,w,w+N02_TOE_M,w+N02_KERB_M,bp,cb]
 		var cut: Array=[_batch_xyz(row,a,ca,span),_batch_xyz(row,a,ax[0],span),_batch_xyz(row,b,bx[0],span),_batch_xyz(row,b,cb,span)]
 		if not _is_convex(cut):
 			cut.reverse()
