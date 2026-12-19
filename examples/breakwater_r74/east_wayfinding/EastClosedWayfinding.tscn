@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/east_wayfinding/east_wayfinding.gd" id="signs"]
+
+[node name="EastClosedWayfinding" type="Node3D"]
+script = ExtResource("signs")
+metadata/scope = "NON_COLLIDING_CLOSED_ROUTE_REHEARSAL_MARKERS"

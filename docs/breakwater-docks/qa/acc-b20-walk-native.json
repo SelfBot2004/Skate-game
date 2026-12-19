@@ -1,0 +1,12 @@
+{
+    "checks": 679,
+    "errors": [],
+    "guard_hits": 56,
+    "max_longitudinal_grade_percent": 0.101902633511911,
+    "max_profile_error_mm": 0.00344486236569796,
+    "new_floor_rays": 496,
+    "preserved_exterior_rays": 124,
+    "retained_road_caps": 80,
+    "walk_clear_width_m": 2.0,
+    "walk_m": 7.74999920278788
+}

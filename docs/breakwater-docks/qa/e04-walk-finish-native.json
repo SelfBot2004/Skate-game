@@ -1,0 +1,32 @@
+{
+  "all_existing_caps": 68,
+  "changed_materials": [
+    "E04LowerRightFootway",
+    "E04LowerRightKerb",
+    "E04UpperRightFootway",
+    "E04UpperRightKerb"
+  ],
+  "checks": 228,
+  "collision_unchanged": true,
+  "device_render_verified": false,
+  "e04_cap_rays": 40,
+  "entry": "res://examples/breakwater_r74/e04_walk_finish/BreakwaterE04WalkFinishQA.tscn",
+  "errors": [],
+  "failure_count": 0,
+  "max_floor_delta_mm": 0.348730285962412,
+  "native_floor_samples": 184,
+  "native_station_m": {
+    "lower": [
+      20.5,
+      41.25
+    ],
+    "upper": [
+      76.5,
+      92.75
+    ]
+  },
+  "new_road_m": 0.0,
+  "new_walk_m": 0.0,
+  "route": "E04",
+  "status": "MATERIAL_ONLY_NO_ROUTE_OPENING"
+}

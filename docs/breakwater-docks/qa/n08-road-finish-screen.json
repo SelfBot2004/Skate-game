@@ -1,0 +1,42 @@
+{
+  "scope": "Shader UV2 footprints only; no physically opened or added road",
+  "native_span": {
+    "id": "N08WestShiftApproach",
+    "road": "N08",
+    "start_m": 88.75,
+    "end_m": 153.25,
+    "section": "left"
+  },
+  "profiles": [
+    {
+      "station": 99.8,
+      "offset": -2.72,
+      "hard_end_clearance_m": 10.21,
+      "asphalt_edge_clearance_m": 0.1976
+    },
+    {
+      "station": 111.7,
+      "offset": 1.92,
+      "hard_end_clearance_m": 21.74,
+      "asphalt_edge_clearance_m": 0.6647
+    },
+    {
+      "station": 121.3,
+      "offset": -2.26,
+      "hard_end_clearance_m": 29.97,
+      "asphalt_edge_clearance_m": 0.1138
+    },
+    {
+      "station": 133.85,
+      "offset": 2.67,
+      "hard_end_clearance_m": 18.47,
+      "asphalt_edge_clearance_m": 0.2123
+    },
+    {
+      "station": 143.4,
+      "offset": -1.56,
+      "hard_end_clearance_m": 8.75,
+      "asphalt_edge_clearance_m": 1.2234
+    }
+  ]
+}

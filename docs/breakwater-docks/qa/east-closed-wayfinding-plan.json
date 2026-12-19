@@ -1,0 +1,59 @@
+{
+  "status": "OFF_LANE_VISUAL_QA_MARKERS_ONLY",
+  "tested_reserves": 850,
+  "preview_caps_held": true,
+  "markers": [
+    {
+      "station": 142.0,
+      "design_center_xz": [
+        -13.159475,
+        -37.171313
+      ],
+      "footprint_envelope_radius_m": 1.02,
+      "nominal_clearance_from_6_26m_road_formation_m": 1.22,
+      "nearest_reserves": [
+        {
+          "id": "ACC-B17",
+          "clearance_m": 11.649547
+        },
+        {
+          "id": "W6-B17",
+          "clearance_m": 11.649754
+        },
+        {
+          "id": "ENV-RT04",
+          "clearance_m": 13.626164
+        },
+        {
+          "id": "R74:RT04",
+          "clearance_m": 13.71613
+        }
+      ],
+      "native_axis_difference_mm": 0.09476
+    },
+    {
+      "station": 166.0,
+      "design_center_xz": [
+        7.977381,
+        -29.308199
+      ],
+      "footprint_envelope_radius_m": 1.02,
+      "nominal_clearance_from_6_26m_road_formation_m": 1.22,
+      "nearest_reserves": [
+        {
+          "id": "B21",
+          "clearance_m": 8.288199
+        },
+        {
+          "id": "J16",
+          "clearance_m": 9.007883
+        },
+        {
+          "id": "E02",
+          "clearance_m": 13.359666
+        }
+      ],
+      "native_axis_difference_mm": 0.04492
+    }
+  ]
+}

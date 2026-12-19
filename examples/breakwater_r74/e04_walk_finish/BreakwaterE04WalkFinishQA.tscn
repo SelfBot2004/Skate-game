@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch/BreakwaterR74HeavyRoadBatchQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/e04_walk_finish/e04_walk_finish.gd" id="2"]
+
+[node name="BreakwaterE04WalkFinishQA" instance=ExtResource("1")]
+metadata/status = "E04_OPT_IN_STATION_JOINTS_NO_COLLISION_CHANGES"
+
+[node name="E04WalkFinish" type="Node3D" parent="."]
+script = ExtResource("2")

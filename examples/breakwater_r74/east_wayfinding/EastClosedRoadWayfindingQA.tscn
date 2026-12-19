@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/e02_lower_join/EastClosedRoadLinksQA.tscn" id="base"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/east_wayfinding/EastClosedWayfinding.tscn" id="signs"]
+
+[node name="EastClosedRoadWayfindingQA" instance=ExtResource("base")]
+metadata/scope = "EAST_ROUTE_WAYFINDING_VISUAL_TEST_NO_ROUTE_OPENING"
+
+[node name="EastClosedWayfinding" parent="." instance=ExtResource("signs")]

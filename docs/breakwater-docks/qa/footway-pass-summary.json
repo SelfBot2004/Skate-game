@@ -502,9 +502,33 @@
           "credited_m": 18.0
         }
       ]
+    },
+    {
+      "path_ids": [
+        "ACC-B20"
+      ],
+      "native_report": "acc-b20-walk-native.json",
+      "added_footway_m": 7.75,
+      "clear_width_m": [
+        2.0
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "ACC-B20",
+          "axis": "plan_chainage",
+          "limits_m": [
+            1.0,
+            8.75
+          ],
+          "credited_m": 7.75
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 618.772557,
+  "total_new_footway_m": 626.522557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

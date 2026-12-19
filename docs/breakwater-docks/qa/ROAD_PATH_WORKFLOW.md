@@ -44,7 +44,10 @@ The earlier W401–W404 footprints and ordinary crossing holds were preserved.
 The [K7-01 greenway](../../../examples/breakwater_r74/k701_walk/README.md)
 adds 78.25 m of verified 3.50 m-wide path with all 19,447 native checks
 passing. All four stretches remain separately capped.
-Total credited in separate closed footway fixtures is now **618.773 m**,
+The [ACC-B20 annex approach](../../../examples/breakwater_r74/acc_b20_walk/README.md)
+adds 7.75 m of 2 m-wide hard footway in a separate closed scene. All 679
+native checks passed, with the B20 threshold and nearby W6-B20 protected.
+Total credited in separate closed footway fixtures is now **626.523 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)
@@ -78,6 +81,22 @@ barrier. All 1,766 native checks passed. The
 adds marked dashes, slot grilles and a round inspection cover. Its 2,317
 native checks preserve every existing collision signature. Neither detail
 adds ledger metres or opens access.
+
+[E04 footway and kerbstone finish](../../../examples/breakwater_r74/e04_walk_finish/README.md)
+adds layered concrete/stone detail to the already-built edge, with 228
+native checks and all 68 original batch holds retained. The
+[N08 surface finish](../../../examples/breakwater_r74/n08_finish/README.md)
+adds five constrained repair/edge material profiles to 64.50 m of existing
+north road. All 1,041 native checks passed; the original 1,299 shapes and
+3,908 visible mesh transforms were identical after the material swap.
+Neither change adds metres, changes physical access, or has a GPU/device
+appearance approval.
+
+The [east-quay wayfinding preview](../../../examples/breakwater_r74/east_wayfinding/README.md)
+marks the closed route and its far stop. Native replay preserved all 1,286
+inherited colliders, added none, and verified six clear approach views and
+both directional rays into the far barrier. It does not change stock rider
+controls, route geometry or publication scope.
 
 ## Run the next pass
 

@@ -1,0 +1,37 @@
+{
+    "added_collision_objects": 0,
+    "approach_probes": 6,
+    "checks": 16,
+    "errors": [],
+    "exact_inherited_colliders": 1286,
+    "far_cap_rays": 2,
+    "installed": [
+        {
+            "approach_eye_rays": 3,
+            "copy": [
+                "EAST QUAY",
+                "CLOSED ROUTE PREVIEW"
+            ],
+            "side_offset": 8.5,
+            "station": 142.0,
+            "xz": [
+                -13.1595640182495,
+                -37.1713447570801
+            ]
+        },
+        {
+            "approach_eye_rays": 3,
+            "copy": [
+                "BARRIER AHEAD",
+                "NO THROUGH EXIT"
+            ],
+            "side_offset": 8.5,
+            "station": 166.0,
+            "xz": [
+                7.97742080688477,
+                -29.308177947998
+            ]
+        }
+    ],
+    "scope": "separate source visual preview; no rider or release approval"
+}

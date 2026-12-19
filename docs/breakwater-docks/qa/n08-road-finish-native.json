@@ -1,0 +1,18 @@
+{
+  "scope": "Settled native opt-in verification; no physical modification; material rendering not inspected.",
+  "source_base": "1fed9d9",
+  "settle_physics_frames": 24,
+  "gate": {
+    "checks": 1041,
+    "failures": [],
+    "held_stops": 80,
+    "material_only_changes": [
+      "/root/N08RoadFinishQA/R74Terrain/N08WestShiftApproachCarriageway"
+    ],
+    "new_road_m": 0.0,
+    "paired_layer1_rays": 1032,
+    "shape_count_unchanged": 1299,
+    "updated_material_length_m": 64.5,
+    "visible_mesh_count_unchanged": 3908
+  }
+}

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n08_west_shift/N08CrossingApproachesQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/acc_b20_walk/acc_b20_walk.gd" id="walk"]
+
+[node name="AccB20CargoAnnexApproachQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_AccB20_PEDESTRIAN_APPROACH_KEEP_B20_DOOR_AND_W6_B20_CLOSED"
+
+[node name="AccB20CargoAnnexApproach" type="Node3D" parent="."]
+script = ExtResource("walk")
