@@ -1,0 +1,976 @@
+{
+  "native_result_sha256": "08f413894604ad532955ebbcdf1e673f29fe1238ec0f570cbe47f8bec1d0acc4",
+  "strict_pass": 24,
+  "trials_total": 48,
+  "floors_lost": 230,
+  "terminal_rays_passed": 10,
+  "cohorts": {
+    "coast_loss": {
+      "count": 22,
+      "paving": 22,
+      "grounding_pre": 22,
+      "starting_recovery": 22,
+      "forward_hits": 0,
+      "recovery_report_hits": 0,
+      "after_down_hits": 22,
+      "world_y_positive": 22,
+      "velocity_along_previous_normal": [
+        -1.49011611938477e-08,
+        1.86264514923096e-08
+      ],
+      "world_y_velocity": [
+        0.00501578813418746,
+        0.0143828382715583
+      ],
+      "actual_plane_mm": [
+        -4.8082414153325205e-05,
+        3.563828240745999e-05
+      ],
+      "motion_slide": 0,
+      "actual_wall": 0,
+      "collided_bodies": []
+    },
+    "coast_healthy_up": {
+      "count": 87,
+      "paving": 87,
+      "grounding_pre": 87,
+      "starting_recovery": 87,
+      "forward_hits": 0,
+      "recovery_report_hits": 87,
+      "after_down_hits": 87,
+      "world_y_positive": 87,
+      "velocity_along_previous_normal": [
+        -2.23517417907715e-08,
+        2.98023223876953e-08
+      ],
+      "world_y_velocity": [
+        0.00450571486726403,
+        0.0130028370767832
+      ],
+      "actual_plane_mm": [
+        -2.8996012218767005e-05,
+        0.15251430711699263
+      ],
+      "motion_slide": 87,
+      "actual_wall": 0,
+      "collided_bodies": [
+        "Collision"
+      ]
+    },
+    "coast_healthy_nonup": {
+      "count": 0,
+      "paving": 0,
+      "grounding_pre": 0,
+      "starting_recovery": 0,
+      "forward_hits": 0,
+      "recovery_report_hits": 0,
+      "after_down_hits": 0,
+      "world_y_positive": 0,
+      "velocity_along_previous_normal": [],
+      "world_y_velocity": [],
+      "actual_plane_mm": [],
+      "motion_slide": 0,
+      "actual_wall": 0,
+      "collided_bodies": []
+    },
+    "held_loss": {
+      "count": 6,
+      "paving": 6,
+      "grounding_pre": 6,
+      "starting_recovery": 6,
+      "forward_hits": 6,
+      "recovery_report_hits": 6,
+      "after_down_hits": 6,
+      "world_y_positive": 6,
+      "velocity_along_previous_normal": [
+        1.04773789644241e-09,
+        6.51925802230835e-09
+      ],
+      "world_y_velocity": [
+        0.00537449866533279,
+        0.010713592171669
+      ],
+      "actual_plane_mm": [
+        0.04770169072200433,
+        0.13200732952767755
+      ],
+      "motion_slide": 6,
+      "actual_wall": 6,
+      "collided_bodies": [
+        "E06Section01StartHold"
+      ]
+    },
+    "held_healthy_up": {
+      "count": 18,
+      "paving": 18,
+      "grounding_pre": 18,
+      "starting_recovery": 18,
+      "forward_hits": 0,
+      "recovery_report_hits": 18,
+      "after_down_hits": 18,
+      "world_y_positive": 18,
+      "velocity_along_previous_normal": [
+        8.14907252788544e-10,
+        9.31322574615479e-09
+      ],
+      "world_y_velocity": [
+        0.00539700547233224,
+        0.0107584269717336
+      ],
+      "actual_plane_mm": [
+        -1.2489678020882245e-05,
+        0.004407866986809771
+      ],
+      "motion_slide": 18,
+      "actual_wall": 0,
+      "collided_bodies": [
+        "Collision"
+      ]
+    },
+    "held_healthy_nonup": {
+      "count": 12,
+      "paving": 12,
+      "grounding_pre": 12,
+      "starting_recovery": 12,
+      "forward_hits": 0,
+      "recovery_report_hits": 12,
+      "after_down_hits": 12,
+      "world_y_positive": 0,
+      "velocity_along_previous_normal": [
+        0.0,
+        3.35194272338413e-09
+      ],
+      "world_y_velocity": [
+        -3.97166804759763e-05,
+        0.0
+      ],
+      "actual_plane_mm": [
+        0.0,
+        0.10574369419357056
+      ],
+      "motion_slide": 12,
+      "actual_wall": 12,
+      "collided_bodies": [
+        "Collision"
+      ]
+    }
+  },
+  "selected_trials": {
+    "coast higher s 2.17 side +1.18": {
+      "frames": 187,
+      "first_guard_tick": -1,
+      "losses_at_guard": 0,
+      "loss_ticks": [],
+      "loss": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      }
+    },
+    "coast higher s 4.82 side +1.18": {
+      "frames": 80,
+      "first_guard_tick": -1,
+      "losses_at_guard": 0,
+      "loss_ticks": [],
+      "loss": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      }
+    },
+    "held higher s 2.24 side -1.13": {
+      "frames": 125,
+      "first_guard_tick": 106,
+      "losses_at_guard": 0,
+      "loss_ticks": [],
+      "loss": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      }
+    },
+    "held higher s 2.24 side +0.00": {
+      "frames": 126,
+      "first_guard_tick": 108,
+      "losses_at_guard": 0,
+      "loss_ticks": [],
+      "loss": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      }
+    },
+    "held higher s 2.24 side +1.13": {
+      "frames": 128,
+      "first_guard_tick": 110,
+      "losses_at_guard": 0,
+      "loss_ticks": [],
+      "loss": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      }
+    },
+    "held higher s 4.15 side -1.13": {
+      "frames": 75,
+      "first_guard_tick": 57,
+      "losses_at_guard": 0,
+      "loss_ticks": [],
+      "loss": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      }
+    },
+    "held higher s 4.15 side +0.00": {
+      "frames": 76,
+      "first_guard_tick": 58,
+      "losses_at_guard": 0,
+      "loss_ticks": [],
+      "loss": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      }
+    },
+    "held higher s 4.15 side +1.13": {
+      "frames": 77,
+      "first_guard_tick": 59,
+      "losses_at_guard": 0,
+      "loss_ticks": [],
+      "loss": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 0,
+        "paving": 0,
+        "grounding_pre": 0,
+        "starting_recovery": 0,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 0,
+        "world_y_positive": 0,
+        "velocity_along_previous_normal": [],
+        "world_y_velocity": [],
+        "actual_plane_mm": [],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      }
+    },
+    "coast lower s 2.17 side +1.18": {
+      "frames": 196,
+      "first_guard_tick": -1,
+      "losses_at_guard": 0,
+      "loss_ticks": [
+        10,
+        45,
+        66,
+        82,
+        113,
+        148,
+        177,
+        191
+      ],
+      "loss": {
+        "count": 8,
+        "paving": 8,
+        "grounding_pre": 8,
+        "starting_recovery": 8,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 8,
+        "world_y_positive": 8,
+        "velocity_along_previous_normal": [
+          -1.39698386192322e-08,
+          1.49011611938477e-08
+        ],
+        "world_y_velocity": [
+          0.00501578813418746,
+          0.00593554647639394
+        ],
+        "actual_plane_mm": [
+          -4.8082414153325205e-05,
+          3.426501782511542e-05
+        ],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 40,
+        "paving": 40,
+        "grounding_pre": 40,
+        "starting_recovery": 40,
+        "forward_hits": 0,
+        "recovery_report_hits": 40,
+        "after_down_hits": 40,
+        "world_y_positive": 40,
+        "velocity_along_previous_normal": [
+          -1.58324837684631e-08,
+          2.70083546638489e-08
+        ],
+        "world_y_velocity": [
+          0.00450571486726403,
+          0.00588259194046259
+        ],
+        "actual_plane_mm": [
+          -2.8996012218767005e-05,
+          0.15251430711699263
+        ],
+        "motion_slide": 40,
+        "actual_wall": 0,
+        "collided_bodies": [
+          "Collision"
+        ]
+      }
+    },
+    "coast lower s 4.82 side +1.18": {
+      "frames": 81,
+      "first_guard_tick": -1,
+      "losses_at_guard": 0,
+      "loss_ticks": [
+        0,
+        4,
+        12,
+        22,
+        27,
+        33,
+        39,
+        46,
+        52,
+        57,
+        66,
+        71,
+        74,
+        78
+      ],
+      "loss": {
+        "count": 14,
+        "paving": 14,
+        "grounding_pre": 14,
+        "starting_recovery": 14,
+        "forward_hits": 0,
+        "recovery_report_hits": 0,
+        "after_down_hits": 14,
+        "world_y_positive": 14,
+        "velocity_along_previous_normal": [
+          -1.49011611938477e-08,
+          1.86264514923096e-08
+        ],
+        "world_y_velocity": [
+          0.00999503768980503,
+          0.0143828382715583
+        ],
+        "actual_plane_mm": [
+          -4.318375207814154e-05,
+          3.563828240745999e-05
+        ],
+        "motion_slide": 0,
+        "actual_wall": 0,
+        "collided_bodies": []
+      },
+      "healthy": {
+        "count": 47,
+        "paving": 47,
+        "grounding_pre": 47,
+        "starting_recovery": 47,
+        "forward_hits": 0,
+        "recovery_report_hits": 47,
+        "after_down_hits": 47,
+        "world_y_positive": 47,
+        "velocity_along_previous_normal": [
+          -2.23517417907715e-08,
+          2.98023223876953e-08
+        ],
+        "world_y_velocity": [
+          0.00947102531790733,
+          0.0130028370767832
+        ],
+        "actual_plane_mm": [
+          -2.5185997507665928e-05,
+          0.15188084071521096
+        ],
+        "motion_slide": 47,
+        "actual_wall": 0,
+        "collided_bodies": [
+          "Collision"
+        ]
+      }
+    },
+    "held lower s 2.24 side -1.13": {
+      "frames": 127,
+      "first_guard_tick": 108,
+      "losses_at_guard": 1,
+      "loss_ticks": [
+        108
+      ],
+      "loss": {
+        "count": 1,
+        "paving": 1,
+        "grounding_pre": 1,
+        "starting_recovery": 1,
+        "forward_hits": 1,
+        "recovery_report_hits": 1,
+        "after_down_hits": 1,
+        "world_y_positive": 1,
+        "velocity_along_previous_normal": [
+          5.82076609134674e-09,
+          5.82076609134674e-09
+        ],
+        "world_y_velocity": [
+          0.00537449866533279,
+          0.00537449866533279
+        ],
+        "actual_plane_mm": [
+          0.04770169072200433,
+          0.04770169072200433
+        ],
+        "motion_slide": 1,
+        "actual_wall": 1,
+        "collided_bodies": [
+          "E06Section01StartHold"
+        ]
+      },
+      "healthy": {
+        "count": 5,
+        "paving": 5,
+        "grounding_pre": 5,
+        "starting_recovery": 5,
+        "forward_hits": 0,
+        "recovery_report_hits": 5,
+        "after_down_hits": 5,
+        "world_y_positive": 3,
+        "velocity_along_previous_normal": [
+          1.99746352791408e-09,
+          6.51925802230835e-09
+        ],
+        "world_y_velocity": [
+          -3.97156509279739e-05,
+          0.00542009528726339
+        ],
+        "actual_plane_mm": [
+          3.8111199969468354e-06,
+          0.10574369419357056
+        ],
+        "motion_slide": 5,
+        "actual_wall": 2,
+        "collided_bodies": [
+          "Collision"
+        ]
+      }
+    },
+    "held lower s 2.24 side +0.00": {
+      "frames": 127,
+      "first_guard_tick": 108,
+      "losses_at_guard": 1,
+      "loss_ticks": [
+        108
+      ],
+      "loss": {
+        "count": 1,
+        "paving": 1,
+        "grounding_pre": 1,
+        "starting_recovery": 1,
+        "forward_hits": 1,
+        "recovery_report_hits": 1,
+        "after_down_hits": 1,
+        "world_y_positive": 1,
+        "velocity_along_previous_normal": [
+          1.04773789644241e-09,
+          1.04773789644241e-09
+        ],
+        "world_y_velocity": [
+          0.00575177231803536,
+          0.00575177231803536
+        ],
+        "actual_plane_mm": [
+          0.052304841963504746,
+          0.052304841963504746
+        ],
+        "motion_slide": 1,
+        "actual_wall": 1,
+        "collided_bodies": [
+          "E06Section01StartHold"
+        ]
+      },
+      "healthy": {
+        "count": 5,
+        "paving": 5,
+        "grounding_pre": 5,
+        "starting_recovery": 5,
+        "forward_hits": 0,
+        "recovery_report_hits": 5,
+        "after_down_hits": 5,
+        "world_y_positive": 3,
+        "velocity_along_previous_normal": [
+          0.0,
+          1.62981450557709e-09
+        ],
+        "world_y_velocity": [
+          0.0,
+          0.00577307119965553
+        ],
+        "actual_plane_mm": [
+          -1.2489678020882245e-05,
+          0.006019747615715342
+        ],
+        "motion_slide": 5,
+        "actual_wall": 2,
+        "collided_bodies": [
+          "Collision"
+        ]
+      }
+    },
+    "held lower s 2.24 side +1.13": {
+      "frames": 127,
+      "first_guard_tick": 108,
+      "losses_at_guard": 1,
+      "loss_ticks": [
+        108
+      ],
+      "loss": {
+        "count": 1,
+        "paving": 1,
+        "grounding_pre": 1,
+        "starting_recovery": 1,
+        "forward_hits": 1,
+        "recovery_report_hits": 1,
+        "after_down_hits": 1,
+        "world_y_positive": 1,
+        "velocity_along_previous_normal": [
+          6.51925802230835e-09,
+          6.51925802230835e-09
+        ],
+        "world_y_velocity": [
+          0.00538093503564596,
+          0.00538093503564596
+        ],
+        "actual_plane_mm": [
+          0.04827054840179718,
+          0.04827054840179718
+        ],
+        "motion_slide": 1,
+        "actual_wall": 1,
+        "collided_bodies": [
+          "E06Section01StartHold"
+        ]
+      },
+      "healthy": {
+        "count": 5,
+        "paving": 5,
+        "grounding_pre": 5,
+        "starting_recovery": 5,
+        "forward_hits": 0,
+        "recovery_report_hits": 5,
+        "after_down_hits": 5,
+        "world_y_positive": 3,
+        "velocity_along_previous_normal": [
+          2.29147190111689e-09,
+          7.45058059692383e-09
+        ],
+        "world_y_velocity": [
+          -3.97166804759763e-05,
+          0.00542627787217498
+        ],
+        "actual_plane_mm": [
+          -6.630603608745868e-06,
+          0.09643924370610894
+        ],
+        "motion_slide": 5,
+        "actual_wall": 2,
+        "collided_bodies": [
+          "Collision"
+        ]
+      }
+    },
+    "held lower s 4.15 side -1.13": {
+      "frames": 77,
+      "first_guard_tick": 58,
+      "losses_at_guard": 1,
+      "loss_ticks": [
+        58
+      ],
+      "loss": {
+        "count": 1,
+        "paving": 1,
+        "grounding_pre": 1,
+        "starting_recovery": 1,
+        "forward_hits": 1,
+        "recovery_report_hits": 1,
+        "after_down_hits": 1,
+        "world_y_positive": 1,
+        "velocity_along_previous_normal": [
+          5.58793544769287e-09,
+          5.58793544769287e-09
+        ],
+        "world_y_velocity": [
+          0.0103829810395837,
+          0.0103829810395837
+        ],
+        "actual_plane_mm": [
+          0.12806786048048832,
+          0.12806786048048832
+        ],
+        "motion_slide": 1,
+        "actual_wall": 1,
+        "collided_bodies": [
+          "E06Section01StartHold"
+        ]
+      },
+      "healthy": {
+        "count": 5,
+        "paving": 5,
+        "grounding_pre": 5,
+        "starting_recovery": 5,
+        "forward_hits": 0,
+        "recovery_report_hits": 5,
+        "after_down_hits": 5,
+        "world_y_positive": 3,
+        "velocity_along_previous_normal": [
+          1.99738536821314e-09,
+          7.45058059692383e-09
+        ],
+        "world_y_velocity": [
+          -3.9714857848594e-05,
+          0.0104060107842088
+        ],
+        "actual_plane_mm": [
+          5.366395165859374e-06,
+          0.1022277351296724
+        ],
+        "motion_slide": 5,
+        "actual_wall": 2,
+        "collided_bodies": [
+          "Collision"
+        ]
+      }
+    },
+    "held lower s 4.15 side +0.00": {
+      "frames": 77,
+      "first_guard_tick": 58,
+      "losses_at_guard": 1,
+      "loss_ticks": [
+        58
+      ],
+      "loss": {
+        "count": 1,
+        "paving": 1,
+        "grounding_pre": 1,
+        "starting_recovery": 1,
+        "forward_hits": 1,
+        "recovery_report_hits": 1,
+        "after_down_hits": 1,
+        "world_y_positive": 1,
+        "velocity_along_previous_normal": [
+          2.3283064365387e-09,
+          2.3283064365387e-09
+        ],
+        "world_y_velocity": [
+          0.010713592171669,
+          0.010713592171669
+        ],
+        "actual_plane_mm": [
+          0.13200732952767755,
+          0.13200732952767755
+        ],
+        "motion_slide": 1,
+        "actual_wall": 1,
+        "collided_bodies": [
+          "E06Section01StartHold"
+        ]
+      },
+      "healthy": {
+        "count": 5,
+        "paving": 5,
+        "grounding_pre": 5,
+        "starting_recovery": 5,
+        "forward_hits": 0,
+        "recovery_report_hits": 5,
+        "after_down_hits": 5,
+        "world_y_positive": 3,
+        "velocity_along_previous_normal": [
+          0.0,
+          1.86264514923096e-09
+        ],
+        "world_y_velocity": [
+          0.0,
+          0.0107584269717336
+        ],
+        "actual_plane_mm": [
+          0.0,
+          0.006138950539247276
+        ],
+        "motion_slide": 5,
+        "actual_wall": 2,
+        "collided_bodies": [
+          "Collision"
+        ]
+      }
+    },
+    "held lower s 4.15 side +1.13": {
+      "frames": 77,
+      "first_guard_tick": 58,
+      "losses_at_guard": 1,
+      "loss_ticks": [
+        58
+      ],
+      "loss": {
+        "count": 1,
+        "paving": 1,
+        "grounding_pre": 1,
+        "starting_recovery": 1,
+        "forward_hits": 1,
+        "recovery_report_hits": 1,
+        "after_down_hits": 1,
+        "world_y_positive": 1,
+        "velocity_along_previous_normal": [
+          5.58793544769287e-09,
+          5.58793544769287e-09
+        ],
+        "world_y_velocity": [
+          0.0103985816240311,
+          0.0103985816240311
+        ],
+        "actual_plane_mm": [
+          0.12874771480074637,
+          0.12874771480074637
+        ],
+        "motion_slide": 1,
+        "actual_wall": 1,
+        "collided_bodies": [
+          "E06Section01StartHold"
+        ]
+      },
+      "healthy": {
+        "count": 5,
+        "paving": 5,
+        "grounding_pre": 5,
+        "starting_recovery": 5,
+        "forward_hits": 0,
+        "recovery_report_hits": 5,
+        "after_down_hits": 5,
+        "world_y_positive": 3,
+        "velocity_along_previous_normal": [
+          2.29078978009056e-09,
+          9.31322574615479e-09
+        ],
+        "world_y_velocity": [
+          -3.97160110878758e-05,
+          0.0104212053120136
+        ],
+        "actual_plane_mm": [
+          1.5510758267432397e-05,
+          0.09649883623151756
+        ],
+        "motion_slide": 5,
+        "actual_wall": 2,
+        "collided_bodies": [
+          "Collision"
+        ]
+      }
+    }
+  }
+}
