@@ -1,0 +1,77 @@
+[
+  {
+    "source_faces": [
+      19070
+    ],
+    "cut_area_m2": 5.928491088675173,
+    "face_count": 60,
+    "exact_missing_m2": 8.833509068995049e-06,
+    "exact_extra_m2": 5.774227932445544e-06,
+    "both_boundaries_exact": false
+  },
+  {
+    "source_faces": [
+      19071
+    ],
+    "cut_area_m2": 0.00018005224046646617,
+    "face_count": 3,
+    "exact_missing_m2": 3.6538325114584256e-06,
+    "exact_extra_m2": 3.703072819378865e-06,
+    "both_boundaries_exact": false
+  },
+  {
+    "source_faces": [
+      19072
+    ],
+    "cut_area_m2": 0.003241311973397387,
+    "face_count": 3,
+    "exact_missing_m2": 4.180978692147619e-07,
+    "exact_extra_m2": 1.939860737820709e-06,
+    "both_boundaries_exact": false
+  },
+  {
+    "source_faces": [
+      19070,
+      19071
+    ],
+    "cut_area_m2": 5.928671140915867,
+    "face_count": 63,
+    "exact_missing_m2": 9.324770492719818e-06,
+    "exact_extra_m2": 6.314729661481729e-06,
+    "both_boundaries_exact": false
+  },
+  {
+    "source_faces": [
+      19070,
+      19072
+    ],
+    "cut_area_m2": 5.9317324006485705,
+    "face_count": 63,
+    "exact_missing_m2": 9.251606938209811e-06,
+    "exact_extra_m2": 7.714088670266253e-06,
+    "both_boundaries_exact": false
+  },
+  {
+    "source_faces": [
+      19071,
+      19072
+    ],
+    "cut_area_m2": 0.003421364214204914,
+    "face_count": 4,
+    "exact_missing_m2": 2.6961364349846277e-06,
+    "exact_extra_m2": 4.264345632821185e-06,
+    "both_boundaries_exact": false
+  },
+  {
+    "source_faces": [
+      19070,
+      19071,
+      19072
+    ],
+    "cut_area_m2": 5.931912452889378,
+    "face_count": 64,
+    "exact_missing_m2": 8.367076922039928e-06,
+    "exact_extra_m2": 6.876004950311768e-06,
+    "both_boundaries_exact": false
+  }
+]

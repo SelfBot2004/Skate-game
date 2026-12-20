@@ -1,0 +1,26 @@
+{
+  "scope": "LOWER_BYPASS_PACKED_PROJECTION_ONLY_NOT_FULL_TERRAIN",
+  "faces": 301,
+  "area_m2": 0.5725799412466586,
+  "packed_grade_pct": 5.199751959052863,
+  "original_crack_clearance_m": 0.003577051089059887,
+  "guards": 903,
+  "nearest_guard": [
+    "L-N04-03",
+    0.4190995513690522
+  ],
+  "exact_protected_overlaps": {
+    "original_crack": {
+      "candidate_pairs": 34,
+      "exact_overlap_m2": "0"
+    },
+    "original_hard": {
+      "candidate_pairs": 13,
+      "exact_overlap_m2": "0"
+    },
+    "original_caps": {
+      "candidate_pairs": 0,
+      "exact_overlap_m2": "0"
+    }
+  }
+}

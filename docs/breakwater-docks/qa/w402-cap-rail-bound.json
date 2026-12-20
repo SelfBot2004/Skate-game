@@ -1,0 +1,118 @@
+{
+  "conclusion": "Full two-face sleeve reaches the original south panel, not toe. No immutable long-edge interior binary32 pin to split the panel-bound sector; source planes differ. Preserve both old caps and old toe.",
+  "physical_faces": [
+    {
+      "area_m2": 0.0002401340752840042,
+      "edges": [
+        {
+          "edge_length_m": 0.0001220703125,
+          "lattice_steps_xz": [
+            4,
+            0
+          ],
+          "strict_interior_binary32_points": 3
+        },
+        {
+          "edge_length_m": 3.935639932871651,
+          "lattice_steps_xz": [
+            3293,
+            257842
+          ],
+          "strict_interior_binary32_points": 0
+        },
+        {
+          "edge_length_m": 3.9356430517613057,
+          "lattice_steps_xz": [
+            -3297,
+            -257842
+          ],
+          "strict_interior_binary32_points": 0
+        }
+      ],
+      "native_face_index": 19071,
+      "old_panel_overlap_m2": [
+        7.266677210182593e-06,
+        0.0
+      ],
+      "old_toe_overlap_m2": 0.0,
+      "physical_gradient_xy": [
+        -0.0009765625,
+        0.00040450674492518675
+      ],
+      "xyz": [
+        [
+          -374.2442932128906,
+          0.976479172706604,
+          140.2093048095703
+        ],
+        [
+          -374.2441711425781,
+          0.9764790534973145,
+          140.2093048095703
+        ],
+        [
+          -374.1436767578125,
+          0.9779723882675171,
+          144.14366149902344
+        ]
+      ]
+    },
+    {
+      "area_m2": 0.004185911035165191,
+      "edges": [
+        {
+          "edge_length_m": 3.9356430517613057,
+          "lattice_steps_xz": [
+            3297,
+            257842
+          ],
+          "strict_interior_binary32_points": 0
+        },
+        {
+          "edge_length_m": 0.002923999669222578,
+          "lattice_steps_xz": [
+            -68,
+            135
+          ],
+          "strict_interior_binary32_points": 0
+        },
+        {
+          "edge_length_m": 3.937649836278094,
+          "lattice_steps_xz": [
+            -3229,
+            -257977
+          ],
+          "strict_interior_binary32_points": 0
+        }
+      ],
+      "native_face_index": 19072,
+      "old_panel_overlap_m2": [
+        9.726158900491555e-07,
+        0.0
+      ],
+      "old_toe_overlap_m2": 0.0,
+      "physical_gradient_xy": [
+        -0.0008090616180538471,
+        0.0004002231107013096
+      ],
+      "xyz": [
+        [
+          -374.2442932128906,
+          0.976479172706604,
+          140.2093048095703
+        ],
+        [
+          -374.1436767578125,
+          0.9779723882675171,
+          144.14366149902344
+        ],
+        [
+          -374.145751953125,
+          0.9779748916625977,
+          144.14572143554688
+        ]
+      ]
+    }
+  ],
+  "scope": "Exact original physical face XZ lattice and guard footprint only; no geometry modified."
+}

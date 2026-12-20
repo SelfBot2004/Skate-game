@@ -1,0 +1,239 @@
+{
+  "scope": "single offline window; no production or native approval",
+  "unchanged_coupons": 8,
+  "source_faces": 46,
+  "replacement_triangles": 75,
+  "source_seam_crossing_triangles": 30,
+  "most_source_planes_crossed": 8,
+  "nominal_symdiff_m2": 0.0,
+  "f32_holes_m2": 4.897706464561829e-06,
+  "f32_excess_m2": 1.4385266711642767e-05,
+  "f32_cutter_overlap_m2": 4.828670261858292e-06,
+  "f32_pair_overlap_m2": 4.954339683443144e-07,
+  "f32_degenerate_triangles": 0,
+  "non_f32_turns": [
+    {
+      "xz": [
+        -87.78242034408349,
+        323.3728857443576
+      ],
+      "cross_m2": 1.5939273317450674e-06,
+      "to_cutter_m": 0.00030056558072954706,
+      "round_shift_m": 9.069791196832479e-06,
+      "rational_edge_witnesses": [
+        {
+          "edges": [
+            [
+              [
+                "old",
+                31753,
+                2
+              ]
+            ],
+            [
+              [
+                "old",
+                31755,
+                1
+              ]
+            ]
+          ],
+          "xz_fraction": [
+            "-169897776173/1935441920",
+            "625869438861/1935441920"
+          ],
+          "xz_dyadic": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "xz": [
+        -86.63965418225835,
+        323.20645218056376
+      ],
+      "cross_m2": 6.334036487894646e-08,
+      "to_cutter_m": 0.0005666187808661614,
+      "round_shift_m": 2.0338110451364897e-06,
+      "rational_edge_witnesses": [
+        {
+          "edges": [
+            [
+              [
+                "old",
+                31753,
+                2
+              ]
+            ],
+            [
+              [
+                "old",
+                31755,
+                2
+              ]
+            ]
+          ],
+          "xz_fraction": [
+            "-13710981528101/158252957696",
+            "51148377004005/158252957696"
+          ],
+          "xz_dyadic": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "xz": [
+        -86.63945255687493,
+        323.2064228156488
+      ],
+      "cross_m2": 5.559145321080431e-08,
+      "to_cutter_m": 0.000566662240570189,
+      "round_shift_m": 3.137535782943518e-06,
+      "rational_edge_witnesses": [
+        {
+          "edges": [
+            [
+              [
+                "old",
+                31753,
+                2
+              ]
+            ],
+            [
+              [
+                "old",
+                31756,
+                1
+              ]
+            ]
+          ],
+          "xz_fraction": [
+            "-503465701441/5811044352",
+            "1878166857833/5811044352"
+          ],
+          "xz_dyadic": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "xz": [
+        -86.82279616779883,
+        323.2336578435874
+      ],
+      "cross_m2": -7.978015589696699e-07,
+      "to_cutter_m": 7.0909839528846805e-15,
+      "round_shift_m": 1.565186830667407e-05,
+      "rational_edge_witnesses": [
+        {
+          "edges": [
+            [
+              [
+                "old",
+                31759,
+                2
+              ]
+            ],
+            [
+              [
+                "cut",
+                2,
+                1
+              ]
+            ]
+          ],
+          "xz_fraction": [
+            "-975775628789/11238703104",
+            "302727259477/936558592"
+          ],
+          "xz_dyadic": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "xz": [
+        -86.43132662365473,
+        323.17674572433395
+      ],
+      "cross_m2": -1.4564647985491983e-05,
+      "to_cutter_m": 7.901794841212307e-15,
+      "round_shift_m": 1.2147204607920687e-05,
+      "rational_edge_witnesses": [
+        {
+          "edges": [
+            [
+              [
+                "old",
+                31759,
+                2
+              ]
+            ],
+            [
+              [
+                "cut",
+                3,
+                1
+              ]
+            ]
+          ],
+          "xz_fraction": [
+            "-97727262113/1130692608",
+            "30451129789/94224384"
+          ],
+          "xz_dyadic": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "xz": [
+        -85.82972675605617,
+        323.0893119487849
+      ],
+      "cross_m2": -1.7895151775138007e-05,
+      "to_cutter_m": 2.514184511215712e-14,
+      "round_shift_m": 1.3009065527828378e-05,
+      "rational_edge_witnesses": [
+        {
+          "edges": [
+            [
+              [
+                "old",
+                31760,
+                0
+              ]
+            ],
+            [
+              [
+                "cut",
+                5,
+                1
+              ]
+            ]
+          ],
+          "xz_fraction": [
+            "-3456085024631/40266760192",
+            "85590525295/264912896"
+          ],
+          "xz_dyadic": [
+            false,
+            false
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "OFFLINE_REJECTED_IF_ANY_PROJECTED_DEFECT"
+}

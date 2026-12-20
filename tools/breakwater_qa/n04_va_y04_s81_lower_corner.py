@@ -13,7 +13,7 @@ from n04_va_y04_s81_relocated_rim import LIMIT, QA
 from n04_va_y04_mounted_cut_bound import area, polygon, union, xz
 
 
-def run(strict=False):
+def run(strict=False, bypass=False):
     capture=json.loads((QA/"n04-va-y04-s81-wider-source-native.json").read_text())
     assert not capture["failures"] and (capture["locked_gate_native_hits"],
            capture["original_held_panel_native_hits"])==(10,12)
@@ -29,10 +29,15 @@ def run(strict=False):
     p,q=tuple(lock["hard"]),tuple(lock["macro"])
     a,b=xz(front),xz(back)
     ldata=lock["segments"]
+    if bypass and not strict:
+        raise ValueError("the bypass requires the exact native hard pins")
     if strict:
         # A whole native hard-edge side uses only existing shared float32 vertices.
         p=(-79.7033920288086,220.650054931641)
         q=(-80.65,220.01)
+        if bypass:
+            p=(-79.6882247924805,220.900741577148)
+            q=(-80.65,220.21)
         ldata=list(segments([p,q],source))
         assert all(item["owner"] for item in ldata)
         assert geometry(ogr.wkbLineString,[p,q]).Intersection(cap).IsEmpty()
@@ -121,4 +126,6 @@ def run(strict=False):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--native-hard-pins",action="store_true")
-    print(json.dumps(run(p.parse_args().native_hard_pins),indent=2))
+    p.add_argument("--bypass-original-crack",action="store_true")
+    args=p.parse_args()
+    print(json.dumps(run(args.native_hard_pins,args.bypass_original_crack),indent=2))

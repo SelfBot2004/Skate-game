@@ -40,7 +40,8 @@ now restores the two remaining signatures without any projected overlap with the
 or the other seven coupons. All 13 positions and normals are exact in compact Godot.
 The whole-window remainder is not integrated: the offline nominal
 partition is exact, but packed float32 introduces gaps and cutter overlap.
-J08 stays held.
+J08 stays held. The [shared-owner screen](J08_SHARED_OWNER_XZ_LIMIT.md)
+identifies six exact boundary turns that cannot be packed with the cutter fixed.
 
 [W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
 2 m clear capped pavement. All 1,814 Godot checks passed,
@@ -72,7 +73,9 @@ The [full-width K3-18 approach screen](E05_PC18_APPROACH_BOUNDS.md) rejects
 70 of 71 negative-side chords on the existing shoulder. A 1.58 m envelope
 clears the external W3 keepouts in plan, but it overlaps two PC18 approach
 reservations. Design one coordinated held crossing surface rather than
-independent ramps through K3-07 and K3-08.
+independent ramps through K3-07 and K3-08. The [packed grade trial](E05_PC18_APPROACH_GRADE.md)
+holds to 5.024% over 22,120 candidate faces with 100 mm transitions;
+one common PC18 surface and mounted seam are still pending.
 
 [B03 compact native source seam](N05_B03_NATIVE_EDGE_KERNEL.md):
 12 actual source faces reproduce all 22 full-host ray signatures. Three
@@ -85,7 +88,8 @@ recovered any of the 11 exact protected centre signatures.
 restored at most one signature and changed nearby ones, so the exterior
 gate still rejects the cut. A [common-edge notch](N05_B03_COMMON_NOTCH_DUAL.md)
 adds no new projected gap or overlap, but restores none of the 11 exact
-native signatures. No apron installed.
+native signatures. The [exact packed-plane screen](N05_B03_PLANE_LATTICE.md)
+finds no local exact vertices at the two protected contacts. No apron installed.
 
 [N04 wider native source](N04_VA_Y04_S81_WIDER_CAPTURE.md):
 the read-only Godot capture passed all 247 checks, including the existing
@@ -113,7 +117,9 @@ and 22 closure hits unchanged. The full-band split still changes 226 protected
 signatures and is too close to L-N04-03. A local collar passes the plan
 keepout, but the [exact packed-edge proof](N04_VA_Y04_S81_LOWER_GAP_LATTICE.md)
 rules out bounding it by interpolating the original crack. The junction
-needs a different shared topology, not an installed fix.
+needs a different shared topology. An [opt-in bypass](N04_LOWER_BYPASS_COMPACT.md)
+now avoids the lower crack, clears the lamp and passes 2,269 standalone
+Godot checks. The full-map terrain tie remains pending.
 
 [W402 coordinated extension](W402_COORDINATED_JOIN_NATIVE_REPRODUCER.md):
 the held 2.25 m candidate passed 11,691 mounted checks. All 1,120 original
@@ -156,7 +162,9 @@ original hard footprint and repair outline. The [actual-emitted source screen](W
 isolates the original supporting surface: face 19073 has a projected exact cut,
 and the formerly missing point returns at its exact XYZ in compact Godot.
 Other native faces still fail exact coverage and the retessellated support normals
-are not bit-identical. No result unlocks the stock test.
+are not bit-identical. The [cap rail check](W402_CAP_RAIL_BOUND.md)
+locates the sleeve collision at the original south cap, and [seven coalescings](W402_EAST_COALESCED_PHYSICAL_SCREEN.md)
+still fail the exact tracked footprint. No result unlocks the stock test.
 The [shifted
 macro arm](w402-east-macro-arm.json) and [isolated six-panel guard](W402_EAST_GUARD_COMPACT.md)
 cleared their footprint guards; all 232 isolated capsule checks passed.

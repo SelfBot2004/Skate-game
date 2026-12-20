@@ -1,0 +1,72 @@
+{
+  "scope": "BOUNDED_ALGEBRAIC_LATTICE_NOT_NEW_FLOOR_OR_NATIVE_SIGNATURE",
+  "query_ulp_radius": [
+    128,
+    128
+  ],
+  "x_search_radius_ulps": 8192,
+  "axes_integer_scales": [
+    65536,
+    16777216,
+    262144
+  ],
+  "results": [
+    {
+      "label": "wide_ray",
+      "face": 4411,
+      "normal_integer": [
+        -23469564826,
+        -114599994849,
+        -1466882289
+      ],
+      "query_xz": [
+        -195.9911651611328,
+        -37.371925354003906
+      ],
+      "exact_nearby_count": 0,
+      "nearest_distance_m": null,
+      "nearest_xz": null,
+      "nearest_is_source_corner": false
+    },
+    {
+      "label": "narrow_ray",
+      "face": 4416,
+      "normal_integer": [
+        -11044887193,
+        -53929450710,
+        -690283470
+      ],
+      "query_xz": [
+        -195.02760314941406,
+        -36.39659118652344
+      ],
+      "exact_nearby_count": 0,
+      "nearest_distance_m": 0.3357960183571599,
+      "nearest_xz": [
+        -195.0,
+        -36.73125076293945
+      ],
+      "nearest_is_source_corner": true
+    },
+    {
+      "label": "notch_center",
+      "face": 4416,
+      "normal_integer": [
+        -11044887193,
+        -53929450710,
+        -690283470
+      ],
+      "query_xz": [
+        -195.0277099609375,
+        -36.39659118652344
+      ],
+      "exact_nearby_count": 0,
+      "nearest_distance_m": 0.33580481536467693,
+      "nearest_xz": [
+        -195.0,
+        -36.73125076293945
+      ],
+      "nearest_is_source_corner": true
+    }
+  ]
+}

@@ -4,7 +4,8 @@ func run() -> void:
 	var originals := read_document("n04-va-y04-s81-wider-source-native.json")
 	var source := read_document("n04-va-y04-s81-wider-lateral.json")
 	var witness := read_document("n04-va-y04-s81-strict-full-exact.json")
-	var low := segment_mesh(read_document("n04-va-y04-s81-lower-corner-native-pins.json"))
+	var low_name := "n04-va-y04-s81-lower-bypass.json" if OS.get_environment("N04_LOWER_BYPASS")=="1" else "n04-va-y04-s81-lower-corner-native-pins.json"
+	var low := segment_mesh(read_document(low_name))
 	var upper_data := read_document("n04-va-y04-s81-upper-corner.json")
 	var high := segment_mesh(upper_data)
 	for owner: String in originals.native_triangles:
