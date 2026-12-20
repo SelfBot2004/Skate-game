@@ -1,0 +1,12 @@
+{
+  "scope": "NATIVE_BUFFER_F32_PROJECTION_ONLY",
+  "exact_original_rings": 16,
+  "native_input_faces": 1616,
+  "protected_pavement_overlap_m2": 0.0,
+  "old_replacement_uncovered_m2": 0.0,
+  "max_f32_face_grade_ratio": 0.05112828579651986,
+  "minimum_guard_clearance_m": 3.8896266684334155,
+  "guards": 1128,
+  "on_land": true,
+  "strictly_passed_projection": true
+}
