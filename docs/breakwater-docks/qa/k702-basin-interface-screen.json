@@ -1,0 +1,70 @@
+{
+  "scope": "OFFLINE_PACKED_DECK_GRADE_AND_OWNER_SCREEN_NO_MOUNT_NO_CREDIT",
+  "survey_s_m": [
+    224.0,
+    227.61301329180446
+  ],
+  "survey_gap_m": 3.6130132918044637,
+  "emitted_xz": [
+    [
+      -252.36300659179688,
+      342.0
+    ],
+    [
+      -248.75,
+      342.0
+    ]
+  ],
+  "clear_m": 3.5,
+  "conservative_formation_m2": 14.4520263671875,
+  "native_basin_fade_quads": {
+    "285": 1.0,
+    "286": 1.0,
+    "287": 1.0,
+    "288": 1.0
+  },
+  "native_retained_basin_cut_overlap_m2": 0.0,
+  "native_basin_closest_cap_m": 0.1300048828125,
+  "right_nominal_cap_clearance_m": 0.1599999999999966,
+  "shoreline_buffer_m": 6.000000000000001,
+  "other_footprints_checked": 2987,
+  "nearest_other_allowance_guards": [
+    [
+      6.925633735113846,
+      "N03"
+    ],
+    [
+      18.010000000000048,
+      "L-N03-08"
+    ],
+    [
+      19.491885162508215,
+      "ENV-T53"
+    ],
+    [
+      19.58187531877373,
+      "R74:T53"
+    ],
+    [
+      19.58187531877373,
+      "native-plan-T53"
+    ],
+    [
+      22.122643484886755,
+      "PC25"
+    ]
+  ],
+  "deck_faces": 576,
+  "packed_deck_max_longitudinal_cross_combined_percent": [
+    2.299613968103798,
+    1.2001374551166966,
+    2.30235713477305
+  ],
+  "sampled_deck_edge_profile_delta_mm": [
+    -21.83908224105835,
+    20.160973072052002,
+    62.16102838516235
+  ],
+  "native_right_ring_kerbs_and_retained_macro_unverified": true,
+  "requires_common_opt_in_host_with_exact_panel_union": true
+}

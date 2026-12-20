@@ -1,0 +1,47 @@
+{
+  "all_back_pins_on_native_positive_cut_edge": true,
+  "coast_m": 12.167633056640625,
+  "cut_m2": 65.45859397816821,
+  "guard_count": 856,
+  "guard_pass": true,
+  "land_contains": true,
+  "literal_cut_pair_overlap_m2": 0.0,
+  "native_literal_band_cut_quads": 240,
+  "nearest_m": {
+    "ENV-T57": 9.760457255762296,
+    "K3-07": 0.5432281494140625,
+    "K3-20": 0.417633056640625,
+    "L-N02-13": 0.5563935992779608,
+    "NorthServiceN02S37800": 2.7492189364535293,
+    "R74-link:T57": 8.11154982303049,
+    "R74:T57": 9.850421274335366,
+    "W3-10": 6.0432281494140625
+  },
+  "packing_delta": {
+    "holes_m2": 0.0,
+    "outward_m2": 0.0
+  },
+  "parts_faces": {
+    "Carriageway": 144,
+    "InboardKerbBack": 38,
+    "LeftFeather": 24,
+    "LeftFootway": 24,
+    "LeftKerb": 48,
+    "RightFeather": 0,
+    "RightFootway": 0,
+    "RightKerb": 48,
+    "TieInCaps": 192
+  },
+  "positive_back_footing_area": 0.0,
+  "positive_back_pins": 21,
+  "seam_projected_exact": true,
+  "sha256": "5dfbbc391303f98d4095e50a0f894d431b48ec32a05bcffe2d4665311166c7d0",
+  "source_scope": "published terrain grid compact; not mounted original owner",
+  "stock_coarse_cut_quads": 20,
+  "stock_coarse_packing_delta": {
+    "holes_m2": 1.9137648826550446e-05,
+    "outward_m2": 5.104043767495403e-06
+  },
+  "surface_face_pair_overlap_m2": 0.0,
+  "unchanged_required_minimum_m": 0.4
+}

@@ -1,0 +1,210 @@
+{
+  "candidate_sha256": "7df0fee32f5841783e7a8e673926647211ec37c75e46bb3b7151372b6f42b79a",
+  "coordinates_with_compact_cut_differences_xz": [
+    [
+      -443.0,
+      88.3499984741211
+    ],
+    [
+      -443.0,
+      92.1999969482422
+    ],
+    [
+      -443.0,
+      94.0
+    ],
+    [
+      -441.0,
+      87.8000030517578
+    ],
+    [
+      -441.0,
+      88.3499984741211
+    ],
+    [
+      -441.0,
+      92.1999969482422
+    ],
+    [
+      -441.0,
+      94.0
+    ],
+    [
+      -440.799987792969,
+      87.8000030517578
+    ],
+    [
+      -440.799987792969,
+      88.3499984741211
+    ],
+    [
+      -440.799987792969,
+      92.1999969482422
+    ],
+    [
+      -440.799987792969,
+      94.0
+    ],
+    [
+      -437.200012207031,
+      92.1999969482422
+    ],
+    [
+      -437.200012207031,
+      94.0
+    ],
+    [
+      -436.600006103516,
+      85.0
+    ],
+    [
+      -436.600006103516,
+      92.1999969482422
+    ],
+    [
+      -436.600006103516,
+      94.0
+    ]
+  ],
+  "exact_same_source_control_points": 17,
+  "faces_before": 172,
+  "faces_cut": 183,
+  "original_as_deck_required_grade": {
+    "face_14359_xyz": [
+      -440.25,
+      1.0322999477386474,
+      95.0
+    ],
+    "from_original_hard_pin_xyz": [
+      -440.25,
+      1.10099995136261,
+      96.0
+    ],
+    "grade_pct": 6.870000362396267
+  },
+  "scope": "bounded rejection evidence only, no accepted join",
+  "shared_edge": {
+    "at_xz": [
+      -441.0,
+      96.5
+    ],
+    "full_host_matching_normal_delta": 3.576278686519914e-07,
+    "two_face_orders": [
+      {
+        "normal": [
+          0.00120007910300046,
+          0.999999284744263,
+          -0.00020027146092616
+        ],
+        "position": [
+          -441.0,
+          1.0334997177124,
+          96.5
+        ],
+        "source_face": 14950
+      },
+      {
+        "normal": [
+          0.00120007910300046,
+          0.999999284744263,
+          -0.000199913833057508
+        ],
+        "position": [
+          -441.0,
+          1.0334997177124,
+          96.5
+        ],
+        "source_face": 14951
+      }
+    ]
+  },
+  "source_sha256": "e1479d53035f91faa2693d5d178814be278a4e1c8e52269cb666eb8faab5da1b",
+  "touching_old_sources": {
+    "13631": {
+      "nominal_rim_pins": [
+        {
+          "nearest_binary32_height_delta_nm": -11.920928955078125,
+          "xz": [
+            -440.5,
+            90.0
+          ]
+        },
+        {
+          "nearest_binary32_height_delta_nm": -35.762786865234375,
+          "xz": [
+            -440.0,
+            88.5
+          ]
+        }
+      ],
+      "required_clear_deck_overlap_m2": 0.3125
+    },
+    "13632": {
+      "nominal_rim_pins": [
+        {
+          "nearest_binary32_height_delta_nm": -35.762786865234375,
+          "xz": [
+            -440.0,
+            88.5
+          ]
+        }
+      ],
+      "required_clear_deck_overlap_m2": 0.78125
+    },
+    "14358": {
+      "nominal_rim_pins": [
+        {
+          "nearest_binary32_height_delta_nm": -11.920928955078125,
+          "xz": [
+            -440.5,
+            90.0
+          ]
+        }
+      ],
+      "required_clear_deck_overlap_m2": 0.03125
+    },
+    "14359": {
+      "nominal_rim_pins": [
+        {
+          "nearest_binary32_height_delta_nm": 47.6837158203125,
+          "xz": [
+            -440.5,
+            91.5
+          ]
+        },
+        {
+          "nearest_binary32_height_delta_nm": -23.84185791015625,
+          "xz": [
+            -440.5,
+            95.0
+          ]
+        }
+      ],
+      "required_clear_deck_overlap_m2": 1.21875
+    },
+    "14360": {
+      "nominal_rim_pins": [
+        {
+          "nearest_binary32_height_delta_nm": -34.05979701450892,
+          "xz": [
+            -437.5,
+            91.5
+          ]
+        }
+      ],
+      "required_clear_deck_overlap_m2": 5.34375
+    },
+    "14364": {
+      "nominal_rim_pins": [
+        {
+          "nearest_binary32_height_delta_nm": 59.604644775390625,
+          "xz": [
+            -437.5,
+            95.0
+          ]
+        }
+      ],
+      "required_clear_deck_overlap_m2": 2.53125
+    }
+  }
+}

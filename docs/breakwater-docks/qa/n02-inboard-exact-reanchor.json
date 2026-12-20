@@ -1,0 +1,122 @@
+{
+  "anchors": [
+    {
+      "original_xz": [
+        59.99967956542969,
+        142.6678924560547
+      ],
+      "new_inboard_xz": [
+        60.0,
+        142.66786193847656
+      ],
+      "exact_true_y": "135390441243/8796093022208",
+      "packed_y": 0.01539211068302393,
+      "packed_is_exact_original_plane": false,
+      "native_edges": [
+        18517,
+        18518
+      ],
+      "all_edge_z_tested": 327681,
+      "exact_xyz_edge_triples": 146,
+      "exact_xyz_kerb_footprint_options": [],
+      "nearest_edge_triples": [
+        [
+          [
+            60.0,
+            0.01484999991953373,
+            142.75
+          ],
+          0.08189054566176987
+        ],
+        [
+          [
+            60.0,
+            0.016499999910593033,
+            142.5
+          ],
+          0.007372483099284688
+        ],
+        [
+          [
+            60.0,
+            0.014024999924004078,
+            142.875
+          ],
+          0.2065227965368684
+        ],
+        [
+          [
+            60.0,
+            0.013199999928474426,
+            143.0
+          ],
+          0.3311550474119669
+        ]
+      ]
+    },
+    {
+      "original_xz": [
+        62.52699279785156,
+        142.47329711914062
+      ],
+      "new_inboard_xz": [
+        62.52668762207031,
+        142.4733123779297
+      ],
+      "exact_true_y": "146684862993/8796093022208",
+      "packed_y": 0.01667613908648491,
+      "packed_is_exact_original_plane": false,
+      "native_edges": [
+        18518,
+        18519
+      ],
+      "all_edge_z_tested": 327681,
+      "exact_xyz_edge_triples": 146,
+      "exact_xyz_kerb_footprint_options": [],
+      "nearest_edge_triples": [
+        [
+          [
+            62.5,
+            0.016499999910593033,
+            142.5
+          ],
+          0.024548960064075934
+        ],
+        [
+          [
+            62.75,
+            0.018149999901652336,
+            142.25
+          ],
+          0.045499602502262586
+        ],
+        [
+          [
+            62.25,
+            0.01484999991953373,
+            142.75
+          ],
+          0.25460302213926683
+        ],
+        [
+          [
+            62.125,
+            0.014024999924004078,
+            142.875
+          ],
+          0.36963724288331395
+        ]
+      ]
+    }
+  ],
+  "delta": {
+    "subset_excess_m2": 0.0,
+    "released_m2": 3.5263365134596825e-06,
+    "new_cut_vs_skin_holes_m2": 0.0,
+    "new_cut_vs_skin_excess_m2": 0.0
+  },
+  "hard_carriageway_unchanged": true,
+  "other_parts_unchanged": true,
+  "literal_3d_weld_confirmed": false,
+  "guards_and_native_mount_unchanged": true
+}

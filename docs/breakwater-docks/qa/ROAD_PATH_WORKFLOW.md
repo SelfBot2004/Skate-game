@@ -13,6 +13,19 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Latest held integration checks
 
+- **K7-02 stock traverse:** [46.3 m both directions across both seams](K702_GUARDED_STOCK_TRAVERSE.md)
+  on the joined floor, without floor loss. Only the isolated test
+  temporarily disabled the inner panels, with two alternate stops proved
+  first; all originals were restored. The playable map was not changed.
+
+- **Next protected transitions:** the [K7-02 basin grade](K702_BASIN_INTERFACE_SCREEN.md)
+  passes the offline profile, but the two inherited N08 owners cannot be
+  merged. [B01's east tee](W6_P01_TEE_HOLD_PROBE.md) is blocked by FT02;
+  [J16's nontravel kerb](J16_P71D_KERB_STRIP_PROBE.md) needs a matching native
+  terrain cut. [N02's two kerb anchors](N02_INBOARD_EXACT_REANCHOR.md) and
+  [W404's exact exterior signatures](W404_COMPACT_STRICT_REPLAY.md) are
+  still held, with separate one-owner evidence. No additional route opened.
+
 - **W6-B01 gatehouse:** [3.00 m joins the two approach floors](W6_B01_PROTECTED_GAP_NATIVE.md)
   into 19.25 m of floor geometry with the closed door and all four
   original panels still in position. Only the enclosed infill is credited.
