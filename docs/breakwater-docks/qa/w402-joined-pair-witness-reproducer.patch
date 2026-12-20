@@ -1,0 +1,88 @@
+diff --git a/tests/w402_join_paired_witness.gd b/tests/w402_join_paired_witness.gd
+new file mode 100644
+index 0000000..cd0977d
+--- /dev/null
++++ b/tests/w402_join_paired_witness.gd
+@@ -0,0 +1,82 @@
++extends SceneTree
++const OLD := "res://examples/breakwater_r74/west_walk/WestFootwayQA.tscn"
++const TRIAL := "res://examples/breakwater_r74/west_walk/W402JoinClosedQA.tscn"
++var started:=Time.get_ticks_msec()
++
++func _initialize()->void:
++	run.call_deferred()
++
++func phase(label:String)->void:
++	print("W402_PAIR_PHASE ",label," +",Time.get_ticks_msec()-started,"ms")
++
++func witness(a:Vector3,b:Vector3)->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(a,b,1)
++	q.hit_back_faces=false
++	var hit:=root.world_3d.direct_space_state.intersect_ray(q)
++	if hit.is_empty(): return {}
++	var p:Vector3=hit.position
++	var n:Vector3=hit.normal
++	return {"collider":String(hit.collider.get_path()).get_slice("/",4)+"/"+String(hit.collider.get_parent().name)+"/"+String(hit.collider.name),
++		"shape":hit.shape,"face":hit.face_index,"point":[p.x,p.y,p.z],"normal":[n.x,n.y,n.z]}
++
++func capture(entry:String,label:String)->Dictionary:
++	phase(label+"_load")
++	var pack:PackedScene=load(entry)
++	if pack==null: return {}
++	var scene:Node3D=pack.instantiate()
++	scene.name="PairedW402Host"
++	phase(label+"_mount")
++	root.add_child(scene)
++	for i in 36: await physics_frame
++	phase(label+"_ready")
++	var t:=scene.get_node("R74Terrain")
++	var h:=scene.get_node("WestFootwayHolds")
++	var info:Dictionary=t.walk_rows.get("W402LowerFootway",{})
++	if info.is_empty() or not h.closed_ready or h.installed.size()!=8:
++		scene.queue_free()
++		return {}
++	var out:Dictionary={}
++	for i in 87:
++		var s:=10.+float(i)*.125
++		for u:float in [-1.49,-1.386,-1.323,-1.251,-1.249,-.99,-.5,0.,.5,.99,1.249,1.251,1.323,1.386,1.49]:
++			var p:Vector3=t.walk_point(info,s,u)
++			out["floor:%s:%s"%[s,u]]=witness(p+Vector3.UP*.052,p-Vector3.UP*.035)
++	for end:String in ["StartHold","EndHold"]:
++		var panel:Dictionary=h.installed["W402LowerFootway"+end]
++		var along:=Vector2(panel.axis.y,-panel.axis.x)
++		for q:float in [-.46,-.30,-.14,0.,.14,.30,.46]:
++			var xy:Vector2=panel.xz+panel.axis*(float(panel.width)*q)
++			var p:=Vector3(xy.x,panel.bottom+.60,xy.y)
++			for d:float in [-1.,1.]:
++				var v:=Vector3(along.x,0.,along.y)*(.33*d)
++				out["panel:%s:%s:%s"%[end,q,d]]=witness(p+v,p-v)
++	var file:=FileAccess.open(OS.get_environment("W402_WITNESS") + "_" + label + ".json",FileAccess.WRITE)
++	if file!=null: file.store_string(JSON.stringify(out))
++	phase(label+"_captured")
++	scene.queue_free()
++	for i in 4: await physics_frame
++	return out
++
++func run()->void:
++	var candidate:=await capture(TRIAL,"candidate")
++	var original:=await capture(OLD,"original")
++	var changed: Array=[]
++	var ordinal_only:=0
++	var changed_panels:=0
++	for key:String in original:
++		var a:Dictionary=original[key]
++		var b:Dictionary=candidate.get(key,{})
++		if a==b: continue
++		var ac:=a.duplicate()
++		var bc:=b.duplicate()
++		ac.erase("face")
++		bc.erase("face")
++		if ac==bc:
++			ordinal_only+=1
++			continue
++		if key.begins_with("panel"): changed_panels+=1
++		changed.append({"probe":key,"original":a,"candidate":b})
++	print("W402_PAIRED ",JSON.stringify({"candidate":candidate.size(),"original":original.size(),
++		"changed_semantic":changed.size(),"ordinal_only":ordinal_only,"changed_panel_semantic":changed_panels,
++		"first_mismatches":changed.slice(0,16)}))
++	quit(int(candidate.size()!=1333 or original.size()!=1333 or not changed.is_empty()))

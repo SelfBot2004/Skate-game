@@ -17,7 +17,10 @@ interval does not prove that no surface exists or a separate piece will fit.
 all 11 protected samples at s393 and all 90 original cap states now
 match exactly. All seven GIS gates passed. The join remains held:
 13 of 98 terrain witnesses still differ slightly on the original
-terrain owner. No missing floor, opened route or road credit.
+terrain owner. The [native source cut screen](J08_NATIVE_MACRO_SOURCE.md)
+pins all 13 to three partially clipped original faces, but float32
+rounding still leaves one collapsed triangle and overlap. No missing
+floor, opened route or road credit.
 
 [W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
 2 m clear capped pavement. All 1,814 Godot checks passed,
@@ -40,6 +43,8 @@ outer edge needs 1.20 m but reaches K3-07 after 0.745 m. All 11 offsets
 start within PC18, so even a staggered continuous surface needs coordinated
 ownership; the [shared-edge witness](E05_PC18_K307_SHARED_EDGE_WITNESS.md)
 sets a measured height target for a coordinated tie.
+A [local graded coupon](e05-pc18-k307-grade-coupon.json) peaks at 4.272%
+but takes 0.064 m² inside PC18, so it cannot install independently.
 
 [B03 compact native source seam](N05_B03_NATIVE_EDGE_KERNEL.md):
 12 actual source faces reproduce all 22 full-host ray signatures. Three
@@ -49,21 +54,22 @@ other cuts before spending time on a full mount. Neither rearranging the
 keeping [larger source-plane wedges](N05_B03_PROTECTED_WEDGE.md)
 recovered any of the 11 exact protected centre signatures.
 
-[N04 north-pocket screen](N04_VA_Y04_S81_NORTH_POCKET.md): all eight
-outlines keep the original hard footway but push excessive grade onto
-adjacent feather. The wider read-only source exporter is ready; the
-expanded native capture has not yet run. The [grade bounds](N04_VA_Y04_S81_BYPASS_BOUNDS.md)
-show both ends need longer transitions, not just a different mesh split.
-A [wider centre return](N04_VA_Y04_S81_LATERAL_CORRIDOR.md) peaks at 4.49%
-but needs exact hard-edge breaks, the existing support gap resolved,
-and validated returns at both ends.
+[N04 wider native source](N04_VA_Y04_S81_WIDER_CAPTURE.md):
+the read-only Godot capture passed all 247 checks, including the existing
+gate and barriers. The wider 2.8 m draft return peaks at 4.336% without any
+hard-footway overlap. [Both direct end ties](N04_VA_Y04_S81_END_WITNESS.md)
+still exceed 5.3%. The tiny source void now has an exact probe for the
+next candidate’s support test; no new geometry was mounted.
 
 [W402 coordinated extension](W402_COORDINATED_JOIN_NATIVE_REPRODUCER.md):
 the held 2.25 m candidate passed 11,691 mounted checks. All 1,120 original
 hard-face inputs and closure footprints were retained; the emitted OGR
-guard check also passed. The inside panel remains installed. Exact old
-native-hit pairing and a swept outside stop are still needed before any
-opening or metre credit.
+guard check also passed. The inside panel remains installed. The [paired replay](W402_PAIRED_NATIVE_SUPPORT.md)
+found 11 changes in the original floor signatures (seven at the s10 seam),
+with no lost support and all 28 panel hits exact. The temporary [outer
+panel](w402-outer-native.json) passed 30 combined outward and inward
+sweeps with both old panels in place. Preserve the original s9.75–10.00
+incoming faces and repeat both tests. No opening or credit.
 
 [E05 s31 terminal source](E05_PC18_TERMINAL_SOURCE.md): the old 1.25 m
 fade overlaps the new hard ribbon by 13.62 m². It has 308 separable

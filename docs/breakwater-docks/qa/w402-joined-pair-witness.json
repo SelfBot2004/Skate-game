@@ -1,0 +1,372 @@
+{
+  "candidate": 1333,
+  "changed_panel_semantic": 0,
+  "changed_semantic": 11,
+  "first_mismatches": [
+    {
+      "candidate": {
+        "collider": "W402LowerFootwaySouthKerb/W402LowerFootwaySouthKerb/Collision",
+        "face": 98,
+        "normal": [
+          -0.0120003223419189,
+          0.999927997589111,
+          0.000121496093925089
+        ],
+        "point": [
+          -374.427490234375,
+          1.0846254825592,
+          139.963806152344
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwaySouthKerb/W402LowerFootwaySouthKerb/Collision",
+        "face": 32,
+        "normal": [
+          -0.0122724901884794,
+          0.999866306781769,
+          -0.0108049875125289
+        ],
+        "point": [
+          -374.427490234375,
+          1.0846254825592,
+          139.963806152344
+        ],
+        "shape": 0
+      },
+      "probe": "floor:10.0:-1.323"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwaySouthKerb/W402LowerFootwaySouthKerb/Collision",
+        "face": 100,
+        "normal": [
+          -0.159787058830261,
+          0.987144231796265,
+          0.00379873905330896
+        ],
+        "point": [
+          -374.499481201172,
+          1.07791256904602,
+          139.965606689453
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwaySouthKerb/W402LowerFootwaySouthKerb/Collision",
+        "face": 34,
+        "normal": [
+          -0.160046964883804,
+          0.987085282802582,
+          -0.00690610939636827
+        ],
+        "point": [
+          -374.499481201172,
+          1.07791256904602,
+          139.965606689453
+        ],
+        "shape": 0
+      },
+      "probe": "floor:10.0:-1.251"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 64,
+        "normal": [
+          -0.0119998995214701,
+          0.999927997589111,
+          0.000121485558338463
+        ],
+        "point": [
+          -374.501495361328,
+          1.07773745059967,
+          139.96565246582
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 20,
+        "normal": [
+          -0.0122539158910513,
+          0.999874293804169,
+          -0.0100667057558894
+        ],
+        "point": [
+          -374.501495361328,
+          1.07773733139038,
+          139.96565246582
+        ],
+        "shape": 0
+      },
+      "probe": "floor:10.0:-1.249"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 64,
+        "normal": [
+          -0.0119998995214701,
+          0.999927997589111,
+          0.000121485558338463
+        ],
+        "point": [
+          -374.760406494141,
+          1.07462954521179,
+          139.972122192383
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 20,
+        "normal": [
+          -0.0122539158910513,
+          0.999874293804169,
+          -0.0100667057558894
+        ],
+        "point": [
+          -374.760406494141,
+          1.0746294260025,
+          139.972122192383
+        ],
+        "shape": 0
+      },
+      "probe": "floor:10.0:-0.99"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 64,
+        "normal": [
+          -0.0119998995214701,
+          0.999927997589111,
+          0.000121485558338463
+        ],
+        "point": [
+          -375.250244140625,
+          1.0687495470047,
+          139.984375
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 20,
+        "normal": [
+          -0.0122539158910513,
+          0.999874293804169,
+          -0.0100667057558894
+        ],
+        "point": [
+          -375.250244140625,
+          1.0687495470047,
+          139.984375
+        ],
+        "shape": 0
+      },
+      "probe": "floor:10.0:-0.5"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 66,
+        "normal": [
+          -0.0119998995214701,
+          0.999927997589111,
+          0.000121485558338463
+        ],
+        "point": [
+          -375.750091552734,
+          1.06274950504303,
+          139.996871948242
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 22,
+        "normal": [
+          -0.0122133800759912,
+          0.999889850616455,
+          -0.0084375599399209
+        ],
+        "point": [
+          -375.750091552734,
+          1.06274950504303,
+          139.996871948242
+        ],
+        "shape": 0
+      },
+      "probe": "floor:10.0:0.0"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwayNorthKerb/W402LowerFootwayNorthKerb/Collision",
+        "face": 98,
+        "normal": [
+          -0.0120003223419189,
+          0.999927997589111,
+          0.000121496093925089
+        ],
+        "point": [
+          -377.072692871094,
+          1.05287349224091,
+          140.029937744141
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwayNorthKerb/W402LowerFootwayNorthKerb/Collision",
+        "face": 32,
+        "normal": [
+          -0.0121866492554545,
+          0.999898731708527,
+          -0.00735257053747773
+        ],
+        "point": [
+          -377.072692871094,
+          1.05287349224091,
+          140.029937744141
+        ],
+        "shape": 0
+      },
+      "probe": "floor:10.0:1.323"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 74,
+        "normal": [
+          -0.0119999349117279,
+          0.999927997589111,
+          0.000123780802823603
+        ],
+        "point": [
+          -375.743835449219,
+          1.06279325485229,
+          140.246795654297
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 29,
+        "normal": [
+          -0.0119998408481479,
+          0.999927997589111,
+          0.000123780278954655
+        ],
+        "point": [
+          -375.743835449219,
+          1.06279325485229,
+          140.246795654297
+        ],
+        "shape": 0
+      },
+      "probe": "floor:10.25:0.0"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 145,
+        "normal": [
+          -0.0120049100369215,
+          0.999927937984467,
+          -7.90774938650429e-05
+        ],
+        "point": [
+          -375.643859863281,
+          1.06421327590942,
+          144.245544433594
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 102,
+        "normal": [
+          -0.0120049100369215,
+          0.999927937984467,
+          -7.90828707977198e-05
+        ],
+        "point": [
+          -375.643859863281,
+          1.06421327590942,
+          144.245544433594
+        ],
+        "shape": 0
+      },
+      "probe": "floor:14.25:0.0"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 181,
+        "normal": [
+          -0.0119999311864376,
+          0.999927997589111,
+          0.000120107659313362
+        ],
+        "point": [
+          -375.600128173828,
+          1.06467914581299,
+          145.994995117188
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 138,
+        "normal": [
+          -0.0120000271126628,
+          0.999927997589111,
+          0.000120106167742051
+        ],
+        "point": [
+          -375.600128173828,
+          1.06467914581299,
+          145.994995117188
+        ],
+        "shape": 0
+      },
+      "probe": "floor:16.0:0.0"
+    },
+    {
+      "candidate": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 230,
+        "normal": [
+          -0.0119999321177602,
+          0.999927997589111,
+          0.000120096461614594
+        ],
+        "point": [
+          -375.531402587891,
+          1.06517398357391,
+          148.744140625
+        ],
+        "shape": 0
+      },
+      "original": {
+        "collider": "W402LowerFootwayPavement/W402LowerFootwayPavement/Collision",
+        "face": 185,
+        "normal": [
+          -0.0120000271126628,
+          0.999927997589111,
+          0.000120100325148087
+        ],
+        "point": [
+          -375.531402587891,
+          1.06517398357391,
+          148.744140625
+        ],
+        "shape": 0
+      },
+      "probe": "floor:18.75:0.0"
+    }
+  ],
+  "ordinal_only": 1294,
+  "original": 1333
+}

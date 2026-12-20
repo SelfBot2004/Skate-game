@@ -1,0 +1,37 @@
+{
+  "checks": 30,
+  "failure_count": 0,
+  "failures": [],
+  "old_end_station_m": 20.53,
+  "old_start_station_m": 10.22,
+  "original_panels_never_removed": true,
+  "physical_xz": [
+    [
+      -374.293548583984,
+      137.839813232422
+    ],
+    [
+      -377.312591552734,
+      137.915283203125
+    ],
+    [
+      -377.308074951172,
+      138.09521484375
+    ],
+    [
+      -374.289031982422,
+      138.019744873047
+    ]
+  ],
+  "station_m": 7.97,
+  "gdAL_emitted_clearance_m": {
+    "exact_prior_road_cuts": 0.42516598105298115,
+    "BatchFormation:R401J23North": 0.42519138912277166,
+    "exact_prior_road_caps": 0.5689326695536678,
+    "R401": 1.254982925925104
+  },
+  "old_envelope_clearance_m": 0.9400002003214681,
+  "gdAL_guard_count": 1128,
+  "on_land": true,
+  "all_guards_clear": true
+}

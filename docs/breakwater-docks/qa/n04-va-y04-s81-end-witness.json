@@ -1,0 +1,84 @@
+{
+  "scope": "OFFLINE_END_LOCKS_REJECTED_SOURCE_VOID_TARGET_ONLY",
+  "credit_m": 0,
+  "captured_cap_overlap_m2": 0.0,
+  "locks": [
+    {
+      "end": "lower_z",
+      "z": 220.2,
+      "overgrade_m": 0.65097418820082,
+      "worst": 6.1267734888901,
+      "eligible": false
+    },
+    {
+      "end": "lower_z",
+      "z": 220.25,
+      "overgrade_m": 0.6498655505869806,
+      "worst": 6.126773488890102,
+      "eligible": false
+    },
+    {
+      "end": "lower_z",
+      "z": 220.3,
+      "overgrade_m": 0.6487569129731412,
+      "worst": 6.126773488890104,
+      "eligible": false
+    },
+    {
+      "end": "lower_z",
+      "z": 220.35,
+      "overgrade_m": 0.6476442364378556,
+      "worst": 6.314798688575357,
+      "eligible": false
+    },
+    {
+      "end": "upper_z",
+      "z": 223.0,
+      "overgrade_m": 0.2600511118873641,
+      "worst": 16.983735648400533,
+      "eligible": false
+    },
+    {
+      "end": "upper_z",
+      "z": 223.05,
+      "overgrade_m": 0.25706804840378084,
+      "worst": 16.98373564840054,
+      "eligible": false
+    },
+    {
+      "end": "upper_z",
+      "z": 223.1,
+      "overgrade_m": 0.2540849849201976,
+      "worst": 16.98373564840054,
+      "eligible": false
+    },
+    {
+      "end": "upper_z",
+      "z": 223.15,
+      "overgrade_m": 0.25110212344380045,
+      "worst": 17.022802713315137,
+      "eligible": false
+    }
+  ],
+  "voids": [
+    {
+      "xz": [
+        -79.99968719482422,
+        222.03297424316406
+      ],
+      "area_m2": 3.101815188671052e-06,
+      "extent": [
+        -80.0,
+        -79.9987411499023,
+        222.03054867098945,
+        222.03547668457
+      ],
+      "predicted_surface_height_m": 0.2372991850960231,
+      "draft_owner_index": 67,
+      "old_owner_count": 0,
+      "draft_owner_count": 1,
+      "clearance_to_hard_m": 0.3792192922059019,
+      "clearance_to_cap_m": 1.8624952910852763
+    }
+  ]
+}

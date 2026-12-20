@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+W402_OUTER_PHASE load +23ms
+W402_OUTER_PHASE mount +14771ms
+W402_HARD_WITNESS {"NorthKerb":{"coord_bytes_equal":true,"faces":336.0,"vertex_bytes_equal":true},"NorthTie":{"coord_bytes_equal":true,"faces":112.0,"vertex_bytes_equal":true},"Pavement":{"coord_bytes_equal":true,"faces":224.0,"vertex_bytes_equal":true},"SouthKerb":{"coord_bytes_equal":true,"faces":336.0,"vertex_bytes_equal":true},"SouthTie":{"coord_bytes_equal":true,"faces":112.0,"vertex_bytes_equal":true}}
+W402_OUTER_PHASE ready +201457ms
+W402_OUTER {"checks":30,"failure_count":0,"failures":[],"old_end_station_m":20.53,"old_start_station_m":10.22,"original_panels_never_removed":true,"physical_xz":[[-374.293548583984,137.839813232422],[-377.312591552734,137.915283203125],[-377.308074951172,138.09521484375],[-374.289031982422,138.019744873047]],"station_m":7.97}

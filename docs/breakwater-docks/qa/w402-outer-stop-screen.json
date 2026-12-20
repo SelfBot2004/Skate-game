@@ -1,0 +1,89 @@
+{
+  "scope": "PLAN_ONLY_NO_OUTSIDE_STOP_OR_ROUTE",
+  "width_m": 3.02,
+  "depth_m": 0.18,
+  "preferred_station_m": 7.97,
+  "guards": 1128,
+  "alternatives": [
+    {
+      "station_m": 7.87,
+      "centre_xz": [
+        -375.8033114555692,
+        137.86754177723193
+      ],
+      "guard_clearance_m": {
+        "exact_prior_road_cuts": 0.4138399793729882,
+        "BatchFormation:R401J23North": 0.4138419086318788,
+        "exact_prior_road_caps": 0.4900779262567487,
+        "R401": 1.243643413702912
+      },
+      "original_lower_envelope_clearance_m": 1.0400008967993606,
+      "on_land": true,
+      "passes_plan": true
+    },
+    {
+      "station_m": 7.97,
+      "centre_xz": [
+        -375.80081223645317,
+        137.96751054187274
+      ],
+      "guard_clearance_m": {
+        "exact_prior_road_cuts": 0.4251670869504534,
+        "BatchFormation:R401J23North": 0.425192493487632,
+        "exact_prior_road_caps": 0.5689285383534954,
+        "R401": 1.2549840309436582
+      },
+      "original_lower_envelope_clearance_m": 0.9400008967993664,
+      "on_land": true,
+      "passes_plan": true
+    },
+    {
+      "station_m": 8.12,
+      "centre_xz": [
+        -375.79706340777915,
+        138.11746368883396
+      ],
+      "guard_clearance_m": {
+        "exact_prior_road_cuts": 0.4421834214539443,
+        "BatchFormation:R401J23North": 0.44221855329355264,
+        "exact_prior_road_caps": 0.6974486674132573,
+        "R401": 1.2719949568048923
+      },
+      "original_lower_envelope_clearance_m": 0.7900008967993614,
+      "on_land": true,
+      "passes_plan": true
+    },
+    {
+      "station_m": 8.22,
+      "centre_xz": [
+        -375.7945641886631,
+        138.21743245347477
+      ],
+      "guard_clearance_m": {
+        "exact_prior_road_cuts": 0.4535439962899036,
+        "BatchFormation:R401J23North": 0.4535693408180241,
+        "exact_prior_road_caps": 0.7873613856581069,
+        "R401": 1.2833355740456385
+      },
+      "original_lower_envelope_clearance_m": 0.6900008967993669,
+      "on_land": true,
+      "passes_plan": true
+    },
+    {
+      "station_m": 8.37,
+      "centre_xz": [
+        -375.7908153599891,
+        138.367385600436
+      ],
+      "guard_clearance_m": {
+        "exact_prior_road_cuts": 0.47058485854395704,
+        "BatchFormation:R401J23North": 0.4705955734465701,
+        "exact_prior_road_caps": 0.9261171165403114,
+        "R401": 1.300346499906872
+      },
+      "original_lower_envelope_clearance_m": 0.540000896799362,
+      "on_land": true,
+      "passes_plan": true
+    }
+  ]
+}

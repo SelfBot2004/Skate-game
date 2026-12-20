@@ -1,0 +1,37 @@
+{
+  "area_left_after_protecting_pc18_m2": 0.15422813281137637,
+  "footprint_m2": 0.2182244455280582,
+  "missing": "approved PC18 branch release or exact matched held original support faces and boundary heights at both sides of the hold; native K3-07 approach, edge crossfall and one-owner joins are not established",
+  "overlap_m2": {
+    "K3-07": 1.7763568394002505e-15,
+    "PC18:1": 0.0639963127166831
+  },
+  "scope": "source-derived off-host road-side planar coupon only; neither preserves PC18 nor defines a path-side mesh",
+  "status": "REJECTED_PC18_FOOTPRINT_DO_NOT_MOUNT",
+  "triangle_gradient_pct": [
+    4.271990312772756,
+    4.272004477128599
+  ],
+  "vertex_xyz_m": [
+    [
+      -58.5779991149902,
+      0.573884963989258,
+      85.5400009155273
+    ],
+    [
+      -57.833132283924435,
+      0.5440902907450859,
+      85.53999333835009
+    ],
+    [
+      -57.38312018132783,
+      0.5227148128416463,
+      85.7649993896484
+    ],
+    [
+      -58.5779991149902,
+      0.570509970188141,
+      85.7649993896484
+    ]
+  ]
+}
