@@ -1,3 +1,11 @@
+# R8 continuation entry
+
+> **Current R8 authority (2026-12-20):** Start at [PROJECT_INDEX.md](PROJECT_INDEX.md) and [R8 implementation plan](docs/breakwater-docks/R8/IMPLEMENTATION_PLAN.md). Use `breakwater-road-handoff` as construction baseline, not `development`. Keep R7.4 geometry, all holds and prior tests. Material below is retained for historical requirements and commands; where branch selection, sequencing, map priority or progress conflict, R8 governs. No new runtime approval.
+
+Snapshot: 2,199.921 m road preview; 1,633.086 m outstanding (663.157 m within registered holds); 1,350.272557 m standalone path evidence; 8/25 junctions with closed-preview evidence in workflow ledger; all ordinary access held. 40/315 asset types native or visual preview, 273 unmapped. Live workflow ledger prevails over historical figures below. Preserve existing fixture instructions. No runtime scene changed.
+
+---
+
 # Breakwater Docks road handoff
 
 This branch contains the complete recovered Checkpoint 22 source and subsequent closed road infills. It is a continuation point for development, not a release. The separate `development` branch has two newer isolated hero-ramp prototypes; they are not part of this recovered test baseline.

@@ -1,3 +1,5 @@
+> R8 is the current execution layer: [plan](../R8/IMPLEMENTATION_PLAN.md), [source index](../R8/SOURCE_INDEX.md), [tracker](../R8/CONSTRUCTION_TRACKER.json). R7.1–R7.4 design coordinates and holds unchanged. Old HTML remains R7.1; apply overlays explicitly.
+
 # Breakwater Docks R7.1 — Coda construction handover
 
 R7.1 supersedes R7 as the planning baseline. Use the revised coordinate plan and its `current_registers`, R7.1 terrain, parking and audit. The HTML embeds the same coordinate data. Prior engineering and architecture documents are supporting context only: where layouts differ, R7.1 controls. No Godot runtime scene has been changed.

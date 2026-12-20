@@ -1,3 +1,16 @@
+# Required R8 execution rules
+
+> **Current R8 authority (2026-12-20):** Start at [PROJECT_INDEX.md](PROJECT_INDEX.md) and [R8 implementation plan](docs/breakwater-docks/R8/IMPLEMENTATION_PLAN.md). Use `breakwater-road-handoff` as construction baseline, not `development`. Keep R7.4 geometry, all holds and prior tests. Material below is retained for historical requirements and commands; where branch selection, sequencing, map priority or progress conflict, R8 governs. No new runtime approval.
+
+1. Read R8 plan, source index, tracker and branch integration before editing; recheck actual HEAD. Never blindly merge development.
+2. Use R7.1 → R7.2 → R7.3 → R7.4 overlay order. Preserve all stunt reservations, functional buildings and holds. R8 is execution only.
+3. Reuse existing assets and fixtures; one terrain collision owner. Native and stock tests are separate. Do not lower thresholds, open held features or call preview finished.
+4. Read setup locks, verify licenses, avoid paid tools, public releases and user-device installation without permission. Preserve 30% QA reserve and incremental commits; record failures and next actions.
+
+---
+
+## Historical agent requirements (R8 supersedes conflicting instructions)
+
 # Required execution order and usage reserve
 Read [EXTREME_HANDOFF.md](EXTREME_HANDOFF.md) FIRST. It supersedes older sequencing where they conflict. Protect 30% of the starting session budget for QA, commits, asset/APK uploads and handover. Commit/push incrementally. Do not redo committed QoL work except for actual defects. Inspect the current development HEAD, and verify rather than assume existing features work.
 

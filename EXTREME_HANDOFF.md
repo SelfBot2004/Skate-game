@@ -1,3 +1,11 @@
+# Codex execution handoff — R8
+
+> **Current R8 authority (2026-12-20):** Start at [PROJECT_INDEX.md](PROJECT_INDEX.md) and [R8 implementation plan](docs/breakwater-docks/R8/IMPLEMENTATION_PLAN.md). Use `breakwater-road-handoff` as construction baseline, not `development`. Keep R7.4 geometry, all holds and prior tests. Material below is retained for historical requirements and commands; where branch selection, sequencing, map priority or progress conflict, R8 governs. No new runtime approval.
+
+Record HEAD and baseline; inspect native and stock evidence; review development-only hero/research changes selectively; execute P0–P8 by dependencies. Independent civil, physics, building, stunt, art and QA workstreams only if supported. Reserve 30% for QA/commits/artifacts, no threshold waivers, no main merge. The historical phase allocations below are superseded; retain applicable test and private artifact rules.
+
+---
+
 # Astra 6.3 Extreme — priority queue and usage budget
 2026-12-15 | SkateLab | development branch only
 Read DEVELOPMENT_PLAN.md for product requirements; this document controls execution order, scope and usage. Do not redo the inexpensive features just committed unless a reproducible defect warrants it.

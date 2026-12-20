@@ -1,3 +1,5 @@
+> R8 execution: [current authority](../docs/breakwater-docks/R8/IMPLEMENTATION_PLAN.md). At the planning baseline a01dcdbd21611848efaf65afa91d10b2962d7b04, road handoff had 198 unique commits vs 19 development-only and 2,199.921 m closed road preview. Recheck actual HEAD and live ledger. Earlier figures below are historical. Follow TOOLCHAIN_SETUP_RESULTS.md and locks before new downloads; cache availability is host-specific.
+
 # Breakwater R7.4 toolchain priority override
 Applies to the newer dockyard production world. Audit found breakwater-road-handoff 84 commits ahead and 18 behind development at inspection; recheck HEAD. Preserve both branches, integrate selectively on a test branch. Private APK v0.4.1 is older, not construction baseline.
 Existing road ledger: 2195.171 m tested closed-preview geometry of 3833.007 m, not one playable network. 25 junctions and 52 crossings held; stock rider contact failures remain. Existing 315-type asset register and conversion tools take precedence over generic acquisition quotas.

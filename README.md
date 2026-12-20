@@ -1,3 +1,14 @@
+# SkateLab — Breakwater Docks development
+
+> **Current R8 authority (2026-12-20):** Start at [PROJECT_INDEX.md](PROJECT_INDEX.md) and [R8 implementation plan](docs/breakwater-docks/R8/IMPLEMENTATION_PLAN.md). Use `breakwater-road-handoff` as construction baseline, not `development`. Keep R7.4 geometry, all holds and prior tests. Material below is retained for historical requirements and commands; where branch selection, sequencing, map priority or progress conflict, R8 governs. No new runtime approval.
+
+## Current recorded state
+R7.4 is the production design, with R8 coordinating implementation. Native closed previews cover 2,199.921 of 3,833.007 m surveyed road and 1,350.272557 m standalone path evidence. Separate fixtures, not a connected playable map. All junctions/crossings remain held for ordinary access. 27 functional buildings, 87 architectural ground reservations, eight hero groups and 315 asset types. No new APK or phone performance claim.
+
+[Construction handoff](BREAKWATER_HANDOFF.md) contains real fixture commands. The older lab below is a regression baseline, not the current map status.
+
+---
+
 # SkateLab — physics laboratory 0.1
 
 Original Godot 4 landscape 3D prototype for Galaxy A15 5G. Development branch: development. Import project.godot and run the main scene. No add-ons, network dependencies or external assets.

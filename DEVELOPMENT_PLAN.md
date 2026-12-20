@@ -1,3 +1,12 @@
+# SkateLab — current development plan (R8)
+
+> **Current R8 authority (2026-12-20):** Start at [PROJECT_INDEX.md](PROJECT_INDEX.md) and [R8 implementation plan](docs/breakwater-docks/R8/IMPLEMENTATION_PLAN.md). Use `breakwater-road-handoff` as construction baseline, not `development`. Keep R7.4 geometry, all holds and prior tests. Material below is retained for historical requirements and commands; where branch selection, sequencing, map priority or progress conflict, R8 governs. No new runtime approval.
+
+## Current scope
+Breakwater Docks is the principal production map. The five-lane lab and other venues remain test or later optional environments, not replacements for the dockyard. Nine construction/release gates, branch reconciliation, building access, integrated architecture, assets, Android targets and QA are defined in R8. The older physics, controls, customisation, rendering and offline requirements remain applicable unless explicitly superseded.
+
+---
+
 # SkateLab — Astra 6.3 Extreme development specification
 Updated 2026-12-15. User-directed design plus proposed implementation defaults. This is a plan, not a claim of completed features. Work on development only; preserve existing source and rollback points.
 

@@ -1,3 +1,5 @@
+> R8: [asset reconciliation](../R8/ASSET_RECONCILIATION.md) and [tracker](../R8/CONSTRUCTION_TRACKER.json). Live evidence ledger remains authoritative; unmapped does not mean absent. No additional coverage promoted by planning.
+
 # Breakwater Docks: full planned asset checklist
 
 The [machine-readable coverage ledger](asset-plan-coverage.json) keeps all
