@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/custom_rail/rail.gd" id="1"]
+
+[node name="CustomRail" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "Y41_VISUAL_ONLY_RAIL_FRONT_CANOPY_Y42_AND_CLOSURES_UNCHANGED"

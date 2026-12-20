@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/y04_closed/Y04ClosedWorkshop.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/y04_service_stock/Workshops.tscn" id="2"]
+
+[node name="Y04WorkshopServiceStockQA" instance=ExtResource("1")]
+
+[node name="Workshops" parent="." instance=ExtResource("2")]

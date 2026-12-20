@@ -1,0 +1,223 @@
+{
+  "status": "QA_ONLY_FREIGHT_EQUIPMENT_NO_ROUTE_OPENING",
+  "required_yards": {
+    "Y02": [
+      -221,
+      87,
+      -158,
+      123
+    ]
+  },
+  "kept_unoccupied": {
+    "Y02": [
+      [
+        -212.9,
+        87,
+        -166,
+        123
+      ],
+      [
+        -221,
+        118.1,
+        -212.9,
+        123
+      ],
+      [
+        -166,
+        110,
+        -158,
+        123
+      ],
+      [
+        -165,
+        97.35,
+        -161.5,
+        106.65
+      ]
+    ]
+  },
+  "types": {
+    "reefer": {
+      "asset": "res://art/bd04/freight/reefer-container-plug-rack.glb",
+      "register": "A160",
+      "size_xyz": [
+        1.84,
+        8.85,
+        7.53
+      ],
+      "origin_correction": [
+        -0.154,
+        -0.008,
+        -0.595
+      ],
+      "stack_pitch": 0.0
+    },
+    "lashing": {
+      "asset": "res://art/bd04/freight/spare_lashing/container-lashing-bar-rack-lod2.glb",
+      "register": "A163",
+      "size_xyz": [
+        1.29,
+        3.67,
+        0.89
+      ],
+      "origin_correction": [
+        0,
+        0,
+        0
+      ],
+      "stack_pitch": 0.0
+    },
+    "twistlock": {
+      "asset": "res://art/bd04/freight/rail_twistlock/container-twistlock-bin-lod2.glb",
+      "register": "A162",
+      "size_xyz": [
+        1.31,
+        0.78,
+        1.11
+      ],
+      "origin_correction": [
+        0,
+        0,
+        0
+      ],
+      "stack_pitch": 0.0
+    },
+    "pallet": {
+      "asset": "res://art/bd04/freight/despatch/wooden-pallet.glb",
+      "register": "A150",
+      "size_xyz": [
+        1.21,
+        0.152,
+        0.81
+      ],
+      "origin_correction": [
+        0,
+        -0.0025,
+        0
+      ],
+      "stack_pitch": 0.15147
+    }
+  },
+  "placements": [
+    {
+      "id": "Y02EastReeferStand",
+      "host": "Y02",
+      "type": "reefer",
+      "xz": [
+        -159.7,
+        92.2
+      ],
+      "yaw_deg": 0,
+      "count": 1,
+      "purpose": "Unpowered refrigerated-box plug storage stand"
+    },
+    {
+      "id": "Y02EastLashingA",
+      "host": "Y02",
+      "type": "lashing",
+      "xz": [
+        -159.7,
+        97.2
+      ],
+      "yaw_deg": 90,
+      "count": 1,
+      "purpose": "Return rack for outbound locking bars"
+    },
+    {
+      "id": "Y02EastTwistlockA",
+      "host": "Y02",
+      "type": "twistlock",
+      "xz": [
+        -159.65,
+        103.1
+      ],
+      "yaw_deg": -7,
+      "count": 1,
+      "purpose": "Outbound twistlocks awaiting inspection"
+    },
+    {
+      "id": "Y02EastTwistlockB",
+      "host": "Y02",
+      "type": "twistlock",
+      "xz": [
+        -159.7,
+        105.35
+      ],
+      "yaw_deg": 8,
+      "count": 1,
+      "purpose": "Separate bin of inspected twistlocks"
+    },
+    {
+      "id": "Y02EastEmptyPalletA",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -159.7,
+        107.5
+      ],
+      "yaw_deg": -5,
+      "count": 3,
+      "purpose": "Empty pallet bank near equipment return"
+    },
+    {
+      "id": "Y02EastEmptyPalletB",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -159.7,
+        109.1
+      ],
+      "yaw_deg": 5,
+      "count": 2,
+      "purpose": "Short secondary empty pallet stack"
+    },
+    {
+      "id": "Y02LashingReturn",
+      "host": "Y02",
+      "type": "lashing",
+      "xz": [
+        -163.1,
+        89.35
+      ],
+      "yaw_deg": 90,
+      "count": 1,
+      "purpose": "Inbound lashing bar returns at outer strip"
+    },
+    {
+      "id": "Y02TwistlockReturn",
+      "host": "Y02",
+      "type": "twistlock",
+      "xz": [
+        -163.05,
+        91.75
+      ],
+      "yaw_deg": 4,
+      "count": 1,
+      "purpose": "Inbound twistlock return bin"
+    },
+    {
+      "id": "Y02EmptyPalletA",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -163.15,
+        93.9
+      ],
+      "yaw_deg": -5,
+      "count": 2,
+      "purpose": "Empty pallet stack before rack"
+    },
+    {
+      "id": "Y02EmptyPalletB",
+      "host": "Y02",
+      "type": "pallet",
+      "xz": [
+        -163.15,
+        95.5
+      ],
+      "yaw_deg": 3,
+      "count": 3,
+      "purpose": "Secondary empty pallet stack before rack"
+    }
+  ]
+}

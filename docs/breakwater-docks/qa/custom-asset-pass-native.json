@@ -1,0 +1,34 @@
+{
+  "fixed_fps": 60,
+  "godot": "4.8.stable.official.6b1d9928d",
+  "result": {
+    "assertions": 13180,
+    "failure_count": 0,
+    "failures": [],
+    "lanes": {
+      "CustomFreight": {
+        "active_collision_shapes": 0,
+        "visible_mesh_instances": 17
+      },
+      "CustomQuay": {
+        "active_collision_shapes": 0,
+        "visible_mesh_instances": 16
+      },
+      "CustomRail": {
+        "active_collision_shapes": 0,
+        "visible_mesh_instances": 6
+      },
+      "CustomUtilities": {
+        "active_collision_shapes": 18,
+        "visible_mesh_instances": 26
+      }
+    },
+    "max_floor_drift_mm": 0.0,
+    "new_collision_shapes": 18,
+    "reserved_access_probe_columns": 747,
+    "retained_collision_shapes": 898,
+    "road_probe_columns": 11525
+  },
+  "scope": "fresh isolated district preview, not the game or device",
+  "source_baseline": "c6d4e22e939393e12c2bd1cd438270b507afbeb2"
+}

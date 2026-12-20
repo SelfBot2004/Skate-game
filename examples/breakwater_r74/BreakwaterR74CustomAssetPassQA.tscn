@@ -1,0 +1,18 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74PremadePass4QA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/custom_freight/CustomFreightDressing.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/custom_rail/Rail.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/custom_utilities/Utilities.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/quay_utility_detail/QuayUtilityDetail.tscn" id="5"]
+
+[node name="BreakwaterR74CustomAssetPassQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_CUSTOM_ASSET_PASS_EXISTING_ROUTE_HOLDS_UNCHANGED"
+
+[node name="CustomFreight" parent="." instance=ExtResource("2")]
+
+[node name="CustomRail" parent="." instance=ExtResource("3")]
+
+[node name="CustomUtilities" parent="." instance=ExtResource("4")]
+
+[node name="CustomQuay" parent="." instance=ExtResource("5")]

@@ -1,0 +1,141 @@
+{
+  "native": {
+    "caps": 2,
+    "checks": 875,
+    "errors": [],
+    "failures": 0,
+    "last": [],
+    "models": [
+      {
+        "bounds": [
+          -285.105072021484,
+          -22.6466999053955,
+          -282.464569091797,
+          -21.6248836517334
+        ],
+        "centre_xz": [
+          -283.784820556641,
+          -22.1357917785645
+        ],
+        "foundation_grade_mm": 1.1746883392334,
+        "id": "CampusWestPauseSeat",
+        "offset_m": 9.35,
+        "station_m": 52.5,
+        "type": "seat"
+      },
+      {
+        "bounds": [
+          -278.736511230469,
+          -23.6113014221191,
+          -278.002502441406,
+          -23.1676864624023
+        ],
+        "centre_xz": [
+          -278.369506835938,
+          -23.3894939422607
+        ],
+        "foundation_grade_mm": 0.245332717895508,
+        "id": "CampusVergeLamp",
+        "offset_m": 8.55,
+        "station_m": 58.0,
+        "type": "lamp"
+      },
+      {
+        "bounds": [
+          -273.64453125,
+          -23.6011981964111,
+          -271.003967285156,
+          -22.5792293548584
+        ],
+        "centre_xz": [
+          -272.324249267578,
+          -23.0902137756348
+        ],
+        "foundation_grade_mm": 1.58190727233887,
+        "id": "CampusEastPauseSeat",
+        "offset_m": 9.35,
+        "station_m": 64.0,
+        "type": "seat"
+      },
+      {
+        "bounds": [
+          -269.887390136719,
+          -23.7217063903809,
+          -269.026763916016,
+          -22.9558563232422
+        ],
+        "centre_xz": [
+          -269.465423583984,
+          -23.3380165100098
+        ],
+        "foundation_grade_mm": 0.468254089355469,
+        "id": "CampusEastPauseBin",
+        "offset_m": 9.35,
+        "station_m": 66.8,
+        "type": "bin"
+      }
+    ],
+    "pavement_columns": 205,
+    "retained_collision_shapes": 652,
+    "route": "N05",
+    "status": "installed"
+  },
+  "reserved_shapes": 781,
+  "worst_separation_within_group_m": 1.116577,
+  "geometry_policy": "Conservative whole model AABBs projected to XZ against actual native cut and cap polygons.",
+  "layout": [
+    {
+      "id": "CampusWestPauseSeat",
+      "pavement_clearance_m": 3.371287,
+      "caps_clearance_m": 4.629419,
+      "nearest_m": {
+        "CampusOuterInspectionCover": 1.745518,
+        "CampusPedestrianLitterBin": 2.334339,
+        "K3-01": 2.860203,
+        "native_road": 3.371287,
+        "native_caps": 4.629419
+      },
+      "passes": true
+    },
+    {
+      "id": "CampusVergeLamp",
+      "pavement_clearance_m": 2.938503,
+      "caps_clearance_m": 10.074927,
+      "nearest_m": {
+        "CampusOuterVergeChannel": 2.004471,
+        "CampusPedestrianLitterBin": 2.229493,
+        "native_road": 2.938503,
+        "CampusOuterInspectionCover": 5.506401,
+        "K3-01": 8.454382
+      },
+      "passes": true
+    },
+    {
+      "id": "CampusEastPauseSeat",
+      "pavement_clearance_m": 3.371167,
+      "caps_clearance_m": 5.225534,
+      "nearest_m": {
+        "CampusOuterVergeChannel": 1.615345,
+        "native_road": 3.371167,
+        "native_caps": 5.225534,
+        "W6-B02": 6.48345,
+        "CampusPedestrianLitterBin": 7.120857
+      },
+      "passes": true
+    },
+    {
+      "id": "CampusEastPauseBin",
+      "pavement_clearance_m": 3.569771,
+      "caps_clearance_m": 4.045727,
+      "nearest_m": {
+        "native_road": 3.569771,
+        "native_caps": 4.045727,
+        "CampusOuterVergeChannel": 4.779936,
+        "W6-B02": 5.351672,
+        "J12": 6.94659
+      },
+      "passes": true
+    }
+  ],
+  "passes": true
+}

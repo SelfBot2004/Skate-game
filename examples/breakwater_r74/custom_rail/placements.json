@@ -1,0 +1,25 @@
+{
+  "host": "Y41",
+  "types": {
+    "lashing": {
+      "asset": "res://art/bd04/freight/spare_lashing/container-lashing-bar-rack-lod2.glb",
+      "size_xyz": [1.29, 3.67, 0.89]
+    },
+    "bin": {
+      "asset": "res://art/bd04/freight/rail_twistlock/container-twistlock-bin-lod2.glb",
+      "size_xyz": [1.31, 0.78, 1.11]
+    },
+    "cart": {
+      "asset": "res://art/bd04/premade_shared/industrial-storage-cart-lod.glb",
+      "size_xyz": [1.59, 1.39, 1.09]
+    }
+  },
+  "placements": [
+    {"id": "NorthLashingRack", "type": "lashing", "xz": [-468, 9.5], "yaw_deg": 0, "purpose": "North intake spare-bar point"},
+    {"id": "NorthLockReturns", "type": "bin", "xz": [-468, 17.55], "yaw_deg": 180, "purpose": "Reusable container-lock return"},
+    {"id": "CanopyApproachLashingRack", "type": "lashing", "xz": [-468, 25.5], "yaw_deg": 0, "purpose": "Pre-canopy lashing equipment station"},
+    {"id": "SouthApronServiceCart", "type": "cart", "xz": [-468, 38], "yaw_deg": 180, "purpose": "Withdrawn repair trolley beyond canopy"},
+    {"id": "SouthLockReturns", "type": "bin", "xz": [-468, 54.3], "yaw_deg": 0, "purpose": "Southern consignment lock return"},
+    {"id": "EndOfApronServiceCart", "type": "cart", "xz": [-468, 62.7], "yaw_deg": 0, "purpose": "Parked end-bay maintenance trolley"}
+  ]
+}

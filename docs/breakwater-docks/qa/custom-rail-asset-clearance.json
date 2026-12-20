@@ -1,0 +1,44 @@
+{
+  "state": "HELD_VISUAL_ONLY",
+  "host": "Y41",
+  "placement_count": 6,
+  "minimum_new_pair_m": 6.95,
+  "placements": {
+    "NorthLashingRack": {
+      "nearest_protected": "B25",
+      "reserve_gap_m": 1.355,
+      "no_storage_gap_m": 2.305,
+      "legacy_prop_gap_m": 0.405
+    },
+    "NorthLockReturns": {
+      "nearest_protected": "B25",
+      "reserve_gap_m": 1.345,
+      "no_storage_gap_m": 2.345,
+      "legacy_prop_gap_m": 0.465
+    },
+    "CanopyApproachLashingRack": {
+      "nearest_protected": "B25",
+      "reserve_gap_m": 1.355,
+      "no_storage_gap_m": 2.055,
+      "legacy_prop_gap_m": 0.425
+    },
+    "SouthApronServiceCart": {
+      "nearest_protected": "B25",
+      "reserve_gap_m": 1.205,
+      "no_storage_gap_m": 0.555,
+      "legacy_prop_gap_m": 0.425
+    },
+    "SouthLockReturns": {
+      "nearest_protected": "B25",
+      "reserve_gap_m": 1.345,
+      "no_storage_gap_m": 2.345,
+      "legacy_prop_gap_m": 0.515
+    },
+    "EndOfApronServiceCart": {
+      "nearest_protected": "B25",
+      "reserve_gap_m": 1.205,
+      "no_storage_gap_m": 2.205,
+      "legacy_prop_gap_m": 0.435
+    }
+  }
+}

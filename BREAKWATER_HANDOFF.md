@@ -168,6 +168,13 @@ adds Y41 rail freight, B02/B09 waiting pockets, B26 inspection equipment,
 Y44 marine repair and a closed H01 quarterpipe trial, plus a separate
 N05 service-verge preview. The published game and route holds are unchanged.
 
+## Custom asset placement pass
+
+The [custom six-area asset pass](docs/breakwater-docks/qa/CUSTOM_ASSET_PASS.md)
+adds freight and rail stock, quay utility details, B27 plant stock, and
+separate locked workshop and campus previews. It changes neither the road
+and barrier geometry nor the game's default scene.
+
 ## Heavy surveyed road batch
 
 The [heavy road preview](docs/breakwater-docks/qa/HEAVY_ROAD_BATCH.md)
