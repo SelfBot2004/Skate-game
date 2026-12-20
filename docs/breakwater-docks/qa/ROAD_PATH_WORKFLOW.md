@@ -126,7 +126,9 @@ and retain all 1,233 original witnesses. The 4,464 mouth and 681 cage
 checks pass, including 162 real supports and 20 original stop sweeps.
 An [exact emitted GIS check](w402-east-mouth-v2-actual-exterior-cut-audit.json)
 still rejects two tiny longitudinal terrain-edge mismatches (~0.0000117 m²
-uncut and overcut each). No stock traverse launched.
+uncut and overcut each). [V3](w402-east-mouth-v3-held-native.json) eliminates
+both projected differences, but the same cutter leaves one missing real
+support outside the mouth. Neither result unlocks the stock test.
 The [shifted
 macro arm](w402-east-macro-arm.json) and [isolated six-panel guard](W402_EAST_GUARD_COMPACT.md)
 cleared their footprint guards; all 232 isolated capsule checks passed.

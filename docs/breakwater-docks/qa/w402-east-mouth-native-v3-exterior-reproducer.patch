@@ -1,0 +1,123 @@
+diff --git a/examples/breakwater_r74/west_walk/w402_east_mouth_terrain.gd b/examples/breakwater_r74/west_walk/w402_east_mouth_terrain.gd
+index 55f2212..d0fce53 100644
+--- a/examples/breakwater_r74/west_walk/w402_east_mouth_terrain.gd
++++ b/examples/breakwater_r74/west_walk/w402_east_mouth_terrain.gd
+@@ -58,6 +58,34 @@ func _walk_mesh(row:Dictionary)->Dictionary:
+ 	for p:Vector3 in new_packed:axes.append(Vector2(p.x,p.z))
+ 	result["EastMouth"]={"faces":new_packed,"coords":axes}
+ 	var cuts:Array=prior.cuts.duplicate()
++	if mouth.has("exact_macro_cut_triangles_xz"):
++		for triangle:Array in mouth.exact_macro_cut_triangles_xz:
++			var poly:Array=[]
++			for p:Array in triangle:
++				var xz:=Vector2(p[0],p[1])
++				poly.append(Vector3(xz.x,macro_y(xz),xz.y))
++			var a:Vector3=poly[0]
++			var b:Vector3=poly[1]
++			var c:Vector3=poly[2]
++			var cross:=Vector2(b.x-a.x,b.z-a.z).cross(Vector2(c.x-a.x,c.z-a.z))
++			if is_zero_approx(cross):return {}
++			if cross<0.:poly.reverse()
++			var bounds:=_poly_box(poly)
++			var contour:=PackedVector2Array()
++			var emitted:Array=[]
++			for p:Vector3 in poly:
++				contour.append(Vector2(p.x,p.z))
++				emitted.append([p.x,p.z])
++			if not _batch_cut_clear(row.route,bounds,contour):return {}
++			for key:Vector2i in _batch_cells(bounds):
++				if not east_macro_cells.has(key):east_macro_cells[key]=[]
++				east_macro_cells[key].append({"verts":poly,"bounds":bounds})
++			east_macro_footprints.append(emitted)
++		print("W402_EAST_OWNER_BUILD ",JSON.stringify({"old_removed":exact_old_mouth_removals,
++			"new_face_count":new_packed.size()/3.,
++			"existing_pavement_faces":prior.pieces.Pavement.faces.size()/3.,
++			"new_macro_cut_cells":east_macro_footprints.size(),"exact_exterior_partition":true}))
++		return {"pieces":result,"cuts":cuts}
+ 	var count:int=mouth.outer_ring.size()
+ 	for i in range(1,count):
+ 		# Only the formerly exposed macro, outside the existing u=-1.50 cut.
+diff --git a/tools/breakwater_qa/w402_east_mouth_exact_cut.py b/tools/breakwater_qa/w402_east_mouth_exact_cut.py
+new file mode 100644
+index 0000000..be079d2
+--- /dev/null
++++ b/tools/breakwater_qa/w402_east_mouth_exact_cut.py
+@@ -0,0 +1,78 @@
++"""Derive V3 actual macro cut triangles by exact binary32 projected ownership."""
++import argparse
++import ctypes as c
++import ctypes.util
++import json
++from pathlib import Path
++from osgeo import ogr
++from w402_east_actual_macro_audit import from_xyz,from_xz,source_projection
++from w402_lower_extension_screen import context,footprint_checks,union
++
++def geos_triangulate(source):
++    lib=c.CDLL(ctypes.util.find_library("geos_c"))
++    def setproc(name,rettype,*args):
++        p=getattr(lib,name); p.restype=rettype;p.argtypes=args
++        return p
++    init=setproc("GEOS_init_r",c.c_void_p)
++    finish=setproc("GEOS_finish_r",None,c.c_void_p)
++    load=setproc("GEOSGeomFromWKB_buf_r",c.c_void_p,c.c_void_p,c.c_void_p,c.c_size_t)
++    dump=setproc("GEOSGeomToWKB_buf_r",c.c_void_p,c.c_void_p,c.c_void_p,c.POINTER(c.c_size_t))
++    triangulate=setproc("GEOSConstrainedDelaunayTriangulation_r",c.c_void_p,c.c_void_p,c.c_void_p)
++    free=setproc("GEOSFree_r",None,c.c_void_p,c.c_void_p)
++    destroy=setproc("GEOSGeom_destroy_r",None,c.c_void_p,c.c_void_p)
++    w=bytes(source.ExportToWkb())
++    ctx=init()
++    geom=t=buf=None
++    try:
++        geom=load(ctx,w,len(w))
++        assert geom
++        t=triangulate(ctx,geom)
++        assert t
++        size=c.c_size_t()
++        buf=dump(ctx,t,c.byref(size))
++        assert buf and size.value
++        collection=ogr.CreateGeometryFromWkb(c.string_at(buf,size.value))
++        return [[list(v[:2]) for v in g.GetGeometryRef(0).GetPoints()[:-1]] for g in collection]
++    finally:
++        if buf:free(ctx,buf)
++        if t:destroy(ctx,t)
++        if geom:destroy(ctx,geom)
++        finish(ctx)
++
++def cut(model):
++    floor=union([from_xyz(f) for f in model["candidate_faces"]])
++    original=source_projection(("SouthKerb","SouthTie"))
++    protected=source_projection(("Pavement",))
++    target=floor.Difference(original)
++    triangles=[from_xz(triangle) for triangle in geos_triangulate(target)]
++    assert all(len(t)==3 for t in triangles)
++    emit=union(triangles)
++    _,_,_,guards,land=context()
++    guards.pop("W402LowerFootway")
++    near=footprint_checks(emit,[(k,g,g.GetEnvelope()) for k,g in guards.items()],6.)
++    return triangles,dict(scope="FLOAT32_NATIVE_INPUT_PROJECTION_ONLY",
++                          original_boundary_vertices=target.GetGeometryRef(0).GetPointCount(),
++                          exact_macro_triangle_cutters=len(triangles),required_macro_area_m2=target.GetArea(),
++                          emitted_cut_area_m2=emit.GetArea(),required_gap_m2=target.Difference(emit).GetArea(),
++                          cut_beyond_required_m2=emit.Difference(target).GetArea(),
++                          protected_overlap_m2=emit.Intersection(protected).GetArea(),
++                          original_replacement_overlap_m2=emit.Intersection(original).GetArea(),
++                          protected_other_guards=len(guards),min_guard_clearance_m=near[0][0],
++                          on_land=bool(land.Contains(emit)),strict_match=emit.SymDifference(target).IsEmpty() and
++                          emit.Boundary().Difference(target.Boundary()).IsEmpty() and
++                          target.Boundary().Difference(emit.Boundary()).IsEmpty())
++
++if __name__=="__main__":
++    cli=argparse.ArgumentParser(description=__doc__)
++    cli.add_argument("model",type=Path)
++    cli.add_argument("--payload",type=Path)
++    args=cli.parse_args()
++    model=json.loads(args.model.read_text())
++    triangles,report=cut(model)
++    if args.payload:
++        model["exact_macro_cut_triangles_xz"]=triangles
++        args.payload.write_text(json.dumps(model,separators=(",",":"))+"\n")
++    print(json.dumps(report,indent=2))
++    raise SystemExit(int(not report["strict_match"] or report["original_replacement_overlap_m2"]!=0 or
++                         report["protected_overlap_m2"]!=0 or not report["on_land"] or
++                         report["min_guard_clearance_m"]<.40))

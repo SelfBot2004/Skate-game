@@ -34,7 +34,9 @@ def replay(native,model):
                 actual_cut_intersects_replaced_old_w402_m2=actual.Intersection(replaced).GetArea(),
                 unexcised_required_macro_area_m2=uncut.GetArea(),cut_outside_required_macro_m2=overcut.GetArea(),
                 unexcised_required_macro_wkt=uncut.ExportToWkt(),cut_outside_required_macro_wkt=overcut.ExportToWkt(),
-                strict_match=actual.Equals(required))
+                strict_match=actual.SymDifference(required).IsEmpty() and
+                actual.Boundary().Difference(required.Boundary()).IsEmpty() and
+                required.Boundary().Difference(actual.Boundary()).IsEmpty())
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)

@@ -1,0 +1,15 @@
+{
+  "scope": "FLOAT32_NATIVE_INPUT_PROJECTION_ONLY",
+  "original_boundary_vertices": 124,
+  "exact_macro_triangle_cutters": 121,
+  "required_macro_area_m2": 8.99998920597136,
+  "emitted_cut_area_m2": 8.99998920597136,
+  "required_gap_m2": 0.0,
+  "cut_beyond_required_m2": 0.0,
+  "protected_overlap_m2": 0.0,
+  "original_replacement_overlap_m2": 0.0,
+  "protected_other_guards": 1128,
+  "min_guard_clearance_m": 3.7414824440363352,
+  "on_land": true,
+  "strict_match": true
+}
