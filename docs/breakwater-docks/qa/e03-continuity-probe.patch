@@ -1,0 +1,46 @@
+diff --git a/scripts/rider.gd b/scripts/rider.gd
+index cbedc40..432cd26 100644
+--- a/scripts/rider.gd
++++ b/scripts/rider.gd
+@@ -175,6 +175,30 @@ func _restore_rolling_floor(incoming: Vector3, prior_normal: Vector3) -> void:
+ 	apply_floor_snap()
+ 	floor_snap_length = snap
+ 
++func qa_continuity(req: Vector3, normal: Vector3) -> Array:
++	var lateral := Vector3(-req.z, 0.0, req.x).normalized()
++	var result := []
++	for side in [-0.18, 0.0, 0.18]:
++		var start: Vector3 = global_position + lateral * float(side)
++		var strip := []
++		var datum := 0.0
++		var owner: RID
++		for j in range(4):
++			var xz := Vector3(req.x, 0.0, req.z) * float(j)
++			var p := start + xz
++			var q := PhysicsRayQueryParameters3D.create(p+Vector3.UP, p-Vector3.UP*2.0, collision_mask, [get_rid()])
++			var hit := get_world_3d().direct_space_state.intersect_ray(q)
++			if hit.is_empty():
++				strip.append(null)
++				continue
++			if j == 0:
++				datum = hit.position.y
++				owner = hit.rid
++			var dy_pred := -normal.dot(xz)/normal.y
++			strip.append((hit.position.y-datum-dy_pred)*1000.0 if hit.rid == owner else null)
++		result.append(strip)
++	return result
++
+ func _physics_process(delta: float) -> void:
+ 	spawn_grace = maxf(0.0, spawn_grace - delta)
+ 	var grounded := is_on_floor() and spawn_grace <= 0.0
+@@ -209,7 +233,10 @@ func _physics_process(delta: float) -> void:
+ 	# in world space. Don't let the ordinary floor snap cancel the jump.
+ 	if popped and incoming.dot(up_direction)<=0.0 and incoming.dot(prior_normal)>.001:
+ 		floor_snap_length=0.0
++	var rows := qa_continuity(velocity * delta, prior_normal) if OS.get_environment("E03_CONTINUITY") == "1" and grounded and not popped else []
+ 	move_and_slide()
++	if not rows.is_empty():
++		print("E03_CONT ", JSON.stringify({"x":p_before.x,"z":p_before.z,"vx":incoming.x,"up":incoming.y,"after":is_on_floor(),"tick":Engine.get_physics_frames(),"rows":rows}))
+ 	floor_snap_length=snap
+ 	if rolling_contact_surface != null and grounded and not popped:
+ 		_restore_rolling_floor(incoming, prior_normal)
