@@ -1,0 +1,318 @@
+{
+  "blender": "4.3.2",
+  "platform": "linux-x64",
+  "checked_on": "2026-12-20",
+  "spend_gbp": 0,
+  "cache_only": [
+    {
+      "tool": "mpfb",
+      "version": "2.0.18",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad/add-on-mpfb-v2.0.18.zip",
+      "sha256": "c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 45956992,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "print3d_toolbox",
+      "version": "1.5.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:3e3121a8052d52ce1fe8fd13bc6431679018f0cf1cb51ac0224fc47073a8e12a/add-on-print3d-toolbox-v1.5.0.zip",
+      "sha256": "3e3121a8052d52ce1fe8fd13bc6431679018f0cf1cb51ac0224fc47073a8e12a",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 149071,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "node_arrange",
+      "version": "1.12.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:ccce3db24525e89ab7c019a550bba1adbbe6bb5ccfc78a1957c484b8bd8d6c06/add-on-node-arrange-v1.12.1.zip",
+      "sha256": "ccce3db24525e89ab7c019a550bba1adbbe6bb5ccfc78a1957c484b8bd8d6c06",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 1756301,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "material_utilities",
+      "version": "2.2.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:35e3f516724b522930ca2defb78c8ef38949949aa7cc37b64be2d3522431b739/add-on-material-utilities-v2.2.3.zip",
+      "sha256": "35e3f516724b522930ca2defb78c8ef38949949aa7cc37b64be2d3522431b739",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 16895,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "extra_mesh_objects",
+      "version": "0.4.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:c85ce4bb2820d5af26b4dad66bf1a0fdeb4bfeffc668c5e4f098f1e416ed434b/add-on-extra-mesh-objects-v0.4.1.zip",
+      "sha256": "c85ce4bb2820d5af26b4dad66bf1a0fdeb4bfeffc668c5e4f098f1e416ed434b",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 133442,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "extra_curve_objectes",
+      "version": "0.2.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:4ca91ce5563d094694b2c7f1fc9acece8b5ba8f5dd017a49f080e9cfa5553909/add-on-extra-curve-objectes-v0.2.0.zip",
+      "sha256": "4ca91ce5563d094694b2c7f1fc9acece8b5ba8f5dd017a49f080e9cfa5553909",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 52956,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "tinycad_mesh_tools",
+      "version": "1.3.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:a725746d79502e6519273f3b9d7a54f0350e15f6c391c36fc9c1288f75070bd6/add-on-tinycad-mesh-tools-v1.3.3.zip",
+      "sha256": "a725746d79502e6519273f3b9d7a54f0350e15f6c391c36fc9c1288f75070bd6",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 37134,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "collection_manager",
+      "version": "2.24.12",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:623eca06047acc9a548bb1a58b3eed2ab4357524826bfa2da8a95ace2c4f569a/add-on-collection-manager-v2.24.12.zip",
+      "sha256": "623eca06047acc9a548bb1a58b3eed2ab4357524826bfa2da8a95ace2c4f569a",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 42507,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "cell_fracture",
+      "version": "0.2.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:878bbd46e0c735da689101aeed9ebe99f18c0d8d0cbd2e9e17ed8cda6b264fb2/add-on-cell-fracture-v0.2.1.zip",
+      "sha256": "878bbd46e0c735da689101aeed9ebe99f18c0d8d0cbd2e9e17ed8cda6b264fb2",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 9722,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "ivygen",
+      "version": "0.1.5",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:7e60967a11cabacb9bca0128e65dcfb96cec8794a934bc7dc2e353ae720cff98/add-on-ivygen-v0.1.5.zip",
+      "sha256": "7e60967a11cabacb9bca0128e65dcfb96cec8794a934bc7dc2e353ae720cff98",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 7172,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "measureit",
+      "version": "1.8.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:cdc7b3f2f046bc36d086ae8329070cdd92383e719bcad42b55c543f94b1f7122/add-on-measureit-v1.8.3.zip",
+      "sha256": "cdc7b3f2f046bc36d086ae8329070cdd92383e719bcad42b55c543f94b1f7122",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 27810,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "magic_uv",
+      "version": "6.7.1",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:09451ad3876aa1a1f693cdce4a5837e9a6c69cfc96cfc292ebc398a529d28571/add-on-magic-uv-v6.7.1.zip",
+      "sha256": "09451ad3876aa1a1f693cdce4a5837e9a6c69cfc96cfc292ebc398a529d28571",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 104347,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "curve_tools",
+      "version": "0.4.6",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:af1e26d5e38c0c024598898e31e35373c978505a1942deb12588ef87ad85696f/add-on-curve-tools-v0.4.6.zip",
+      "sha256": "af1e26d5e38c0c024598898e31e35373c978505a1942deb12588ef87ad85696f",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 55633,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "precision_drawing_tools_pdt",
+      "version": "1.5.3",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:8e64e4ababc06e1a843eb72dd126c422bfb1117934dd4bdc480c2c6a76e37266/add-on-precision-drawing-tools-pdt-v1.5.3.zip",
+      "sha256": "8e64e4ababc06e1a843eb72dd126c422bfb1117934dd4bdc480c2c6a76e37266",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 49495,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "archimesh",
+      "version": "1.2.5",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:44745a86dd472e296e06cd45c511e002a1105512a73009cb0018c87611d18d87/add-on-archimesh-v1.2.5.zip",
+      "sha256": "44745a86dd472e296e06cd45c511e002a1105512a73009cb0018c87611d18d87",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 323488,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "sapling_tree_gen",
+      "version": "0.3.6",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:49a1c484cd1cf535901f65f1425f06812bbef6c329a6cb1eb741b35c8ea17c06/add-on-sapling-tree-gen-v0.3.6.zip",
+      "sha256": "49a1c484cd1cf535901f65f1425f06812bbef6c329a6cb1eb741b35c8ea17c06",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 33869,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "f2",
+      "version": "1.8.5",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:dc8f19637a61c332b3eb937a6b86e2363511cbb29a9a22ea8571fe7d924ab05c/add-on-f2-v1.8.5.zip",
+      "sha256": "dc8f19637a61c332b3eb937a6b86e2363511cbb29a9a22ea8571fe7d924ab05c",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 5505,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "looptools",
+      "version": "4.7.7",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:ff1ca3b3fff73094379da8b1fa2c1acbc9d88d26b7dfc73bb9de5941a6b50108/add-on-looptools-v4.7.7.zip",
+      "sha256": "ff1ca3b3fff73094379da8b1fa2c1acbc9d88d26b7dfc73bb9de5941a6b50108",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 30534,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "bool_tool",
+      "version": "1.1.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:74c1e2654255b9d28f5f28416985353e3744194720adf11630cbf55413854669/add-on-bool-tool-v1.1.3.zip",
+      "sha256": "74c1e2654255b9d28f5f28416985353e3744194720adf11630cbf55413854669",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 52139,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "uv-squares",
+      "version": "1.17.0",
+      "source": "https://codeload.github.com/Radivarig/UvSquares/zip/6421ce108bcfcf6f591f29665c75e703793ef978",
+      "commit": "6421ce108bcfcf6f591f29665c75e703793ef978",
+      "sha256": "e6343b0eea1bd8eff4d6dabbdd973be4a1ee0699fe01cb5d95926387767b1fd7",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "archive": "uv-squares-1.17.0-source.zip",
+      "size_bytes": 17767,
+      "license_notices": [
+        "LICENSE"
+      ],
+      "status": "cached_source_not_installed",
+      "note": "Original license files retained; compatibility not smoke-tested."
+    },
+    {
+      "tool": "sverchok",
+      "version": "1.4.0",
+      "source": "https://codeload.github.com/nortikin/sverchok/zip/dd435d79a5145f917bd0fec40cd52b9ecc52bd75",
+      "commit": "dd435d79a5145f917bd0fec40cd52b9ecc52bd75",
+      "sha256": "6bdbf77f12e6d62771bbc12c1518a958bf25f65532c1c85677fdcb738647123d",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "archive": "sverchok-1.4.0-source.zip",
+      "size_bytes": 19997756,
+      "license_notices": [
+        "LICENSE"
+      ],
+      "status": "cached_source_not_installed",
+      "note": "Original license files retained; compatibility not smoke-tested."
+    },
+    {
+      "tool": "mesh_mesh_align_plus",
+      "version": "1.1.0-rc.1",
+      "source": "https://extensions.blender.org/download/sha256:6177ca247f21143f839cf12aa0fda4b6ef738ef6554ce43c86446348b9bdf719/add-on-mesh-mesh-align-plus-v1.1.0-rc.1.zip",
+      "status": "cached_package_not_installed",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "sha256": "6177ca247f21143f839cf12aa0fda4b6ef738ef6554ce43c86446348b9bdf719",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 90285,
+      "note": "Release candidate; manifest is inside wrapper directory. Keep out of production until isolated smoke test."
+    }
+  ],
+  "already_bundled": [
+    {
+      "tool": "rigify",
+      "version": "0.6.10",
+      "status": "bundled_isolated_api_registration_pass_no_download"
+    },
+    {
+      "tool": "copy_global_transform",
+      "status": "bundled_presence_confirmed_no_download"
+    }
+  ],
+  "held": [
+    {
+      "tool": "CAD Sketcher",
+      "selected_version": "0.32.1",
+      "reason": "Current stable Linux package declares Blender 5.0.0 minimum; installed 4.3.2. No engine upgrade or install.",
+      "source": "https://hlorus.github.io/CAD_Sketcher-extensions/stable/index.json"
+    }
+  ]
+}
