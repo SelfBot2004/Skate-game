@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n08_west_shift/N08CrossingApproachesQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w302_walk/w302_walk.gd" id="walk"]
+
+[node name="W302CampusWelfareWalkQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_TWO_CAPPED_W302_PEDESTRIAN_SPANS"
+
+[node name="W302West" type="Node3D" parent="."]
+script = ExtResource("walk")
+
+[node name="W302East" type="Node3D" parent="."]
+script = ExtResource("walk")
+section = 1

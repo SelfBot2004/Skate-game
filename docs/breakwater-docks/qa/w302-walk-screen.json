@@ -1,0 +1,121 @@
+{
+  "path_id": "W3-02",
+  "world_z_m": 25.0,
+  "shared_reservation": "K3-02",
+  "status": "CLOSED_SCREENED_GEOMETRY_NOT_A_PEDESTRIAN_OR_SKATE_RELEASE",
+  "native_target_m": 18.0,
+  "walk_clear_width_m": 2.5,
+  "kerb_each_m": 0.16,
+  "guarded_reservations": 901,
+  "minimum_clearance_m": 0.4,
+  "spans": [
+    {
+      "limits_world_x_m": [
+        -183.0,
+        -176.0
+      ],
+      "metres": 7.0,
+      "edge_polygon_xz": [
+        [
+          -183.0,
+          23.59
+        ],
+        [
+          -183.0,
+          26.41
+        ],
+        [
+          -176.0,
+          26.41
+        ],
+        [
+          -176.0,
+          23.59
+        ]
+      ],
+      "nearest": [
+        {
+          "id": "K5-10",
+          "clearance_m": 0.43496
+        },
+        {
+          "id": "ACC-B15",
+          "clearance_m": 0.5
+        },
+        {
+          "id": "ENV-T25",
+          "clearance_m": 4.854536
+        },
+        {
+          "id": "R74:T25",
+          "clearance_m": 4.944502
+        }
+      ]
+    },
+    {
+      "limits_world_x_m": [
+        -168.5,
+        -157.5
+      ],
+      "metres": 11.0,
+      "edge_polygon_xz": [
+        [
+          -168.5,
+          23.59
+        ],
+        [
+          -168.5,
+          26.41
+        ],
+        [
+          -157.5,
+          26.41
+        ],
+        [
+          -157.5,
+          23.59
+        ]
+      ],
+      "nearest": [
+        {
+          "id": "R74-link:T24",
+          "clearance_m": 0.523722
+        },
+        {
+          "id": "LB03",
+          "clearance_m": 0.79
+        },
+        {
+          "id": "ENV-T24",
+          "clearance_m": 2.0
+        },
+        {
+          "id": "R74:T24",
+          "clearance_m": 2.09
+        },
+        {
+          "id": "ENV-T14",
+          "clearance_m": 2.542182
+        },
+        {
+          "id": "R74:T14",
+          "clearance_m": 2.632128
+        },
+        {
+          "id": "R74-link:T14",
+          "clearance_m": 3.608543
+        },
+        {
+          "id": "ACC-B15",
+          "clearance_m": 5.0
+        }
+      ]
+    }
+  ],
+  "rejected_untrimmed_blockers": [
+    "ACC-B15",
+    "K5-10",
+    "R74-link:T07",
+    "R74-link:T24"
+  ]
+}

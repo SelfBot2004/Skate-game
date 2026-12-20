@@ -68,7 +68,7 @@ def old_va_at(p,triangles):
     return near[0]
 
 
-def design():
+def design(native=False):
     source=json.loads((DIR/"native-portals.json").read_text())
     va=json.loads(SEED.read_text())
     gdir=norm(sub(va["source_road_anchor_xz"],va["mouth_xz"]))
@@ -149,6 +149,7 @@ def design():
         if i in (0,len(cross_rows)-1):crest_edges[int(i>0)]=section
     assert street_error<.00004
     grades=[]
+    ramp_rows=[]
     vertical_lips=[]
     for j,points in [(0,start),(2,end)]:
         left,right,_=strips[j]
@@ -182,6 +183,7 @@ def design():
             if i==(0 if j==0 else len(left)-1):
                 coords=[lerp(edge[0],edge[1],f/12) for f in range(13)]
             xyz.append(coords)
+        ramp_rows.append(xyz)
         # Nominal grade is continuous; join error measured against independently clipped native source.
         compare=xyz[-1] if j==0 else xyz[0]
         vertical_lips.append(max(math.dist(a,b) for a,b in zip(compare,crest_edges[j//2])))
@@ -192,6 +194,43 @@ def design():
     assert max(vertical_lips)<.00004 and all(row["max_center_along_pct"]<5. and row["max_cross_pct"]<2. for row in grades), (grades,vertical_lips)
     assert all(row["max_triangle_pct"]<5.3 for row in grades),grades
     cross_rows_length=sum(math.dist(x,y) for rr in rows for x,y in zip(rr,rr[1:]))
+    if native:
+        native_ramps=[]
+        sets=[]
+        for xyz in ramp_rows:
+            stride=list(range(0,len(xyz)-1,4))+[len(xyz)-1]
+            selected=[[xyz[i][k] for k in [0,3,6,9,12]] for i in stride]
+            faces=[t for a,b in zip(selected,selected[1:])
+                   for p,q,r,s in zip(a,a[1:],b,b[1:])
+                   for t in [(p,q,r),(q,s,r)]]
+            band=union(polygon(list(map(xz,t))) for t in faces)
+            assert band.IsValid()
+            assert max(derivative(*t) for t in faces)<5.3
+            assert max(abs(a[1]-b[1])/math.dist(xz(a),xz(b))*100
+                       for rs in selected for a,b in zip(rs,rs[1:]))<2.
+            assert max(abs(a[2][1]-b[2][1])/math.dist(xz(a[2]),xz(b[2]))*100
+                       for a,b in zip(selected,selected[1:]))<5.
+            native_ramps.append(selected)
+            sets.append(band)
+        existing=union(polygon(list(map(xz,t))) for t in old_va)
+        old_asphalt=json.loads(Path("examples/breakwater_r74/n04_va_y04/n04-va-y04-grade.json").read_text())
+        grade_existing=union(polygon(list(map(xz,t))) for t in old_asphalt["asphalt_triangle_faces"])
+        overlaps=[s.Intersection(existing).GetArea() for s in sets]
+        assert max(overlaps)<.00003 and all(s.Intersection(grade_existing).GetArea()<.00003 for s in sets)
+        assert existing.Intersection(grade_existing).GetArea()<.00003
+        native_clear=footprint_checks(union(sets),checks,12)
+        assert native_clear[0][0]>.40
+        def round_rows(rows):
+            return [[[round(v,7) for v in p] for p in r] for r in rows]
+        return {"scope":"DETACHED_CAPPED_SINGLE_OWNER_NO_LEDGER_CREDIT",
+                "ramps":[round_rows(r) for r in native_ramps],
+                "retained_native_va_faces":round_rows(old_va),
+                "flush_edges":round_rows(crest_edges),
+                "path_center_length_m":cross_rows_length,
+                "asphalt_crossing_width_m":6.,
+                "min_ogr_clearance_m":native_clear[0][0],
+                "ogr_reservation_count":len(guards),
+                "max_source_overlap_m2":max(overlaps)}
     return dict(status="PLAN_AND_DETACHED_NATIVE_SOURCE_ONLY", no_route_credit=True, no_additional_crossing_collider=True,
         original_n04_asphalt_overlap_m2=site.Intersection(keep_n04).GetArea(), native_walk_stations_s_m=[62.,81.],
         width_m=[min(widths),max(widths)], path_length_m=cross_rows_length, current_native_va_crossing_length_m=math.dist(a,b),
@@ -210,11 +249,14 @@ def design():
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--verify",action="store_true")
-    out=json.dumps(design(),separators=(",",":"))+"\n"
-    if p.parse_args().verify:
-        assert QA.read_text()==out
+    p.add_argument("--native",action="store_true")
+    args=p.parse_args()
+    dest=(Path("examples/breakwater_r74/n04_va_y04_integrated/closed-path-grade.json") if args.native else QA)
+    out=json.dumps(design(native=args.native),separators=(",",":"))+"\n"
+    if args.verify:
+        assert dest.read_text()==out
     else:
-        QA.write_text(out)
+        dest.write_text(out)
 
 
 if __name__=="__main__":

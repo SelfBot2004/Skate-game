@@ -516,7 +516,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 686.522557,
+    "verified_new_standalone_m": 704.522557,
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
       "K7-01": "skate_routes",
@@ -886,7 +886,7 @@
         "label": "Public path corridor: campus to welfare",
         "aligned_m": 98.107,
         "plan_width_m": 2.5,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "paths",
           "skate_routes"

@@ -5,7 +5,35 @@ surveyed roads, 62 surveyed path records, 25 junctions and 52 crossing sites.
 It is a coverage ledger, not a statement that all previews fit together, are
 ride-ready, or represent a real public-highway approval.
 
+## Tool-assisted construction on the remaining gaps
+
+[Road Generator fit](ROAD_GENERATOR_E06_FIT.md): the pinned add-on was
+measured on the actual E06 survey as an offline guide. It matched the
+centreline within 0.54 mm but not the native crown or footway, so no
+generated collision is used. Use GDAL/OGR to screen clearances, then the
+existing Godot-native grade and contact gates. No independently safe
+full-width window of at least 8 m survived the current OGR screening;
+larger gains now need coordinated joins at the surveyed holds.
+
+At [N04 / VA-Y04](../../../examples/breakwater_r74/n04_va_y04_integrated/README.md),
+the retained T-grade road and native driveway can now support the tested
+bypass and dropped transitions in one detached collision owner. All
+1,905 native checks passed, including 22 two-sided flush seams, 926
+floor probes and six physical stops; the existing 1,212 road triangles
+are unchanged. The 13.3621 m² overlapping west-verge construction area
+still needs trimming in the real district, followed by a native portal tie.
+A naive full-width path overlaps the lamp reservation. No live access
+or ledger length is claimed for the detached specimen.
+
 ## Latest installed footway evidence
+
+The [W3-02 campus-to-welfare preview](../../../examples/breakwater_r74/w302_walk/README.md)
+adds 18.0 m of 2.5 m-wide footway in two independently capped sections.
+All 1,558 native checks passed, retaining all 80 original road caps and
+checking 112 two-way hits across the four new footway barriers. OGR
+screened 901 reservations; the T24 gap remains on its existing ground
+and the overlapping pedestrian-priority K3-02 alignment is not counted
+again.
 
 The [western W402/W404 preview](../../../examples/breakwater_r74/west_walk/README.md)
 adds 111.25 m across four independently capped, 2.5 m-wide footway
@@ -51,7 +79,7 @@ The [K7-02 southwest promenade](../../../examples/breakwater_r74/k702_promenade/
 adds 60 m of continuous 3.50 m-wide path between its two construction
 screens. All 17,729 native checks passed. The physical cut remains
 6 m inside the mapped shoreline edge.
-Total credited in separate closed footway fixtures is now **686.523 m**,
+Total credited in separate closed footway fixtures is now **704.523 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)

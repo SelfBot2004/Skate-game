@@ -1,0 +1,72 @@
+{
+  "decision": "Approval withheld for generated E06 collision and shoulder-as-footway replacement. Use exact existing native profile and collision; extension only for isolated layout sketches.",
+  "fixture": "BreakwaterR74E06WorkshopClosedQA.tscn",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "native_export_sha256": "80e471a4853854d0ec9fd586d6e19713295035e6cdcc464a5cd61717417f10eb",
+  "nominal": {
+    "classes": {
+      "centre": {
+        "max_height_delta_mm": 0.539779663085938,
+        "miss": 0,
+        "total": 49
+      },
+      "crowned": {
+        "max_height_delta_mm": 52.4535179138184,
+        "miss": 0,
+        "total": 294
+      },
+      "footways": {
+        "max_height_delta_mm": 0.0,
+        "miss": 98,
+        "total": 98
+      }
+    },
+    "collision_shapes": 6,
+    "comparison": "Pinned plugin 2 lanes at surveyed XYZ; production content not loaded in tool sandbox",
+    "mesh_segments": 6,
+    "native_surface_samples": 441,
+    "shoulder_proxy_each_m": 0.0,
+    "stock_profile_m": 26.75
+  },
+  "plan_screen": {
+    "candidates_at_least_8m": 0,
+    "entries_at_least_1m_nonadditive": 12,
+    "longest_independent_candidate_m": 3.5,
+    "minimum_clearance_m": 0.4,
+    "ogr": "3.10.3",
+    "road_count": 22,
+    "screened_reservations": 855
+  },
+  "plugin": {
+    "commit": "7cbefde04e57a84499c5d8ba636c9cb4fd7d22c0",
+    "name": "Road Generator",
+    "source_archive_sha256": "c9c95701c05e7d56f612c119b703056a0873352ec4e4031ff10111f510acbf8c",
+    "version": "0.9.5"
+  },
+  "shoulder_proxy": {
+    "classes": {
+      "centre": {
+        "max_height_delta_mm": 0.539779663085938,
+        "miss": 0,
+        "total": 49
+      },
+      "crowned": {
+        "max_height_delta_mm": 52.4535179138184,
+        "miss": 0,
+        "total": 294
+      },
+      "footways": {
+        "max_height_delta_mm": 84.747314453125,
+        "miss": 0,
+        "total": 98
+      }
+    },
+    "collision_shapes": 6,
+    "comparison": "Pinned plugin 2 lanes at surveyed XYZ; production content not loaded in tool sandbox",
+    "mesh_segments": 6,
+    "native_surface_samples": 441,
+    "shoulder_proxy_each_m": 1.96,
+    "stock_profile_m": 26.75
+  },
+  "source_head": "f28d583af12c0afb9770e84576b1c129292ec99a"
+}

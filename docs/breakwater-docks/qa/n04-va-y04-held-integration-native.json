@@ -1,0 +1,16 @@
+{
+    "checks": 1905,
+    "crossings_opened": 0,
+    "failures": [],
+    "floor_probes": 926,
+    "max_floor_delta_mm": 0.000551342964172363,
+    "max_interface_delta_mm": 0.0129640102386475,
+    "new_ramp_faces": 456,
+    "path_center_length_m": 22.9696371309743,
+    "published_path_m": 0.0,
+    "published_road_m": 0.0,
+    "retained_native_va_faces": 7,
+    "road_triangles_preserved": 1212,
+    "same_floor_interface_probe_pairs": 22,
+    "stop_rays": 12
+}

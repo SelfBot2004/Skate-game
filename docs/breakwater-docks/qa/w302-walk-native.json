@@ -1,0 +1,34 @@
+{
+  "checks": 1558,
+  "errors": [],
+  "retained_road_caps": 80,
+  "spans": [
+    {
+      "guard_hits": 56,
+      "limits_world_x_m": [
+        -183.0,
+        -176.0
+      ],
+      "max_longitudinal_grade_percent": 0.100040435791016,
+      "max_profile_error_mm": 0.000101585388212477,
+      "new_floor_rays": 448,
+      "preserved_exterior_rays": 112,
+      "walk_clear_width_m": 2.5,
+      "walk_m": 7.0
+    },
+    {
+      "guard_hits": 56,
+      "limits_world_x_m": [
+        -168.5,
+        -157.5
+      ],
+      "max_longitudinal_grade_percent": 0.120019912719727,
+      "max_profile_error_mm": 9.54055786595021e-05,
+      "new_floor_rays": 704,
+      "preserved_exterior_rays": 176,
+      "walk_clear_width_m": 2.5,
+      "walk_m": 11.0
+    }
+  ],
+  "walk_m": 18.0
+}

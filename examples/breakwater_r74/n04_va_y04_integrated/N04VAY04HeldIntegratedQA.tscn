@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n04_va_y04/N04VAY04HeldGradeQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n04_va_y04_integrated/closed_path_grade.gd" id="2"]
+
+[node name="N04VAY04HeldIntegratedQA" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="ReviewCamera" parent="." index="0"]
+position = Vector3(-80, 30, 214.3)
+size = 30.0
