@@ -1,0 +1,158 @@
+{
+  "scope": "Plan footprint only, no collision cuts or route opening",
+  "protected_shapes": 903,
+  "sites": [
+    {
+      "junction": "J12",
+      "held_crossing": "PC48",
+      "approach_s_m": [
+        69.5,
+        79.6279
+      ],
+      "parent_unbuilt_s_m": [
+        69.5,
+        92.25
+      ],
+      "layouts": {
+        "asphalt": {
+          "N10": {
+            "clearance_m": 0.0,
+            "overlap_m2": 11.630817
+          },
+          "PC48": {
+            "clearance_m": 0.0,
+            "overlap_m2": 8.25245
+          }
+        },
+        "positive_walk": {
+          "L-N05-03": {
+            "clearance_m": 0.0,
+            "overlap_m2": 0.808735
+          },
+          "N10": {
+            "clearance_m": 0.0,
+            "overlap_m2": 13.637742
+          },
+          "PC48": {
+            "clearance_m": 0.0,
+            "overlap_m2": 13.002084
+          }
+        },
+        "negative_walk": {
+          "N10": {
+            "clearance_m": 0.0,
+            "overlap_m2": 17.880937
+          },
+          "PC48": {
+            "clearance_m": 0.0,
+            "overlap_m2": 12.74808
+          }
+        },
+        "dual_walk": {
+          "L-N05-03": {
+            "clearance_m": 0.0,
+            "overlap_m2": 0.808735
+          },
+          "N10": {
+            "clearance_m": 0.0,
+            "overlap_m2": 17.880937
+          },
+          "PC48": {
+            "clearance_m": 0.0,
+            "overlap_m2": 15.045418
+          }
+        }
+      }
+    },
+    {
+      "junction": "J13",
+      "held_crossing": "PC51",
+      "approach_s_m": [
+        101.0,
+        111.1395
+      ],
+      "parent_unbuilt_s_m": [
+        101.0,
+        121.25
+      ],
+      "layouts": {
+        "asphalt": {
+          "N11": {
+            "clearance_m": 0.0,
+            "overlap_m2": 11.672813
+          },
+          "PC51": {
+            "clearance_m": 0.0,
+            "overlap_m2": 16.245149
+          }
+        },
+        "positive_walk": {
+          "N11": {
+            "clearance_m": 0.0,
+            "overlap_m2": 13.802779
+          },
+          "PC51": {
+            "clearance_m": 0.0,
+            "overlap_m2": 22.702356
+          },
+          "L-N05-04": {
+            "clearance_m": 0.142397,
+            "overlap_m2": 0
+          }
+        },
+        "negative_walk": {
+          "L-N05-04": {
+            "clearance_m": 0.0,
+            "overlap_m2": 1.325192
+          },
+          "N11": {
+            "clearance_m": 0.0,
+            "overlap_m2": 18.418986
+          },
+          "PC51": {
+            "clearance_m": 0.0,
+            "overlap_m2": 37.533833
+          },
+          "W6-P04": {
+            "clearance_m": 0.0,
+            "overlap_m2": 2.843096
+          },
+          "X71-057": {
+            "clearance_m": 0.0,
+            "overlap_m2": 0.065193
+          },
+          "PC51:1": {
+            "clearance_m": 0.182675,
+            "overlap_m2": 0
+          }
+        },
+        "dual_walk": {
+          "L-N05-04": {
+            "clearance_m": 0.0,
+            "overlap_m2": 1.325192
+          },
+          "N11": {
+            "clearance_m": 0.0,
+            "overlap_m2": 18.418986
+          },
+          "PC51": {
+            "clearance_m": 0.0,
+            "overlap_m2": 37.533833
+          },
+          "W6-P04": {
+            "clearance_m": 0.0,
+            "overlap_m2": 2.843096
+          },
+          "X71-057": {
+            "clearance_m": 0.0,
+            "overlap_m2": 0.065193
+          },
+          "PC51:1": {
+            "clearance_m": 0.182675,
+            "overlap_m2": 0
+          }
+        }
+      }
+    }
+  ]
+}
