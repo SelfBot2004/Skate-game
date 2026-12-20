@@ -1362,9 +1362,33 @@
           "credited_m": 2.5
         }
       ]
+    },
+    {
+      "path_ids": [
+        "W6-B01"
+      ],
+      "native_report": "w6-b01-protected-gap-native.json",
+      "added_footway_m": 3.0,
+      "clear_width_m": [
+        2.0
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "W6-B01",
+          "axis": "plan_chainage",
+          "limits_m": [
+            26.408040093489443,
+            29.408040093489443
+          ],
+          "credited_m": 3.0
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 1347.272557,
+  "total_new_footway_m": 1350.272557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

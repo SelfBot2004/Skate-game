@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/w6_b01_walk/W6B01GatehouseApproachQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_b01_walk/w6_b01_held_tee.gd" id="infill"]
+
+[node name="W6B01GatehouseTeeClosedQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_GATEHOUSE_TEST_FLOOR_ALL_OLD_CLOSURES"
+
+[node name="W6B01PanelProtectedGap" type="Node3D" parent="."]
+script = ExtResource("infill")
+survey_id = "W6-B01"
+clear_width_m = 2.0
+start_m = -61.5
+end_m = -58.5
+origin = Vector2(-327, -61.5)
+heading = Vector2(0, 1)

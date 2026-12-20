@@ -1,0 +1,16 @@
+{
+  "checks": 652,
+  "deck_rays": 192,
+  "errors": [],
+  "failure_count": 0,
+  "guard_rays": 40,
+  "joined_floor_m": 19.25,
+  "macro_peel_rays": 192,
+  "max_error_mm": 0.000317878723121723,
+  "old_floor_rays": 70,
+  "original_b01_door_exact": true,
+  "original_road_caps": 80,
+  "same_ring_pins": 18,
+  "scope": "all original interior and exterior panels remain; no traversal or public release",
+  "walk_m": 3.0
+}

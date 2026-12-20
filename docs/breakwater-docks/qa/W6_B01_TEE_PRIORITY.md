@@ -15,11 +15,11 @@ rays apiece. The original closed door was still the first hit on its
 normal, and 80 old road stops remained installed. Godot 4.8, fixed
 60 Hz, clean exit.
 
-A next isolated join must replace the two internal end-wall face sets
-only after checking identical source rings. The original outside
-panels and the B01 door remain; inside panels stay during the initial
-floor test. No new footway entered the ledger and no traversal or
-release is implied here.
+The [later isolated floor test](W6_B01_PROTECTED_GAP_NATIVE.md)
+matched the native top rings while preserving the original end walls
+and all four panels. Any separate traversal trial still needs a clear
+old toe/edge and independently verified alternate closure. No
+traversal or release is implied by this source capture.
 
 ```sh
 /usr/bin/python3 -B tools/breakwater_qa/w6_b01_tee_plan_screen.py

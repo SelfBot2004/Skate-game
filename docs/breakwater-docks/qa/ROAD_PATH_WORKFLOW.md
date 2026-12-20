@@ -13,6 +13,10 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Latest held integration checks
 
+- **W6-B01 gatehouse:** [3.00 m joins the two approach floors](W6_B01_PROTECTED_GAP_NATIVE.md)
+  into 19.25 m of floor geometry with the closed door and all four
+  original panels still in position. Only the enclosed infill is credited.
+
 - **K7-02 floor join:** [2.50 m links two former leaves](K702_PROTECTED_GAP_NATIVE.md)
   into 52.50 m of matched floor. All four original inside/outside panels
   remain, so through-traversal is neither enabled nor approved.
@@ -83,8 +87,8 @@ interval does not prove that no surface exists or a separate piece will fit.
 ## Tool-assisted construction on the remaining gaps
 
 [W6-B01 gatehouse tee](W6_B01_TEE_PRIORITY.md): captured both exact
-ends and all four original stops. A 3 m join would connect two tested
-leaves, but the gap is not installed or credited yet.
+ends and all four original stops for the later tested 3 m floor join.
+The W6-P01 branch itself is not built.
 
 [N02 inboard-kerb trial](N02_INBOARD_KERB_PRIORITY.md): a possible 4 m
 full-width asphalt strip if native work confirms a retaining kerb with
