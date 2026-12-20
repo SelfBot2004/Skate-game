@@ -82,7 +82,8 @@ no outward footing. The wider N02 link remains constrained by K3-20 and a lamp.
 
 [W404 held miter priority](W404_HELD_MITER_PRIORITY.md): the 8.25 m
 non-skate footway gap could join two tested arms into a 74 m closed corridor.
-The road and footway geometry is unchanged pending literal native capture.
+The original full host capture pinned the two exact boundaries and
+279 old cut outlines; no candidate mounted or credited yet.
 
 [E03 stock contact translation](E03_WORLD_TRANSLATION_AB.md): identical local
 grade-and-crown geometry reproduced 48, 39 and 32 one-tick floor flags at

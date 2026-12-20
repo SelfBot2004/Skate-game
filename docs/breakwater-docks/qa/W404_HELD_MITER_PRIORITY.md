@@ -26,12 +26,23 @@ old-plane and barrier parity before trying both walking directions in
 the 90° corner. No native fit, approved walking route or metre credit yet.
 
 The [source capture script](../../../tests/diagnostics/w404_native_source_capture.gd)
-passed parse-only on Godot 4.8; the full original host capture is still
-pending. Mount the original opt-in scene with a fresh temporary output:
+and unmodified full host passed on Godot 4.8 at fixed 60 Hz. The
+[reduced native source](w404-native-join-source.json) pins 172 local macro
+faces, all four actual W404 panels and the 94 original cap IDs. All 279
+old W404 cut outlines and four panel footprints match the tracked prior
+capture exactly. Each hard endpoint contributes 11 literal XYZ
+vertices; the candidate overlaps exactly four fade strips (3.00 m²)
+at each end and no old hard cut or captured native road cut. The
+closest unchanged inside panel is about 0.130 m from each end of the
+proposed formation. This is a literal ownership input, not a built
+join or a repeated walking gate.
+
+Mount the original opt-in scene with a fresh temporary output:
 
 ```sh
 W404_SOURCE_OUT=/tmp/w404-original-source.json godot --headless --path . \
   --disable-render-loop --fixed-fps 60 -s tests/diagnostics/w404_native_source_capture.gd
+/usr/bin/python3 -B tools/breakwater_qa/w404_native_join_screen.py /tmp/w404-original-source.json
 ```
 
 Replay the plan screen from the repository root:
