@@ -13,6 +13,10 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Latest held integration checks
 
+- **K3-25:** [8.00 m of closed footway](K325_WALK_NATIVE.md) passed all
+  1,145 checks. Both ends remain held; the old K3-24 deck and barriers
+  are unchanged.
+
 - **P75-W:** [21.50 m of new closed footway](P75_STAFF_WALK_NATIVE.md)
   passed 3,138 whole-map checks with both ends held, including
   retained original court, driveway, gatehouse and road barriers.

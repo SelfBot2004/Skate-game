@@ -1020,9 +1020,33 @@
           "credited_m": 21.5
         }
       ]
+    },
+    {
+      "path_ids": [
+        "K3-25"
+      ],
+      "native_report": "k325-walk-native.json",
+      "added_footway_m": 8.0,
+      "clear_width_m": [
+        3.5
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "K3-25",
+          "axis": "plan_chainage",
+          "limits_m": [
+            12.922617529928752,
+            20.92261752992875
+          ],
+          "credited_m": 8.0
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 972.022557,
+  "total_new_footway_m": 980.022557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

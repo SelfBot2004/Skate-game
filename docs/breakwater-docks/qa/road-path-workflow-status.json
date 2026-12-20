@@ -516,11 +516,12 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 972.022557,
+    "verified_new_standalone_m": 980.022557,
     "station_scope": "Only exact same-alignment plan chainage is complemented. Gaps are unverified stations, not certified unbuilt; null means no safe station inference. Fixture lengths are retained as published, including world-axis evidence.",
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
       "K3-24": "skate_routes",
+      "K3-25": "skate_routes",
       "K7-01": "skate_routes",
       "K7-02": "skate_routes",
       "K7-04": "skate_routes",
@@ -629,6 +630,40 @@
               38.25
             ],
             "credited_m": 11.75
+          }
+        ]
+      },
+      {
+        "id": "K3-25",
+        "layer": "skate_routes",
+        "aligned_m": 166.911,
+        "verified_closed_preview_m": 8.0,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            12.922618,
+            20.922618
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            12.922618
+          ],
+          [
+            20.922618,
+            166.911151
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "k325-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              12.922617529928752,
+              20.92261752992875
+            ],
+            "credited_m": 8.0
           }
         ]
       },

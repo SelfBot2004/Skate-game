@@ -1,0 +1,39 @@
+{
+  "scope": "HELD_LOCAL_LITERAL_XZ_CURB_REPLACEMENT_DESIGN_NOT_MOUNTED",
+  "retaining_all_toe_upper_vertices_peak_ratio": 0.07566174259888939,
+  "proposals": {
+    "curb_nontravel": {
+      "faces": 20,
+      "changed_Y_vertices": 10,
+      "footprint_m2": 0.19996560703293653,
+      "peak_resultant_ratio": 4.138061279945381,
+      "cap_overlap_m2": 0.0
+    },
+    "footway": {
+      "faces": 10,
+      "changed_Y_vertices": 10,
+      "footprint_m2": 2.2495219012198504,
+      "peak_resultant_ratio": 0.01587738581398438,
+      "cap_overlap_m2": 0.0
+    },
+    "verge_nontravel": {
+      "faces": 10,
+      "changed_Y_vertices": 5,
+      "footprint_m2": 0.8122837093796988,
+      "peak_resultant_ratio": 0.1549089946662609,
+      "cap_overlap_m2": 0.0
+    }
+  },
+  "curb_raised_bevel_mm": [
+    67.9120272397995,
+    73.3298808336258,
+    86.24817430973053,
+    101.66570544242859,
+    114.58835005760193,
+    120.00000476837158
+  ],
+  "kept_hard_side_vertices": 6,
+  "kept_terminal_pins": 5,
+  "kept_outer_verge_vertices": 6,
+  "old_cap_hits": 10
+}

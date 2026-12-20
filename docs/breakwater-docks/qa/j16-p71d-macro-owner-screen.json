@@ -1,0 +1,20 @@
+{
+  "scope": "actual macro source with packed candidate plan; native replacement not approved",
+  "prefix_area_m2": 14.085417000707821,
+  "affected_native_macro_face_count": 7,
+  "uncovered_old_macro_plan_area_m2": 0.0,
+  "original_projected_macro_area_sum_residual_m2": -5.329070518200751e-15,
+  "positive_overlap_by_face_m2": {
+    "5629": 0.0007159596293602188,
+    "5631": 0.09450817251875421,
+    "5632": 0.6576231247771602,
+    "5633": 7.543292958407179,
+    "5634": 1.618793538718423,
+    "5635": 0.081443522959189,
+    "6425": 4.08903972369775
+  },
+  "exact_source_prefix_intersections": 12,
+  "intersections_not_exact_world_float32": 12,
+  "cap_clearance_m": 1.3197286098770051,
+  "captured_native_macro_faces": 36
+}
