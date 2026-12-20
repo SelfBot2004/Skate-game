@@ -22,3 +22,16 @@ The [full evidence](e03-contact-overlay-full-evidence.json) adds three selected 
 [Exact witnesses and report hashes](e03-stock-order-native.json): the same three selected true-stock trials reran at fixed 60 Hz with observation immediately before and after `move_and_slide`. The normal replay report was byte-identical to each prior uninstrumented report. All 14 flags matched the post-slide frame number and pose, so a stale observer sample does not explain them. Floor was true before the slide and false immediately after; all 14 slides returned no collision normals. Each incoming world Y velocity was positive (0.000011–0.019012 m/s), yet the independent downward capsule sweep still hit the same asphalt after 0.84375–1.171875 mm. The [pinned Godot source](https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/scene/3d/physics/character_body_3d.cpp#L495-L501) skips its built-in floor snap when the incoming velocity faces up. This is consistent with the measured events; it is not proof that changing velocity, snapping differently, or ignoring floor flags is a safe fix.
 
 Reproduce **only in a disposable checkout**: apply [the diagnostic patch](e03-stock-order-reproducer.patch) there (it temporarily instruments the rider and narrows the two QA scripts to the same three trials). Run the two commands above with `E03_CONTACT_QA=0 E03_DEBUG_DRAW_QA=0 E03_TRACE_ORDER=1`. The three targeted strict failures are expected. Remove the extra `E03_ORDER` lines before hashing/comparing the `CLOSED_SURVEYED_NATIVE_RIDE` records; the stored hash excludes the trailing newline. This reproducer is not applied to any published rider source. Next compare matched native flat/graded controls, preserving collider type, exact owner and all closures, before evaluating a local remedy. No geometry credit, route opening, controller correction or device claim.
+
+## Matched synthetic native support comparison
+The unchanged stock rider ran 12 trials on each 36 m × 7 m synthetic concave floor at fixed 60 Hz: each direction, 2.17/4.15 m/s and three lateral offsets. The dense flat and crowned arms had the same 576-triangle plan topology. The separate flat arm had only two triangles. All 45 support-owner rays passed per arm, with zero wrong-owner or side-collision ticks during the trials.
+
+| Support | Floor-loss ticks | Sampled ticks |
+| --- | ---: | ---: |
+| Flat, 2 triangles | 0 | 1,614 |
+| Flat, 576 triangles | 0 | 1,614 |
+| 1.2% grade and 2.2% crown, 576 triangles | 48 | 1,575 |
+
+All 48 flags were uphill on the exact centre line; 32 were at 2.17 m/s and 16 at 4.15 m/s. Thus triangle count alone was not sufficient to produce the drop in this comparison; the grade/crown combination was. Do not infer that every slope fails or that the real dock should be flattened. This standalone test has no road, cap, device, or release credit and does not change behaviour.
+
+From an imported test checkout, run `godot --headless --disable-render-loop --fixed-fps 60 --path . --script res://tests/diagnostics/e03_synthetic_support_ab.gd`. See the [full native output](e03-synthetic-support-ab-native.json). Continue the equivalent crowned-versus-flat check on the exact E03 paving with the original caps and zero wrong-floor owners before scoping a correction.

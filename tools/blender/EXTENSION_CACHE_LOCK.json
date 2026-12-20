@@ -1231,5 +1231,176 @@
       "size_bytes": 11560,
       "status": "cached_package_not_installed"
     }
+  ],
+  "scene_render_batch": [
+    {
+      "tool": "local_view_collection",
+      "version": "1.0.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:6f3a2f1d0357b8a236ce46b7adc4e4676655eb65ce451b6bdbc5b2d0d2984de8/add-on-local-view-collection-v1.0.2.zip",
+      "sha256": "6f3a2f1d0357b8a236ce46b7adc4e4676655eb65ce451b6bdbc5b2d0d2984de8",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 6670,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "use_for_rendering_plus",
+      "version": "1.2.5",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:b31aaf82ee670ea35a0933557a29c6f6d898af0324a38c4ad221c0030345fb25/add-on-use-for-rendering-plus-v1.2.5.zip",
+      "sha256": "b31aaf82ee670ea35a0933557a29c6f6d898af0324a38c4ad221c0030345fb25",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 63199,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "pattern_collections",
+      "version": "1.1.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:43ab173296098120d7a2c2fd6d192923b920c30091cf161246bfb936cd98e74f/add-on-pattern-collections-v1.1.0.zip",
+      "sha256": "43ab173296098120d7a2c2fd6d192923b920c30091cf161246bfb936cd98e74f",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 32294,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "render_overscan",
+      "version": "0.1.15",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:5924f12aeb8455fbafc0d1e68c010ca5d98879e1db8e6bd4d20f767c669d0c0e/add-on-render-overscan-v0.1.15.zip",
+      "sha256": "5924f12aeb8455fbafc0d1e68c010ca5d98879e1db8e6bd4d20f767c669d0c0e",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 4452,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "custom_output_path",
+      "version": "1.1.5",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:0dbd91520128d262c8533ecbc2e9f7591018275c16a25175c4e4cf2374b66d9c/add-on-custom-output-path-v1.1.5.zip",
+      "sha256": "0dbd91520128d262c8533ecbc2e9f7591018275c16a25175c4e4cf2374b66d9c",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 8553,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "render_preset",
+      "version": "1.3.4",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:429dcb66ab8906791ae7ec237b9f07990f93ce00738f195f282ebc137142ebd3/add-on-render-preset-v1.3.4.zip",
+      "sha256": "429dcb66ab8906791ae7ec237b9f07990f93ce00738f195f282ebc137142ebd3",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 74565,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "Auto_Sort_Collections",
+      "version": "1.0.4",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:1aa9b0677e27452e775c78941d3a1f2dc98cf055738cb2d3e91a399b2f55d117/add-on-auto-sort-collections-v1.0.4.zip",
+      "sha256": "1aa9b0677e27452e775c78941d3a1f2dc98cf055738cb2d3e91a399b2f55d117",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 11630,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "rendercue",
+      "version": "1.1.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:97fbabec32217c2438adda789ab6ef8a5beac6b90ac06fae3def010b47d2ba2b/add-on-rendercue-v1.1.3.zip",
+      "sha256": "97fbabec32217c2438adda789ab6ef8a5beac6b90ac06fae3def010b47d2ba2b",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 52378,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "dynamic_render_border",
+      "version": "1.0.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:b7ad62a75bfeb6066efe981c1afaec3a7e048d134903c2f50e0aea695b184986/add-on-dynamic-render-border-v1.0.1.zip",
+      "sha256": "b7ad62a75bfeb6066efe981c1afaec3a7e048d134903c2f50e0aea695b184986",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 7352,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "render_multiple_instances",
+      "version": "3.2.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:d4d4a14874541dcbf6cccf740ee21a142e9ae8a5b46bab532ba3822a0cc0c2dc/add-on-render-multiple-instances-v3.2.1.zip",
+      "sha256": "d4d4a14874541dcbf6cccf740ee21a142e9ae8a5b46bab532ba3822a0cc0c2dc",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 8380,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "collection_visibility_keyframer",
+      "version": "2.2.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:dc7ae82506c50450fc243479e68a505571531129e99a723ed6e7dbd9224d1e5f/add-on-collection-visibility-keyframer-v2.2.2.zip",
+      "sha256": "dc7ae82506c50450fc243479e68a505571531129e99a723ed6e7dbd9224d1e5f",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 6603,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "render_subcollections",
+      "version": "1.0.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:54f2c7f20d243d96a7575d8083e92de190a0ceb9149e3757491c82cad3833066/add-on-render-subcollections-v1.0.1.zip",
+      "sha256": "54f2c7f20d243d96a7575d8083e92de190a0ceb9149e3757491c82cad3833066",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 3353,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "batch_render_actions",
+      "version": "1.0.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:c91187783a22ac88e4847f57bc33f32f5d7954fb6564886839e9b44a4cd05cff/add-on-batch-render-actions-v1.0.2.zip",
+      "sha256": "c91187783a22ac88e4847f57bc33f32f5d7954fb6564886839e9b44a4cd05cff",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 2413,
+      "status": "cached_package_not_installed"
+    }
   ]
 }
