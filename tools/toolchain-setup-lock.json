@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "checked_on": "2026-12-20",
+  "baseline": "6cdb3af598ec461c0600d48ab7b1e5fee80c98a2",
+  "host": {
+    "os": "Debian 13",
+    "arch": "x86_64",
+    "blender": "4.3.2",
+    "godot": "4.8.stable.official.6b1d9928d",
+    "gdal": "3.10.3",
+    "android_device_tested": false
+  },
+  "tools": [
+    {
+      "id": "node_wrangler",
+      "version": "3.55",
+      "source": "Debian's installed Blender addon distribution",
+      "status": "enabled_isolated_profile_reopened",
+      "operators": [
+        "node.nw_add_texture",
+        "node.nw_add_textures_for_principled"
+      ]
+    },
+    {
+      "id": "debug_draw_3d",
+      "version": "1.7.3",
+      "license": "MIT",
+      "license_url": "https://github.com/DmitriySalnikov/godot_debug_draw_3d/blob/1.7.3/addons/debug_draw_3d/LICENSE",
+      "source": "https://github.com/DmitriySalnikov/godot_debug_draw_3d/releases/download/1.7.3/debug-draw-3d_1.7.3.zip",
+      "sha256": "e16c7e1bd7f4c30d8e503ce424caef5b9e2fd5f44094cf00be66c334aff54c70",
+      "status": "isolated_editor_and_headless_native_api_pass",
+      "android": "not_tested"
+    },
+    {
+      "tool": "gltfpack",
+      "version": "1.3",
+      "platform": "Linux x86_64",
+      "license": "MIT",
+      "license_url": "https://github.com/zeux/meshoptimizer/blob/v1.3/LICENSE.md",
+      "download_url": "https://github.com/zeux/meshoptimizer/releases/download/v1.3/gltfpack-ubuntu.zip",
+      "digest_source": "https://api.github.com/repos/zeux/meshoptimizer/releases/latest",
+      "stage": "verified_offline_cli_smoke_no_game_integration",
+      "property_check": {
+        "input_bytes": 141080,
+        "output_bytes": 82632,
+        "triangles_before": 1538,
+        "triangles_after": 1538,
+        "source_unchanged": true
+      },
+      "sha256": {
+        "gltfpack-ubuntu.zip": "0666d9dc40d60fe5b9a45f3fc24f8e6ca87112974bd5de9ca57152aa13d06017",
+        "gltfpack": "595441045457bf3d069ec14fa807b1034d324db003bd66ac6377977cc11e7da3",
+        "LICENSE.md": "f03037ca7bad1e3eb7f4a63fa6084a8baabd5ba30d3c239a9a7f35705d873e26",
+        "crate-smoke.glb": "a44c1d314d33e48ecc80e1febf8ab69bd545502207a4fdffb06863eea302c6dc"
+      },
+      "godot_import": {
+        "rejected_default_required_extension": "KHR_mesh_quantization",
+        "approved_for_isolated_import_only_args": [
+          "-noq",
+          "-kn",
+          "-km",
+          "-ke"
+        ],
+        "input_bytes": 141080,
+        "output_bytes": 133288,
+        "meshes": 1,
+        "surfaces": 1,
+        "triangles": 1538,
+        "visual_parity": "not_tested",
+        "game_integrated": false
+      }
+    },
+    {
+      "id": "f2",
+      "version": "1.8.5",
+      "registry_license": "GPL-3.0-or-later",
+      "expected_sha256": "dc8f19637a61c332b3eb937a6b86e2363511cbb29a9a22ea8571fe7d924ab05c",
+      "source": "https://extensions.blender.org/download/sha256:dc8f19637a61c332b3eb937a6b86e2363511cbb29a9a22ea8571fe7d924ab05c/add-on-f2-v1.8.5.zip",
+      "status": "metadata_verified_archive_http_403_not_installed"
+    },
+    {
+      "id": "looptools",
+      "version": "4.7.7",
+      "registry_license": "GPL-2.0-or-later",
+      "expected_sha256": "ff1ca3b3fff73094379da8b1fa2c1acbc9d88d26b7dfc73bb9de5941a6b50108",
+      "source": "https://extensions.blender.org/download/sha256:ff1ca3b3fff73094379da8b1fa2c1acbc9d88d26b7dfc73bb9de5941a6b50108/add-on-looptools-v4.7.7.zip",
+      "status": "metadata_verified_archive_http_403_not_installed"
+    },
+    {
+      "id": "bool_tool",
+      "version": "1.1.3",
+      "registry_license": "GPL-3.0-or-later",
+      "expected_sha256": "74c1e2654255b9d28f5f28416985353e3744194720adf11630cbf55413854669",
+      "source": "https://extensions.blender.org/download/sha256:74c1e2654255b9d28f5f28416985353e3744194720adf11630cbf55413854669/add-on-bool-tool-v1.1.3.zip",
+      "status": "metadata_verified_archive_http_403_not_installed"
+    }
+  ],
+  "qa": {
+    "python_tests_passed": 51,
+    "n04_standalone": {
+      "bidirectional_cap_rays": 30,
+      "checks": 11203,
+      "collision_triangles": 1212,
+      "driveway_source_edge_points": 135,
+      "errors": [],
+      "max_grade_delta_mm": 0.00095367431640625,
+      "max_old_source_edge_error_mm": 0.00762945273891091,
+      "one_surface_paired_probes": 3636,
+      "road_source_edge_points": 14,
+      "scope": "Standalone exact asphalt and cap kernel: no world integration, retained-gate approval, vehicle swept path or route credit.",
+      "two_sided_grade_contacts": 108
+    },
+    "combined_cp22": "timed_out_no_result_75s"
+  },
+  "mandatory_spend_gbp": 0
+}
