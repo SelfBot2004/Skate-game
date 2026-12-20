@@ -516,7 +516,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 733.022557,
+    "verified_new_standalone_m": 773.022557,
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
       "K7-01": "skate_routes",
@@ -1071,7 +1071,7 @@
         "label": "B02 entrance to continuous circulation",
         "aligned_m": 72.329,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths",

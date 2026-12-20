@@ -1,0 +1,215 @@
+{
+  "status": "TWO_CLOSED_SECTION_INTERIORS_NOT_AN_ACCESS_OPENING",
+  "path_id": "W6-B02",
+  "walk_m": 40.0,
+  "clear_width_m": 2.0,
+  "kerb_each_m": 0.16,
+  "guarded_reservations": 902,
+  "minimum_required_clearance_m": 0.4,
+  "spans": [
+    {
+      "limits_plan_chainage_m": [
+        10.466508646335193,
+        28.466508646335193
+      ],
+      "walk_m": 18.0,
+      "endpoint_xz": [
+        [
+          -253.0,
+          -60.75
+        ],
+        [
+          -253.0,
+          -42.75
+        ]
+      ],
+      "footprint_points_xz": [
+        [
+          -251.84,
+          -60.75
+        ],
+        [
+          -254.16,
+          -60.75
+        ],
+        [
+          -254.16,
+          -42.75
+        ],
+        [
+          -251.84,
+          -42.75
+        ]
+      ],
+      "retained_clearances_m": {
+        "J12": 2.090623,
+        "PC48": 0.648,
+        "N05": 6.613878
+      },
+      "nearest": [
+        {
+          "id": "R74-link:T01",
+          "clearance_m": 0.45
+        },
+        {
+          "id": "PC48",
+          "clearance_m": 0.648
+        },
+        {
+          "id": "N10",
+          "clearance_m": 0.84
+        },
+        {
+          "id": "P01",
+          "clearance_m": 0.84
+        },
+        {
+          "id": "W6-P02",
+          "clearance_m": 1.75
+        },
+        {
+          "id": "J12",
+          "clearance_m": 2.090623
+        },
+        {
+          "id": "ENV-T01",
+          "clearance_m": 2.367266
+        },
+        {
+          "id": "R74:T01",
+          "clearance_m": 2.457255
+        }
+      ],
+      "negative_untrimmed_blockers": [
+        {
+          "id": "ACC-B02",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "J12",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "N05",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "PC48",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "PC48:1",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "R74-link:T01",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "W6-P02",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "X71-054",
+          "clearance_m": 0.0
+        }
+      ]
+    },
+    {
+      "limits_plan_chainage_m": [
+        49.46650864633519,
+        71.4665086463352
+      ],
+      "walk_m": 22.0,
+      "endpoint_xz": [
+        [
+          -258.83363094478904,
+          -24.166369055210982
+        ],
+        [
+          -274.38998013089304,
+          -8.610019869106935
+        ]
+      ],
+      "footprint_points_xz": [
+        [
+          -258.01338707861265,
+          -23.346125189034588
+        ],
+        [
+          -259.6538748109654,
+          -24.986612921387376
+        ],
+        [
+          -275.2102239970694,
+          -9.43026373528333
+        ],
+        [
+          -273.56973626471665,
+          -7.78977600293054
+        ]
+      ],
+      "retained_clearances_m": {
+        "J12": 0.521422,
+        "PC48": 2.674264,
+        "N05": 5.431916
+      },
+      "nearest": [
+        {
+          "id": "J12",
+          "clearance_m": 0.521422
+        },
+        {
+          "id": "K3-01",
+          "clearance_m": 0.541059
+        },
+        {
+          "id": "PC48",
+          "clearance_m": 2.674264
+        },
+        {
+          "id": "L-N05-03",
+          "clearance_m": 3.046937
+        },
+        {
+          "id": "N05",
+          "clearance_m": 5.431916
+        },
+        {
+          "id": "N10",
+          "clearance_m": 6.042104
+        },
+        {
+          "id": "W3-01",
+          "clearance_m": 6.539776
+        },
+        {
+          "id": "ACC-B13",
+          "clearance_m": 7.34306
+        }
+      ],
+      "negative_untrimmed_blockers": [
+        {
+          "id": "J12",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "K3-01",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "N05",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "PC48",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "PC48:1",
+          "clearance_m": 0.0
+        }
+      ]
+    }
+  ]
+}

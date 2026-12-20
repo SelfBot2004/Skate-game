@@ -68,7 +68,31 @@ resembled the mounted false losses. The eight slow rounded arms did not
 verify a sustained release. Do not use the longer-horizon separation in
 this fixture as a real-world classifier; no control settings were changed.
 
+The [N04 s81 portal edge screen](N04_VA_Y04_S81_EDGE_SCREEN.md) fits a
+4.88 m centre strip to the exact old walk without cutting the hard floor.
+Its outboard transitions still fail: a uniform 120 mm blend overlaps
+the kerb and 12 alternate widths in the sampled 25–600 mm range could
+not give both sides an acceptable slope. This is a bounded search, not proof
+that no join is possible. Next, split at the owner boundaries and keep
+transition wedges inside the replaceable west verge.
+
+For [N05 / B03](N05_B03_APRON_NATIVE_TRIAL.md), the lower trial apron
+preserved every one of 1,796 protected floor probes in the actual held
+scene but is not a continuous approach. The reserve seam opens to
+951 mm, and the original macro surface masks the trial at 15 of 320
+probe points. Its approximately 2 mm nominal plan separation is a
+measurement, not accepted clearance. The fixture, road and holds are
+unchanged.
+
 ## Latest installed footway evidence
+
+The [W6-B02 administration approach](../../../examples/breakwater_r74/w6_b02_walk/README.md)
+adds **40 m** of verified 2.0 m-wide footway in two capped sections (18 m
+and 22 m). All 3,081 mounted checks passed, including the 80 original
+road-cap footprints, 323 unchanged approach and exterior ray pairs,
+and 112 two-way hits on the four new physical footway barriers. J12,
+PC48 and the gap between the sections remain held.
+
 
 The [W6-B22 transit shed frontage](../../../examples/breakwater_r74/w6_b22_walk/README.md)
 adds 28.5 m of 2.0 m-wide footway, stopping at physical barriers clear of
@@ -128,7 +152,7 @@ The [K7-02 southwest promenade](../../../examples/breakwater_r74/k702_promenade/
 adds 60 m of continuous 3.50 m-wide path between its two construction
 screens. All 17,729 native checks passed. The physical cut remains
 6 m inside the mapped shoreline edge.
-Total credited in separate closed footway fixtures is now **733.023 m**,
+Total credited in separate closed footway fixtures is now **773.023 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)

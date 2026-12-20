@@ -1,0 +1,895 @@
+{
+  "scope": "mounted source clearance and grade screen only; no installation or credit",
+  "source_host": "res://examples/breakwater_r74/BreakwaterR74N04Y05JoinTrialQA.tscn",
+  "ramp": 1,
+  "rows": [
+    12,
+    29
+  ],
+  "nominal_width_m": 1.8,
+  "s81_portal_approach_length_m": 4.882136372,
+  "footprint_partition_m2": {
+    "MacroFormationCollision": 3.577971618,
+    "N04Arm3RightFeather": 1.008199271,
+    "N04Arm3RightFootway": 4.198147114
+  },
+  "interior_portal_samples": 104,
+  "portal_max_height_change_mm": 1e-05,
+  "portal_row": [
+    {
+      "owner": "N04Arm3RightFootway",
+      "old_minus_planned_mm": 0.0
+    },
+    {
+      "owner": "N04Arm3RightFootway",
+      "old_minus_planned_mm": -3e-06
+    },
+    {
+      "owner": "N04Arm3RightFootway",
+      "old_minus_planned_mm": -4e-06
+    },
+    {
+      "owner": "N04Arm3RightFootway",
+      "old_minus_planned_mm": -7e-06
+    },
+    {
+      "owner": "N04Arm3RightKerb",
+      "old_minus_planned_mm": -1e-05
+    }
+  ],
+  "tested_constant_side_feathers": [
+    {
+      "side": 0,
+      "width_m": 0.025,
+      "failure_count": 12,
+      "first_failures": [
+        {
+          "rows": [
+            17,
+            18
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 10.357472
+        },
+        {
+          "rows": [
+            18,
+            19
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 20.269736
+        },
+        {
+          "rows": [
+            19,
+            20
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 38.479762
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.025,
+      "failure_count": 16,
+      "first_failures": [
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 63.130157
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 130.994541
+        },
+        {
+          "rows": [
+            16,
+            17
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 173.750144
+        }
+      ]
+    },
+    {
+      "width_m": 0.025,
+      "blocked_by_m2": {
+        "N04Arm3RightKerb": 0.005650169
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.05,
+      "failure_count": 11,
+      "first_failures": [
+        {
+          "rows": [
+            18,
+            19
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 9.990536
+        },
+        {
+          "rows": [
+            19,
+            20
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 19.082454
+        },
+        {
+          "rows": [
+            20,
+            21
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 31.219493
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.05,
+      "failure_count": 17,
+      "first_failures": [
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 35.011789
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 68.995428
+        },
+        {
+          "rows": [
+            16,
+            17
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 86.386127
+        }
+      ]
+    },
+    {
+      "width_m": 0.05,
+      "blocked_by_m2": {
+        "N04Arm3RightKerb": 0.017867848
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.075,
+      "failure_count": 11,
+      "first_failures": [
+        {
+          "rows": [
+            18,
+            19
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.568852
+        },
+        {
+          "rows": [
+            19,
+            20
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 12.619001
+        },
+        {
+          "rows": [
+            20,
+            21
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 20.701379
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.075,
+      "failure_count": 17,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 5.397798
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 25.696772
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 48.371906
+        }
+      ]
+    },
+    {
+      "width_m": 0.075,
+      "blocked_by_m2": {
+        "N04Arm3RightKerb": 0.033639081
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.1,
+      "failure_count": 10,
+      "first_failures": [
+        {
+          "rows": [
+            19,
+            20
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 9.389053
+        },
+        {
+          "rows": [
+            20,
+            21
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 15.443335
+        },
+        {
+          "rows": [
+            21,
+            22
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 21.630726
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.1,
+      "failure_count": 17,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 5.634
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 21.059734
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 38.088975
+        }
+      ]
+    },
+    {
+      "width_m": 0.1,
+      "blocked_by_m2": {
+        "N04Arm3RightKerb": 0.052750885
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.12,
+      "failure_count": 10,
+      "first_failures": [
+        {
+          "rows": [
+            19,
+            20
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 7.775172
+        },
+        {
+          "rows": [
+            20,
+            21
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 12.814929
+        },
+        {
+          "rows": [
+            21,
+            22
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 17.95515
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.12,
+      "failure_count": 18,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 5.792352
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 18.583264
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 32.971391
+        }
+      ]
+    },
+    {
+      "width_m": 0.12,
+      "blocked_by_m2": {
+        "N04Arm3RightKerb": 0.070264461
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.15,
+      "failure_count": 10,
+      "first_failures": [
+        {
+          "rows": [
+            19,
+            20
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.16278
+        },
+        {
+          "rows": [
+            20,
+            21
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 10.187359
+        },
+        {
+          "rows": [
+            21,
+            22
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 14.288944
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.15,
+      "failure_count": 19,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 5.870113
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 16.138005
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 27.880911
+        }
+      ]
+    },
+    {
+      "width_m": 0.15,
+      "blocked_by_m2": {
+        "N04Arm3RightKerb": 0.099297352
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.2,
+      "failure_count": 9,
+      "first_failures": [
+        {
+          "rows": [
+            20,
+            21
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 7.561494
+        },
+        {
+          "rows": [
+            21,
+            22
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 10.629439
+        },
+        {
+          "rows": [
+            22,
+            23
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 13.08727
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.2,
+      "failure_count": 20,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.150086
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 13.730363
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 21.923035
+        }
+      ]
+    },
+    {
+      "width_m": 0.2,
+      "blocked_by_m2": {
+        "N04Arm3Carriageway": 0.012704978,
+        "N04Arm3RightKerb": 0.142245076
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.25,
+      "failure_count": 9,
+      "first_failures": [
+        {
+          "rows": [
+            20,
+            21
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 5.987729
+        },
+        {
+          "rows": [
+            21,
+            22
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 8.434877
+        },
+        {
+          "rows": [
+            22,
+            23
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 10.380254
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.25,
+      "failure_count": 21,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.48395
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 12.307366
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 17.332239
+        }
+      ]
+    },
+    {
+      "width_m": 0.25,
+      "blocked_by_m2": {
+        "N04Arm3Carriageway": 0.045620753,
+        "N04Arm3RightKerb": 0.173665447
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.3,
+      "failure_count": 8,
+      "first_failures": [
+        {
+          "rows": [
+            21,
+            22
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.972811
+        },
+        {
+          "rows": [
+            22,
+            23
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 8.581712
+        },
+        {
+          "rows": [
+            23,
+            24
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 10.23714
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.3,
+      "failure_count": 21,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.540646
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 11.366951
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 14.211199
+        }
+      ]
+    },
+    {
+      "width_m": 0.3,
+      "blocked_by_m2": {
+        "N04Arm3Carriageway": 0.09114354,
+        "N04Arm3RightKerb": 0.199803463
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.4,
+      "failure_count": 7,
+      "first_failures": [
+        {
+          "rows": [
+            22,
+            23
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.344899
+        },
+        {
+          "rows": [
+            23,
+            24
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 7.559875
+        },
+        {
+          "rows": [
+            24,
+            25
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 8.753959
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.4,
+      "failure_count": 22,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.651388
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 10.212888
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 10.264918
+        }
+      ]
+    },
+    {
+      "width_m": 0.4,
+      "blocked_by_m2": {
+        "N04Arm3Carriageway": 0.210073034,
+        "N04Arm3RightKerb": 0.245626524
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.5,
+      "failure_count": 6,
+      "first_failures": [
+        {
+          "rows": [
+            23,
+            24
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 5.968692
+        },
+        {
+          "rows": [
+            24,
+            25
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.904327
+        },
+        {
+          "rows": [
+            25,
+            26
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 7.632089
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.5,
+      "failure_count": 21,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.717855
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 9.369369
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 8.4244
+        }
+      ]
+    },
+    {
+      "width_m": 0.5,
+      "blocked_by_m2": {
+        "N04Arm3Carriageway": 0.360673665,
+        "N04Arm3RightKerb": 0.285558101
+      }
+    },
+    {
+      "side": 0,
+      "width_m": 0.6,
+      "failure_count": 5,
+      "first_failures": [
+        {
+          "rows": [
+            24,
+            25
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 5.681877
+        },
+        {
+          "rows": [
+            25,
+            26
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.278552
+        },
+        {
+          "rows": [
+            26,
+            27
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.631062
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "width_m": 0.6,
+      "failure_count": 22,
+      "first_failures": [
+        {
+          "rows": [
+            13,
+            14
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.656032
+        },
+        {
+          "rows": [
+            14,
+            15
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 7.232245
+        },
+        {
+          "rows": [
+            15,
+            16
+          ],
+          "reason": "over 5.3 percent triangle grade",
+          "peak_percent": 6.866764
+        }
+      ]
+    },
+    {
+      "width_m": 0.6,
+      "blocked_by_m2": {
+        "N04Arm3Carriageway": 0.539479468,
+        "N04Arm3RightKerb": 0.321915755
+      }
+    }
+  ],
+  "variable_width_search_rows": {
+    "0": {
+      "first_unspanned_row_pair": [
+        24,
+        25
+      ],
+      "reachable_left_widths_m": [
+        0.6
+      ],
+      "rejected_pairs": {
+        "grade_over_5_3_percent": 2,
+        "missing_support_or_width_delta": 10
+      }
+    },
+    "4": {
+      "first_unspanned_row_pair": [
+        14,
+        15
+      ],
+      "reachable_left_widths_m": [
+        0.025,
+        0.05
+      ],
+      "rejected_pairs": {
+        "grade_over_5_3_percent": 12,
+        "missing_support_or_width_delta": 12
+      }
+    }
+  },
+  "live_locked_gate_hits": 10,
+  "outside_panel_hits": 12
+}
