@@ -1,0 +1,92 @@
+{
+  "scope": "AUTHORITATIVE_EMITTED_PHYSICAL_ATLAS_ONLY_OFFLINE",
+  "unchanged_original_indices": [
+    18226,
+    18227
+  ],
+  "original_intersected_faces": [
+    {
+      "index": 19070,
+      "required_area_m2": 2.8757779606414573,
+      "rounded_native_triangles": 60,
+      "projected_area_below_5e_minus_5_proxy": 0,
+      "exact_gap_m2": 8.833509068995049e-06,
+      "exact_overcut_m2": 5.774227932445544e-06,
+      "strict_same_face_projection": false
+    },
+    {
+      "index": 19071,
+      "required_area_m2": 6.00818345475318e-05,
+      "rounded_native_triangles": 3,
+      "projected_area_below_5e_minus_5_proxy": 3,
+      "exact_gap_m2": 3.6538325114584256e-06,
+      "exact_overcut_m2": 3.703072819378865e-06,
+      "strict_same_face_projection": false
+    },
+    {
+      "index": 19072,
+      "required_area_m2": 0.0009445990617962252,
+      "rounded_native_triangles": 3,
+      "projected_area_below_5e_minus_5_proxy": 0,
+      "exact_gap_m2": 4.180978692147619e-07,
+      "exact_overcut_m2": 1.939860737820709e-06,
+      "strict_same_face_projection": false
+    },
+    {
+      "index": 19073,
+      "required_area_m2": 5.311404540203512,
+      "rounded_native_triangles": 54,
+      "projected_area_below_5e_minus_5_proxy": 0,
+      "exact_gap_m2": 0.0,
+      "exact_overcut_m2": 0.0,
+      "strict_same_face_projection": true
+    }
+  ],
+  "crossing_count": 10,
+  "nearby_exact_f32_pins": [],
+  "unrepresentable_unchanged_edges": [
+    [
+      -374.23178041333074,
+      140.70915220691714
+    ],
+    [
+      -374.23151038706516,
+      140.7091454793453
+    ],
+    [
+      -374.23140389295685,
+      140.70914282609687
+    ],
+    [
+      -374.23139921342647,
+      140.70914270950865
+    ],
+    [
+      -374.1567040737968,
+      143.70821830229355
+    ],
+    [
+      -374.15481389981755,
+      143.70817120953686
+    ],
+    [
+      -374.1548003965613,
+      143.70817087310985
+    ],
+    [
+      -374.1547998032055,
+      143.7081708583267
+    ],
+    [
+      -373.6967302773063,
+      143.69671666436525
+    ],
+    [
+      -371.218139758,
+      141.21813527228872
+    ]
+  ],
+  "required_macro_gap_after_f32_m2": 8.365388079620772e-06,
+  "unintended_macro_after_f32_m2": 6.877110086537944e-06,
+  "strict_projection": false
+}

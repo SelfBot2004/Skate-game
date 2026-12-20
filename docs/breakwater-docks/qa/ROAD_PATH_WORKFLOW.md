@@ -38,7 +38,9 @@ smaller [non-isotropic coupons](J08_DYADIC_BISECTION_SEARCH.md) now restore
 11 of 13 exact native signatures. An [exact-on-source lattice coupon](J08_EXACT_SOURCE_LATTICE.md)
 now restores the two remaining signatures without any projected overlap with the cutter
 or the other seven coupons. All 13 positions and normals are exact in compact Godot.
-The remainder of the full surface is not integrated and J08 stays held.
+The whole-window remainder is not integrated: the offline nominal
+partition is exact, but packed float32 introduces gaps and cutter overlap.
+J08 stays held.
 
 [W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
 2 m clear capped pavement. All 1,814 Godot checks passed,
@@ -150,8 +152,11 @@ proves that increasing the snap search cannot fix the original clipped
 fragment crossings: even the nearest eligible points are 0.4356–1.7228 m
 away. A [two-pin adjustment on the true atlas diagonal](W402_TWO_TRUE_DIAGONAL_PINS.md)
 keeps the offline binary32 mouth grade at 5.100274% and preserves the
-original hard footprint and repair outline; retained macro still needs
-an exact common partition. No result unlocks the stock test.
+original hard footprint and repair outline. The [actual-emitted source screen](W402_EAST_PHYSICAL_SOURCE_CONFORMING_SCREEN.md)
+isolates the original supporting surface: face 19073 has a projected exact cut,
+and the formerly missing point returns at its exact XYZ in compact Godot.
+Other native faces still fail exact coverage and the retessellated support normals
+are not bit-identical. No result unlocks the stock test.
 The [shifted
 macro arm](w402-east-macro-arm.json) and [isolated six-panel guard](W402_EAST_GUARD_COMPACT.md)
 cleared their footprint guards; all 232 isolated capsule checks passed.

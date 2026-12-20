@@ -37,3 +37,31 @@ J08_BISECTION_COMBINED with the same ordered list of all 13 indexes
 under hit and exact; evidence checker exits zero. Fit the surrounding
 mesh to the immutable coupon boundaries with exact projected coverage
 and before/after native full-host comparisons before considering release.
+
+## Whole affected-window offline result
+
+`j08_lattice_remainder.py` keeps the eight native-proven coupons as
+literal ordered faces, cuts exactly once per original affected face,
+and constructs only the non-coupon remainder by lossless WKB constrained
+triangulation. Nominal XZ symmetric difference is zero per changed
+source face (18 total). However, the float32 replay has 0.000020031828 m²
+of holes, 0.000031923936 m² excess and 0.000015828909 m² cutter overlap
+(zero mutual triangle overlap). It is rejected, not runnable output.
+
+The face33082 boundary has 13 incompatible cutter vertices with no
+exactly representable world float32 height on the old affine plane.
+Indeed float32 heights in its range are multiples of 2^-26, and a
+dyadic XZ coordinate stays exactly on that plane only if z-x offset
+is an integer: the slope numerator 174483 is odd. Actual incompatible
+cut vertices are .025–.332 m from the nearest such lattice line.
+A fully exact old-plane lattice is impossible with this unchanged
+arbitrary cut; do not snap the road to the lattice. Pin the verified
+coupons as real triangles, and use a shared physically continuous
+road/terrain ownership boundary with rounded heights only outside
+protected coupons. Keep all exact exterior and road gates.
+
+```sh
+/usr/bin/python3 -B tools/breakwater_qa/j08_lattice_remainder.py \
+  docs/breakwater-docks/qa/j08-native-exact-lattice-selection.json |
+  cmp - docs/breakwater-docks/qa/j08-native-exact-lattice-remainder.json
+```

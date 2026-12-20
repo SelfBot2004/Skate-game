@@ -1,0 +1,101 @@
+diff --git a/tests/w402_face19073_bounded_compact.gd b/tests/w402_face19073_bounded_compact.gd
+new file mode 100644
+index 0000000..c50c35c
+--- /dev/null
++++ b/tests/w402_face19073_bounded_compact.gd
+@@ -0,0 +1,95 @@
++extends SceneTree
++## Physical test of the sole exact once-cut candidate face, not the rest of the mouth.
++var checks:=0
++var failures:Array=[]
++
++func _initialize()->void:
++	run.call_deferred()
++
++func xyz(v:Array)->Vector3:
++	return Vector3(v[0],v[1],v[2])
++
++func arr(v:Vector3)->Array:
++	return [v.x,v.y,v.z]
++
++func ck(ok:bool,why:Variant)->void:
++	checks+=1
++	if not ok:failures.append(why)
++
++func install(world:Node3D,label:String,triangles:Array)->StaticBody3D:
++	var obj:=StaticBody3D.new()
++	obj.name=label
++	obj.collision_layer=1
++	obj.collision_mask=0
++	var layer:=CollisionShape3D.new()
++	var geo:=ConcavePolygonShape3D.new()
++	var faces:=PackedVector3Array()
++	for r:Array in triangles:
++		var a:=xyz(r[0]);var b:=xyz(r[1]);var c:=xyz(r[2])
++		ck((b-a).cross(c-a).length_squared()>1e-8,["actual 3D fan cutoff",r])
++		faces.append_array([a,b,c])
++	geo.set_faces(faces)
++	layer.shape=geo
++	obj.add_child(layer)
++	world.add_child(obj)
++	return obj
++
++func ray(p:Vector3,excluded:RID=RID())->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(p+Vector3.UP*1.7,p-Vector3.UP*.65,1)
++	q.hit_back_faces=false
++	if excluded.is_valid():q.exclude=[excluded]
++	return root.world_3d.direct_space_state.intersect_ray(q)
++
++func run()->void:
++	var raw:=FileAccess.get_file_as_string(OS.get_environment("W402_FACE_19073"))
++	var data:Variant=JSON.parse_string(raw)
++	if not data is Dictionary or not data.has("poses") or data.index!=19073:
++		quit(2)
++		return
++	ck(data.footprint_gap_m2==0. and data.footprint_extra_m2==0.,["exact input projected partition"])
++	var world:=Node3D.new()
++	root.add_child(world)
++	var first:=install(world,"OriginalNativeFace",[data.actual_old_xyz])
++	await physics_frame
++	await physics_frame
++	var controls:Array=[]
++	var raw_actual_equal:=0
++	for r:Dictionary in data.poses:
++		var p:=Vector3(r.xz[0],1.02,r.xz[1])
++		var hit:=ray(p)
++		ck(hit.get("collider")==first,["original face sole support",r.s,r.u])
++		controls.append(hit)
++		if not hit.is_empty() and hit.position==xyz(r.actual.position) and hit.normal==xyz(r.actual.normal):
++			raw_actual_equal+=1
++	first.queue_free()
++	for i in 3:await physics_frame
++	var second:=install(world,"ExactOnceCutFace19073",data.once_exact_xz_new_xyz)
++	await physics_frame
++	await physics_frame
++	var equal:=0
++	var height_error:=0.
++	var normals:=0.
++	var special:Dictionary={}
++	for i in data.poses.size():
++		var r:Dictionary=data.poses[i]
++		var p:=Vector3(r.xz[0],1.02,r.xz[1])
++		var hit:=ray(p)
++		ck(hit.get("collider")==second,["returned exact face19073 sole owner",r.s,r.u])
++		if hit.get("collider")!=second:continue
++		ck(ray(p,second.get_rid()).is_empty(),["no remaining compact duplicate",r.s,r.u])
++		if controls[i].is_empty():continue
++		var dy:=absf(hit.position.y-controls[i].position.y)
++		var delta:float=hit.normal.distance_to(controls[i].normal)
++		height_error=maxf(height_error,dy)
++		normals=maxf(normals,delta)
++		ck(dy<=.0001,["same original support height",r.s,r.u,dy])
++		equal+=int(hit.position==controls[i].position and hit.normal==controls[i].normal)
++		if r.s==12.25 and r.u==-4.756173:
++			special={"before":arr(controls[i].position),"after":arr(hit.position),"normal_before":arr(controls[i].normal),
++				"normal_after":arr(hit.normal),"position_delta_m":dy}
++	print("W402_EXACT_FACE19073 ",JSON.stringify({"checks":checks,"failure_count":failures.size(),
++		"first_failures":failures.slice(0,20),"exact_original_raw_positions_and_normals":raw_actual_equal,
++		"exact_candidate_positions_and_normals":equal,"max_support_y_delta_m":height_error,"max_normal_delta":normals,
++		"candidate_actual_faces":data.once_exact_xz_new_xyz.size(),"named_failed_v3_pose":special,
++		"scope":"ONE_BOUNDED_PHYSICAL_FACE_ONLY_NO_ROUTE"}))
++	quit(int(not failures.is_empty()))
