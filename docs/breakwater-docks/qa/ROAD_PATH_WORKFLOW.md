@@ -26,6 +26,16 @@ retained stops. The complete district still needs one macro/feather cut
 and the real locked gate and outside stops mounted together. No metre
 credit or route openings for the isolated splice.
 
+The [actual held district cut bound](N04_VA_Y04_MOUNTED_CUT_BOUND.md)
+now measures the overlapping owners directly: 92.331 m² of macro
+formation, 10.997 m² of west verge and 17.644 m² of old ground skirts.
+All 247 witness checks passed, including the real locked gate and six
+separate road panels. A blanket transition would cut into protected
+kerbs and driveway asphalt; real grades outside the ramp can be
+27 mm lower or 44 mm higher. The next mounted design must weld each
+owner's edge individually, keeping the gate and all panels. No floor
+was cut or opened by this diagnostic.
+
 The [N03 Arm 5 reach toward PC27](../../../examples/breakwater_r74/n03_pc27_reach/README.md)
 adds **4.75 m of verified closed road** on the original s496–500.75 axis.
 The split native replay passed 14,776 checks, including 12,252 unchanged
@@ -34,6 +44,14 @@ reservations, the old hard triangles are unchanged, and all ten caps
 passed 1,210 native assertions and 260 swept stops. Stock riding remains
 22/48 strict with 111 transient floor-loss flags. This adds no ride-ready
 or crossing release credit; PC27 stays physically closed.
+
+The [N03 mounted contact trace](N03_ARM5_NATIVE_CONTINUITY.md) left all
+48 stock results byte-identical. All 105 non-stop contact losses occurred
+before the new stretch, with the same asphalt still below and no actual
+road slide. Nearby healthy frames overlap the failed frames in both
+time- and distance-based forward support, so that witness is not safe
+for automatically retaining contact. Physical cap arrivals remain
+separately verified. No controller or ledger changes.
 
 ## Latest installed footway evidence
 

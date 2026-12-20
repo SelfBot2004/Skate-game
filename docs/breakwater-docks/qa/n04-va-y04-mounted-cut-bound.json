@@ -1,0 +1,188 @@
+{
+  "scope": "read-only full held district macro/portal partition, not installed",
+  "source_host": "res://examples/breakwater_r74/BreakwaterR74N04Y05JoinTrialQA.tscn",
+  "native_geometry_checks_before_export": 245,
+  "locked_gate_native_hits": 10,
+  "unchanged_N04_hold_hits": 12,
+  "ramp_plan_area_m2": 30.52482385,
+  "t_grade_plan_area_m2": 90.44695074,
+  "ramp_intersection_by_native_owner_m2": {
+    "MacroFormationCollision": 19.35064426,
+    "N04Arm3RightFeather": 1.00819927,
+    "N04Arm3RightFootway": 4.19814711,
+    "N04Y05JoinRightFeather": 1.78374018,
+    "N04Y05JoinRightFootway": 4.00684392,
+    "N04Y05JoinTieInCaps": 0.17718846,
+    "VA_Y04HeldApproachSurface": 1.664e-05
+  },
+  "t_grade_intersection_by_native_owner_m2": {
+    "MacroFormationCollision": 72.98035289,
+    "N04Arm3TieInCaps": 8.75041014,
+    "N04Y05JoinTieInCaps": 8.71619779,
+    "VA_Y04HeldApproachSurface": 1.8e-07
+  },
+  "exact_combined_owner_trim_bound_m2": {
+    "MacroFormationCollision": 92.33099715,
+    "N04Arm3RightFeather": 1.00819927,
+    "N04Arm3RightFootway": 4.19814711,
+    "N04Arm3TieInCaps": 8.75041014,
+    "N04Y05JoinRightFeather": 1.78374018,
+    "N04Y05JoinRightFootway": 4.00684392,
+    "N04Y05JoinTieInCaps": 8.89338625,
+    "VA_Y04HeldApproachSurface": 1.682e-05
+  },
+  "retained_owner_area_closure_tolerance_m2": 1e-07,
+  "diagnostic_120mm_perimeter_band_by_native_owner_m2": {
+    "MacroFormationCollision": 2.58971707,
+    "N04Arm3RightFeather": 0.21026087,
+    "N04Arm3RightFootway": 0.64837869,
+    "N04Arm3RightKerb": 0.08170235,
+    "N04Y05JoinRightFeather": 0.19517151,
+    "N04Y05JoinRightFootway": 0.63678723,
+    "N04Y05JoinRightKerb": 0.07266439,
+    "N04Y05JoinTieInCaps": 0.11460388,
+    "VA_Y04HeldApproachSurface": 0.4772102
+  },
+  "old_west_verge_and_feather_previous_exact_trim_m2": 10.99693049,
+  "ramp_overlap_old_native_end_skirts_m2": 0.17718846,
+  "t_grade_overlap_old_native_end_skirts_m2": 17.46660793,
+  "source_face_counts": {
+    "MacroFormationCollision": 217,
+    "N04Arm3Carriageway": 240,
+    "N04Arm3RightFeather": 34,
+    "N04Arm3RightFootway": 36,
+    "N04Arm3RightKerb": 74,
+    "N04Arm3TieInCaps": 112,
+    "N04Y05JoinCarriageway": 194,
+    "N04Y05JoinRightFeather": 30,
+    "N04Y05JoinRightFootway": 30,
+    "N04Y05JoinRightKerb": 60,
+    "N04Y05JoinTieInCaps": 112,
+    "VA_Y04HeldApproachSurface": 14,
+    "WorkshopApronSurface": 0
+  },
+  "existing_height_minus_candidate_edge_mm": [
+    {
+      "native_owner": "MacroFormationCollision",
+      "outboard_offset_m": 0.005,
+      "samples": 68,
+      "lowest_mm": -27.042806,
+      "highest_mm": 0.046626,
+      "max_absolute_mm": 27.042806
+    },
+    {
+      "native_owner": "MacroFormationCollision",
+      "outboard_offset_m": 0.12,
+      "samples": 69,
+      "lowest_mm": -31.526715,
+      "highest_mm": 0.744462,
+      "max_absolute_mm": 31.526715
+    },
+    {
+      "native_owner": "N04Arm3RightFeather",
+      "outboard_offset_m": 0.005,
+      "samples": 7,
+      "lowest_mm": -20.428926,
+      "highest_mm": 31.375036,
+      "max_absolute_mm": 31.375036
+    },
+    {
+      "native_owner": "N04Arm3RightFeather",
+      "outboard_offset_m": 0.12,
+      "samples": 7,
+      "lowest_mm": -30.645758,
+      "highest_mm": 39.184198,
+      "max_absolute_mm": 39.184198
+    },
+    {
+      "native_owner": "N04Arm3RightFootway",
+      "outboard_offset_m": 0.005,
+      "samples": 11,
+      "lowest_mm": 3.45397,
+      "highest_mm": 43.634802,
+      "max_absolute_mm": 43.634802
+    },
+    {
+      "native_owner": "N04Arm3RightFootway",
+      "outboard_offset_m": 0.12,
+      "samples": 9,
+      "lowest_mm": 13.752863,
+      "highest_mm": 42.495936,
+      "max_absolute_mm": 42.495936
+    },
+    {
+      "native_owner": "N04Arm3RightKerb",
+      "outboard_offset_m": 0.005,
+      "samples": 1,
+      "lowest_mm": 0.273958,
+      "highest_mm": 0.273958,
+      "max_absolute_mm": 0.273958
+    },
+    {
+      "native_owner": "N04Arm3RightKerb",
+      "outboard_offset_m": 0.12,
+      "samples": 3,
+      "lowest_mm": 0.280038,
+      "highest_mm": 7.578433,
+      "max_absolute_mm": 7.578433
+    },
+    {
+      "native_owner": "N04Y05JoinRightFeather",
+      "outboard_offset_m": 0.005,
+      "samples": 8,
+      "lowest_mm": -12.479067,
+      "highest_mm": -0.605315,
+      "max_absolute_mm": 12.479067
+    },
+    {
+      "native_owner": "N04Y05JoinRightFeather",
+      "outboard_offset_m": 0.12,
+      "samples": 7,
+      "lowest_mm": -15.017152,
+      "highest_mm": -6.47673,
+      "max_absolute_mm": 15.017152
+    },
+    {
+      "native_owner": "N04Y05JoinRightFootway",
+      "outboard_offset_m": 0.005,
+      "samples": 12,
+      "lowest_mm": 0.962034,
+      "highest_mm": 39.527908,
+      "max_absolute_mm": 39.527908
+    },
+    {
+      "native_owner": "N04Y05JoinRightFootway",
+      "outboard_offset_m": 0.12,
+      "samples": 10,
+      "lowest_mm": 6.664738,
+      "highest_mm": 38.205341,
+      "max_absolute_mm": 38.205341
+    },
+    {
+      "native_owner": "N04Y05JoinRightKerb",
+      "outboard_offset_m": 0.12,
+      "samples": 2,
+      "lowest_mm": 0.695601,
+      "highest_mm": 2.756327,
+      "max_absolute_mm": 2.756327
+    },
+    {
+      "native_owner": "N04Y05JoinTieInCaps",
+      "outboard_offset_m": 0.005,
+      "samples": 3,
+      "lowest_mm": 0.328183,
+      "highest_mm": 27.634755,
+      "max_absolute_mm": 27.634755
+    },
+    {
+      "native_owner": "N04Y05JoinTieInCaps",
+      "outboard_offset_m": 0.12,
+      "samples": 3,
+      "lowest_mm": 2.938747,
+      "highest_mm": 30.262783,
+      "max_absolute_mm": 30.262783
+    }
+  ],
+  "road_path_credited_m": 0.0,
+  "closures_changed": false
+}

@@ -1,0 +1,100 @@
+diff --git a/scripts/rider.gd b/scripts/rider.gd
+index cbedc40..7c05148 100644
+--- a/scripts/rider.gd
++++ b/scripts/rider.gd
+@@ -175,6 +175,43 @@ func _restore_rolling_floor(incoming: Vector3, prior_normal: Vector3) -> void:
+ 	apply_floor_snap()
+ 	floor_snap_length = snap
+ 
++# N03 native contact observer. Used only by the disposable pinned QA replay.
++var qa_n03_probe_enabled := false
++var qa_n03_probe: Dictionary = {}
++
++func qa_n03_ray(p:Vector3)->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(p+Vector3.UP,p-Vector3.UP*2.,collision_mask,[get_rid()])
++	return get_world_3d().direct_space_state.intersect_ray(q)
++
++func qa_n03_owner(hit:Dictionary)->String:
++	if hit.is_empty(): return ""
++	var node:=hit.collider as Node
++	if node==null: return ""
++	return str(node.get_parent().name if node.name=="Collision" else node.name)
++
++func qa_n03_continuity(request:Vector3, normal:Vector3)->Array:
++	var xz:=Vector3(request.x,0.,request.z)
++	var axis:=xz.normalized()
++	var lateral:=Vector3(-axis.z,0.,axis.x)
++	var offsets: Array[float]=[xz.length(),2.*xz.length(),3.*xz.length(),.05,.10,.20,.30]
++	var rows: Array=[]
++	for u:float in [-.18,0.,.18]:
++		var start:=global_position+lateral*u
++		var hit:=qa_n03_ray(start)
++		var native_owner:=qa_n03_owner(hit)
++		var residuals: Array=[]
++		var owners: Array=[]
++		for d:float in offsets:
++			var offset:=axis*d
++			var found:=qa_n03_ray(start+offset)
++			owners.append(qa_n03_owner(found))
++			if hit.is_empty() or found.is_empty() or found.rid!=hit.rid:
++				residuals.append(null)
++			else:
++				residuals.append(1000.*(found.position.y-hit.position.y+normal.dot(offset)/normal.y))
++		rows.append([native_owner,owners,residuals])
++	return rows
++
+ func _physics_process(delta: float) -> void:
+ 	spawn_grace = maxf(0.0, spawn_grace - delta)
+ 	var grounded := is_on_floor() and spawn_grace <= 0.0
+@@ -209,7 +246,28 @@ func _physics_process(delta: float) -> void:
+ 	# in world space. Don't let the ordinary floor snap cancel the jump.
+ 	if popped and incoming.dot(up_direction)<=0.0 and incoming.dot(prior_normal)>.001:
+ 		floor_snap_length=0.0
++	if qa_n03_probe_enabled:
++		var req:=incoming*delta
++		var ahead:=Vector2(req.x,req.z).length()
++		qa_n03_probe={"grounded":grounded,"popped":popped,"world_up":incoming.dot(up_direction),
++			"normal_up":incoming.dot(prior_normal) if grounded else null,"step_m":ahead,"speed_mps":incoming.length(),
++			"rows":qa_n03_continuity(req,prior_normal) if grounded and not popped and ahead>.0001 else []}
+ 	move_and_slide()
++	if qa_n03_probe_enabled:
++		qa_n03_probe["floor_after"]=is_on_floor()
++		qa_n03_probe["wall_after"]=is_on_wall()
++		qa_n03_probe["prior_normal_travel_mm"]=1000.*(global_position-p_before).dot(prior_normal) if grounded else null
++		var caps: Array=[]
++		var same_floor_slides:=0
++		for i in get_slide_collision_count():
++			var collision:=get_slide_collision(i)
++			var owner:=collision.get_collider() as Node
++			if owner==null: continue
++			if owner.is_in_group("n03_terminal_guard"):caps.append(str(owner.name))
++			elif owner.name=="Collision" and owner.get_parent().name=="N03Arm5Carriageway" and collision.get_normal().y>.70:
++				same_floor_slides+=1
++		qa_n03_probe["caps"]=caps
++		qa_n03_probe["slides"]=same_floor_slides
+ 	floor_snap_length=snap
+ 	if rolling_contact_surface != null and grounded and not popped:
+ 		_restore_rolling_floor(incoming, prior_normal)
+diff --git a/tests/breakwater_r74_e02_native_ride.gd b/tests/breakwater_r74_e02_native_ride.gd
+index 271c3f8..966742d 100644
+--- a/tests/breakwater_r74_e02_native_ride.gd
++++ b/tests/breakwater_r74_e02_native_ride.gd
+@@ -186,6 +186,7 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
+ 	if h.is_empty() or h.collider!=paving:
+ 		return {"name":name,"kind":kind,"pass":false,"errors":["no actual surveyed ground at start"]}
+ 	var r := Rider.new()
++	r.qa_n03_probe_enabled = OS.get_environment("N03_ARM5_CONTINUITY_QA") == "1" and not qa_contact_assist and scene.name == "N03PC27ReachQA" and str(center_method) == "n03_center_at" and paving.get_parent().name == "N03Arm5Carriageway" and west_s==425.25 and east_s==500.75 and half_width==3.65 and unbraked_hold
+ 	if qa_contact_assist:
+ 		r.rolling_contact_surface = paving
+ 	root.add_child(r)
+@@ -271,6 +272,10 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
+ 		var support := ground(finish,1.0,-1.6,[r.get_rid()])
+ 		if support.is_empty(): off_body["no native ground"]=true
+ 		elif support.collider!=paving: off_body[body_label(support.collider)]=true
++		if r.qa_n03_probe_enabled:
++			print("N03_ARM5_CONT ",JSON.stringify({"name":name,"kind":kind,"direction":dir,"trial_speed_mps":speed,"tick":i,
++				"station":s,"flag":not r.is_on_floor(),"braking":throttle_before<0.,"prior_guard":guard,
++				"below":body_label(support.collider) if not support.is_empty() else "","qa":r.qa_n03_probe}))
+ 		if trace_contact_motion:
+ 			var v := r.velocity
+ 			var axis := r.heading

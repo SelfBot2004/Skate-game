@@ -1,0 +1,654 @@
+{
+  "actual_first_cap_contact_frames": {
+    "actual_guard_slides": 12,
+    "all_three_strips_same_road": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      0
+    ],
+    "downward_same_road": 12,
+    "frames": 12,
+    "frames_same_road_actual_slide": 0,
+    "incoming_prior_normal_mps": {
+      "max": 7e-09,
+      "median": -4e-09,
+      "min": -2.7e-08
+    },
+    "incoming_world_up_mps": {
+      "max": 0.008279536,
+      "median": 0.003239841,
+      "min": 0.000892435
+    },
+    "post_prior_normal_travel_mm": {
+      "max": 0.10299345,
+      "median": 0.033903034,
+      "min": 0.000275169
+    },
+    "push_coast_vs_brake_frames": {
+      "held": 12
+    },
+    "requested_step_m": {
+      "max": 0.068858318,
+      "median": 0.052864302,
+      "min": 0.036899719
+    },
+    "sampled_frames": 12,
+    "signed_prior_plane_residual_mm": [
+      {
+        "max": 0.002864029,
+        "median": -7.107e-05,
+        "min": -0.001775983
+      },
+      {
+        "max": 0.006085685,
+        "median": 0.000152877,
+        "min": -0.003432757
+      },
+      {
+        "max": 0.009784193,
+        "median": 0.00015238,
+        "min": -0.006996843
+      },
+      {
+        "max": 0.002278559,
+        "median": 4.6697e-05,
+        "min": -0.001296979
+      },
+      {
+        "max": 0.004802834,
+        "median": 3.1755e-05,
+        "min": -0.00241243
+      },
+      {
+        "max": 0.009591075,
+        "median": -5.6884e-05,
+        "min": -0.006613
+      },
+      null
+    ],
+    "station_range_m": {
+      "max": 500.26117,
+      "median": 462.99956,
+      "min": 425.74072
+    },
+    "wall_frames": 12,
+    "world_up_positive": 12
+  },
+  "actual_guard_contact_owners": {
+    "N03Section05EndHold": 6,
+    "N03Section05StartHold": 6
+  },
+  "after_guard_other_loss_flags": 0,
+  "baseline_source": "568e9da93f668d0436a3d032568399a232c13f95",
+  "first_loss_away_from_cap_but_wall_or_other_owner": 0,
+  "first_losses_at_or_after_new_s496": 0,
+  "first_losses_before_new_s496": 105,
+  "fixed_fps": 60,
+  "godot": "4.8.stable.official.6b1d9928d",
+  "loss_frames_with_real_cap": {
+    "actual_guard_slides": 6,
+    "all_three_strips_same_road": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      0
+    ],
+    "downward_same_road": 6,
+    "frames": 6,
+    "frames_same_road_actual_slide": 0,
+    "incoming_prior_normal_mps": {
+      "max": 7e-09,
+      "median": -4e-09,
+      "min": -2.7e-08
+    },
+    "incoming_world_up_mps": {
+      "max": 0.002428781,
+      "median": 0.00166941,
+      "min": 0.000892435
+    },
+    "post_prior_normal_travel_mm": {
+      "max": 0.032199183,
+      "median": 0.017430782,
+      "min": 0.000275169
+    },
+    "push_coast_vs_brake_frames": {
+      "held": 6
+    },
+    "requested_step_m": {
+      "max": 0.068858318,
+      "median": 0.052861981,
+      "min": 0.036899719
+    },
+    "sampled_frames": 6,
+    "signed_prior_plane_residual_mm": [
+      {
+        "max": 0.002864029,
+        "median": 0.001143562,
+        "min": -0.001775983
+      },
+      {
+        "max": 0.006085685,
+        "median": 0.002585148,
+        "min": -0.003432757
+      },
+      {
+        "max": 0.009784193,
+        "median": 0.004086651,
+        "min": -0.006996843
+      },
+      {
+        "max": 0.002278559,
+        "median": 0.001542589,
+        "min": -0.001296979
+      },
+      {
+        "max": 0.004802834,
+        "median": 0.003570523,
+        "min": -0.00241243
+      },
+      {
+        "max": 0.009591075,
+        "median": 0.005233697,
+        "min": -0.006613
+      },
+      null
+    ],
+    "station_range_m": {
+      "max": 500.26117,
+      "median": 500.25914,
+      "min": 500.25787
+    },
+    "wall_frames": 6,
+    "world_up_positive": 6
+  },
+  "matched_healthy_frames": {
+    "actual_guard_slides": 0,
+    "all_three_strips_same_road": [
+      105,
+      105,
+      105,
+      105,
+      105,
+      105,
+      105
+    ],
+    "downward_same_road": 105,
+    "frames": 105,
+    "frames_same_road_actual_slide": 96,
+    "incoming_prior_normal_mps": {
+      "max": 3.3e-08,
+      "median": 4e-09,
+      "min": -2.6e-08
+    },
+    "incoming_world_up_mps": {
+      "max": 0.003473657,
+      "median": 0.000899013,
+      "min": -0.000350663
+    },
+    "post_prior_normal_travel_mm": {
+      "max": 0.021736807,
+      "median": 5.8284e-05,
+      "min": -0.000285743
+    },
+    "push_coast_vs_brake_frames": {
+      "brake": 81,
+      "coast": 24
+    },
+    "requested_step_m": {
+      "max": 0.080197595,
+      "median": 0.054974787,
+      "min": 0.031050008
+    },
+    "sampled_frames": 105,
+    "signed_prior_plane_residual_mm": [
+      {
+        "max": 0.04017584,
+        "median": -2.435e-05,
+        "min": -0.02864266
+      },
+      {
+        "max": 0.080470889,
+        "median": -0.003239672,
+        "min": -0.058259149
+      },
+      {
+        "max": 0.120765934,
+        "median": -0.00799707,
+        "min": -0.089892126
+      },
+      {
+        "max": 0.028663577,
+        "median": 3.28e-05,
+        "min": -0.018094098
+      },
+      {
+        "max": 0.060188177,
+        "median": -0.000265582,
+        "min": -0.035967623
+      },
+      {
+        "max": 0.123833423,
+        "median": -0.008755704,
+        "min": -0.074214591
+      },
+      {
+        "max": 0.187359489,
+        "median": -0.015895752,
+        "min": -0.116984331
+      }
+    ],
+    "station_range_m": {
+      "max": 494.00827,
+      "median": 458.98816,
+      "min": 446.76254
+    },
+    "wall_frames": 0,
+    "world_up_positive": 92
+  },
+  "matched_healthy_unique": 103,
+  "matched_loss_frames": {
+    "actual_guard_slides": 0,
+    "all_three_strips_same_road": [
+      105,
+      105,
+      105,
+      105,
+      105,
+      105,
+      105
+    ],
+    "downward_same_road": 105,
+    "frames": 105,
+    "frames_same_road_actual_slide": 0,
+    "incoming_prior_normal_mps": {
+      "max": 1.9e-08,
+      "median": -2e-09,
+      "min": -2.7e-08
+    },
+    "incoming_world_up_mps": {
+      "max": 0.003333747,
+      "median": 0.001044539,
+      "min": 1.8652e-05
+    },
+    "post_prior_normal_travel_mm": {
+      "max": 0.02733471,
+      "median": 8.6387e-05,
+      "min": -0.000312377
+    },
+    "push_coast_vs_brake_frames": {
+      "brake": 81,
+      "coast": 24
+    },
+    "requested_step_m": {
+      "max": 0.08016333,
+      "median": 0.054997958,
+      "min": 0.03101382
+    },
+    "sampled_frames": 105,
+    "signed_prior_plane_residual_mm": [
+      {
+        "max": 0.029160797,
+        "median": -0.003342228,
+        "min": -0.035473318
+      },
+      {
+        "max": 0.058679221,
+        "median": -0.008776663,
+        "min": -0.071781101
+      },
+      {
+        "max": 0.088197641,
+        "median": -0.0146261,
+        "min": -0.108446523
+      },
+      {
+        "max": 0.017881534,
+        "median": -0.002868838,
+        "min": -0.022025198
+      },
+      {
+        "max": 0.036359115,
+        "median": -0.007581327,
+        "min": -0.044765652
+      },
+      {
+        "max": 0.073314276,
+        "median": -0.017904468,
+        "min": -0.090246559
+      },
+      {
+        "max": 0.110507853,
+        "median": -0.02972038,
+        "min": -0.135727459
+      }
+    ],
+    "station_range_m": {
+      "max": 494.0441,
+      "median": 459.04776,
+      "min": 446.68259
+    },
+    "wall_frames": 0,
+    "world_up_positive": 105
+  },
+  "matched_positive_up_healthy_frames": {
+    "actual_guard_slides": 0,
+    "all_three_strips_same_road": [
+      102,
+      102,
+      102,
+      102,
+      102,
+      102,
+      102
+    ],
+    "downward_same_road": 102,
+    "frames": 102,
+    "frames_same_road_actual_slide": 102,
+    "incoming_prior_normal_mps": {
+      "max": 3.3e-08,
+      "median": -1e-09,
+      "min": -2.7e-08
+    },
+    "incoming_world_up_mps": {
+      "max": 0.003473657,
+      "median": 0.001012786,
+      "min": 1.5799e-05
+    },
+    "post_prior_normal_travel_mm": {
+      "max": 0.112461188,
+      "median": 8.8206e-05,
+      "min": -0.000285743
+    },
+    "push_coast_vs_brake_frames": {
+      "brake": 79,
+      "coast": 23
+    },
+    "requested_step_m": {
+      "max": 0.080197595,
+      "median": 0.054977467,
+      "min": 0.031050008
+    },
+    "sampled_frames": 102,
+    "signed_prior_plane_residual_mm": [
+      {
+        "max": 0.028013249,
+        "median": -4.3825e-05,
+        "min": -0.032450107
+      },
+      {
+        "max": 0.060318032,
+        "median": -0.003409114,
+        "min": -0.064781006
+      },
+      {
+        "max": 0.093338067,
+        "median": -0.008708705,
+        "min": -0.089892126
+      },
+      {
+        "max": 0.017448591,
+        "median": -2.549e-05,
+        "min": -0.020430373
+      },
+      {
+        "max": 0.035850856,
+        "median": -0.000429878,
+        "min": -0.040741537
+      },
+      {
+        "max": 0.076708502,
+        "median": -0.00937467,
+        "min": -0.081125447
+      },
+      {
+        "max": 0.117804577,
+        "median": -0.017771494,
+        "min": -0.116984331
+      }
+    ],
+    "station_range_m": {
+      "max": 494.00827,
+      "median": 458.99106,
+      "min": 446.76254
+    },
+    "wall_frames": 0,
+    "world_up_positive": 102
+  },
+  "matched_positive_up_healthy_unique": 99,
+  "matched_positive_up_loss_frames": {
+    "actual_guard_slides": 0,
+    "all_three_strips_same_road": [
+      102,
+      102,
+      102,
+      102,
+      102,
+      102,
+      102
+    ],
+    "downward_same_road": 102,
+    "frames": 102,
+    "frames_same_road_actual_slide": 0,
+    "incoming_prior_normal_mps": {
+      "max": 1.9e-08,
+      "median": -2e-09,
+      "min": -2.7e-08
+    },
+    "incoming_world_up_mps": {
+      "max": 0.003333747,
+      "median": 0.00113059,
+      "min": 1.8652e-05
+    },
+    "post_prior_normal_travel_mm": {
+      "max": 0.02733471,
+      "median": 7.8433e-05,
+      "min": -0.000312377
+    },
+    "push_coast_vs_brake_frames": {
+      "brake": 79,
+      "coast": 23
+    },
+    "requested_step_m": {
+      "max": 0.08016333,
+      "median": 0.054997515,
+      "min": 0.03101382
+    },
+    "sampled_frames": 102,
+    "signed_prior_plane_residual_mm": [
+      {
+        "max": 0.029160797,
+        "median": -0.00334719,
+        "min": -0.035473318
+      },
+      {
+        "max": 0.058679221,
+        "median": -0.008535474,
+        "min": -0.071781101
+      },
+      {
+        "max": 0.088197641,
+        "median": -0.01423333,
+        "min": -0.108446523
+      },
+      {
+        "max": 0.017881534,
+        "median": -0.002909253,
+        "min": -0.022025198
+      },
+      {
+        "max": 0.036359115,
+        "median": -0.007913752,
+        "min": -0.044765652
+      },
+      {
+        "max": 0.073314276,
+        "median": -0.017104826,
+        "min": -0.090246559
+      },
+      {
+        "max": 0.110507853,
+        "median": -0.028063465,
+        "min": -0.135727459
+      }
+    ],
+    "station_range_m": {
+      "max": 494.0441,
+      "median": 459.05302,
+      "min": 446.68259
+    },
+    "wall_frames": 0,
+    "world_up_positive": 102
+  },
+  "native_observer_controls": "no controller or scene changes; no actual natural or commanded release in the mounted protocol",
+  "official_first_guard_frames": 12,
+  "official_first_guard_frames_with_named_slide": 12,
+  "original_stock_marker_sha256": "9c6598dc48d1891cc454048c5c16af3627eae29bafb02e44e68037d321060af7",
+  "previously_grounded_same_road_first_losses": {
+    "actual_guard_slides": 0,
+    "all_three_strips_same_road": [
+      105,
+      105,
+      105,
+      105,
+      105,
+      105,
+      105
+    ],
+    "downward_same_road": 105,
+    "frames": 105,
+    "frames_same_road_actual_slide": 0,
+    "incoming_prior_normal_mps": {
+      "max": 1.9e-08,
+      "median": -2e-09,
+      "min": -2.7e-08
+    },
+    "incoming_world_up_mps": {
+      "max": 0.003333747,
+      "median": 0.001044539,
+      "min": 1.8652e-05
+    },
+    "post_prior_normal_travel_mm": {
+      "max": 0.02733471,
+      "median": 8.6387e-05,
+      "min": -0.000312377
+    },
+    "push_coast_vs_brake_frames": {
+      "brake": 81,
+      "coast": 24
+    },
+    "requested_step_m": {
+      "max": 0.08016333,
+      "median": 0.054997958,
+      "min": 0.03101382
+    },
+    "sampled_frames": 105,
+    "signed_prior_plane_residual_mm": [
+      {
+        "max": 0.029160797,
+        "median": -0.003342228,
+        "min": -0.035473318
+      },
+      {
+        "max": 0.058679221,
+        "median": -0.008776663,
+        "min": -0.071781101
+      },
+      {
+        "max": 0.088197641,
+        "median": -0.0146261,
+        "min": -0.108446523
+      },
+      {
+        "max": 0.017881534,
+        "median": -0.002868838,
+        "min": -0.022025198
+      },
+      {
+        "max": 0.036359115,
+        "median": -0.007581327,
+        "min": -0.044765652
+      },
+      {
+        "max": 0.073314276,
+        "median": -0.017904468,
+        "min": -0.090246559
+      },
+      {
+        "max": 0.110507853,
+        "median": -0.02972038,
+        "min": -0.135727459
+      }
+    ],
+    "station_range_m": {
+      "max": 494.0441,
+      "median": 459.04776,
+      "min": 446.68259
+    },
+    "wall_frames": 0,
+    "world_up_positive": 105
+  },
+  "same_road_first_losses_by_trial": {
+    "brake higher s 2.17 side +0.00": 2,
+    "brake higher s 2.17 side +1.57": 13,
+    "brake higher s 2.17 side -1.57": 1,
+    "brake higher s 3.32 side +0.00": 11,
+    "brake higher s 3.32 side +1.57": 9,
+    "brake higher s 3.32 side -1.57": 6,
+    "brake higher s 4.82 side +0.00": 13,
+    "brake higher s 4.82 side +1.57": 11,
+    "brake higher s 4.82 side -1.57": 5,
+    "brake lower s 2.17 side +0.00": 1,
+    "brake lower s 2.17 side +1.57": 1,
+    "brake lower s 3.32 side +0.00": 3,
+    "brake lower s 3.32 side +1.57": 1,
+    "brake lower s 4.82 side +0.00": 4,
+    "coast higher s 2.17 side +0.00": 1,
+    "coast higher s 2.17 side +1.57": 3,
+    "coast higher s 3.32 side +0.00": 5,
+    "coast higher s 3.32 side +1.57": 5,
+    "coast higher s 4.82 side +0.00": 5,
+    "coast higher s 4.82 side +1.57": 5
+  },
+  "same_road_first_losses_original_downward_capsule_same_body": 105,
+  "same_road_first_losses_original_downward_capsule_travel_mm": {
+    "max": 0.996093731,
+    "median": 0.855468737,
+    "min": 0.843750022
+  },
+  "same_road_first_losses_original_downward_sweep_lengths_mm": {
+    "3.0": 105
+  },
+  "same_trial_healthy_matching": "Independent nearest healthy frame by absolute tick distance <=8, same trial/brake state, |s delta|<=0.75m and |speed delta|<=0.35 m/s, no wall/cap or prior guard. Record reuse, no statistical independence assumed.",
+  "spacing": {
+    "lateral_strips_m": [
+      -0.18,
+      0.0,
+      0.18
+    ],
+    "residual": "Same-owner surface height change minus change along previous support plane; negative is retreat.",
+    "sample_counts": "all three lateral strips support the same named road body at datum and offset; residual stats include all individually owned strips.",
+    "time_offsets_ticks": [
+      1,
+      2,
+      3
+    ],
+    "world_offsets_m": [
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  "stock_floor_flags": 111,
+  "stock_trials": 48,
+  "strict_passes": 22,
+  "traced_native_frames": 24778,
+  "unwitnessed_continuing_or_not_grounded_flags": 0
+}
