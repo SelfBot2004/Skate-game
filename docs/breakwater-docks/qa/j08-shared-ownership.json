@@ -1,0 +1,25 @@
+{
+  "added_formation_m2": 33.519689,
+  "candidate_hard_station_m": [
+    394.25,
+    398.25
+  ],
+  "checks": {
+    "both_zones_nonempty": true,
+    "exact_union": true,
+    "existing_n12_untouched": true,
+    "no_duplicate_area": true,
+    "no_other_reserve_conflicts": true,
+    "valid_topology": true,
+    "within_land": true
+  },
+  "n03_exclusive_m2": 32.256561,
+  "other_conflicts": [],
+  "retain_original_physical_cap_at_m": 394.09,
+  "retained_n12_gap_m": 5.33157,
+  "shared_inside_new_asphalt_m2": 0.0,
+  "shared_n03_n12_reserved_m2": 1.263128,
+  "shared_outside_new_asphalt_m2": 1.263128,
+  "status": "PLAN_ONLY_NO_NATIVE_CUT",
+  "unique_credit_m": 0
+}

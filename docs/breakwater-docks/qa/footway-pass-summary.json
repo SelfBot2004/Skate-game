@@ -731,9 +731,42 @@
           "credited_m": 11.75
         }
       ]
+    },
+    {
+      "path_ids": [
+        "W3-08"
+      ],
+      "native_report": "w308-walk-native.json",
+      "added_footway_m": 14.75,
+      "clear_width_m": [
+        2.5
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "W3-08",
+          "axis": "plan_chainage",
+          "limits_m": [
+            39.87570384968221,
+            45.87570384968221
+          ],
+          "credited_m": 6.0
+        },
+        {
+          "path": "W3-08",
+          "axis": "plan_chainage",
+          "limits_m": [
+            46.87570384968221,
+            55.62570384968221
+          ],
+          "credited_m": 8.75
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 820.772557,
+  "total_new_footway_m": 835.522557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

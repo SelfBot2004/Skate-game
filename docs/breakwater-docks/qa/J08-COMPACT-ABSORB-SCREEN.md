@@ -32,3 +32,20 @@ terminal feather's macro blend. No release or mileage.
 
 Reproduce:
 `/usr/bin/python3 tools/breakwater_qa/j08_compact_absorb_screen.py`
+
+## Shared-ownership partition
+
+The [OGR partition](j08-shared-ownership.json) splits the same 33.519689 m²
+added formation into 32.256561 m² exclusive N03 and 1.263128 m² shared with the
+future N12 reservation. All of the shared zone lies outside the proposed N03
+hard asphalt. The partition covers the original expansion exactly, with zero
+duplicated area, and lies 5.331570 m from the conservative existing N12 cut.
+No other checked reserve lies within 0.40 m.
+
+Keep the original N03 barrier at s394.09. Assign the 1.263128 m² feather to
+one common terrain owner; an N12 follow-up must clip to that owner instead
+of laying a second feather over it. Mesh, equal levels at the ownership
+edge, and native collision are unverified. This does not open the route or
+add mileage.
+
+`/usr/bin/python3 tools/breakwater_qa/j08_shared_ownership.py`

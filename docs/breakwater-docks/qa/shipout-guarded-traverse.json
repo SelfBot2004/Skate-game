@@ -1,0 +1,25 @@
+{
+  "checks": 432,
+  "errors": [],
+  "outer_swept_stops": 12,
+  "restored_inner_panels": true,
+  "retained_road_caps": 80,
+  "scope": "guided capsule geometry witness, not stock rider",
+  "traverses": [
+    {
+      "max_support_error_mm": 0.000294685363777525,
+      "obstruction_ticks": 0,
+      "reverse": false,
+      "support_ticks": 256
+    },
+    {
+      "max_support_error_mm": 0.000294685363777525,
+      "obstruction_ticks": 0,
+      "reverse": true,
+      "support_ticks": 256
+    }
+  ],
+  "baseline": "9682efc48741356c8fd941de4d3aeb2d89a8e016",
+  "log_sha256": "ed94c2b272c1abc693422c661723bc97b25bf3f376ed9416e12293e3929892ce",
+  "process_exit": 0
+}

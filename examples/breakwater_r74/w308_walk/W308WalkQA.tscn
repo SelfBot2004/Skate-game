@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n08_west_shift/N08CrossingApproachesQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w308_walk/w308_walk.gd" id="walk"]
+
+[node name="W308WalkQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_W308_CAPPED_INTERIOR"
+
+[node name="W308Walk" type="Node3D" parent="."]
+script = ExtResource("walk")
+
+[node name="W308Diagonal" type="Node3D" parent="."]
+script = ExtResource("walk")
+diagonal = true

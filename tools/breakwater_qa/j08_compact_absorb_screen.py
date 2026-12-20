@@ -12,7 +12,7 @@ SEAM, OLD_FEATHER, NEW_HARD, NEW_FEATHER = 394.25, 395.50, 398.25, 399.50
 WIDTH = 4.19
 
 
-def audit():
+def audit(*, footprint_only=False):
     integration = get("R7_4_Integration_and_Stunt_Register.json")
     profiles = {r["id"]: r for r in get("Breakwater_Docks_R7_1_Terrain_and_Levels.json")["road_profiles"]}
     profiles.update({r["id"]: r for r in integration["terrain_profile_overrides"]})
@@ -49,6 +49,8 @@ def audit():
     retained = strip(SEAM-1, SEAM, WIDTH)
     gaps = sorted((round(added.Distance(g),6),k) for k,g in guards.items() if k != "N03")
     n12_stock_formation = geometry(profiles["N12"]["stations_m_x_z_y"], 45., 64.25, 5.61, 5.61, .025)
+    if footprint_only:
+        return added, strip(SEAM, NEW_HARD, 3.65), guards, n12_stock_formation, land
     points = {s: [*centre(s), authored_at(base,s)[1]] for s in (SEAM, OLD_FEATHER, NEW_HARD, NEW_FEATHER)}
     alternatives = []
     for displacement in (-1., -.75, -.5, .5, .75, 1., 1.25, 1.5):

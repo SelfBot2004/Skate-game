@@ -1,0 +1,69 @@
+{
+  "nominal_width_m": 1.44,
+  "original_grade_limit_percent": 5.3,
+  "original_steep_witness_percent": 6.13446400347261,
+  "profiles": [
+    {
+      "end_row_index": 15.597,
+      "feather_clearance_m": 0.025052797331285643,
+      "footprint_m2": 1.6654536587099482,
+      "length_along_left_edge_m": 1.1610112850942966,
+      "lost_far_edge_run_m": 0.13138382367814438,
+      "margin_m": 0.025,
+      "outside_macro_m2": 2.1699687380305477e-08,
+      "terminal_xz": [
+        [
+          -81.1163658951,
+          222.6821842849
+        ],
+        [
+          -80.12848174006,
+          221.63449623146
+        ]
+      ],
+      "walk_clearance_m": 0.48373460529646684
+    },
+    {
+      "end_row_index": 15.454,
+      "feather_clearance_m": 0.050034507322316284,
+      "footprint_m2": 1.5995561429970575,
+      "length_along_left_edge_m": 1.1161062033683953,
+      "lost_far_edge_run_m": 0.17800389014457418,
+      "margin_m": 0.05,
+      "outside_macro_m2": 2.1699687380305477e-08,
+      "terminal_xz": [
+        [
+          -81.1490802482,
+          222.6514233118
+        ],
+        [
+          -80.16244481492001,
+          221.60255972972
+        ]
+      ],
+      "walk_clearance_m": 0.5163399718687335
+    },
+    {
+      "end_row_index": 15.167,
+      "feather_clearance_m": 0.10017262457701036,
+      "footprint_m2": 1.4673001547117916,
+      "length_along_left_edge_m": 1.0259820183660544,
+      "lost_far_edge_run_m": 0.27157003752826064,
+      "margin_m": 0.1,
+      "outside_macro_m2": 2.1699687380305477e-08,
+      "terminal_xz": [
+        [
+          -81.2147377261,
+          222.5896862539
+        ],
+        [
+          -80.23060846866001,
+          221.53846339406002
+        ]
+      ],
+      "walk_clearance_m": 0.5873890157834191
+    }
+  ],
+  "start_row": 12,
+  "status": "PLAN_ONLY_MACRO_BYPASS_NOT_CONNECTED"
+}
