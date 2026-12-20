@@ -1,0 +1,133 @@
+{
+  "added_footprint_within_land": true,
+  "alternate_shift_screen": [
+    {
+      "expansion_m2": 34.672225,
+      "n12_reserved_overlap_m2": 4.008167,
+      "nearest_guard_m": [
+        "N12",
+        0.0
+      ],
+      "terminal_additional_offset_m": -1.0,
+      "vacated_old_feather_m2_needs_exact_macro_restore": 0.013564
+    },
+    {
+      "expansion_m2": 34.178011,
+      "n12_reserved_overlap_m2": 3.232828,
+      "nearest_guard_m": [
+        "N12",
+        0.0
+      ],
+      "terminal_additional_offset_m": -0.75,
+      "vacated_old_feather_m2_needs_exact_macro_restore": 0.011245
+    },
+    {
+      "expansion_m2": 33.817749,
+      "n12_reserved_overlap_m2": 2.51244,
+      "nearest_guard_m": [
+        "N12",
+        0.0
+      ],
+      "terminal_additional_offset_m": -0.5,
+      "vacated_old_feather_m2_needs_exact_macro_restore": 0.008414
+    },
+    {
+      "expansion_m2": 33.818306,
+      "n12_reserved_overlap_m2": 0.330467,
+      "nearest_guard_m": [
+        "N12",
+        0.0
+      ],
+      "terminal_additional_offset_m": 0.5,
+      "vacated_old_feather_m2_needs_exact_macro_restore": 0.008423
+    },
+    {
+      "expansion_m2": 34.178848,
+      "n12_reserved_overlap_m2": 0.058058,
+      "nearest_guard_m": [
+        "N12",
+        0.0
+      ],
+      "terminal_additional_offset_m": 0.75,
+      "vacated_old_feather_m2_needs_exact_macro_restore": 0.011258
+    },
+    {
+      "expansion_m2": 34.673345,
+      "n12_reserved_overlap_m2": 0.0,
+      "nearest_guard_m": [
+        "N12",
+        0.048401
+      ],
+      "terminal_additional_offset_m": 1.0,
+      "vacated_old_feather_m2_needs_exact_macro_restore": 0.01358
+    },
+    {
+      "invalid_self_intersection": true,
+      "terminal_additional_offset_m": 1.25
+    },
+    {
+      "invalid_self_intersection": true,
+      "terminal_additional_offset_m": 1.5
+    }
+  ],
+  "candidate_new_hard_s_m": [
+    394.25,
+    398.25
+  ],
+  "candidate_new_outer_feather_s_m": [
+    398.25,
+    399.5
+  ],
+  "centre_x_z_y_by_station": {
+    "394.25": [
+      -87.21729803181262,
+      327.5251154506852,
+      0.18755
+    ],
+    "395.5": [
+      -85.98050775016019,
+      327.34526413373635,
+      0.1833
+    ],
+    "398.25": [
+      -83.25926933891581,
+      326.9499077401927,
+      0.17395
+    ],
+    "399.5": [
+      -82.02210775016017,
+      326.7701361337364,
+      0.16970000000000002
+    ]
+  },
+  "credit_m": 0,
+  "distance_to_n12_conservative_existing_formation_m": 5.33157,
+  "existing_feather_m2": 10.473313,
+  "existing_feather_not_absorbed_m2": 0.0,
+  "guard_count_including_j08": 854,
+  "keep_original_panel_s_m": 394.09,
+  "margin_to_hold_m": 0.439,
+  "n12_entire_reserved_corridor_overlap_m2": 1.263128,
+  "new_external_footprint_m2": 33.519689,
+  "new_footprint_guard_clearances_within_8_m": [
+    [
+      "N12",
+      0.0
+    ],
+    [
+      "J08",
+      4.440121
+    ],
+    [
+      "L-N03-14",
+      6.131177
+    ]
+  ],
+  "next_surveyed_hold_s_m": 399.939,
+  "overlap_retained_upstream_formation_m2": 0.0,
+  "replace_old_feather_s_m": [
+    394.25,
+    395.5
+  ],
+  "status": "PLAN_ONLY_UNMOUNTED"
+}

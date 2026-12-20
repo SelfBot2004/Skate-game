@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/w306_walk/W306ShipOutApproachQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w307_walk/w307_walk.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/shipout_miter/shipout_miter.gd" id="3"]
+
+[node name="ShipOutMiterClosedQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_MITER_TRAPPED_BY_FOUR_UNCHANGED_PANELS"
+
+[node name="W307SouthQuayApproach" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="ShipOutMiter" type="Node3D" parent="."]
+script = ExtResource("3")

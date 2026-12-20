@@ -1,0 +1,15 @@
+{
+  "cap_hits": 112,
+  "checks": 416,
+  "errors": [],
+  "exterior_rays": 68,
+  "infill_support_rays": 204,
+  "max_floor_error_mm": 0.00479817390441895,
+  "retained_road_caps": 80,
+  "scope": "full_opt_in_host",
+  "seam_rays": 24,
+  "baseline": "a4688cdddfb25dddd706b49eb8426241745b7230",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "process_exit": 0,
+  "log_sha256": "72f5ab25e4a0f13ea8a1f8f1a7bfc740d097f92aa311ff458c7f7f9e18ae1c75"
+}

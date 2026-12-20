@@ -1,0 +1,186 @@
+{
+  "scope": "OGR distances from archived native failures to unchanged apron cutter",
+  "cut_area_m2": 2.208409749,
+  "cut_cells": 139,
+  "minimum_projected_cell_edge_mm": 0.199453,
+  "protected_failures": [
+    {
+      "xz_m": [
+        -195.0,
+        -39.6
+      ],
+      "distance_outside_cut_mm": 2445.046902,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.0,
+      "normal_delta": [
+        -0.000200015,
+        1.79e-07,
+        3e-09
+      ]
+    },
+    {
+      "xz_m": [
+        -195.0,
+        -39.4
+      ],
+      "distance_outside_cut_mm": 2263.674976,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.0,
+      "normal_delta": [
+        -0.000200015,
+        1.79e-07,
+        3e-09
+      ]
+    },
+    {
+      "xz_m": [
+        -195.0,
+        -39.0
+      ],
+      "distance_outside_cut_mm": 1912.109957,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.001907,
+      "normal_delta": [
+        -0.000200015,
+        1.79e-07,
+        3e-09
+      ]
+    },
+    {
+      "xz_m": [
+        -195.0,
+        -38.6
+      ],
+      "distance_outside_cut_mm": 1583.699649,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.0,
+      "normal_delta": [
+        -0.000200015,
+        1.79e-07,
+        3e-09
+      ]
+    },
+    {
+      "xz_m": [
+        -195.0,
+        -38.4
+      ],
+      "distance_outside_cut_mm": 1433.204321,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.0,
+      "normal_delta": [
+        -0.000200015,
+        1.79e-07,
+        3e-09
+      ]
+    },
+    {
+      "xz_m": [
+        -195.0,
+        -37.8
+      ],
+      "distance_outside_cut_mm": 1082.58245,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.0,
+      "normal_delta": [
+        -0.000200015,
+        1.79e-07,
+        3e-09
+      ]
+    },
+    {
+      "xz_m": [
+        -195.0,
+        -36.8
+      ],
+      "distance_outside_cut_mm": 403.70533,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.001907,
+      "normal_delta": [
+        -0.000200015,
+        1.79e-07,
+        3e-09
+      ]
+    },
+    {
+      "xz_m": [
+        -192.2,
+        -37.8
+      ],
+      "distance_outside_cut_mm": 1973.474503,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.001907,
+      "normal_delta": [
+        0.000200005,
+        -2.38e-07,
+        0.000200013
+      ]
+    },
+    {
+      "xz_m": [
+        -192.0,
+        -38.0
+      ],
+      "distance_outside_cut_mm": 2239.890707,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.0,
+      "normal_delta": [
+        0.000200005,
+        -2.38e-07,
+        0.000200013
+      ]
+    },
+    {
+      "xz_m": [
+        -195.000057001067,
+        -36.4032596583377
+      ],
+      "distance_outside_cut_mm": 6.993231,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.0,
+      "normal_delta": [
+        -8.104e-05,
+        6e-08,
+        6.6e-08
+      ]
+    },
+    {
+      "xz_m": [
+        -195.757302606711,
+        -36.7584292929259
+      ],
+      "distance_outside_cut_mm": 4.350775,
+      "outcome": "signature_changed",
+      "height_delta_mm": -0.051498,
+      "normal_delta": [
+        5.344e-06,
+        -6e-08,
+        1.11e-07
+      ]
+    },
+    {
+      "xz_m": [
+        -195.991169912303,
+        -37.3719237212998
+      ],
+      "distance_outside_cut_mm": 7.0,
+      "outcome": "solid_to_empty",
+      "height_delta_mm": null,
+      "normal_delta": null
+    },
+    {
+      "xz_m": [
+        -195.990106644973,
+        -37.3468625069089
+      ],
+      "distance_outside_cut_mm": 0.307761,
+      "outcome": "signature_changed",
+      "height_delta_mm": 0.002861,
+      "normal_delta": [
+        -6.7159e-05,
+        0.0,
+        -1.298e-06
+      ]
+    }
+  ]
+}

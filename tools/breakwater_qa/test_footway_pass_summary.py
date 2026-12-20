@@ -24,6 +24,15 @@ class FootwayEvidenceTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"incompatible"):
             register_coverage(seen,self.fixture(51,58))
 
+    def test_station_metres_must_match_interval_not_just_native_total(self):
+        f=self.fixture(6.,18.)
+        f["coverage_intervals"][0]["credited_m"]=f["added_footway_m"]=18.
+        with self.assertRaisesRegex(ValueError,"Invalid station credit"):
+            register_coverage({},f)
+        with self.assertRaisesRegex(ValueError,"Invalid station credit"):
+            register_coverage({},self.fixture(-.01,3.))
+        register_coverage({},self.fixture(0.,3.))
+
     def test_reported_metres_distinct_from_projection_but_must_match_credit(self):
         f=self.fixture(236.5,253,"world_z")
         f["added_footway_m"]=17.02

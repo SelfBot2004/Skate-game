@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n08_west_shift/N08CrossingApproachesQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/k324_walk/k324_walk.gd" id="walk"]
+
+[node name="K324WalkQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_K324_CAPPED_INTERIOR"
+
+[node name="K324Walk" type="Node3D" parent="."]
+script = ExtResource("walk")

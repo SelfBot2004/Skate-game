@@ -102,6 +102,11 @@ strip met the grade target but six rim probes at its east corner exceeded
 the seam tolerance, reaching 2.944 mm where the original measured
 0.324 mm. Use the exact old triangle edges for the next rim fit.
 This cut remains an uninstalled reproducer, without route or metre credit.
+The [native east rim test](N04_VA_Y04_S81_EAST_RIM_GRADE.md) then
+pinned seven original triangle-edge breakpoints. The old feather rises
+6.13% along the rim itself, above the existing 5.3% grade limit, so
+the fit was rejected before changing collision. Bypass or jointly regrade
+that strip rather than trying another triangulation at the same edge.
 
 For [N05 / B03](N05_B03_APRON_NATIVE_TRIAL.md), the lower trial apron
 preserved every one of 1,796 protected floor probes in the actual held
@@ -116,6 +121,11 @@ surveyed reserve edge to produce a 4 mm approach-axis gap in plan. The
 mounted local terrain cut cleared 9,173 of 9,174 interior witnesses at
 4.83% peak native grade, but one terrain hit remained and 13 of 2,075
 protected witnesses changed. This candidate remains rejected and closed.
+The [OGR failure audit](N05_B03_OGR_PROTECTED_FAILURE_AUDIT.md) confirms
+all 13 changed protected points lie outside the cut, including the hole
+7 mm beyond its edge. Widening or moving the apron is not the next fix:
+isolate the terrain remesh without the apron, then subtract the unified
+cutter once per original face and verify the untouched floor.
 
 The [J08 west portal kernel check](J08-WEST-PORTAL-TOPOLOGY.md)
 measured the existing N03 cap and native terminal in 94 checks,
@@ -124,15 +134,27 @@ retained feather collision at 19 of 20 sampled points, by up to 59.14 mm.
 Only 1.939 m of hard distance would remain for a separate capped piece
 before the registered hold, below the current 4 m minimum. Build any future
 fit as a shared surface, not another stacked road. No ledger change.
+The [compact absorption screen](J08-COMPACT-ABSORB-SCREEN.md) found that
+a single road owner could add 4 m of hard surface, but it would overlap
+1.263 m² of the reserved N12 corridor. None of the offset alternatives
+met clearance. Resolve this in the shared N03/N12 design.
 
-The [Ship Out corner diagnostic](SHIPOUT_MITER_DIAGNOSTIC.md) fits a
-4.021 m infill between the W3-06 and W3-07 walks without overlapping either
-old deck. The narrow native test passed 415 checks with all four existing
-panels. The full map mount timed out before producing a result. The
-candidate remains a reproducible patch only, with no added credited
-length or connection approval.
+The [Ship Out corner fixture](../../../examples/breakwater_r74/shipout_miter/README.md)
+fits a 4.021 m infill between W3-06 and W3-07 without overlapping either
+old deck. The [full opt-in map test](shipout-miter-full-host.json) passed
+416 native checks, retaining all 80 inherited road closures and all four
+footway panels. The corner remains trapped between the two inside panels.
+Prove movement through a separately secured trial before retiring those
+panels. No through-route approval or extra footway credit.
 
 ## Latest installed footway evidence
+
+The [K3-24 shared path](K324_WALK.md) adds **11.75 m** at survey stations
+26.50–38.25, 3.50 m clear between kerbs. All 1,230 native checks passed,
+including 752 deck and kerb rays, 120 unchanged road samples, 96 retained
+outside/approach samples and 56 hits on the two new physical end panels.
+The 80 original road closures remain in place. GDAL screened 902 protected
+footprints. The separate opt-in path adds no road or crossing credit.
 
 The [W6-B01 gatehouse footway](../../../examples/breakwater_r74/w6_b01_walk/README.md)
 adds **16.25 m** across two separate 2 m-wide capped sections. All 1,615

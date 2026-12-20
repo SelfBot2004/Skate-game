@@ -1,0 +1,33 @@
+{
+  "checks": 1230,
+  "clear_width_m": 3.5,
+  "errors": [],
+  "failure_count": 0,
+  "retained_approach_and_side_rays": 96,
+  "retained_native_roadway_rays": 120,
+  "retained_road_caps": 80,
+  "spans": [
+    {
+      "deck_kerb_rays": 752,
+      "end_points_xz": [
+        [
+          -114.473342895508,
+          262.605346679688
+        ],
+        [
+          -102.951522827148,
+          264.909698486328
+        ]
+      ],
+      "max_longitudinal_grade_percent": 0.506117011067674,
+      "max_profile_error_mm": 0.00586123466489452,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        26.5,
+        38.25
+      ],
+      "walk_m": 11.7499944269657
+    }
+  ],
+  "walk_m": 11.7499944269657
+}

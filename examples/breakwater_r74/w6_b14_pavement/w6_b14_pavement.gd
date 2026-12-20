@@ -31,9 +31,11 @@ func point_at(z:float,u:float)->Vector2:
 	var d := (axis(z+.03)-axis(z-.03)).normalized()
 	return axis(z)+Vector2(-d.y,d.x)*u
 
+func walk_half_width()->float: return WALK_HALF
+
 func top_y(z:float,u:float)->float:
 	var centre: Vector2 = axis(z)
-	return terrain.macro_y(centre)+WALK_LIFT+(KERB_LIFT-WALK_LIFT if absf(u)>1. else 0.)+u*CROSS_SLOPE
+	return terrain.macro_y(centre)+WALK_LIFT+(KERB_LIFT-WALK_LIFT if absf(u)>walk_half_width() else 0.)+u*CROSS_SLOPE
 
 func _assemble()->void:
 	terrain=get_parent().get_node_or_null("R74Terrain")
@@ -50,7 +52,9 @@ func _assemble()->void:
 	var rows: Array[PackedVector3Array] = []
 	var range_m:=limits()
 	var span_n:=ceili((range_m.y-range_m.x)/STEP)
-	var offsets: Array[float]=[-KERB_HALF,-WALK_HALF,-WALK_HALF,-.5,0.,.5,WALK_HALF,WALK_HALF,KERB_HALF]
+	var w := walk_half_width()
+	var k := w + (KERB_HALF-WALK_HALF)
+	var offsets: Array[float]=[-k,-w,-w,-w*.5,0.,w*.5,w,w,k]
 	var roles: Array[int]=[1,1,0,0,0,0,1,1]
 	var max_slope:=0.
 	for i:int in range(span_n+1):

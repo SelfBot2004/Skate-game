@@ -33,6 +33,8 @@ def register_coverage(seen, fixture):
         m=r["credited_m"]
         if axis not in {"world_x","world_z","plan_chainage"} or not all(math.isfinite(v) for v in (a,b,m)) or b<=a or m<=0:
             raise ValueError(f"Invalid measured path interval: {r}")
+        if axis=="plan_chainage" and (a < -1e-7 or not math.isclose(b-a,m,rel_tol=0.,abs_tol=.001)):
+            raise ValueError(f"Invalid station credit for measured survey interval: {r}")
         if key in seen:
             prior=seen[key]
             if prior is None or any(k!=axis or min(y,b)>max(x,a)+1e-7 for k,x,y in prior):
