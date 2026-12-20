@@ -889,5 +889,189 @@
       "size_bytes": 15793,
       "status": "cached_package_not_installed"
     }
+  ],
+  "modular_dockyard_batch": [
+    {
+      "tool": "snapsplit",
+      "version": "0.2.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:4b8a87c8246fbdabfb20e4c44c0e2067c28b0b0d1d8c66403b33ed099caf78e8/add-on-snapsplit-v0.2.1.zip",
+      "sha256": "4b8a87c8246fbdabfb20e4c44c0e2067c28b0b0d1d8c66403b33ed099caf78e8",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 192278,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "hardflow",
+      "version": "1.23.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:5f12b871420caf77c4186dcf12b84fe812da7c199a0fb40a1ccec5c48296f269/add-on-hardflow-v1.23.0.zip",
+      "sha256": "5f12b871420caf77c4186dcf12b84fe812da7c199a0fb40a1ccec5c48296f269",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 1092356,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "curve_generator",
+      "version": "1.2.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:041ae75e03c1d0988b9c4cf0064654b26234b1dca3dbf8f2eea6307aa2b6adac/add-on-curve-generator-v1.2.1.zip",
+      "sha256": "041ae75e03c1d0988b9c4cf0064654b26234b1dca3dbf8f2eea6307aa2b6adac",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 6289,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "lattice_helper",
+      "version": "1.2.5",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:f55bbabd50eef367d05158fbd122b93c2dacb47732d871f4e67455aafd3259c4/add-on-lattice-helper-v1.2.5.zip",
+      "sha256": "f55bbabd50eef367d05158fbd122b93c2dacb47732d871f4e67455aafd3259c4",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 12464,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "strip_array",
+      "version": "1.0.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.3.0",
+      "source": "https://extensions.blender.org/download/sha256:53b6f5b52e59f36c00060df731c70b33e2da69bee99d7c4162b55d985f8082c9/add-on-strip-array-v1.0.3.zip",
+      "sha256": "53b6f5b52e59f36c00060df731c70b33e2da69bee99d7c4162b55d985f8082c9",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 3778,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "snap_bisect",
+      "version": "1.0.6",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:396b5687b0917b6d0ac5105da9f6d18ecf582483c73a96a2de89a06556e2154a/add-on-snap-bisect-v1.0.6.zip",
+      "sha256": "396b5687b0917b6d0ac5105da9f6d18ecf582483c73a96a2de89a06556e2154a",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 3851,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "snap_utilities_line",
+      "version": "6.8.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:8098ef55983b4192e2e711eb1c5542e93bb65996f973b2f5173bdd01093f1dbc/add-on-snap-utilities-line-v6.8.1.zip",
+      "sha256": "8098ef55983b4192e2e711eb1c5542e93bb65996f973b2f5173bdd01093f1dbc",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 32147,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "simplify_curves_plus",
+      "version": "1.1.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:57734eb8248818f3db18c2b934a9470b6ccd640066962c38918868ec93446851/add-on-simplify-curves-plus-v1.1.3.zip",
+      "sha256": "57734eb8248818f3db18c2b934a9470b6ccd640066962c38918868ec93446851",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 5943,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "bulk_asset_tools",
+      "version": "1.7.3",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:3f3141412450034efdc8f02cde18a99a3a4fe2b3116ca70a3a62d38da6e93e6d/add-on-bulk-asset-tools-v1.7.3.zip",
+      "sha256": "3f3141412450034efdc8f02cde18a99a3a4fe2b3116ca70a3a62d38da6e93e6d",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 10636,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "trimmer",
+      "version": "0.3.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:fd310ab53bf5e974d603924e68067671b23084859b99f2d6d52e878efb3ddff5/add-on-trimmer-v0.3.0.zip",
+      "sha256": "fd310ab53bf5e974d603924e68067671b23084859b99f2d6d52e878efb3ddff5",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 12275,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "scatter_objects",
+      "version": "0.2.0",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:3fda488f56523b799e3937c802119f1da986391e193cb4d443177e6e132c764b/add-on-scatter-objects-v0.2.0.zip",
+      "sha256": "3fda488f56523b799e3937c802119f1da986391e193cb4d443177e6e132c764b",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 6876,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "curve_fillet_tool",
+      "version": "1.0.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.5",
+      "source": "https://extensions.blender.org/download/sha256:07d671b719e336aba5192208baf4951d2db3cf161e56350c3fb405fb3b6b1df7/add-on-curve-fillet-tool-v1.0.0.zip",
+      "sha256": "07d671b719e336aba5192208baf4951d2db3cf161e56350c3fb405fb3b6b1df7",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 17360,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "asset_library_tools",
+      "version": "1.0.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:b4984647ddd947e4d1cecf108759494135e2c2c4f6049d0125e89634163cdc37/add-on-asset-library-tools-v1.0.0.zip",
+      "sha256": "b4984647ddd947e4d1cecf108759494135e2c2c4f6049d0125e89634163cdc37",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 15607,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "edit_instanced_collection",
+      "version": "0.0.5",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:82b58677725d9892cf2e272a657f498903a17aa057cb0a432dababc18f8db6e3/add-on-edit-instanced-collection-v0.0.5.zip",
+      "sha256": "82b58677725d9892cf2e272a657f498903a17aa057cb0a432dababc18f8db6e3",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 6971,
+      "status": "cached_package_not_installed"
+    }
   ]
 }
