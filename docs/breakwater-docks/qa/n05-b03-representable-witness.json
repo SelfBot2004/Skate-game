@@ -1,0 +1,54 @@
+{
+  "scope": "offline_float32_witness_only",
+  "degenerate_face_indices": [
+    [
+      61,
+      0,
+      1
+    ],
+    [
+      62,
+      0,
+      0
+    ]
+  ],
+  "slab_row_face": [
+    62,
+    0,
+    0
+  ],
+  "vertices_xz": [
+    [
+      -195.01754760742188,
+      -36.395843505859375
+    ],
+    [
+      -195.01754760742188,
+      -36.395843505859375
+    ],
+    [
+      -195.04771423339844,
+      -36.3980827331543
+    ]
+  ],
+  "area_m2": 0.0,
+  "original_rounded_xz": [
+    -195.02760314941406,
+    -36.39659118652344
+  ],
+  "exact_centroid_xz": [
+    -195.02760314941406,
+    -36.39658991495768
+  ],
+  "adjacent_positive_area_face_index": [
+    62,
+    0,
+    1
+  ],
+  "adjacent_area_m2": 2.471808693371713e-05,
+  "adjacent_selected_witness_xz": [
+    -195.03770446777344,
+    -36.396793365478516
+  ],
+  "adjacent_selected_boundary_clearance_m": 0.000544857504150139
+}

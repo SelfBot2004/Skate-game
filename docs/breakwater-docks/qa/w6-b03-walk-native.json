@@ -1,0 +1,58 @@
+{
+  "checks": 2143,
+  "clear_width_m": 2.0,
+  "errors": [],
+  "failure_count": 0,
+  "retained_approach_and_side_rays": 262,
+  "retained_native_roadway_rays": 120,
+  "retained_road_caps": 80,
+  "spans": [
+    {
+      "deck_kerb_rays": 1056,
+      "end_points_xz": [
+        [
+          -193.5,
+          -38.0
+        ],
+        [
+          -177.0,
+          -38.0
+        ]
+      ],
+      "max_longitudinal_grade_percent": 0.100034594095941,
+      "max_profile_error_mm": 0.00129566192619279,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        2.10051870346069,
+        18.6005191802979
+      ],
+      "walk_m": 16.5
+    },
+    {
+      "deck_kerb_rays": 384,
+      "end_points_xz": [
+        [
+          -143.75,
+          -38.0
+        ],
+        [
+          -137.75,
+          -38.0
+        ]
+      ],
+      "max_longitudinal_grade_percent": 0.100040435791016,
+      "max_profile_error_mm": 8.04519654229452e-05,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        51.8505172729492,
+        57.8505172729492
+      ],
+      "walk_m": 6.0
+    }
+  ],
+  "walk_m": 22.5,
+  "baseline": "42f04ec2213b62f9a471579699214c034c32f762",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "process_exit": 0,
+  "log_sha256": "5acba2fce351c62d5917308a6f6b50287f51d427d44350ac592f32438cda436d"
+}

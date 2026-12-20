@@ -1,0 +1,39 @@
+{
+  "scope": "offline_projected_apron_faces_no_native_replacement",
+  "support_face_count": 9174,
+  "area_added_m2": 7.0177560746978625e-06,
+  "area_retained_m2": 8.895362735009214e-06,
+  "protected_controls": 2075,
+  "witnesses": [
+    {
+      "xz": [
+        -195.991169912303,
+        -37.3719237212998
+      ],
+      "in_support": false,
+      "distance_support_m": 0.0069995924574667075,
+      "in_original_cut": false,
+      "support_faces": 0
+    },
+    {
+      "xz": [
+        -195.027603149414,
+        -36.3965911865234
+      ],
+      "in_support": false,
+      "distance_support_m": 1.268077040742335e-06,
+      "in_original_cut": false,
+      "support_faces": 0,
+      "nearest_float32_centroid_xz": [
+        -195.02760314941406,
+        -36.39659118652344
+      ],
+      "nearest_float32_centroid_distance_m": 6.703246762680666e-14,
+      "same_face_exact_centroid_xz": [
+        -195.02760314941406,
+        -36.39658991495768
+      ],
+      "same_face_exact_centroid_inside_support": true
+    }
+  ]
+}

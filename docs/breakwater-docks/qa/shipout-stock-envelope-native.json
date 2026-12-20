@@ -1,0 +1,58 @@
+{
+  "checks": 433,
+  "errors": [],
+  "outer_swept_stops": 12,
+  "restored_inner_panels": true,
+  "retained_road_caps": 80,
+  "scope": "stock SkateRider steered by input only; test-only panels",
+  "traverses": [
+    {
+      "finish_distance_m": 0.192544862627983,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "peak_speed_mps": 0.827702522277832,
+      "reverse": false,
+      "target_speed_mps": 0.85,
+      "ticks": 463,
+      "waypoint": 36,
+      "waypoint_count": 37
+    },
+    {
+      "finish_distance_m": 0.186741352081299,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "peak_speed_mps": 0.835834443569183,
+      "reverse": true,
+      "target_speed_mps": 0.85,
+      "ticks": 459,
+      "waypoint": 36,
+      "waypoint_count": 37
+    },
+    {
+      "finish_distance_m": 0.17699071764946,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "peak_speed_mps": 1.67732620239258,
+      "reverse": false,
+      "target_speed_mps": 1.7,
+      "ticks": 243,
+      "waypoint": 36,
+      "waypoint_count": 37
+    },
+    {
+      "finish_distance_m": 0.197631642222404,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "peak_speed_mps": 1.68548834323883,
+      "reverse": true,
+      "target_speed_mps": 1.7,
+      "ticks": 241,
+      "waypoint": 36,
+      "waypoint_count": 37
+    }
+  ],
+  "process_exit": 0,
+  "baseline": "42f04ec2213b62f9a471579699214c034c32f762",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "log_sha256": "fec87978fe9302ec0fb2f29110b79c8a2d98b95e66d2a1f6267b79df3246fca2"
+}

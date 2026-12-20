@@ -120,6 +120,11 @@ A [two-facet surface screen](N04_VA_Y04_S81_FEATHER_SURFACE.md) now finds
 a 2D grade of 5.0% on the pair with its inner point raised 4.059 mm.
 It consumes only macro and feather area, not the walk. The adjoining
 old perimeter still needs new native height pins before installation.
+The [read-only outer-rim probe](N04_VA_Y04_S81_OUTER_RIM_SOURCE.md)
+is ready to sample those pins across the held fixture. It has passed
+the held full-host test: all 96 source rays found their surfaces and
+all 22 original stops remained. Both rims have a feather edge over 6.12%,
+above the 5.3% limit. Move the fixed boundary off that face before regrading.
 
 For [N05 / B03](N05_B03_APRON_NATIVE_TRIAL.md), the lower trial apron
 preserved every one of 1,796 protected floor probes in the actual held
@@ -153,6 +158,13 @@ offline clipping preserves all 579 exterior points on changed faces.
 The leftover point is 0.832 µm outside the exact cutter, so it is
 correctly retained. Resolve the cutter-to-apron boundary before the
 next full-host collision test.
+The [actual apron footprint audit](N05_B03_APRON_SUPPORT_AUDIT.md) traced
+this to float32 centroid rounding: the supposedly interior ray is outside
+the native triangle union. Keep that ray as an exterior witness, and test
+each true interior point against the engine-precision footprint before
+classifying it as covered. The source triangle folds to zero projected area
+at engine precision; its valid neighbour has a verified interior point
+0.545 mm from the nearest edge. This is not a native collision fix.
 
 The [J08 west portal kernel check](J08-WEST-PORTAL-TOPOLOGY.md)
 measured the existing N03 cap and native terminal in 94 checks,
@@ -178,6 +190,11 @@ All 304 new-road probes had support, the shared feather cleared its OGR
 checks and all 90 existing barriers matched exactly. But 34 of 98 old
 floor probes changed slightly. Keep the original approach and preserve its
 native triangles in the next candidate. No metres credited.
+The [exact splice trial](J08_EXACT_SPLICE_TRIAL.md) now preserves 728
+original triangles and 26 cut quads exactly. Protected floor mismatches
+fell from 34 to 14 of 98, mostly on the surrounding terrain. All original
+barriers still match. The exact retention gate still fails; no new road is
+credited.
 
 The [Ship Out corner fixture](../../../examples/breakwater_r74/shipout_miter/README.md)
 fits a 4.021 m infill between W3-06 and W3-07 without overlapping either
@@ -191,6 +208,11 @@ checks, zero floor losses and zero off-deck ticks across two input-only
 runs. The outside barriers stopped both tests and the two inside panels
 were restored afterward. This verifies the closed test fixture, not a
 public opening or extra footway credit.
+The [speed-envelope test](SHIPOUT_STOCK_ENVELOPE_PLAN.md) passed four
+more stock-rider runs, at two controlled speeds in both directions.
+Peak speeds reached 0.83 and 1.69 m/s without leaving the path or losing
+floor contact. The outside holds remained and the inside panels were
+restored. This is not a broader speed or route approval.
 
 The [west E05 crossing partition](E05_PC18_SHARED_GRADE_PRECONDITION.md)
 finds 27.914 m² of surveyed K3-18 path inside the proposed asphalt at
@@ -200,8 +222,18 @@ The [grade screen](E05_PC18_AUTHORED_GRADE.md) shows both kerb openings
 extend about a metre beyond the reserved pad. The longer recovery taper
 needs a new clearance screen and a native test as part of the shared
 crossing, not a separate patch.
+The [extended clearance screen](E05_PC18_EXTENDED_CLEARANCE.md) confirms
+the asphalt and kerbs clear K3-07, but the outer shoulder clips 0.077 m²
+of its reserve. Reshape the shoulder and retain the old s31 closure.
 
 ## Latest installed footway evidence
+
+The [W6-B03 footway](W6_B03_NATIVE.md) adds **22.50 m** in two capped
+sections, each 2 m clear. All 2,143 mounted checks passed, including
+1,440 deck and kerb probes, 112 two-way physical barrier hits, 120 road
+probes and 262 preserved outside/approach probes. The 72 dedicated
+W6-B04 deck probes and all 80 original road closures remain unchanged.
+The gap stays closed; no road or crossing credit.
 
 The [ACC-B14 footway](ACC_B14_MIDDLE_LEAF_SCREEN.md) adds **25.50 m** at
 2 m clear width. All 2,300 mounted checks passed, including 1,632 deck

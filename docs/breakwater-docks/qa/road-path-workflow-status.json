@@ -516,7 +516,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 867.272557,
+    "verified_new_standalone_m": 889.772557,
     "station_scope": "Only exact same-alignment plan chainage is complemented. Gaps are unverified stations, not certified unbuilt; null means no safe station inference. Fixture lengths are retained as published, including world-axis evidence.",
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
@@ -2153,17 +2153,58 @@
         "label": "B03 entrance to continuous circulation",
         "aligned_m": 74.257,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths",
           "skate_routes"
         ],
-        "verified_closed_preview_m": 0.0,
-        "station_basis": "no_native_evidence",
-        "verified_station_intervals_m": null,
-        "unverified_station_intervals_m": null,
-        "native_fixture_evidence": [],
+        "verified_closed_preview_m": 22.5,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            2.100519,
+            18.600519
+          ],
+          [
+            51.850519,
+            57.850519
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            2.100519
+          ],
+          [
+            18.600519,
+            51.850519
+          ],
+          [
+            57.850519,
+            74.257373
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "w6-b03-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              2.1005186458821754,
+              18.600518645882175
+            ],
+            "credited_m": 16.5
+          },
+          {
+            "native_report": "w6-b03-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              51.850518645882175,
+              57.850518645882175
+            ],
+            "credited_m": 6.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {

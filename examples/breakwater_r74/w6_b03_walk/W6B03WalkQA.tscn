@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/w6_b04_walk/W6B04WalkQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_b03_walk/w6_b03_walk.gd" id="walk"]
+
+[node name="W6B03WalkQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_W6B03_CAPPED_INTERIOR"
+
+[node name="W6B03Walk" type="Node3D" parent="."]
+script = ExtResource("walk")
+
+[node name="W6B03EastWalk" type="Node3D" parent="."]
+script = ExtResource("walk")
+east = true

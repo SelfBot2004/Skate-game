@@ -1,0 +1,178 @@
+{
+  "added_station_span_m": 4.272,
+  "existing_hard_end_and_cap_held_s_m": 31.0,
+  "extended_screen_end_s_m": 48.505,
+  "prior_screen_end_s_m": 44.233,
+  "screen": {
+    "added_taper_formation": {
+      "area_m2": 52.20384,
+      "guards": {
+        "K3-07": {
+          "clearance_m": 0.0,
+          "overlap_m2": 0.077039
+        },
+        "K3-18": {
+          "clearance_m": 0.0,
+          "overlap_m2": 5.315678
+        },
+        "PC18:1": {
+          "clearance_m": 0.0,
+          "overlap_m2": 37.561146
+        },
+        "X71-018": {
+          "clearance_m": 2.4,
+          "overlap_m2": 0.0
+        }
+      }
+    },
+    "extended_asphalt": {
+      "area_m2": 122.674991,
+      "guards": {
+        "K3-07": {
+          "clearance_m": 2.086198,
+          "overlap_m2": 0.0
+        },
+        "K3-18": {
+          "clearance_m": 0.0,
+          "overlap_m2": 28.574983
+        },
+        "PC18:1": {
+          "clearance_m": 0.0,
+          "overlap_m2": 94.881816
+        },
+        "X71-018": {
+          "clearance_m": 0.0,
+          "overlap_m2": 2.266156
+        }
+      }
+    },
+    "extended_formation": {
+      "area_m2": 214.155484,
+      "guards": {
+        "K3-07": {
+          "clearance_m": 0.0,
+          "overlap_m2": 0.077039
+        },
+        "K3-18": {
+          "clearance_m": 0.0,
+          "overlap_m2": 50.266469
+        },
+        "PC18:1": {
+          "clearance_m": 0.0,
+          "overlap_m2": 156.5795
+        },
+        "X71-018": {
+          "clearance_m": 0.0,
+          "overlap_m2": 2.266156
+        }
+      }
+    },
+    "kerb_-3.5_opening": {
+      "area_m2": 0.4744,
+      "guards": {
+        "K3-07": {
+          "clearance_m": 3.985851,
+          "overlap_m2": 0.0
+        },
+        "K3-18": {
+          "clearance_m": 0.0,
+          "overlap_m2": 0.466373
+        },
+        "PC18:1": {
+          "clearance_m": 0.0,
+          "overlap_m2": 0.4744
+        },
+        "X71-018": {
+          "clearance_m": 2.650613,
+          "overlap_m2": 0.0
+        }
+      }
+    },
+    "kerb_-3.5_taper_limits": {
+      "area_m2": 1.91438,
+      "guards": {
+        "K3-07": {
+          "clearance_m": 1.94309,
+          "overlap_m2": 0.0
+        },
+        "K3-18": {
+          "clearance_m": 0.0,
+          "overlap_m2": 0.653067
+        },
+        "PC18:1": {
+          "clearance_m": 0.0,
+          "overlap_m2": 1.91438
+        },
+        "X71-018": {
+          "clearance_m": 2.65,
+          "overlap_m2": 0.0
+        }
+      }
+    },
+    "kerb_3.5_opening": {
+      "area_m2": 0.468298,
+      "guards": {
+        "K3-07": {
+          "clearance_m": 11.737918,
+          "overlap_m2": 0.0
+        },
+        "K3-18": {
+          "clearance_m": 0.0,
+          "overlap_m2": 0.460432
+        },
+        "PC18:1": {
+          "clearance_m": 0.0,
+          "overlap_m2": 0.468298
+        },
+        "X71-018": {
+          "clearance_m": 2.650635,
+          "overlap_m2": 0.0
+        }
+      }
+    },
+    "kerb_3.5_taper_limits": {
+      "area_m2": 1.880157,
+      "guards": {
+        "K3-07": {
+          "clearance_m": 9.724606,
+          "overlap_m2": 0.0
+        },
+        "K3-18": {
+          "clearance_m": 0.0,
+          "overlap_m2": 0.653279
+        },
+        "PC18:1": {
+          "clearance_m": 0.0,
+          "overlap_m2": 1.880157
+        },
+        "X71-018": {
+          "clearance_m": 2.65,
+          "overlap_m2": 0.0
+        }
+      }
+    },
+    "previous_formation": {
+      "area_m2": 161.951644,
+      "guards": {
+        "K3-07": {
+          "clearance_m": 1.969945,
+          "overlap_m2": 0.0
+        },
+        "K3-18": {
+          "clearance_m": 0.0,
+          "overlap_m2": 44.950791
+        },
+        "PC18:1": {
+          "clearance_m": 0.0,
+          "overlap_m2": 119.018354
+        },
+        "X71-018": {
+          "clearance_m": 0.0,
+          "overlap_m2": 2.266156
+        }
+      }
+    }
+  },
+  "screened_guard_count": 774,
+  "status": "PLAN_ONLY_NO_NATIVE_OR_CREDIT"
+}

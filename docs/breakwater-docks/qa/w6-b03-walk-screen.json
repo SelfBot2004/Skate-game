@@ -1,0 +1,118 @@
+{
+  "scope": "UNMOUNTED_PLAN_ONLY_NO_CREDIT",
+  "path": "W6-B03",
+  "clear_width_m": 2.0,
+  "kerb_each_m": 0.16,
+  "cap_size_m": [
+    0.12,
+    1.14,
+    2.32
+  ],
+  "screened_objects": 2320,
+  "candidates": [
+    {
+      "endpoints_xz": [
+        [
+          -193.5,
+          -38
+        ],
+        [
+          -177.0,
+          -38
+        ]
+      ],
+      "plan_chainage_m": [
+        2.1005186458821754,
+        18.600518645882175
+      ],
+      "length_m": 16.5,
+      "footprint_m2": 38.28,
+      "cap_centres_xz": [
+        [
+          -193.28,
+          -38
+        ],
+        [
+          -177.22,
+          -38
+        ]
+      ],
+      "nearest": [
+        [
+          "ACC-B03",
+          0.447847
+        ],
+        [
+          "ACC-B04",
+          0.462023
+        ],
+        [
+          "shed_witness/ACC-B04/1",
+          0.6
+        ],
+        [
+          "shed_witness/ACC-B04/2",
+          0.6
+        ],
+        [
+          "shed_witness/ACC-B04/3",
+          0.6
+        ]
+      ],
+      "acc_b04_clearance_m": 0.462023,
+      "n05_plan_clearance_m": 0.976336
+    },
+    {
+      "endpoints_xz": [
+        [
+          -143.75,
+          -38
+        ],
+        [
+          -137.75,
+          -38
+        ]
+      ],
+      "plan_chainage_m": [
+        51.850518645882175,
+        57.850518645882175
+      ],
+      "length_m": 6.0,
+      "footprint_m2": 13.92,
+      "cap_centres_xz": [
+        [
+          -143.53,
+          -38
+        ],
+        [
+          -137.97,
+          -38
+        ]
+      ],
+      "nearest": [
+        [
+          "E01",
+          0.414888
+        ],
+        [
+          "W6-B04",
+          0.477853
+        ],
+        [
+          "J11",
+          2.029643
+        ],
+        [
+          "R74-link:FT04",
+          3.464001
+        ],
+        [
+          "N05",
+          7.277
+        ]
+      ],
+      "acc_b04_clearance_m": 30.378856,
+      "n05_plan_clearance_m": 7.277
+    }
+  ]
+}
