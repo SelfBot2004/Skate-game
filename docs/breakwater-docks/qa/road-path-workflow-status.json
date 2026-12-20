@@ -516,7 +516,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 917.522557,
+    "verified_new_standalone_m": 932.272557,
     "station_scope": "Only exact same-alignment plan chainage is complemented. Gaps are unverified stations, not certified unbuilt; null means no safe station inference. Fixture lengths are retained as published, including world-axis evidence.",
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
@@ -946,18 +946,42 @@
         "label": "Maintenance workshop entrance corridor",
         "aligned_m": 11.0,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "buildings",
           "hold",
           "paths",
           "skate_routes"
         ],
-        "verified_closed_preview_m": 0.0,
-        "station_basis": "no_native_evidence",
-        "verified_station_intervals_m": null,
-        "unverified_station_intervals_m": null,
-        "native_fixture_evidence": [],
+        "verified_closed_preview_m": 7.25,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            0.5,
+            7.75
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            0.5
+          ],
+          [
+            7.75,
+            11.0
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "frontage-walk-next-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              0.5,
+              7.75
+            ],
+            "credited_m": 7.25
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1363,16 +1387,40 @@
         "label": "Rail freight stores entrance corridor",
         "aligned_m": 19.235,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "buildings",
           "paths"
         ],
-        "verified_closed_preview_m": 0.0,
-        "station_basis": "no_native_evidence",
-        "verified_station_intervals_m": null,
-        "unverified_station_intervals_m": null,
-        "native_fixture_evidence": [],
+        "verified_closed_preview_m": 7.5,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            10.0,
+            17.5
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            10.0
+          ],
+          [
+            17.5,
+            19.235384
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "frontage-walk-next-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              10.0,
+              17.5
+            ],
+            "credited_m": 7.5
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {

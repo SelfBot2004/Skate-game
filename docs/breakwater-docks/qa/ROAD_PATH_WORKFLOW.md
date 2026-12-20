@@ -13,6 +13,24 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Tool-assisted construction on the remaining gaps
 
+The [frontage footway follow-up](FRONTAGE_WALK_NEXT_NATIVE.md)
+adds **14.75 m of closed footway**: ACC-B25 (7.5 m)
+and ACC-B07 (7.25 m). Each has 2 m clear width and two physical end stops.
+All 1,871 native checks passed, including 112 two-way cap hits and 120
+unchanged carriageway probes. GDAL screened 2,320 guarded footprints
+per span. No road length was added and no route was opened.
+
+[J08 native source-face diagnostics](J08_SOURCE_FACE_WITNESS.md):
+The retained s393 centre probe lands on six exactly shared faces. Both
+2 mm lateral probes match the original, but the exact centre-ray
+normal still differs. The source-plane clipping method is only
+validated offline on local faces; no road credit.
+
+[N04 / s81 whole-face rim screen](N04_VA_Y04_S81_RELOCATED_RIM.md):
+247 original native checks passed with all gates held. All three proposed
+rim expansions cross the existing right footway and were rejected.
+A nonuniform grade at the original footway edge is the next candidate.
+
 The [frontage footway batch](FRONTAGE_WALK_BATCH_NATIVE.md)
 adds **27.75 m of closed footway**: ACC-B24 (10.25 m), ACC-B19 (9 m)
 and W6-P04 (8.5 m). Each has 2 m clear width and two physical end stops.
@@ -20,10 +38,10 @@ All 2,580 native checks passed, including 168 two-way cap hits and 120
 unchanged carriageway probes. GDAL screened 2,320 guarded footprints
 per span. No road length was added and no route was opened.
 
-[Ship Out temporary guard pilot](SHIPOUT_CONTINUOUS_CLOSED.md):
-453 native kernel tests passed with four stock-rider traversals.
-The negative control proved that disabled alternative guards block
-entry into the stock test; the full dockyard mount is still required.
+[Ship Out temporary guards](SHIPOUT_CONTINUOUS_CLOSED.md):
+454 full-host checks passed, including 80 original road holds, 20
+alternative guard sweeps and four stock-rider runs without losing
+contact. The original inner guards were restored; no route was opened.
 
 [Actual B03 apron projection](N05_B03_TRUE_SUPPORT.md): the offline
 cut now uses the positive-area float32 mesh footprint instead of plan

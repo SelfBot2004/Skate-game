@@ -34,3 +34,18 @@ hits failed, six original outside hits still passed, no inner panel was
 disabled and no rider trial ran. Reproduce with a scratch copy of the
 test script, replacing `stop.collision_layer=1` with
 `stop.collision_layer=0`, then run the pilot command against that copy.
+
+## Full dockyard result
+
+The [mounted native run](shipout-continuous-closed-native.json) exited 0
+with 454 checks, all 80 original road caps, 20 alternate outside stops,
+12 original outside stops, and four stock traversals without floor loss
+or leaving the deck. The original inner holds were restored before
+temporary alternate holds were removed. This verifies the guarded
+continuous fixture, not unrestricted access or device performance.
+
+Run inputs were the pinned Godot 4.8.stable.official.6b1d9928d host,
+source `6a5ddbfa9f20ad7622708afef38ff525ddc018f5`, and the exact test
+blob `79a0a931c89ebe064b74843f3951d8743f5229ca` published at
+`3f92236e672435c072166411f963d9110ab02ef2`. The newly published
+frontage preview is separate and not loaded by this fixture.

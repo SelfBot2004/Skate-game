@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/frontage_walk_batch/FrontageWalkBatchQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/frontage_walk_batch/frontage_walk.gd" id="walk"]
+
+[node name="FrontageWalkNextQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_FRONTAGE_WALKS_CAPPED_INTERIORS"
+
+[node name="ACCB25Walk" type="Node3D" parent="."]
+script = ExtResource("walk")
+survey_id = "ACC-B25"
+start_m = 10.0
+end_m = 17.5
+origin = Vector2(-439.1223703467093, -1.559625734730109)
+heading = Vector2(0.9877629653290692, -0.1559625734730109)
+
+[node name="ACCB07Walk" type="Node3D" parent="."]
+script = ExtResource("walk")
+survey_id = "ACC-B07"
+start_m = 0.5
+end_m = 7.75
+origin = Vector2(-111.0, 165.5)
+heading = Vector2(0.0, -1.0)
