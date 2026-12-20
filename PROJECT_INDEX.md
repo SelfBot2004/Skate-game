@@ -1,3 +1,5 @@
+> **Road and civil acceleration:** [Mandatory civil tool workflow](docs/breakwater-docks/qa/CIVIL_TOOL_EXECUTION.md) governs roads, pavements, terrain joins, junctions, markings, crossings, parking and street infrastructure. Use proven GIS/native generation and diagnostics actively; Road Generator is layout-only until an exact profile adapter passes native and stock tests. Preserve all holds and survey geometry.
+
 > **Mandatory active plugin use (user direction, 2026-12-20):** Follow [plugin execution policy](tools/PLUGIN_EXECUTION_POLICY.md) at P0 and during every applicable construction package. Reuse pinned caches, enable and smoke-test a useful subset, then apply it to real project tasks in the same session. Do not merely research or download tools. Record actual-use evidence and measured benefit; fall back to native automation if blocked. All R7.4 holds and QA gates remain binding.
 
 # SkateLab / Breakwater Docks — start here
