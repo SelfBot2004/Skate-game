@@ -15,7 +15,8 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 [J08 two-host checkpoint](J08_TWO_HOST_CHECKPOINT.md): the candidate
 mounted and completed its probe phase, but the original baseline timed
-out before exact comparison. The next replay saves each host separately.
+out before exact comparison. The split runner and exact comparator are
+now checked separately so neither process needs to load both hosts.
 No result on the centre ray and no road credit.
 
 [W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
@@ -27,16 +28,27 @@ unchanged original road support. No gate or route opened.
 2,128 upstream floor probes and all 20 cap rays stayed exact. The
 candidate remains rejected: one original capsule sweep changed, and
 the forward edge still has a 97.22 mm step into the old formation.
+The [exclusion replay](E05_PC18_CAP_SWEEP_WITNESS.md) identifies the old
+tie-in, not a moved panel, as the original sweep’s first contact.
+At the far hard end, the [native-source/GDAL recovery screen](e05-pc18-macro-recovery-screen.json)
+finds that the first straight candidate within 5.3% needs 2.25 m and
+overlaps K3-07 by 0.584 m² entirely in the negative-side footway.
+That side needs its own coordinated return; trimming the shoulder alone
+does not resolve the clash.
 
 [B03 compact native source seam](N05_B03_NATIVE_EDGE_KERNEL.md):
 12 actual source faces reproduce all 22 full-host ray signatures. Three
 simple face-order alternatives failed; this small kernel can now test
-other cuts before spending time on a full mount.
+other cuts before spending time on a full mount. Neither rearranging the
+[same-body collision shapes](N05_B03_IMMUTABLE_EDGE_KERNEL.md) nor
+keeping [larger source-plane wedges](N05_B03_PROTECTED_WEDGE.md)
+recovered any of the 11 exact protected centre signatures.
 
 [N04 north-pocket screen](N04_VA_Y04_S81_NORTH_POCKET.md): all eight
 outlines keep the original hard footway but push excessive grade onto
 adjacent feather. The wider read-only source exporter is ready; the
-expanded native capture has not yet run.
+expanded native capture has not yet run. The [grade bounds](N04_VA_Y04_S81_BYPASS_BOUNDS.md)
+show both ends need longer transitions, not just a different mesh split.
 
 [W402 coordinated extension](W402_COORDINATED_JOIN_SCREEN.md): a 2.25 m
 shared-owner proposal fits with one asymmetric side tie and preserves
@@ -631,6 +643,12 @@ no surveyed vehicle entrance axis or width is available. Both remain closed;
 neither package installs or counts new pavement.
 
 ## Acceptance and counting
+
+Replaying the current OGR [road opportunity screen](../../../tools/breakwater_qa/live_road_opportunities.py)
+against this ledger returned no independent, full-width gaps of 4 m or
+more within its clearance and formation assumptions. This is a conservative
+screen, not proof that smaller or redesigned sections are impossible.
+Prioritize shared grades and actual connections over disconnected stubs.
 
 - **Roads:** count unique, newly tested full-hard surveyed chainage. Keep
   overlapping trials, half-width approaches and pad area separate. The

@@ -26,3 +26,24 @@ after the three existing patches. Candidate snapshots are emitted before
 mounting the old baseline. A replay must allow more wall time (or emit
 pinned per-host snapshots separately with identical exact comparisons)
 and still requires the final native gate for any approval.
+
+## Independent replay
+
+After the four patches described above, apply the
+[independent-mount delta](j08-independent-hosts-reproducer.patch). Set
+`J08_CAPTURE_ID` to the same fingerprint of the exact source tree,
+applied patch set and engine binary for **both** invocations. Use a fresh
+Godot process for each, preserving both exit statuses and output logs.
+
+```sh
+godot --headless --path . --disable-render-loop --fixed-fps 60 -s tests/j08_one_owner_mounted.gd -- --candidate-only >candidate.log
+godot --headless --path . --disable-render-loop --fixed-fps 60 -s tests/j08_one_owner_mounted.gd -- --baseline-only >baseline.log
+/usr/bin/python3 tools/breakwater_qa/j08_compare_hosts.py candidate.log baseline.log
+```
+
+The comparator keeps full-precision ray signatures and the exact cap
+records. It requires the candidate's 393 checks, 84 physical cap hits
+and native cut vertices, then compares all 98 exterior/upstream rows.
+Parser and synthetic comparisons passed; this is a replay improvement,
+not full-host evidence. Check both process exits and the actual emitted
+footprint before proposing any road credit.

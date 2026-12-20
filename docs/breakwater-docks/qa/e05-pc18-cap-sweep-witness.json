@@ -1,0 +1,50 @@
+{
+  "mounted": {
+    "alternate_nearby_support_rays": 0,
+    "baseline_upstream_ray_misses": 0,
+    "candidate_rays_supported": 308,
+    "changed_original_upstream_rays": 0,
+    "checks": 1320,
+    "errors": [
+      "exact same cap sweep",
+      "bounded forward hard section fails original macro landing"
+    ],
+    "max_candidate_height_error_mm": 0.031590461730957,
+    "original_cap_rays": 20,
+    "original_cap_sweeps": 20,
+    "outgoing_hard_vs_old_macro_height_gap_mm": 97.218930721283,
+    "prefix_triangle_count": 2128,
+    "retained_original_upstream_rays": 2128,
+    "scope": "temporary actual host diagnostic; no persisted changes or geometry credit",
+    "unchanged_seam_vertices": 15
+  },
+  "single_changed_sweep": {
+    "after": [
+      0.29296875,
+      0.296875
+    ],
+    "after_without_cap": [
+      0.359375,
+      0.36328125
+    ],
+    "after_without_tie": [
+      0.29296875,
+      0.296875
+    ],
+    "before": [
+      0.115234375,
+      0.12109375
+    ],
+    "before_without_cap": [
+      0.115234375,
+      0.12109375
+    ],
+    "before_without_tie": [
+      0.29296875,
+      0.296875
+    ],
+    "cap": "E05Section01EndHold",
+    "side": -1.0,
+    "u": -0.44
+  }
+}

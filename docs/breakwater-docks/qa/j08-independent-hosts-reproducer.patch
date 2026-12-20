@@ -1,0 +1,65 @@
+diff --git a/tests/j08_one_owner_mounted.gd b/tests/j08_one_owner_mounted.gd
+index ab3b5da..79f146a 100644
+--- a/tests/j08_one_owner_mounted.gd
++++ b/tests/j08_one_owner_mounted.gd
+@@ -84,6 +84,19 @@ func finish()->void:
+ 	quit(int(not errors.is_empty()))
+ 
+ func run()->void:
++	var args:=OS.get_cmdline_user_args()
++	var mode: String=args[0] if args.size()==1 else ""
++	if not args.is_empty() and (args.size()!=1 or mode not in ["--candidate-only","--baseline-only"]):
++		check(false,"unknown J08 host selector")
++		finish()
++		return
++	if not mode.is_empty() and OS.get_environment("J08_CAPTURE_ID").is_empty():
++		check(false,"J08_CAPTURE_ID required for split replay")
++		finish()
++		return
++	if mode=="--baseline-only":
++		await run_baseline({},[],true)
++		return
+ 	print("J08_PHASE candidate_load ",Time.get_ticks_msec())
+ 	var candidate:Node3D=load(TRIAL).instantiate()
+ 	print("J08_PHASE candidate_mount ",Time.get_ticks_msec())
+@@ -141,9 +154,16 @@ func run()->void:
+ 		"cap_hits":proof["cap_hits"],"witness":proof["candidate_witness"],
+ 		"new_max_error_mm":proof["max_error_mm"],"cap_state":same_caps,
+ 		"floor_state":side_after,"splice":proof["splice"],
+-		"native_cut_vertices_xz":proof["native_cut_vertices_xz"]}))
++		"native_cut_vertices_xz":proof["native_cut_vertices_xz"],
++		"capture_id":OS.get_environment("J08_CAPTURE_ID")}, "", true, true))
+ 	candidate.free()
++	if mode=="--candidate-only":
++		quit(int(not errors.is_empty()))
++		return
+ 	for i in 4: await physics_frame
++	await run_baseline(same_caps,side_after,false)
++
++func run_baseline(same_caps:Dictionary,side_after:Array,baseline_only:bool)->void:
+ 	print("J08_PHASE baseline_load ",Time.get_ticks_msec())
+ 	var old:Node3D=load(BASE).instantiate()
+ 	print("J08_PHASE baseline_mount ",Time.get_ticks_msec())
+@@ -153,14 +173,18 @@ func run()->void:
+ 	var original_holds:=old.get_node("RoadBatchHolds")
+ 	var old_caps := cap_state(original_holds)
+ 	proof["retained_cap_count"]=old_caps.size()
+-	for name:String in old_caps:
+-		check(same_caps.has(name) and same_caps[name]==old_caps[name],"exact original cap "+name)
+-	check(same_caps.size()==old_caps.size(),"no other old barrier changes")
+ 	var before:=exterior(old.get_node("R74Terrain"),omit_caps(original_holds))
+ 	proof["protected_floor_samples"]=before.size()
+ 	proof["original_witness"]=witness(old.get_node("R74Terrain"),omit_caps(original_holds))
+ 	print("J08_BASELINE ",JSON.stringify({"cap_state":old_caps,"floor_state":before,
+-		"witness":proof["original_witness"]}))
++		"witness":proof["original_witness"],
++		"capture_id":OS.get_environment("J08_CAPTURE_ID")}, "", true, true))
++	if baseline_only:
++		quit()
++		return
++	for name:String in old_caps:
++		check(same_caps.has(name) and same_caps[name]==old_caps[name],"exact original cap "+name)
++	check(same_caps.size()==old_caps.size(),"no other old barrier changes")
+ 	for i in before.size():
+ 		check(before[i]==side_after[i],"retained outside or upstream floor "+str([before[i],side_after[i]]))
+ 	finish()

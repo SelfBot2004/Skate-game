@@ -11,7 +11,7 @@ func capture(points:PackedVector3Array)->Array:
 	return hits
 func qprobe(p: Vector3)->Dictionary:
 	return ray(p+Vector3.UP*.03,p-Vector3.UP*.03)
-func sweep(from:Vector3,to:Vector3)->PackedFloat32Array:
+func sweep(from:Vector3,to:Vector3, excluded:Array[RID]=[])->PackedFloat32Array:
 	var capsule:=CapsuleShape3D.new()
 	capsule.radius=.22
 	capsule.height=1.49
@@ -20,6 +20,7 @@ func sweep(from:Vector3,to:Vector3)->PackedFloat32Array:
 	q.transform=Transform3D(Basis.IDENTITY,from+Vector3.UP*.36)
 	q.motion=to-from
 	q.collision_mask=1
+	q.exclude=excluded
 	return root.world_3d.direct_space_state.cast_motion(q)
 func run()->void:
 	print("E05_MOUNTED_BEGIN")
@@ -87,7 +88,7 @@ func run()->void:
 				check(not h.is_empty() and h.collider==cap.body,"baseline exact cap hit")
 				var travel:=sweep(mid+d,mid-d)
 				check(travel.size()==2 and travel[0]>0. and travel[1]<1.,"baseline swept closure")
-				samples.append([mid+d,mid-d,rec(h),travel])
+				samples.append([mid+d,mid-d,rec(h),travel,sweep(mid+d,mid-d,[cap.body.get_rid()]),sweep(mid+d,mid-d,[owner.get_rid()]),u,side])
 		caps_before[cap.id]=samples
 	if not errors.is_empty():
 		finish({})
@@ -124,7 +125,10 @@ func run()->void:
 	for cap:Dictionary in gates.installed.values():
 		for sample:Array in caps_before[cap.id]:
 			check(rec(ray(sample[0],sample[1]))==sample[2],"exact same cap hit")
-			check(sweep(sample[0],sample[1])==sample[3],"exact same cap sweep")
+			var new_travel:=sweep(sample[0],sample[1])
+			if new_travel!=sample[3]:
+				print("E05_CAP_WITNESS "+JSON.stringify({"cap":cap.id,"u":sample[6],"side":sample[7],"before":Array(sample[3]),"after":Array(new_travel),"before_without_cap":Array(sample[4]),"after_without_cap":Array(sweep(sample[0],sample[1],[cap.body.get_rid()])),"before_without_tie":Array(sample[5]),"after_without_tie":Array(sweep(sample[0],sample[1],[owner.get_rid()]))}))
+			check(new_travel==sample[3],"exact same cap sweep")
 			cap_rays+=1
 	check(gates.closed_ready and gates.installed.size()==2,"old caps still physically installed")
 	check(misses==0,"upstream hit mismatch")

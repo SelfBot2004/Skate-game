@@ -1,0 +1,155 @@
+{
+  "scope": "OFFLINE_FIXED_EDGE_ENDPOINT_WITNESSES_ONLY",
+  "holds": [
+    10,
+    12
+  ],
+  "grade_limit_percent": 5.3,
+  "credit_m": 0,
+  "rows": [
+    {
+      "lock": "original",
+      "half": "south",
+      "outer_pieces": 46,
+      "witness": {
+        "hard_xyz": [
+          -79.6562557220459,
+          0.2522937376052144,
+          221.4295511245726
+        ],
+        "outer_xyz": [
+          -80.14603297563238,
+          0.21147085320336065,
+          221.4850795892028
+        ],
+        "hard_face": 5,
+        "owner": "MacroFormationCollision",
+        "outer_face": 8,
+        "plan_m": 0.49291497087723213,
+        "rise_m": 0.04082288440185375,
+        "grade_percent": 8.281932344071834,
+        "deficit_m": 0.014698390945360445
+      }
+    },
+    {
+      "lock": "original",
+      "half": "north",
+      "outer_pieces": 108,
+      "witness": {
+        "hard_xyz": [
+          -79.62068681618362,
+          0.2512331525727258,
+          222.01789931127877
+        ],
+        "outer_xyz": [
+          -79.96489752991032,
+          0.20929087198233737,
+          222.17341033557625
+        ],
+        "hard_face": 9,
+        "owner": "MacroFormationCollision",
+        "outer_face": 15,
+        "plan_m": 0.37770980146442246,
+        "rise_m": 0.04194228059038846,
+        "grade_percent": 11.104366481296916,
+        "deficit_m": 0.02192366111277407
+      }
+    },
+    {
+      "lock": "north-8-11",
+      "half": "south",
+      "outer_pieces": 46,
+      "witness": {
+        "hard_xyz": [
+          -79.6562557220459,
+          0.2522937376052144,
+          221.4295511245726
+        ],
+        "outer_xyz": [
+          -80.14603297563238,
+          0.21147085320336065,
+          221.4850795892028
+        ],
+        "hard_face": 5,
+        "owner": "MacroFormationCollision",
+        "outer_face": 8,
+        "plan_m": 0.49291497087723213,
+        "rise_m": 0.04082288440185375,
+        "grade_percent": 8.281932344071834,
+        "deficit_m": 0.014698390945360445
+      }
+    },
+    {
+      "lock": "north-8-11",
+      "half": "north",
+      "outer_pieces": 105,
+      "witness": {
+        "hard_xyz": [
+          -79.6128692626953,
+          0.250999987125397,
+          222.147171020508
+        ],
+        "outer_xyz": [
+          -79.95165095006274,
+          0.20910280896586925,
+          222.23635342487407
+        ],
+        "hard_face": 9,
+        "owner": "N04Arm3RightFeather",
+        "outer_face": 11,
+        "plan_m": 0.3503234690169119,
+        "rise_m": 0.04189717815952776,
+        "grade_percent": 11.959569330910332,
+        "deficit_m": 0.023330034301631428
+      }
+    },
+    {
+      "lock": "north-8-10-11",
+      "half": "south",
+      "outer_pieces": 46,
+      "witness": {
+        "hard_xyz": [
+          -79.6562557220459,
+          0.2522937376052144,
+          221.4295511245726
+        ],
+        "outer_xyz": [
+          -80.14603297563238,
+          0.21147085320336065,
+          221.4850795892028
+        ],
+        "hard_face": 5,
+        "owner": "MacroFormationCollision",
+        "outer_face": 8,
+        "plan_m": 0.49291497087723213,
+        "rise_m": 0.04082288440185375,
+        "grade_percent": 8.281932344071834,
+        "deficit_m": 0.014698390945360445
+      }
+    },
+    {
+      "lock": "north-8-10-11",
+      "half": "north",
+      "outer_pieces": 106,
+      "witness": {
+        "hard_xyz": [
+          -79.58455944061276,
+          0.2501562368124726,
+          222.61526298522955
+        ],
+        "outer_xyz": [
+          -79.86459766991375,
+          0.20786641522336716,
+          222.65
+        ],
+        "hard_face": 11,
+        "owner": "N04Arm3RightFeather",
+        "outer_face": 11,
+        "plan_m": 0.2821844610626067,
+        "rise_m": 0.042289821589105464,
+        "grade_percent": 14.986587649035307,
+        "deficit_m": 0.027334045152787312
+      }
+    }
+  ]
+}
