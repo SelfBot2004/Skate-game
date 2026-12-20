@@ -35,3 +35,15 @@ The unchanged stock rider ran 12 trials on each 36 m × 7 m synthetic concave fl
 All 48 flags were uphill on the exact centre line; 32 were at 2.17 m/s and 16 at 4.15 m/s. Thus triangle count alone was not sufficient to produce the drop in this comparison; the grade/crown combination was. Do not infer that every slope fails or that the real dock should be flattened. This standalone test has no road, cap, device, or release credit and does not change behaviour.
 
 From an imported test checkout, run `godot --headless --disable-render-loop --fixed-fps 60 --path . --script res://tests/diagnostics/e03_synthetic_support_ab.gd`. See the [full native output](e03-synthetic-support-ab-native.json). Continue the equivalent crowned-versus-flat check on the exact E03 paving with the original caps and zero wrong-floor owners before scoping a correction.
+
+## Exact E03 pavement comparison
+On a disposable native scene, both arms kept the actual end barriers and the same target asphalt owner. Other static collision layers were temporarily disabled in both arms to rule out false support. The crown arm's full reports were byte-identical to the original unfiltered scenes. The flat arm altered only world Y of a duplicate asphalt collision shape to its original vertical midpoint, retaining XZ vertex triples, triangle order and programmed closures.
+
+| Selected stock trials | Original surface | Same topology, flattened test copy |
+| --- | ---: | ---: |
+| E03 Central, 1,188 triangles, one held trial | 4 floor flags | 0 floor flags |
+| E03 East, 816 triangles, coast and held trials | 10 floor flags | 0 floor flags |
+
+Each fixture and arm preserved 10/10 actual cap rays with zero alternate support owners in the harness. Both held trials touched the original caps at tick 58 and stopped in both arms; both coast trials reached their expected target without a guard contact. The selected flat trials meet the unchanged strict thresholds **only as a counterfactual**, not the real road. No road shape, rider code, graphics, playable scene, or acceptance threshold was changed in the branch.
+
+The [exact reduced evidence](e03-native-grade-control.json) is paired with a [disposable-checkout reproducer](e03-native-grade-control-reproducer.patch). Apply that patch only to an isolated checkout, not to production source. Use the two native commands earlier in this page with `E03_CONTACT_QA=0 E03_DEBUG_DRAW_QA=0 E03_TRACE_ORDER=1`, adding `E03_FLOOR_AB=crown` or `E03_FLOOR_AB=flat`; preserve the logged owners, original cap rays and thresholds. Do not apply the other ordering-trace patch to the same checkout. This comparison narrows causality to 3D road surface shape or its interaction with stock motion, not triangle count alone. It does not independently isolate crossfall, longitudinal grade or grade curvature. Test those separately and preserve real jump/crest release before trying changes.

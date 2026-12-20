@@ -1,0 +1,657 @@
+{
+  "commands": [
+    "E03_FLOOR_AB=crown bash run-floor-ab.sh floor-crown",
+    "E03_FLOOR_AB=flat bash run-floor-ab.sh floor-flat"
+  ],
+  "engine": "Godot v4.8.stable.official.6b1d9928d",
+  "environment": {
+    "E03_CONTACT_QA": "0",
+    "E03_DEBUG_DRAW_QA": "0",
+    "E03_TRACE_ORDER": "1"
+  },
+  "qualification": "Diagnostic only: selected stock trials use native surveyed caps; other static support bodies disabled in both arms. Flat variant preserves XZ vertex triples but replaces all asphalt Y with the support vertical midpoint. No claim of opened route, fix, or actual-device performance.",
+  "routes": {
+    "central": {
+      "arms": {
+        "crown": {
+          "original_cap_rays": [
+            {
+              "body": "E03Section01EndHold",
+              "offset": -2.87,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": -1.4,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 0.0,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 1.4,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 2.87,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": -2.87,
+              "pass": true,
+              "station": 140.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": -1.4,
+              "pass": true,
+              "station": 140.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 0.0,
+              "pass": true,
+              "station": 140.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 1.4,
+              "pass": true,
+              "station": 140.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 2.87,
+              "pass": true,
+              "station": 140.25
+            }
+          ],
+          "report_sha256": "14984e368651f1080aeeb98c21e8cec44e96e84476d983e403e57e970defc28d",
+          "setup": {
+            "disabled_other_bodies": 647,
+            "flat_y": 0.660799980163574,
+            "max_y": 0.71289998292923,
+            "min_y": 0.608699977397919,
+            "mode": "crown",
+            "triangles": 1188
+          },
+          "total_floor_losses": 4,
+          "trials": [
+            {
+              "errors": [
+                "unexpected independently measured native floor losses"
+              ],
+              "floor_losses": 4,
+              "guard_contact": true,
+              "guard_tick": 58,
+              "loss_trace": [
+                {
+                  "capsule_sweep": {
+                    "floor": "E03CentralCarriageway",
+                    "normal_y": 0.999949812889099,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.878906284924597
+                  },
+                  "side": -0.00552941672503948,
+                  "station": 144.470718383789,
+                  "support": "E03CentralCarriageway",
+                  "tick": 3,
+                  "xyz": [
+                    -76.1883926391602,
+                    1.01213812828064,
+                    24.5807037353516
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03CentralCarriageway",
+                    "normal_y": 0.999949872493744,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.902343774214387
+                  },
+                  "side": -0.0366783551871777,
+                  "station": 143.57160949707,
+                  "support": "E03CentralCarriageway",
+                  "tick": 16,
+                  "xyz": [
+                    -76.941291809082,
+                    1.01218223571777,
+                    25.0646209716797
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03CentralCarriageway",
+                    "normal_y": 0.999949872493744,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.855468737427145
+                  },
+                  "side": -0.0586201176047325,
+                  "station": 143.091690063477,
+                  "support": "E03CentralCarriageway",
+                  "tick": 23,
+                  "xyz": [
+                    -77.3394165039062,
+                    1.01214444637299,
+                    25.3351974487305
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03CentralCarriageway",
+                    "normal_y": 0.999949932098389,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.949218752793968
+                  },
+                  "side": -0.065268948674202,
+                  "station": 142.954666137695,
+                  "support": "E03CentralCarriageway",
+                  "tick": 25,
+                  "xyz": [
+                    -77.4522933959961,
+                    1.01213729381561,
+                    25.4137935638428
+                  ]
+                }
+              ],
+              "name": "held lower s 4.15 side +0.00",
+              "off_body": [],
+              "pass": false,
+              "side_contacts": [
+                "E03Section01StartHold"
+              ],
+              "stopped": true
+            }
+          ]
+        },
+        "flat": {
+          "original_cap_rays": [
+            {
+              "body": "E03Section01EndHold",
+              "offset": -2.87,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": -1.4,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 0.0,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 1.4,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 2.87,
+              "pass": true,
+              "station": 176.5
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": -2.87,
+              "pass": true,
+              "station": 140.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": -1.4,
+              "pass": true,
+              "station": 140.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 0.0,
+              "pass": true,
+              "station": 140.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 1.4,
+              "pass": true,
+              "station": 140.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 2.87,
+              "pass": true,
+              "station": 140.25
+            }
+          ],
+          "report_sha256": "92f2762d13bb33b1709192726dd39ccc0c96c7fcf4d25086b60683559c1a26db",
+          "setup": {
+            "disabled_other_bodies": 647,
+            "flat_y": 0.660799980163574,
+            "max_y": 0.71289998292923,
+            "min_y": 0.608699977397919,
+            "mode": "flat",
+            "triangles": 1188
+          },
+          "total_floor_losses": 0,
+          "trials": [
+            {
+              "errors": [],
+              "floor_losses": 0,
+              "guard_contact": true,
+              "guard_tick": 58,
+              "loss_trace": [],
+              "name": "held lower s 4.15 side +0.00",
+              "off_body": [],
+              "pass": true,
+              "side_contacts": [
+                "E03Section01StartHold"
+              ],
+              "stopped": true
+            }
+          ]
+        }
+      },
+      "original_unfiltered_report_sha256": "14984e368651f1080aeeb98c21e8cec44e96e84476d983e403e57e970defc28d"
+    },
+    "east": {
+      "arms": {
+        "crown": {
+          "original_cap_rays": [
+            {
+              "body": "E03Section01EndHold",
+              "offset": -2.87,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": -1.4,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 0.0,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 1.4,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 2.87,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": -2.87,
+              "pass": true,
+              "station": 198.75
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": -1.4,
+              "pass": true,
+              "station": 198.75
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 0.0,
+              "pass": true,
+              "station": 198.75
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 1.4,
+              "pass": true,
+              "station": 198.75
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 2.87,
+              "pass": true,
+              "station": 198.75
+            }
+          ],
+          "report_sha256": "5cb62caa02e5f2bdddad0453a405fd60f5fd2a53ae616f830415735b24d69780",
+          "setup": {
+            "disabled_other_bodies": 647,
+            "flat_y": 0.501000002026558,
+            "max_y": 0.593500018119812,
+            "min_y": 0.408499985933304,
+            "mode": "crown",
+            "triangles": 816
+          },
+          "total_floor_losses": 10,
+          "trials": [
+            {
+              "errors": [
+                "unexpected independently measured native floor losses"
+              ],
+              "floor_losses": 9,
+              "guard_contact": false,
+              "guard_tick": -1,
+              "loss_trace": [
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.999788165092468,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.843750021886081
+                  },
+                  "side": 1.51285600662231,
+                  "station": 212.37028503418,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 23,
+                  "xyz": [
+                    -9.48726654052734,
+                    0.803283035755157,
+                    22.6469631195068
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.999788284301758,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.855468737427145
+                  },
+                  "side": 1.51693797111511,
+                  "station": 211.8740234375,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 38,
+                  "xyz": [
+                    -9.98367500305176,
+                    0.805679857730865,
+                    22.802453994751
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.999788343906403,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.855468737427145
+                  },
+                  "side": 1.5195620059967,
+                  "station": 211.363845825195,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 54,
+                  "xyz": [
+                    -10.5057344436646,
+                    0.808169543743134,
+                    22.9528617858887
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.999789595603943,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 1.17187504656613
+                  },
+                  "side": 1.52110624313354,
+                  "station": 210.941055297852,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 68,
+                  "xyz": [
+                    -10.9563617706299,
+                    0.810295879840851,
+                    23.0692462921143
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.999789118766785,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.855468737427145
+                  },
+                  "side": 1.51955533027649,
+                  "station": 210.75,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 74,
+                  "xyz": [
+                    -11.1477241516113,
+                    0.811185359954834,
+                    23.1146583557129
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.999788582324982,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.855468737427145
+                  },
+                  "side": 1.5222829580307,
+                  "station": 210.375396728516,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 87,
+                  "xyz": [
+                    -11.5586462020874,
+                    0.813060760498047,
+                    23.2035541534424
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.99979031085968,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.855468737427145
+                  },
+                  "side": 1.52491223812103,
+                  "station": 209.867065429688,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 105,
+                  "xyz": [
+                    -12.1183042526245,
+                    0.815495550632477,
+                    23.3044948577881
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.999790132045746,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.855468737427145
+                  },
+                  "side": 1.52882611751556,
+                  "station": 209.370132446289,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 123,
+                  "xyz": [
+                    -12.6661987304688,
+                    0.817703783512115,
+                    23.3815174102783
+                  ]
+                },
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.999790132045746,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.937500037252903
+                  },
+                  "side": 1.54117798805237,
+                  "station": 207.231491088867,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 204,
+                  "xyz": [
+                    -14.959379196167,
+                    0.827345073223114,
+                    23.5219593048096
+                  ]
+                }
+              ],
+              "name": "coast lower s 2.17 side +1.50",
+              "off_body": [],
+              "pass": false,
+              "side_contacts": [],
+              "stopped": false
+            },
+            {
+              "errors": [
+                "unexpected independently measured native floor losses"
+              ],
+              "floor_losses": 1,
+              "guard_contact": true,
+              "guard_tick": 58,
+              "loss_trace": [
+                {
+                  "capsule_sweep": {
+                    "floor": "E03J17ApproachCarriageway",
+                    "normal_y": 0.99994033575058,
+                    "sweep_mm": 3.0,
+                    "travel_mm": 0.843750021886081
+                  },
+                  "side": 0.0126743325963616,
+                  "station": 199.94987487793,
+                  "support": "E03J17ApproachCarriageway",
+                  "tick": 47,
+                  "xyz": [
+                    -22.2531185150146,
+                    0.889059603214264,
+                    22.0127773284912
+                  ]
+                }
+              ],
+              "name": "held lower s 4.15 side +0.00",
+              "off_body": [],
+              "pass": false,
+              "side_contacts": [
+                "E03Section01StartHold"
+              ],
+              "stopped": true
+            }
+          ]
+        },
+        "flat": {
+          "original_cap_rays": [
+            {
+              "body": "E03Section01EndHold",
+              "offset": -2.87,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": -1.4,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 0.0,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 1.4,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01EndHold",
+              "offset": 2.87,
+              "pass": true,
+              "station": 223.25
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": -2.87,
+              "pass": true,
+              "station": 198.75
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": -1.4,
+              "pass": true,
+              "station": 198.75
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 0.0,
+              "pass": true,
+              "station": 198.75
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 1.4,
+              "pass": true,
+              "station": 198.75
+            },
+            {
+              "body": "E03Section01StartHold",
+              "offset": 2.87,
+              "pass": true,
+              "station": 198.75
+            }
+          ],
+          "report_sha256": "d75fab4cfc6fa834265b1d27a33789d6482aec6022a6f921181a0211ce1fd715",
+          "setup": {
+            "disabled_other_bodies": 647,
+            "flat_y": 0.501000002026558,
+            "max_y": 0.593500018119812,
+            "min_y": 0.408499985933304,
+            "mode": "flat",
+            "triangles": 816
+          },
+          "total_floor_losses": 0,
+          "trials": [
+            {
+              "errors": [],
+              "floor_losses": 0,
+              "guard_contact": false,
+              "guard_tick": -1,
+              "loss_trace": [],
+              "name": "coast lower s 2.17 side +1.50",
+              "off_body": [],
+              "pass": true,
+              "side_contacts": [],
+              "stopped": false
+            },
+            {
+              "errors": [],
+              "floor_losses": 0,
+              "guard_contact": true,
+              "guard_tick": 58,
+              "loss_trace": [],
+              "name": "held lower s 4.15 side +0.00",
+              "off_body": [],
+              "pass": true,
+              "side_contacts": [
+                "E03Section01StartHold"
+              ],
+              "stopped": true
+            }
+          ]
+        }
+      },
+      "original_unfiltered_report_sha256": "5cb62caa02e5f2bdddad0453a405fd60f5fd2a53ae616f830415735b24d69780"
+    }
+  },
+  "simulation_hz": 60
+}
