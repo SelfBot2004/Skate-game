@@ -1,0 +1,68 @@
+{
+  "scope": "EXPERIMENTAL_AB_DIAGNOSTIC_NO_PRODUCTION_CHANGE_NO_OPENING",
+  "stock": {
+    "crossed": 18,
+    "strict": 7,
+    "caps": 30,
+    "floor_flag_ticks": 49,
+    "wheel_misses": 0,
+    "support_misses": 0,
+    "side_contacts": 0
+  },
+  "trial": {
+    "crossed": 18,
+    "strict": 16,
+    "caps": 30,
+    "floor_flag_ticks": 2,
+    "wheel_misses": 0,
+    "support_misses": 0,
+    "side_contacts": 1
+  },
+  "strict_recovered": 9,
+  "strict_regressions": 0,
+  "remaining": [
+    {
+      "case": [
+        "east",
+        -1.0,
+        0.0
+      ],
+      "wrong_side": 1,
+      "floor_flags": [],
+      "wheel_misses": 0,
+      "original_floor_flags": 1
+    },
+    {
+      "case": [
+        "south",
+        -1.0,
+        0.0
+      ],
+      "wrong_side": 0,
+      "floor_flags": [
+        {
+          "native_floor": "E03MidJoinCarriageway",
+          "since_seam_m": 0.040207214653492,
+          "tick": 65,
+          "world": [
+            -102.588623046875,
+            0.981977224349976,
+            70.3487854003906
+          ]
+        },
+        {
+          "native_floor": "E03MidJoinCarriageway",
+          "since_seam_m": 0.0769561678171158,
+          "tick": 66,
+          "world": [
+            -102.579620361328,
+            0.981365084648132,
+            70.3131561279297
+          ]
+        }
+      ],
+      "wheel_misses": 0,
+      "original_floor_flags": 7
+    }
+  ]
+}

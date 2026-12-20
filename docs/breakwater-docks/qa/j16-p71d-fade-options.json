@@ -1,0 +1,54 @@
+{
+  "old_middle": [
+    7400,
+    [
+      0.052273224024140315,
+      14.875,
+      -1.85
+    ]
+  ],
+  "old_wider": [
+    7600,
+    [
+      0.05356616218465687,
+      14.875,
+      -1.9
+    ]
+  ],
+  "new_road": [
+    33600,
+    [
+      0.03587620453020427,
+      14.55,
+      -3.0
+    ]
+  ],
+  "new_old_fade": [
+    12000,
+    [
+      0.03593163225255142,
+      14.575,
+      -3.0
+    ]
+  ],
+  "new_apron": [
+    4000,
+    [
+      0.036587985596518095,
+      13.5,
+      -3.45
+    ]
+  ],
+  "surveyed_cap_pin_y_error_m": 0.0,
+  "court_edge_pin_max_error_m": 0.0,
+  "apron_outside_drive_m2": 5.329070518200751e-15,
+  "apron_court_overlap_m2": 0.0,
+  "hard_court_clearance_m": 0.9999999999999992,
+  "fade_hard_area_to_replace_m2": 7.500000000000028,
+  "old_if_not_replaced_edge_step_m": 0.05208524379992588,
+  "status": "HELD_PLAN_ONLY_KEEP_OLD_CAP_TEST_EXACT_PINS_BEFORE_ANY_REPLACEMENT",
+  "old_tested_strips_meet_limit": [
+    true,
+    false
+  ]
+}

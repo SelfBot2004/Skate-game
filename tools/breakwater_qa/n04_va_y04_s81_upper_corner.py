@@ -1,4 +1,5 @@
 """Fit the pinned 2D upper corner against newly captured original planes."""
+import argparse
 import json
 import math
 
@@ -12,19 +13,35 @@ from n04_va_y04_s81_relocated_rim import LIMIT, QA
 from n04_va_y04_mounted_cut_bound import area, polygon, union, xz
 
 
-def run():
+def run(upper_wrap=False):
     capture=json.loads((QA/"n04-va-y04-s81-upper-return-native.json").read_text())
     assert not capture["failures"] and (capture["locked_gate_native_hits"],
            capture["original_held_panel_native_hits"])==(10,12)
     source=[(k,i,f,g) for k,fs in capture["native_triangles"].items() for i,f in enumerate(fs)
             if area(g:=polygon([xz(v) for v in f]))>1e-10]
+    if upper_wrap:
+        wider=json.loads((QA/"n04-va-y04-s81-wider-source-native.json").read_text())
+        assert not wider["failures"] and (wider["locked_gate_native_hits"],wider["original_held_panel_native_hits"])==(10,12)
+        seen={(k,tuple(map(tuple,f))) for k,_,f,_ in source}
+        for k,fs in wider["native_triangles"].items():
+            for i,f in enumerate(fs):
+                key=(k,tuple(map(tuple,f)))
+                if key not in seen and area(g:=polygon([xz(v) for v in f]))>1e-10:
+                    source.append((k,i,f,g))
+                    seen.add(key)
+    else:
+        assert not any("TieInCaps" in k for k,_,_,_ in source)
     hard=union(g for k,i,f,g in source if "Footway" in k)
-    assert not any("TieInCaps" in k for k,_,_,_ in source)
-    cap=ogr.Geometry(ogr.wkbPolygon)
+    caps=[g for k,i,f,g in source if "TieInCaps" in k]
+    cap=union(caps) if caps else ogr.Geometry(ogr.wkbPolygon)
     # The upper return leaves the old hard walk from a whole native edge pin.
     p=(-79.5826721191406,222.646469116211)
     bend=(-79.77,224.35)
     q=(-80.65,224.35)
+    if upper_wrap:
+        p=(-79.6128692626953,222.147171020508)
+        bend=(-79.82,224.15)
+        q=(-80.65,224.15)
     b=(-80.65,p[1])
     ldata=list(segments([p,bend,q],source))
     assert all(s["owner"] for s in ldata)
@@ -105,7 +122,7 @@ def run():
             projected.append(polygon([xz(v) for v in ar]))
     occupied=union(projected)
     support=union(g for _,_,_,g in source)
-    return dict(exact_middle_seam_vertices=[seam_front,seam_back],
+    report=dict(exact_middle_seam_vertices=[seam_front,seam_back],
                 grade_source_perimeter_max_percent=max(v["slope_percent"] for v in ldata+outer_to_bottom),
                 unsupported_original_area_under_draft_m2=area(shape.Difference(support)),
                 float32_degenerate_faces=degenerate,float32_max_2d_gradient_percent=max(ynorms),
@@ -117,7 +134,16 @@ def run():
                 exact_max_2d_gradient_percent=max(slopes),passes_grade=max(slopes)<=LIMIT,
                 vertices=[[p[0],float(y),p[1]] for p,y in zip(coords,ys)],triangles=tri,
                 steepest_triangle=tri[slopes.index(max(slopes))])
+    if upper_wrap:
+        assert report["unsupported_original_area_under_draft_m2"]==0. and lock_void==0. and degenerate==0
+        assert report["float32_hard_overlap_m2"]==0. and report["float32_cap_overlap_m2"]==0.
+        assert max(ynorms)<=LIMIT
+        report["scope"]="UPPER_WRAP_PROPOSED_FIT_NOT_NATIVE_TERRAIN_CUT"
+        report["non_backtracking_wrap"]=True
+    return report
 
 
 if __name__=="__main__":
-    print(json.dumps(run(),separators=(",",":")))
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--upper-wrap",action="store_true")
+    print(json.dumps(run(cli.parse_args().upper_wrap),separators=(",",":")))

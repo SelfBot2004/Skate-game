@@ -1,0 +1,91 @@
+{
+    "assertions": 3388,
+    "caps": {},
+    "credited_m": 0.0,
+    "errors": [],
+    "failure_count": 0,
+    "native_data_sha256": "33f1d71595002137eaf75f5bca273f797807c9942bc715c2c0c991c547a093b4",
+    "opened_routes": 0,
+    "portals": {
+        "north": {
+            "negative": {
+                "chest_rays": 6,
+                "sampled_cross_grade_pct": 1.64175033569336,
+                "sampled_kerb_height_mm": [
+                    118.594646453857,
+                    119.663715362549
+                ],
+                "sampled_long_grade_pct": 1.21752421061198,
+                "seam_rise_16mm_bracket_mm": 0.0276565551757812,
+                "single_support": 231,
+                "standing_capsules": 105,
+                "supports": 231
+            },
+            "positive": {
+                "chest_rays": 6,
+                "sampled_cross_grade_pct": 1.51395797729493,
+                "sampled_kerb_height_mm": [
+                    118.599414825439,
+                    119.389533996582
+                ],
+                "sampled_long_grade_pct": 0.984350840250652,
+                "seam_rise_16mm_bracket_mm": 0.0286102294921875,
+                "single_support": 231,
+                "standing_capsules": 105,
+                "supports": 231
+            }
+        },
+        "south": {
+            "negative": {
+                "chest_rays": 6,
+                "sampled_cross_grade_pct": 1.52730941772461,
+                "sampled_kerb_height_mm": [
+                    118.598461151123,
+                    119.435787200928
+                ],
+                "sampled_long_grade_pct": 0.782171885172527,
+                "seam_rise_16mm_bracket_mm": 0.0233650207519531,
+                "single_support": 231,
+                "standing_capsules": 105,
+                "supports": 231
+            },
+            "positive": {
+                "chest_rays": 6,
+                "sampled_cross_grade_pct": 1.5265941619873,
+                "sampled_kerb_height_mm": [
+                    118.599414825439,
+                    119.463920593262
+                ],
+                "sampled_long_grade_pct": 0.417073567708334,
+                "seam_rise_16mm_bracket_mm": 0.0238418579101562,
+                "single_support": 231,
+                "standing_capsules": 105,
+                "supports": 231
+            }
+        }
+    },
+    "scope": "compact original emitted source parts, no macro or physical caps mounted",
+    "source_face_counts": {
+        "E03MidJoinCarriageway": 1128,
+        "E03MidJoinLeftFeather": 188,
+        "E03MidJoinLeftFootway": 188,
+        "E03MidJoinLeftKerb": 376,
+        "E03MidJoinRightFeather": 188,
+        "E03MidJoinRightFootway": 188,
+        "E03MidJoinRightKerb": 376,
+        "E03MidJoinTieInCaps": 308,
+        "E03WestJoinCarriageway": 1392,
+        "E03WestJoinLeftFeather": 232,
+        "E03WestJoinLeftFootway": 232,
+        "E03WestJoinLeftKerb": 464,
+        "E03WestJoinRightFeather": 232,
+        "E03WestJoinRightFootway": 232,
+        "E03WestJoinRightKerb": 464,
+        "E03WestJoinTieInCaps": 280,
+        "J19PadCarriageway": 4547,
+        "J19PadFeather": 1254,
+        "J19PadLeftFootway": 2485,
+        "J19PadLeftKerb": 971,
+        "J19PadLeftKerbToe": 866
+    }
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "PACKED_GRADE_AND_FOOTPRINT_ONLY_MACRO_ATTACH_HELD",
+  "collars": {
+    "left": {
+      "grade_peak_pct": 5.227106212299612,
+      "faces": 18040,
+      "width_m": 1.1,
+      "area_m2": 0.9020045189536177,
+      "shared_edge_m": 0.8200012037284314,
+      "w3_clearance_m": 1.9849628341111016,
+      "nearest_non_shared": [
+        "LB11",
+        0.8192234796580559
+      ],
+      "outside_pc18_m2": 0.0,
+      "hard_overlap_m2": 0.0,
+      "apron_overlap_m2": 0.0,
+      "proposed_formation_overlap_m2": 0.0
+    },
+    "right": {
+      "grade_peak_pct": 4.553326239655335,
+      "faces": 8560,
+      "width_m": 0.4,
+      "area_m2": 0.42799996086978354,
+      "shared_edge_m": 1.0700010074821351,
+      "w3_clearance_m": 0.43515777587890625,
+      "nearest_non_shared": [
+        "W3-10",
+        0.43515777587890625
+      ],
+      "outside_pc18_m2": 0.0,
+      "hard_overlap_m2": 0.0,
+      "apron_overlap_m2": 0.0,
+      "proposed_formation_overlap_m2": 0.03091625491436288
+    }
+  }
+}
