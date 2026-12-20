@@ -516,7 +516,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 1022.772557,
+    "verified_new_standalone_m": 1185.772557,
     "station_scope": "Only exact same-alignment plan chainage is complemented. Gaps are unverified stations, not certified unbuilt; null means no safe station inference. Fixture lengths are retained as published, including world-axis evidence.",
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
@@ -525,6 +525,7 @@
       "K3-25": "skate_routes",
       "K7-01": "skate_routes",
       "K7-02": "skate_routes",
+      "K7-03": "skate_routes",
       "K7-04": "skate_routes",
       "P75-W": "parking_access"
     },
@@ -808,21 +809,45 @@
         "id": "K7-02",
         "layer": "skate_routes",
         "aligned_m": 290.863,
-        "verified_closed_preview_m": 60.0,
+        "verified_closed_preview_m": 140.5,
         "station_basis": "plan_chainage",
         "verified_station_intervals_m": [
           [
+            94.43827,
+            124.93827
+          ],
+          [
             164.0,
             224.0
+          ],
+          [
+            227.613013,
+            255.113013
+          ],
+          [
+            257.613013,
+            280.113013
           ]
         ],
         "unverified_station_intervals_m": [
           [
             0.0,
+            94.43827
+          ],
+          [
+            124.93827,
             164.0
           ],
           [
             224.0,
+            227.613013
+          ],
+          [
+            255.113013,
+            257.613013
+          ],
+          [
+            280.113013,
             290.863013
           ]
         ],
@@ -835,6 +860,101 @@
               224.0
             ],
             "credited_m": 60.0
+          },
+          {
+            "native_report": "k702-survey-interiors-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              94.43827021033897,
+              124.93827021033897
+            ],
+            "credited_m": 30.5
+          },
+          {
+            "native_report": "k702-survey-interiors-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              227.61301329180446,
+              255.11301329180446
+            ],
+            "credited_m": 27.5
+          },
+          {
+            "native_report": "k702-survey-interiors-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              257.61301329180446,
+              280.11301329180446
+            ],
+            "credited_m": 22.5
+          }
+        ]
+      },
+      {
+        "id": "K7-03",
+        "layer": "skate_routes",
+        "aligned_m": 232.403,
+        "verified_closed_preview_m": 82.5,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            60.75,
+            88.25
+          ],
+          [
+            120.816593,
+            148.316593
+          ],
+          [
+            150.833255,
+            178.333255
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            60.75
+          ],
+          [
+            88.25,
+            120.816593
+          ],
+          [
+            148.316593,
+            150.833255
+          ],
+          [
+            178.333255,
+            232.403287
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "k703-survey-interiors-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              60.75,
+              88.25
+            ],
+            "credited_m": 27.5
+          },
+          {
+            "native_report": "k703-survey-interiors-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              120.81659275674582,
+              148.31659275674582
+            ],
+            "credited_m": 27.5
+          },
+          {
+            "native_report": "k703-survey-interiors-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              150.8332547963531,
+              178.3332547963531
+            ],
+            "credited_m": 27.5
           }
         ]
       },

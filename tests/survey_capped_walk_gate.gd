@@ -2,6 +2,8 @@ extends SceneTree
 const ALLOWED:Dictionary={
 	"W310SurveyClosedQA":[8.75,10.5],
 	"K318SurveyClosedQA":[8.5,15.0],
+	"K702SurveyClosedQA":[30.5,27.5,22.5],
+	"K703SurveyClosedQA":[27.5,27.5,27.5],
 }
 var checks := 0
 var failures: Array = []
@@ -27,9 +29,13 @@ func run() -> void:
 		return
 	var map:=scene.instantiate() as Node3D
 	var walks:Array[Node3D]=[]
+	var earlier_survey_names:Array[String]=[]
 	for child:Node in map.get_children():
 		if child.has_meta("new_closed_survey_leaf"):
-			walks.append(child)
+			if String(child.name).begins_with(which+"Leaf"):
+				walks.append(child)
+			else:
+				earlier_survey_names.append(String(child.name))
 	if walks.size()!=ALLOWED[which].size():
 		push_error("Missing expected independent leaves")
 		quit(2)
@@ -61,7 +67,7 @@ func run() -> void:
 				controls.append(walk.point_at(bounds.x+.125+.25*i,d))
 	var old_walk_probes: Dictionary = {}
 	var old_cap_rids:Array[RID]=[]
-	for old_name: String in ["ACCB24Walk","ACCB19Walk","W6P04Walk","W6B03Walk","W6B03EastWalk","ACCB25Walk","ACCB07Walk","ACCB13Walk","ACCB15Walk","W6P04WestWalk","W6B01North","W6B01South","W6B04Walk","W6GateWalk","P75StaffWalk"]:
+	for old_name: String in ["ACCB24Walk","ACCB19Walk","W6P04Walk","W6B03Walk","W6B03EastWalk","ACCB25Walk","ACCB07Walk","ACCB13Walk","ACCB15Walk","W6P04WestWalk","W6B01North","W6B01South","W6B04Walk","W6GateWalk","P75StaffWalk"]+earlier_survey_names:
 		var old_path: Node3D = map.get_node_or_null(old_name)
 		if old_path==null:
 			ck(false,["missing pre-existing footway",old_name])
@@ -82,7 +88,7 @@ func run() -> void:
 		if old_walk_probes.has(baseline.size()):
 			old_walk_hits+=int(hit.get("collider")==old_walk_probes[baseline.size()])
 		baseline.append(hit)
-	ck(old_walk_hits==1080,"1080 expected old deck hits")
+	ck(old_walk_hits==1080+72*earlier_survey_names.size(),"expected old deck hits")
 	var road_controls: Array[Vector3] = []
 	var road_base: Array[Dictionary] = []
 	for row: Dictionary in terrain.road_rows:
@@ -105,7 +111,7 @@ func run() -> void:
 		ck(not hit.is_empty() and hit.collider==door,"B01 closed threshold is first collision")
 		gate_queries.append(q)
 		gate_hits.append(hit)
-	for old_name: String in ["W6B01North","W6B01South","P75StaffWalk"]:
+	for old_name: String in ["W6B01North","W6B01South","P75StaffWalk"]+earlier_survey_names:
 		var old: Node3D=map.get_node(old_name)
 		var d: Vector2=old.limits()
 		for j in old.caps.size():
@@ -118,7 +124,7 @@ func run() -> void:
 					ck(not hit.is_empty() and hit.collider==old.caps[j],["B01 inherited physical side gate",old_name,j,u,sign])
 					gate_queries.append(q)
 					gate_hits.append(hit)
-	ck(gate_queries.size()==61,"original threshold and 60 old cap probes")
+	ck(gate_queries.size()==61+20*earlier_survey_names.size(),"exact count of original threshold and old cap probes")
 	var protected_bodies:Array[StaticBody3D]=[]
 	var drive:=terrain.get_node_or_null("P75DriveHold") as StaticBody3D
 	var approach:=map.get_node_or_null("P75ApproachHolds")
@@ -183,7 +189,10 @@ func run() -> void:
 		var row:=check_span(walks[i],world,ALLOWED[which][i])
 		spans.append(row)
 		totals+=float(row["walk_m"])
-	ck(absf(totals-(ALLOWED[which][0]+ALLOWED[which][1]))<.001,"exact total measured pavement length")
+	var target:=0.
+	for length:float in ALLOWED[which]:
+		target+=length
+	ck(absf(totals-target)<.001,"exact total measured pavement length")
 	print("SURVEY_CAPPED_WALK ",JSON.stringify({"checks":checks,"errors":failures.slice(0,25),"failure_count":failures.size(),
 		"walk_m":totals,"clear_width_m":2.*walks[0].walk_half_width(),"retained_road_caps":inherited.size(),
 		"retained_gatehouse_contact_rays":gate_queries.size(),"retained_p75_barrier_rays":protected_queries.size(),"retained_p75_court_rays":court_points.size(),"retained_approach_and_side_rays":controls.size(),"retained_native_roadway_rays":road_controls.size(),"spans":spans}))

@@ -1,0 +1,237 @@
+{
+  "scope": "pre-credit held plan evidence; no route opening",
+  "source_guard_count": 2548,
+  "additional_end_margin_m": 1.25,
+  "additional_half_width_m": 0.25,
+  "minimum_keepout_m": 0.4,
+  "before_native_credit_parent": "3e76e2e7e24c138b8f5e58156c599107cbc6bcd0",
+  "candidates": [
+    {
+      "id": "K7-02",
+      "register_layer": "skate_routes",
+      "leg_index": 7,
+      "limits_plan_m": [
+        94.43827021033897,
+        124.93827021033897
+      ],
+      "length_m": 30.5,
+      "width_m": 3.5,
+      "origin_xz": [
+        -381.752289379211,
+        336.0756188255024
+      ],
+      "far_xz": [
+        -351.3081502319597,
+        337.92071816776
+      ],
+      "heading": [
+        0.9981684966311908,
+        0.06049506040189035
+      ],
+      "nominal_footprint_m2": 116.5100000000001,
+      "conservative_footprint_m2": 132.00000000000045,
+      "macro_source_peak_center_grade_pct": 0.17604062576959123,
+      "nearest_keepouts_m": [],
+      "previously_credited_plan_stations": [
+        [
+          164.0,
+          224.0
+        ]
+      ]
+    },
+    {
+      "id": "K7-03",
+      "register_layer": "skate_routes",
+      "leg_index": 6,
+      "limits_plan_m": [
+        150.8332547963531,
+        178.3332547963531
+      ],
+      "length_m": 27.5,
+      "width_m": 3.5,
+      "origin_xz": [
+        -28.75069386627606,
+        340.9583564622092
+      ],
+      "far_xz": [
+        -1.265958924349313,
+        340.04219863081164
+      ],
+      "heading": [
+        0.9994449069791543,
+        -0.03331483023263848
+      ],
+      "nominal_footprint_m2": 105.05000000000085,
+      "conservative_footprint_m2": 120.00000000000117,
+      "macro_source_peak_center_grade_pct": 0.06463077065148592,
+      "nearest_keepouts_m": [],
+      "previously_credited_plan_stations": []
+    },
+    {
+      "id": "K7-03",
+      "register_layer": "skate_routes",
+      "leg_index": 5,
+      "limits_plan_m": [
+        120.81659275674582,
+        148.31659275674582
+      ],
+      "length_m": 27.5,
+      "width_m": 3.5,
+      "origin_xz": [
+        -58.75069386627606,
+        340.0416435377908
+      ],
+      "far_xz": [
+        -31.265958924349313,
+        340.95780136918836
+      ],
+      "heading": [
+        0.9994449069791543,
+        0.03331483023263848
+      ],
+      "nominal_footprint_m2": 105.05000000000082,
+      "conservative_footprint_m2": 120.00000000000121,
+      "macro_source_peak_center_grade_pct": 0.20921713386111707,
+      "nearest_keepouts_m": [
+        [
+          1.5134737038072874,
+          "R74-link:T7-06"
+        ],
+        [
+          1.5134737038072874,
+          "T7-06-access"
+        ],
+        [
+          2.269967146678719,
+          "ENV-T7-06"
+        ]
+      ],
+      "previously_credited_plan_stations": []
+    },
+    {
+      "id": "K7-02",
+      "register_layer": "skate_routes",
+      "leg_index": 11,
+      "limits_plan_m": [
+        227.61301329180446,
+        255.11301329180446
+      ],
+      "length_m": 27.5,
+      "width_m": 3.5,
+      "origin_xz": [
+        -248.75,
+        342.0
+      ],
+      "far_xz": [
+        -221.25,
+        342.0
+      ],
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "nominal_footprint_m2": 105.05000000000132,
+      "conservative_footprint_m2": 120.0,
+      "macro_source_peak_center_grade_pct": 0.3200000000000536,
+      "nearest_keepouts_m": [
+        [
+          2.2189709214987374,
+          "PC25"
+        ]
+      ],
+      "previously_credited_plan_stations": [
+        [
+          164.0,
+          224.0
+        ]
+      ]
+    },
+    {
+      "id": "K7-03",
+      "register_layer": "skate_routes",
+      "leg_index": 3,
+      "limits_plan_m": [
+        60.75,
+        88.25
+      ],
+      "length_m": 27.5,
+      "width_m": 3.5,
+      "origin_xz": [
+        -118.75,
+        342.0
+      ],
+      "far_xz": [
+        -91.25,
+        342.0
+      ],
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "nominal_footprint_m2": 105.05000000000132,
+      "conservative_footprint_m2": 120.0,
+      "macro_source_peak_center_grade_pct": 0.3200000000000536,
+      "nearest_keepouts_m": [
+        [
+          2.0105494273954547,
+          "ENV-T7-05"
+        ],
+        [
+          2.1005258865341543,
+          "R74:T7-05"
+        ],
+        [
+          2.1005258865341543,
+          "native-plan-T7-05"
+        ]
+      ],
+      "previously_credited_plan_stations": []
+    },
+    {
+      "id": "K7-02",
+      "register_layer": "skate_routes",
+      "leg_index": 12,
+      "limits_plan_m": [
+        257.61301329180446,
+        280.11301329180446
+      ],
+      "length_m": 22.5,
+      "width_m": 3.5,
+      "origin_xz": [
+        -218.75,
+        342.0
+      ],
+      "far_xz": [
+        -196.25,
+        342.0
+      ],
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "nominal_footprint_m2": 85.95000000000107,
+      "conservative_footprint_m2": 100.0,
+      "macro_source_peak_center_grade_pct": 0.34000000000005137,
+      "nearest_keepouts_m": [
+        [
+          2.241366496713875,
+          "PC25"
+        ],
+        [
+          2.5100000000000477,
+          "ENV-CV16"
+        ],
+        [
+          2.6000000000000227,
+          "R74:CV16"
+        ]
+      ],
+      "previously_credited_plan_stations": [
+        [
+          164.0,
+          224.0
+        ]
+      ]
+    }
+  ]
+}

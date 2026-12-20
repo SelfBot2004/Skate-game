@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/survey_capped_walk/K318SurveyClosedQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/survey_capped_walk/survey_capped_walk.gd" id="walk"]
+
+[node name="K703SurveyClosedQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_SURVEY_INTERIORS_CAPPED"
+
+[node name="K703SurveyClosedQALeaf1" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-03"
+clear_width_m = 3.5
+start_m = 60.75
+end_m = 88.25
+origin = Vector2(-118.75, 342.0)
+heading = Vector2(1.0, 0.0)
+
+[node name="K703SurveyClosedQALeaf2" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-03"
+clear_width_m = 3.5
+start_m = 120.81659275674582
+end_m = 148.31659275674582
+origin = Vector2(-58.75069386627606, 340.0416435377908)
+heading = Vector2(0.9994449069791543, 0.03331483023263848)
+
+[node name="K703SurveyClosedQALeaf3" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-03"
+clear_width_m = 3.5
+start_m = 150.8332547963531
+end_m = 178.3332547963531
+origin = Vector2(-28.75069386627606, 340.9583564622092)
+heading = Vector2(0.9994449069791543, -0.03331483023263848)

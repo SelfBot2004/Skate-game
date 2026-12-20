@@ -1112,9 +1112,97 @@
           "credited_m": 15.0
         }
       ]
+    },
+    {
+      "path_ids": [
+        "K7-02"
+      ],
+      "native_report": "k702-survey-interiors-native.json",
+      "added_footway_m": 80.5,
+      "clear_width_m": [
+        3.5,
+        3.5,
+        3.5
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "K7-02",
+          "axis": "plan_chainage",
+          "limits_m": [
+            94.43827021033897,
+            124.93827021033897
+          ],
+          "credited_m": 30.5
+        },
+        {
+          "path": "K7-02",
+          "axis": "plan_chainage",
+          "limits_m": [
+            227.61301329180446,
+            255.11301329180446
+          ],
+          "credited_m": 27.5
+        },
+        {
+          "path": "K7-02",
+          "axis": "plan_chainage",
+          "limits_m": [
+            257.61301329180446,
+            280.11301329180446
+          ],
+          "credited_m": 22.5
+        }
+      ]
+    },
+    {
+      "path_ids": [
+        "K7-03"
+      ],
+      "native_report": "k703-survey-interiors-native.json",
+      "added_footway_m": 82.5,
+      "clear_width_m": [
+        3.5,
+        3.5,
+        3.5
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "K7-03",
+          "axis": "plan_chainage",
+          "limits_m": [
+            60.75,
+            88.25
+          ],
+          "credited_m": 27.5
+        },
+        {
+          "path": "K7-03",
+          "axis": "plan_chainage",
+          "limits_m": [
+            120.81659275674582,
+            148.31659275674582
+          ],
+          "credited_m": 27.5
+        },
+        {
+          "path": "K7-03",
+          "axis": "plan_chainage",
+          "limits_m": [
+            150.8332547963531,
+            178.3332547963531
+          ],
+          "credited_m": 27.5
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 1022.772557,
+  "total_new_footway_m": 1185.772557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

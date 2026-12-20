@@ -13,6 +13,11 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Latest held integration checks
 
+- **K7-02 and K7-03:** [163.00 m of held footway](K7_HELD_INTERIORS_NATIVE.md)
+  across six separate survey interiors. Both full native hosts cleared
+  a combined 15,846 checks, with all original guards intact.
+  These are not open skating routes.
+
 - **W3-10 and K3-18:** [42.75 m of verified closed footway](W310_K318_SURVEY_INTERIORS_NATIVE.md)
   across four separate leaves, with all eight new caps and the original
   P75 court and barriers checked. No open connection or road credit.
