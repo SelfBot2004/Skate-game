@@ -1,0 +1,265 @@
+diff --git a/scripts/rider.gd b/scripts/rider.gd
+index cbedc40..3ab91c3 100644
+--- a/scripts/rider.gd
++++ b/scripts/rider.gd
+@@ -175,6 +175,9 @@ func _restore_rolling_floor(incoming: Vector3, prior_normal: Vector3) -> void:
+ 	apply_floor_snap()
+ 	floor_snap_length = snap
+ 
++var qa_order := {}
++var qa_order_enabled := OS.get_environment("E03_TRACE_ORDER") == "1"
++
+ func _physics_process(delta: float) -> void:
+ 	spawn_grace = maxf(0.0, spawn_grace - delta)
+ 	var grounded := is_on_floor() and spawn_grace <= 0.0
+@@ -209,7 +212,17 @@ func _physics_process(delta: float) -> void:
+ 	# in world space. Don't let the ordinary floor snap cancel the jump.
+ 	if popped and incoming.dot(up_direction)<=0.0 and incoming.dot(prior_normal)>.001:
+ 		floor_snap_length=0.0
++	if qa_order_enabled:
++		qa_order = {"frame":Engine.get_physics_frames(),"floor_before":is_on_floor(),"pre":str(global_position),"input":str(velocity),"snap":floor_snap_length,"delta":delta}
+ 	move_and_slide()
++	if qa_order_enabled:
++		qa_order["floor_after"] = is_on_floor()
++		qa_order["post"] = str(global_position)
++		var normals := []
++		for i in get_slide_collision_count():
++			var n := get_slide_collision(i).get_normal()
++			normals.append([n.x,n.y,n.z])
++		qa_order["normals"] = normals
+ 	floor_snap_length=snap
+ 	if rolling_contact_surface != null and grounded and not popped:
+ 		_restore_rolling_floor(incoming, prior_normal)
+diff --git a/tests/breakwater_r74_e02_native_ride.gd b/tests/breakwater_r74_e02_native_ride.gd
+index 271c3f8..3f902ee 100644
+--- a/tests/breakwater_r74_e02_native_ride.gd
++++ b/tests/breakwater_r74_e02_native_ride.gd
+@@ -90,6 +90,30 @@ func run() -> void:
+ 		printerr("Native coast/brake protocol requires at least 15.8m and road half width >=1.2m; actual: ",west_s,"–",east_s," half width ",half_width)
+ 		quit(2)
+ 		return
++	var mode := OS.get_environment("E03_FLOOR_AB")
++	if not mode.is_empty():
++		var changed := setup_ab_floor(mode)
++		if not changed:
++			quit(3)
++			return
++		for i in 3: await step()
++		if mode in ["crown","subdiv_sharp","subdiv_blend"]:
++			var witness: Array = []
++			var invalid := 0
++			for i in range(1,41):
++				var s := lerpf(west_s,east_s,float(i)/41.)
++				for u:float in [-1.5,-.24,-.051,-.049,-.025,0.,.025,.049,.051,.24,1.5]:
++					var hit := ground(at(s,u),.07,-.18)
++					if hit.is_empty() or hit.collider != paving:
++						invalid += 1
++						witness.append(null)
++					else:
++						witness.append(hit.position.y)
++			print("E03_BLEND_RAYS ",JSON.stringify({"invalid":invalid,"heights":witness}))
++			if invalid != 0:
++				quit(4)
++				return
++
+ 	var wide := "--wide" in args
+ 	var spot := "--spot" in args
+ 	var speeds := ([2.01,3.29,4.82,6.63] if wide else [2.17,3.32,4.82]) if not spot else [2.17,4.82]
+@@ -101,14 +125,7 @@ func run() -> void:
+ 		var s := lerpf(west_s,east_s,float(i)/station_count)
+ 		stations.append(s)
+ 		route_xz.append(xz(center(s)))
+-	for dir: float in [1.,-1.]:
+-		for speed: float in speeds:
+-			for factor: float in lane_factors:
+-				for kind: String in ["coast","brake"]:
+-					record(await ride(dir,speed,half_width*factor,kind))
+-		for speed: float in missed_speeds:
+-			for factor: float in missed_lanes:
+-				record(await ride(dir,speed,half_width*factor,"held"))
++	record(await ride(-1.,4.15,0.,"held"))
+ 	var cap: Array[Dictionary]=[]
+ 	for dir:float in [1.,-1.]:
+ 		var at_end := east_s if dir>0 else west_s
+@@ -284,6 +301,8 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
+ 				int(throttle_before<0.),grade,int(not support.is_empty() and support.collider==paving),
+ 				1000.*(finish.y-before.y)])
+ 		if not r.is_on_floor():
++			if OS.get_environment("E03_TRACE_ORDER") == "1":
++				print("E03_ORDER ",JSON.stringify({"observer_frame":Engine.get_physics_frames(),"tick":i,"station":s,"floor":r.is_on_floor(),"pos":str(finish),"slide":r.qa_order}))
+ 			floor_losses+=1
+ 			if OS.get_environment("E03_DEBUG_DRAW_QA") == "1" and str(center_method).begins_with("e03_"):
+ 				draw_floor_witness(r, finish, support, i, s)
+@@ -417,3 +436,55 @@ func draw_floor_witness(r: SkateRider, finish: Vector3, support: Dictionary, tic
+ 	print("E03_DEBUG_DRAW_WITNESS ", JSON.stringify({"tick":tick, "station":station,
+ 		"terminal_contacts":terminal_contacts, "side_contacts":side_contacts,
+ 		"same_pavement":not support.is_empty() and support.collider==paving}))
++
++
++func setup_ab_floor(mode: String) -> bool:
++	var floor_shapes: Array[Dictionary] = []
++	var min_y := INF
++	var max_y := -INF
++	var faces := 0
++	for child in paving.get_children():
++		if not child is CollisionShape3D or not child.shape is ConcavePolygonShape3D:
++			printerr("Unexpected paving child ",child)
++			return false
++		var old := (child.shape as ConcavePolygonShape3D).get_faces()
++		var xf: Transform3D = child.global_transform
++		for v in old:
++			var y := (xf * v).y
++			min_y = minf(min_y,y)
++			max_y = maxf(max_y,y)
++		faces += old.size() / 3
++		floor_shapes.append({"child":child,"old":old,"xf":xf})
++	if faces == 0 or mode not in ["crown","flat","subdiv_sharp","subdiv_blend"]:
++		return false
++	# Compare with the same exact road and collision topology; keep end barriers
++	# and exclude every other static support body in both A/B arms.
++	var stack: Array[Node] = [scene]
++	var disabled := 0
++	while not stack.is_empty():
++		var node: Node = stack.pop_back()
++		for child in node.get_children():
++			stack.append(child)
++		if node is StaticBody3D and node != paving and not node.is_in_group(guard_group):
++			node.collision_layer = 0
++			disabled += 1
++	if mode.begins_with("subdiv_"):
++		var slope := float(terrain.call("_n02_crown_at",.24))/.24
++		if not preload("res://tests/diagnostics/e03_native_tapered_crown.gd").install(paving,west_s,east_s,slope,mode=="subdiv_blend"):
++			printerr("E03 candidate refused: native coordinate or triangle invariant")
++			return false
++	var y0 := (min_y + max_y)*.5
++	if mode=="flat":
++		for entry in floor_shapes:
++			var old: PackedVector3Array = entry.old
++			var xf: Transform3D = entry.xf
++			var inv := xf.affine_inverse()
++			for i in old.size():
++				var v := xf * old[i]
++				v.y = y0
++				old[i] = inv * v
++			var shape := (entry.child.shape as ConcavePolygonShape3D).duplicate() as ConcavePolygonShape3D
++			shape.set_faces(old)
++			entry.child.shape = shape
++	print("E03_FLOOR_AB ",JSON.stringify({"mode":mode,"triangles":faces,"min_y":min_y,"max_y":max_y,"flat_y":y0,"disabled_other_bodies":disabled}))
++	return true
+diff --git a/tests/breakwater_r74_n04_native_ride.gd b/tests/breakwater_r74_n04_native_ride.gd
+index 338e56f..ef5dd02 100644
+--- a/tests/breakwater_r74_n04_native_ride.gd
++++ b/tests/breakwater_r74_n04_native_ride.gd
+@@ -78,6 +78,30 @@ func run() -> void:
+ 		printerr("Native coast/brake protocol requires at least 8.9m and road half width >=1.2m; actual: ",west_s,"–",east_s," half width ",half_width)
+ 		quit(2)
+ 		return
++	var mode := OS.get_environment("E03_FLOOR_AB")
++	if not mode.is_empty():
++		var changed := setup_ab_floor(mode)
++		if not changed:
++			quit(3)
++			return
++		for i in 3: await step()
++		if mode in ["crown","subdiv_sharp","subdiv_blend"]:
++			var witness: Array = []
++			var invalid := 0
++			for i in range(1,41):
++				var s := lerpf(west_s,east_s,float(i)/41.)
++				for u:float in [-1.5,-.24,-.051,-.049,-.025,0.,.025,.049,.051,.24,1.5]:
++					var hit := ground(at(s,u),.07,-.18)
++					if hit.is_empty() or hit.collider != paving:
++						invalid += 1
++						witness.append(null)
++					else:
++						witness.append(hit.position.y)
++			print("E03_BLEND_RAYS ",JSON.stringify({"invalid":invalid,"heights":witness}))
++			if invalid != 0:
++				quit(4)
++				return
++
+ 	var wide := "--wide" in args
+ 	var spot := "--spot" in args
+ 	var speeds := ([2.01,3.29,4.82,6.63] if wide else [2.17,3.32,4.82]) if not spot else [2.17,4.82]
+@@ -89,14 +113,8 @@ func run() -> void:
+ 		var s := lerpf(west_s,east_s,float(i)/station_count)
+ 		stations.append(s)
+ 		route_xz.append(xz(center(s)))
+-	for dir: float in [1.,-1.]:
+-		for speed: float in speeds:
+-			for factor: float in lane_factors:
+-				for kind: String in ["coast","brake"]:
+-					record(await ride(dir,speed,half_width*factor,kind))
+-		for speed: float in missed_speeds:
+-			for factor: float in missed_lanes:
+-				record(await ride(dir,speed,half_width*factor,"held"))
++	record(await ride(-1.,2.17,half_width*.43,"coast"))
++	record(await ride(-1.,4.15,0.,"held"))
+ 	var cap: Array[Dictionary]=[]
+ 	for dir:float in [1.,-1.]:
+ 		var at_end := east_s if dir>0 else west_s
+@@ -253,6 +271,8 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
+ 		if support.is_empty(): off_body["no native ground"]=true
+ 		elif support.collider!=paving: off_body[body_label(support.collider)]=true
+ 		if not r.is_on_floor():
++			if OS.get_environment("E03_TRACE_ORDER") == "1":
++				print("E03_ORDER ",JSON.stringify({"observer_frame":Engine.get_physics_frames(),"tick":i,"station":s,"floor":r.is_on_floor(),"pos":str(finish),"slide":r.qa_order}))
+ 			floor_losses+=1
+ 			if OS.get_environment("E03_DEBUG_DRAW_QA") == "1" and str(center_method).begins_with("e03_"):
+ 				draw_floor_witness(r, finish, support, i, s)
+@@ -369,3 +389,55 @@ func draw_floor_witness(r: SkateRider, finish: Vector3, support: Dictionary, tic
+ 	print("E03_DEBUG_DRAW_WITNESS ", JSON.stringify({"tick":tick, "station":station,
+ 		"terminal_contacts":terminal_contacts, "side_contacts":side_contacts,
+ 		"same_pavement":not support.is_empty() and support.collider==paving}))
++
++
++func setup_ab_floor(mode: String) -> bool:
++	var floor_shapes: Array[Dictionary] = []
++	var min_y := INF
++	var max_y := -INF
++	var faces := 0
++	for child in paving.get_children():
++		if not child is CollisionShape3D or not child.shape is ConcavePolygonShape3D:
++			printerr("Unexpected paving child ",child)
++			return false
++		var old := (child.shape as ConcavePolygonShape3D).get_faces()
++		var xf: Transform3D = child.global_transform
++		for v in old:
++			var y := (xf * v).y
++			min_y = minf(min_y,y)
++			max_y = maxf(max_y,y)
++		faces += old.size() / 3
++		floor_shapes.append({"child":child,"old":old,"xf":xf})
++	if faces == 0 or mode not in ["crown","flat","subdiv_sharp","subdiv_blend"]:
++		return false
++	# Compare with the same exact road and collision topology; keep end barriers
++	# and exclude every other static support body in both A/B arms.
++	var stack: Array[Node] = [scene]
++	var disabled := 0
++	while not stack.is_empty():
++		var node: Node = stack.pop_back()
++		for child in node.get_children():
++			stack.append(child)
++		if node is StaticBody3D and node != paving and not node.is_in_group(guard_group):
++			node.collision_layer = 0
++			disabled += 1
++	if mode.begins_with("subdiv_"):
++		var slope := float(terrain.call("_n02_crown_at",.24))/.24
++		if not preload("res://tests/diagnostics/e03_native_tapered_crown.gd").install(paving,west_s,east_s,slope,mode=="subdiv_blend"):
++			printerr("E03 candidate refused: native coordinate or triangle invariant")
++			return false
++	var y0 := (min_y + max_y)*.5
++	if mode=="flat":
++		for entry in floor_shapes:
++			var old: PackedVector3Array = entry.old
++			var xf: Transform3D = entry.xf
++			var inv := xf.affine_inverse()
++			for i in old.size():
++				var v := xf * old[i]
++				v.y = y0
++				old[i] = inv * v
++			var shape := (entry.child.shape as ConcavePolygonShape3D).duplicate() as ConcavePolygonShape3D
++			shape.set_faces(old)
++			entry.child.shape = shape
++	print("E03_FLOOR_AB ",JSON.stringify({"mode":mode,"triangles":faces,"min_y":min_y,"max_y":max_y,"flat_y":y0,"disabled_other_bodies":disabled}))
++	return true

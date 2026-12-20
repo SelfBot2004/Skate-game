@@ -125,3 +125,19 @@ E03_BLEND_RELEASE=1 godot --headless --disable-render-loop --fixed-fps 60 --path
 ```
 
 [Native evidence](e03-crown-blend-native.json). Next try the smaller strip on disposable copies of the actual fixtures, preserving the surveyed crossfall outside it and verifying support ownership, faces, cap rays and strict rider gates before any proposed road edit.
+
+## Actual E03 fixture check: the narrow blend is not a fix
+
+On disposable copies of Central and East, split the original triangles using the carriageway's own station and lateral UV2 coordinates. First verified that collision vertices were exactly the vertices addressed by those coordinates. The two candidate arms share the same subdivided XZ footprint, face winding and pavement owner. The rounded arm adjusts only the centre ±50 mm; its height change eases to zero over the final 0.75 m at each end. The measured original effective central crossfall is 1%, so the largest centre depression in this test is approximately 0.25 mm, not the synthetic 0.55 mm. No probes, contact thresholds, or cap settings were relaxed.
+
+The first subdivision reproduced a single Central ray miss near s175.616, lateral −25 mm, in both subdivided arms. It was rejected before rider testing. Welding repeated station/lateral vertices to the same positions removed that ray miss. Baseline rider reports match the earlier exact native reports byte-for-byte.
+
+| Selected stock trials | Original | Subdivided sharp control | 100 mm blend |
+| --- | ---: | ---: | ---: |
+| Central held, centreline | 4 | 4 | 3 |
+| East coast, 1.50 m offset | 9 | 9 | 9 |
+| East held, centreline | 1 | 1 | 1 |
+
+Counts are floor-loss ticks, not attempts. The retained candidate arms passed 440 pavement support rays and 10 physical cap rays per fixture, without wrong-owner rider samples. Both named held caps still stopped the rider at the same first contact tick (58), with East's coast run remaining free of cap contact. The blend did not pass the unchanged strict gate. It is rejected for integration; surfaces, route credits, closure state and APK are unchanged.
+
+Reproduce on a **disposable checkout** using the [combined diagnostic patch](e03-native-tapered-blend-reproducer.patch), not both this and a prior E03 patch. Run the exact commands earlier for Central and East with `E03_CONTACT_QA=0 E03_DEBUG_DRAW_QA=0 E03_TRACE_ORDER=1` and `E03_FLOOR_AB=crown`, `subdiv_sharp`, or `subdiv_blend` in turn. The patch intentionally selects the same three failed trials and excludes unrelated colliders in all arms. The [native comparison](e03-native-tapered-blend.json) is not a full-road or game approval. A different investigation should separate the East off-centre coast case from the two held cases and instrument actual stock motion rather than iterate the centre blend.

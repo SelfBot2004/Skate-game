@@ -1,0 +1,598 @@
+{
+  "engine_build": "4.8.stable.official.6b1d9928d",
+  "first_attempt_central_invalid_ray": {
+    "both_subdivided_arms": true,
+    "canonical_shared_vertices_resolved_sampled_miss": true,
+    "s_m": 175.6158536585366,
+    "u_m": -0.025
+  },
+  "hz": 60,
+  "routes": {
+    "central": {
+      "crown": {
+        "cap_rays": [
+          {
+            "body": "E03Section01EndHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 140.25
+          }
+        ],
+        "max_height_change_m": 0.0,
+        "max_periphery_height_change_m": 0.0,
+        "mesh": null,
+        "stock_report_sha256": "14984e368651f1080aeeb98c21e8cec44e96e84476d983e403e57e970defc28d",
+        "support_height_report_sha256": "8bbe8de01758a7c2dc46c8782c6d42625c1dc8f93d2bbac49b5687b43eef2f99",
+        "support_rays": 440,
+        "trials": [
+          {
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 4,
+            "guard_contact": true,
+            "guard_tick": 58,
+            "kind": "held",
+            "name": "held lower s 4.15 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "stopped": true
+          }
+        ]
+      },
+      "subdiv_blend": {
+        "cap_rays": [
+          {
+            "body": "E03Section01EndHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 140.25
+          }
+        ],
+        "max_height_change_m": 0.0002499818801879883,
+        "max_periphery_height_change_m": 3.0398368829898104e-06,
+        "mesh": {
+          "effective_crossfall": 0.01,
+          "faces": 2772,
+          "half_width_m": 0.05,
+          "max_projected_face_area_delta_m2": 1.42212957143784e-06,
+          "rounded": true,
+          "source_faces": 1188,
+          "taper_m": 0.75
+        },
+        "stock_report_sha256": "a7a21a9a97248a4f9f29dd0c363d0258d92826af996675039aa98b913ea56539",
+        "support_height_report_sha256": "795c423d11eff1e39bc3c0d1f298e73263d5f79e7c0699e1f08eb74f18be5d42",
+        "support_rays": 440,
+        "trials": [
+          {
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 3,
+            "guard_contact": true,
+            "guard_tick": 58,
+            "kind": "held",
+            "name": "held lower s 4.15 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "stopped": true
+          }
+        ]
+      },
+      "subdiv_sharp": {
+        "cap_rays": [
+          {
+            "body": "E03Section01EndHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 176.5
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 140.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 140.25
+          }
+        ],
+        "max_height_change_m": 1.1920928999487046e-07,
+        "max_periphery_height_change_m": 5.960464499743523e-08,
+        "mesh": {
+          "effective_crossfall": 0.01,
+          "faces": 2772,
+          "half_width_m": 0.05,
+          "max_projected_face_area_delta_m2": 1.42212957143784e-06,
+          "rounded": false,
+          "source_faces": 1188,
+          "taper_m": 0.75
+        },
+        "stock_report_sha256": "aeedb3470b653e5c38618834dfe74f1a148e4d81876e500ff44b270ea4283b50",
+        "support_height_report_sha256": "aa1fc88fb50c891214c16bec535c355002f28ba5c8bc6f577f3fb3095f227082",
+        "support_rays": 440,
+        "trials": [
+          {
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 4,
+            "guard_contact": true,
+            "guard_tick": 58,
+            "kind": "held",
+            "name": "held lower s 4.15 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "stopped": true
+          }
+        ]
+      }
+    },
+    "east": {
+      "crown": {
+        "cap_rays": [
+          {
+            "body": "E03Section01EndHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 198.75
+          }
+        ],
+        "max_height_change_m": 0.0,
+        "max_periphery_height_change_m": 0.0,
+        "mesh": null,
+        "stock_report_sha256": "5cb62caa02e5f2bdddad0453a405fd60f5fd2a53ae616f830415735b24d69780",
+        "support_height_report_sha256": "6ea2d862df9db612f0a1c0b795d60f7526f22e8a189729e484f8abeec2f59745",
+        "support_rays": 440,
+        "trials": [
+          {
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 9,
+            "guard_contact": false,
+            "guard_tick": -1,
+            "kind": "coast",
+            "name": "coast lower s 2.17 side +1.50",
+            "off_body": [],
+            "pass": false,
+            "stopped": false
+          },
+          {
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 1,
+            "guard_contact": true,
+            "guard_tick": 58,
+            "kind": "held",
+            "name": "held lower s 4.15 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "stopped": true
+          }
+        ]
+      },
+      "subdiv_blend": {
+        "cap_rays": [
+          {
+            "body": "E03Section01EndHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 198.75
+          }
+        ],
+        "max_height_change_m": 0.0002500414848329857,
+        "max_periphery_height_change_m": 2.0265579220302143e-06,
+        "mesh": {
+          "effective_crossfall": 0.01,
+          "faces": 1904,
+          "half_width_m": 0.05,
+          "max_projected_face_area_delta_m2": 4.9639493227005e-07,
+          "rounded": true,
+          "source_faces": 816,
+          "taper_m": 0.75
+        },
+        "stock_report_sha256": "b183bcd7b5bcb872153de6f4985c6b1932447c07272fc0a0683919ed32b5934c",
+        "support_height_report_sha256": "a4c875e7d9d40dcbac49c4475a0ac3596cc4fc76b777e74aefabc785ed10431f",
+        "support_rays": 440,
+        "trials": [
+          {
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 9,
+            "guard_contact": false,
+            "guard_tick": -1,
+            "kind": "coast",
+            "name": "coast lower s 2.17 side +1.50",
+            "off_body": [],
+            "pass": false,
+            "stopped": false
+          },
+          {
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 1,
+            "guard_contact": true,
+            "guard_tick": 58,
+            "kind": "held",
+            "name": "held lower s 4.15 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "stopped": true
+          }
+        ]
+      },
+      "subdiv_sharp": {
+        "cap_rays": [
+          {
+            "body": "E03Section01EndHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01EndHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 223.25
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -2.87,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": -1.4,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 0.0,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 1.4,
+            "pass": true,
+            "station": 198.75
+          },
+          {
+            "body": "E03Section01StartHold",
+            "offset": 2.87,
+            "pass": true,
+            "station": 198.75
+          }
+        ],
+        "max_height_change_m": 5.960464510845753e-08,
+        "max_periphery_height_change_m": 5.960464510845753e-08,
+        "mesh": {
+          "effective_crossfall": 0.01,
+          "faces": 1904,
+          "half_width_m": 0.05,
+          "max_projected_face_area_delta_m2": 4.9639493227005e-07,
+          "rounded": false,
+          "source_faces": 816,
+          "taper_m": 0.75
+        },
+        "stock_report_sha256": "6e4836f07cd247afba8122e465d69d436af8c235c18bdcd1ba9834e26ad2125f",
+        "support_height_report_sha256": "cfdb7bbce5e39106e672c951e72bf61335b826e6e5bd9320678ea2446cfb42fd",
+        "support_rays": 440,
+        "trials": [
+          {
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 9,
+            "guard_contact": false,
+            "guard_tick": -1,
+            "kind": "coast",
+            "name": "coast lower s 2.17 side +1.50",
+            "off_body": [],
+            "pass": false,
+            "stopped": false
+          },
+          {
+            "errors": [
+              "unexpected independently measured native floor losses"
+            ],
+            "floor_losses": 1,
+            "guard_contact": true,
+            "guard_tick": 58,
+            "kind": "held",
+            "name": "held lower s 4.15 side +0.00",
+            "off_body": [],
+            "pass": false,
+            "stopped": true
+          }
+        ]
+      }
+    }
+  },
+  "scope": "Selected native stock rider trials on disposable actual fixtures; no production implementation."
+}
