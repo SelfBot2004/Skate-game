@@ -1,0 +1,1719 @@
+{
+ "release_controls_sha256": "6e5b9f0aef1ee7b9e5d2206d647c405e49c8b86e56c4b86f021a5bf99e4b985b",
+ "central: held lower s 4.15 side +0.00": {
+  "loss": [
+   {
+    "tick": 3,
+    "faces": [
+     149,
+     149,
+     137
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     25.652
+    ],
+    "clearance_center_change_um": 10.956,
+    "capsule_down_um": [
+     832.031,
+     902.344,
+     902.344
+    ],
+    "capsule_endpoint_change_um": 70.313,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 16,
+    "faces": [
+     125,
+     113,
+     113
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     9.051,
+     9.051
+    ],
+    "clearance_center_change_um": 7.673,
+    "capsule_down_um": [
+     832.031,
+     902.344,
+     902.344
+    ],
+    "capsule_endpoint_change_um": 70.313,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 23,
+    "faces": [
+     101,
+     101,
+     101
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.048,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 25,
+    "faces": [
+     101,
+     76,
+     76
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     12.165,
+     12.165
+    ],
+    "clearance_center_change_um": 10.001,
+    "capsule_down_um": [
+     729.273,
+     815.321,
+     937.5
+    ],
+    "capsule_endpoint_change_um": 86.048,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   }
+  ],
+  "healthy_up": [
+   {
+    "tick": 0,
+    "faces": [
+     149,
+     149,
+     149
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.04,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 1,
+    "faces": [
+     149,
+     149,
+     149
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.002,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 2,
+    "faces": [
+     149,
+     149,
+     149
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.024,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 5,
+    "faces": [
+     137,
+     137,
+     137
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.042,
+    "capsule_down_um": [
+     888.754,
+     888.754,
+     902.344
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 6,
+    "faces": [
+     137,
+     137,
+     137
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.014,
+    "capsule_down_um": [
+     902.344,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -70.313,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 14,
+    "faces": [
+     125,
+     125,
+     125
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.049,
+    "capsule_down_um": [
+     902.344,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -70.313,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 15,
+    "faces": [
+     125,
+     125,
+     125
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": 0.032,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   }
+  ],
+  "healthy_nonup": [
+   {
+    "tick": 13,
+    "faces": [
+     125,
+     125,
+     125
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.02,
+    "capsule_down_um": [
+     867.188,
+     902.344,
+     902.344
+    ],
+    "capsule_endpoint_change_um": 35.156,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 18,
+    "faces": [
+     113,
+     100,
+     100
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     9.545,
+     9.545
+    ],
+    "clearance_center_change_um": 9.166,
+    "capsule_down_um": [
+     795.532,
+     846.663,
+     972.656
+    ],
+    "capsule_endpoint_change_um": 51.131,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 19,
+    "faces": [
+     100,
+     101,
+     101
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.237,
+     -0.237
+    ],
+    "clearance_center_change_um": -0.168,
+    "capsule_down_um": [
+     972.656,
+     867.188,
+     867.188
+    ],
+    "capsule_endpoint_change_um": -105.468,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 20,
+    "faces": [
+     101,
+     101,
+     101
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.069,
+    "capsule_down_um": [
+     867.188,
+     902.344,
+     902.344
+    ],
+    "capsule_endpoint_change_um": 35.156,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 21,
+    "faces": [
+     101,
+     101,
+     101
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.044,
+    "capsule_down_um": [
+     902.344,
+     902.344,
+     902.344
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 22,
+    "faces": [
+     101,
+     101,
+     101
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.102,
+    "capsule_down_um": [
+     902.344,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -70.313,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 27,
+    "faces": [
+     76,
+     77,
+     77
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.155,
+     -0.155
+    ],
+    "clearance_center_change_um": -0.039,
+    "capsule_down_um": [
+     832.596,
+     762.164,
+     860.869
+    ],
+    "capsule_endpoint_change_um": -70.432,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 28,
+    "faces": [
+     77,
+     77,
+     77
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": 0.029,
+    "capsule_down_um": [
+     860.869,
+     860.869,
+     867.188
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   }
+  ]
+ },
+ "east: coast lower s 2.17 side +1.50": {
+  "loss": [
+   {
+    "tick": 23,
+    "faces": [
+     464,
+     465,
+     465
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     7.911,
+     7.911
+    ],
+    "clearance_center_change_um": 5.496,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 38,
+    "faces": [
+     452,
+     453,
+     453
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     11.148,
+     11.148
+    ],
+    "clearance_center_change_um": 7.079,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 54,
+    "faces": [
+     440,
+     441,
+     441
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     14.14,
+     14.14
+    ],
+    "clearance_center_change_um": 13.576,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 68,
+    "faces": [
+     428,
+     429,
+     429
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     15.71,
+     15.71
+    ],
+    "clearance_center_change_um": 14.128,
+    "capsule_down_um": [
+     902.344,
+     1007.813,
+     1007.813
+    ],
+    "capsule_endpoint_change_um": 105.469,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 74,
+    "faces": [
+     404,
+     404,
+     405
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     17.222
+    ],
+    "clearance_center_change_um": 7.513,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 87,
+    "faces": [
+     392,
+     393,
+     393
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     19.229,
+     19.229
+    ],
+    "clearance_center_change_um": 12.461,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 105,
+    "faces": [
+     380,
+     381,
+     381
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     16.102,
+     16.102
+    ],
+    "clearance_center_change_um": 15.096,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 123,
+    "faces": [
+     368,
+     369,
+     369
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     13.616,
+     13.616
+    ],
+    "clearance_center_change_um": 12.482,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 204,
+    "faces": [
+     296,
+     297,
+     297
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     3.921,
+     3.921
+    ],
+    "clearance_center_change_um": 3.233,
+    "capsule_down_um": [
+     937.5,
+     937.5,
+     937.5
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   }
+  ],
+  "healthy_up": [
+   {
+    "tick": 20,
+    "faces": [
+     477,
+     464,
+     464
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     3.947,
+     3.947
+    ],
+    "clearance_center_change_um": 2.825,
+    "capsule_down_um": [
+     832.031,
+     867.188,
+     867.188
+    ],
+    "capsule_endpoint_change_um": 35.157,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 21,
+    "faces": [
+     464,
+     464,
+     464
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.021,
+    "capsule_down_um": [
+     867.188,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -35.157,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 22,
+    "faces": [
+     464,
+     464,
+     464
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.002,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 25,
+    "faces": [
+     465,
+     465,
+     465
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.036,
+    "capsule_down_um": [
+     736.425,
+     736.485,
+     861.525
+    ],
+    "capsule_endpoint_change_um": 0.06,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 26,
+    "faces": [
+     465,
+     465,
+     465
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.058,
+    "capsule_down_um": [
+     861.525,
+     826.309,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -35.216,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 35,
+    "faces": [
+     465,
+     452,
+     452
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     5.018,
+     5.018
+    ],
+    "clearance_center_change_um": 3.361,
+    "capsule_down_um": [
+     832.031,
+     867.188,
+     867.188
+    ],
+    "capsule_endpoint_change_um": 35.157,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 36,
+    "faces": [
+     452,
+     452,
+     452
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.046,
+    "capsule_down_um": [
+     867.188,
+     1546.875,
+     1546.875
+    ],
+    "capsule_endpoint_change_um": 679.687,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 37,
+    "faces": [
+     452,
+     452,
+     452
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.022,
+    "capsule_down_um": [
+     1546.875,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -714.844,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 40,
+    "faces": [
+     453,
+     453,
+     453
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.083,
+    "capsule_down_um": [
+     736.545,
+     736.545,
+     826.309
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 41,
+    "faces": [
+     453,
+     453,
+     453
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.001,
+    "capsule_down_um": [
+     826.309,
+     826.309,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 51,
+    "faces": [
+     440,
+     440,
+     440
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": 0.005,
+    "capsule_down_um": [
+     867.188,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -35.157,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 52,
+    "faces": [
+     440,
+     440,
+     440
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": 0.01,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 53,
+    "faces": [
+     440,
+     440,
+     440
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": 0.023,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 56,
+    "faces": [
+     441,
+     441,
+     441
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.041,
+    "capsule_down_um": [
+     735.949,
+     735.949,
+     861.465
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 57,
+    "faces": [
+     441,
+     441,
+     441
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.011,
+    "capsule_down_um": [
+     861.465,
+     826.309,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -35.156,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 65,
+    "faces": [
+     441,
+     441,
+     441
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.079,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 66,
+    "faces": [
+     441,
+     441,
+     441
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.059,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 67,
+    "faces": [
+     441,
+     428,
+     428
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.738,
+     -0.738
+    ],
+    "clearance_center_change_um": -0.577,
+    "capsule_down_um": [
+     832.031,
+     902.344,
+     902.344
+    ],
+    "capsule_endpoint_change_um": 70.313,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 70,
+    "faces": [
+     429,
+     429,
+     429
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.091,
+    "capsule_down_um": [
+     721.703,
+     721.703,
+     825.475
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 71,
+    "faces": [
+     429,
+     429,
+     417
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     3.843
+    ],
+    "clearance_center_change_um": -1.746,
+    "capsule_down_um": [
+     825.475,
+     856.578,
+     827.68
+    ],
+    "capsule_endpoint_change_um": 31.103,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 72,
+    "faces": [
+     417,
+     404,
+     404
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     -7.436,
+     -7.436
+    ],
+    "clearance_center_change_um": -3.951,
+    "capsule_down_um": [
+     827.68,
+     825.654,
+     862.658
+    ],
+    "capsule_endpoint_change_um": -2.026,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 73,
+    "faces": [
+     404,
+     404,
+     404
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.043,
+    "capsule_down_um": [
+     862.658,
+     827.442,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -35.216,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 76,
+    "faces": [
+     405,
+     405,
+     405
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.047,
+    "capsule_down_um": [
+     735.412,
+     805.725,
+     896.562
+    ],
+    "capsule_endpoint_change_um": 70.313,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 77,
+    "faces": [
+     405,
+     405,
+     405
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.036,
+    "capsule_down_um": [
+     896.562,
+     861.465,
+     867.188
+    ],
+    "capsule_endpoint_change_um": -35.097,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 84,
+    "faces": [
+     405,
+     392,
+     392
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     5.23,
+     5.23
+    ],
+    "clearance_center_change_um": 4.535,
+    "capsule_down_um": [
+     832.031,
+     1500.0,
+     1500.0
+    ],
+    "capsule_endpoint_change_um": 667.969,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 85,
+    "faces": [
+     392,
+     392,
+     392
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": 0.022,
+    "capsule_down_um": [
+     1500.0,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -667.969,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 86,
+    "faces": [
+     392,
+     392,
+     392
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.043,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 89,
+    "faces": [
+     393,
+     393,
+     393
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.062,
+    "capsule_down_um": [
+     736.425,
+     736.425,
+     826.309
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 90,
+    "faces": [
+     393,
+     393,
+     393
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.038,
+    "capsule_down_um": [
+     826.309,
+     861.465,
+     867.188
+    ],
+    "capsule_endpoint_change_um": 35.156,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 102,
+    "faces": [
+     380,
+     380,
+     380
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.034,
+    "capsule_down_um": [
+     867.188,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -35.157,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 103,
+    "faces": [
+     380,
+     380,
+     380
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.044,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 104,
+    "faces": [
+     380,
+     380,
+     380
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.007,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 107,
+    "faces": [
+     381,
+     381,
+     381
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": 0.011,
+    "capsule_down_um": [
+     736.664,
+     736.664,
+     826.309
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 108,
+    "faces": [
+     381,
+     381,
+     381
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.002,
+    "capsule_down_um": [
+     826.309,
+     861.525,
+     867.188
+    ],
+    "capsule_endpoint_change_um": 35.216,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 120,
+    "faces": [
+     368,
+     368,
+     368
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.024,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 121,
+    "faces": [
+     368,
+     368,
+     368
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.028,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 122,
+    "faces": [
+     368,
+     368,
+     368
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.004,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 125,
+    "faces": [
+     369,
+     369,
+     369
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.01,
+    "capsule_down_um": [
+     735.949,
+     735.949,
+     826.309
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 126,
+    "faces": [
+     369,
+     369,
+     369
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.037,
+    "capsule_down_um": [
+     826.309,
+     861.406,
+     867.188
+    ],
+    "capsule_endpoint_change_um": 35.097,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 201,
+    "faces": [
+     309,
+     309,
+     309
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": 0.049,
+    "capsule_down_um": [
+     832.031,
+     937.5,
+     937.5
+    ],
+    "capsule_endpoint_change_um": 105.469,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 202,
+    "faces": [
+     309,
+     309,
+     309
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.023,
+    "capsule_down_um": [
+     937.5,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -105.469,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 203,
+    "faces": [
+     309,
+     296,
+     296
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     -2.482,
+     -2.482
+    ],
+    "clearance_center_change_um": -2.192,
+    "capsule_down_um": [
+     832.031,
+     937.5,
+     937.5
+    ],
+    "capsule_endpoint_change_um": 105.469,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 206,
+    "faces": [
+     297,
+     297,
+     297
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.055,
+    "capsule_down_um": [
+     730.167,
+     730.107,
+     825.952
+    ],
+    "capsule_endpoint_change_um": -0.06,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   }
+  ],
+  "healthy_nonup": []
+ },
+ "east: held lower s 4.15 side +0.00": {
+  "loss": [
+   {
+    "tick": 47,
+    "faces": [
+     67,
+     54,
+     54
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     12.853,
+     12.853
+    ],
+    "clearance_center_change_um": 9.315,
+    "capsule_down_um": [
+     902.344,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": -70.313,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   }
+  ],
+  "healthy_up": [
+   {
+    "tick": 44,
+    "faces": [
+     66,
+     66,
+     66
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": 0.005,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 45,
+    "faces": [
+     66,
+     66,
+     66
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "clearance_center_change_um": -0.026,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 46,
+    "faces": [
+     66,
+     66,
+     67
+    ],
+    "signed_motion_normal_um": [
+     -0.0,
+     -0.0,
+     -0.526
+    ],
+    "clearance_center_change_um": -0.052,
+    "capsule_down_um": [
+     832.031,
+     902.344,
+     902.344
+    ],
+    "capsule_endpoint_change_um": 70.313,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 49,
+    "faces": [
+     54,
+     54,
+     54
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.069,
+    "capsule_down_um": [
+     774.99,
+     774.99,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   },
+   {
+    "tick": 50,
+    "faces": [
+     54,
+     54,
+     54
+    ],
+    "signed_motion_normal_um": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clearance_center_change_um": -0.045,
+    "capsule_down_um": [
+     832.031,
+     832.031,
+     832.031
+    ],
+    "capsule_endpoint_change_um": 0.0,
+    "endpoint_recovery": true,
+    "start_recovery": true
+   }
+  ],
+  "healthy_nonup": []
+ }
+}
