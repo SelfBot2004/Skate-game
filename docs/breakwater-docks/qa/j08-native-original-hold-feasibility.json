@@ -1,0 +1,30 @@
+{
+  "cap_id": "N03CompactN12ApproachEndHold",
+  "cap_thickness_m": 0.18000000715255737,
+  "capsule_radius_m": 0.24,
+  "empirical_stock_stop_to_seam_m": [
+    0.169403076171875,
+    0.171051025390625
+  ],
+  "minimum_predicted_shortfall_m": 0.03019468884556148,
+  "native_pins": 15,
+  "native_seam_to_cap_center_projection_m": [
+    0.16019469242184015,
+    0.16029197826613972
+  ],
+  "normal_contact_offset_m": 0.3300000035762787,
+  "original_cap_cannot_admit_required_margin": true,
+  "original_cap_center_xyz": [
+    -87.37565612792969,
+    -0.018712004646658897,
+    327.54815673828125
+  ],
+  "original_cap_yaw_rad": -1.4263455867767334,
+  "predicted_stock_stop_to_seam_m": [
+    0.16970802531013895,
+    0.16980531115443853
+  ],
+  "required_seam_margin_m": 0.2,
+  "scope": "unchanged original cap and seam; plane/capsule geometry only",
+  "seam_station_m": 394.25
+}

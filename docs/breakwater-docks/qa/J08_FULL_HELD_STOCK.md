@@ -15,7 +15,11 @@ grounded status on one tick next to the original cap despite the same
 carriageway directly underneath. No run had a wrong floor owner, wrong
 wall, missing wheel ray or a wheel gap over 5 mm. The two failures
 (short stopping margin and floor flag) are separate, and neither
-threshold was relaxed.
+threshold was relaxed. The [fixed-cap geometry audit](j08-native-original-hold-feasibility.json)
+calculates the capsule-centre margin at all 15 native seam pins.
+The best possible planar stop remains about 30.2 mm short of the
+200 mm rule, so giving the rider a longer run-up cannot fix this
+original endpoint.
 
 Four old-pocket no-input/ollie A/B traces matched exactly. Both affected
 pocket ollies rose about 1.21 m, spent 59 ticks in the air and landed
