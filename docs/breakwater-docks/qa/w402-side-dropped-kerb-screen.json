@@ -1,0 +1,148 @@
+{
+  "scope": "PLAN_ONLY_REQUIRES_DROPPED_KERB_AND_NATIVE_WELD",
+  "guards": 1128,
+  "selected_east": {
+    "entry_centre_s_m": 12.25,
+    "lateral_sign": -1,
+    "station_offset_polygon": [
+      [
+        6.75,
+        -6.0
+      ],
+      [
+        13.75,
+        -6.0
+      ],
+      [
+        13.75,
+        -1.50025
+      ],
+      [
+        10.75,
+        -1.50025
+      ],
+      [
+        10.75,
+        -3.0
+      ],
+      [
+        6.75,
+        -3.0
+      ]
+    ],
+    "corridor_plan_m2": 25.49924999999996,
+    "land": true,
+    "nearest_guard_clearance_m": {
+      "BatchFormation:R401J23North": 3.741709594727537,
+      "exact_prior_road_cuts": 3.741712691972613,
+      "R401": 4.5712897514212605,
+      "exact_prior_road_caps": 4.717795818722462,
+      "BatchFormation:R403IndustryMiddle": 5.222570033410933
+    },
+    "old_area_overlap_m2": 0.0,
+    "old_edge_gap_m": 0.00022506274662883408,
+    "proposed_landing_to_existing_deck_rise_mm": [
+      103.64386147115745,
+      103.83155298292301,
+      104.08772294231505
+    ],
+    "indicative_3_25m_average_grade_pct": 3.202699167455848,
+    "passes_xy_plan": true
+  },
+  "early_old_cap_control": {
+    "entry_centre_s_m": 11.75,
+    "lateral_sign": -1,
+    "station_offset_polygon": [
+      [
+        6.75,
+        -6.0
+      ],
+      [
+        13.25,
+        -6.0
+      ],
+      [
+        13.25,
+        -1.50025
+      ],
+      [
+        10.25,
+        -1.50025
+      ],
+      [
+        10.25,
+        -3.0
+      ],
+      [
+        6.75,
+        -3.0
+      ]
+    ],
+    "corridor_plan_m2": 23.999249999999734,
+    "land": true,
+    "nearest_guard_clearance_m": {
+      "exact_prior_road_cuts": 3.6849405697401965,
+      "BatchFormation:R401J23North": 3.684980765562899,
+      "exact_prior_road_caps": 4.378365088410322,
+      "R401": 4.5145866652173,
+      "BatchFormation:R403IndustryMiddle": 5.222570033410933
+    },
+    "old_area_overlap_m2": 0.000585677377640724,
+    "old_edge_gap_m": 0.0,
+    "proposed_landing_to_existing_deck_rise_mm": [
+      103.6920338122641,
+      103.72908499916633,
+      103.98525495855826
+    ],
+    "indicative_3_25m_average_grade_pct": 3.199546306417177,
+    "passes_xy_plan": false
+  },
+  "west_existing_road_control": {
+    "entry_centre_s_m": 12.25,
+    "lateral_sign": 1,
+    "station_offset_polygon": [
+      [
+        6.75,
+        6.0
+      ],
+      [
+        13.75,
+        6.0
+      ],
+      [
+        13.75,
+        1.50025
+      ],
+      [
+        10.75,
+        1.50025
+      ],
+      [
+        10.75,
+        3.0
+      ],
+      [
+        6.75,
+        3.0
+      ]
+    ],
+    "corridor_plan_m2": 25.499249999999787,
+    "land": true,
+    "nearest_guard_clearance_m": {
+      "BatchFormation:R401J23North": 0.0,
+      "R401": 0.0,
+      "exact_prior_road_caps": 0.0,
+      "exact_prior_road_cuts": 0.0,
+      "J23": 4.875585662984777
+    },
+    "old_area_overlap_m2": 0.0,
+    "old_edge_gap_m": 0.00022430085919288693,
+    "proposed_landing_to_existing_deck_rise_mm": [
+      103.64386147115745,
+      103.83155298292301,
+      104.08772294231505
+    ],
+    "indicative_3_25m_average_grade_pct": 3.202699167455848,
+    "passes_xy_plan": false
+  }
+}

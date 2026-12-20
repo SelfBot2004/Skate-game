@@ -35,3 +35,21 @@ done
 ```
 
 Exact tick lists and control counts: [e03-world-translation-ab.json](e03-world-translation-ab.json).
+
+## Same world geometry, different coordinate encoding
+
+At (-110, 90) m the same representable XZ translation can instead be
+baked into the collision vertices with the StaticBody at the origin.
+This second A/B keeps the world vertices and rider spawn unchanged.
+The grade-and-crown case again reports 39 flags in 1,575 samples, but
+only six flag ticks coincide with the transform arm (four at 2.17 m/s,
+two at 4.15 m/s). Separate flat, grade and crown profiles still have
+zero flags and all floor-owner/side controls pass. Equal counts would
+have missed the changed contact sequence. The representation alone
+can change which tick trips the stock contact classifier in this
+fixture; neither variant fixes it or changes the production scene. The baked arm repeated with the same tick signatures.
+
+Run the same 60 Hz command with `E03_AB_TRANSLATION=negative_x` and
+`E03_AB_BAKE_TRANSLATION=1`, then pass the output to the existing summary
+command with `--baked /tmp/e03-baked.log`. See
+[e03-world-encoding-ab.json](e03-world-encoding-ab.json).

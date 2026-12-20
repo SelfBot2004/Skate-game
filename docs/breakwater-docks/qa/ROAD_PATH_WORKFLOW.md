@@ -17,7 +17,8 @@ interval does not prove that no surface exists or a separate piece will fit.
 grade-and-crown geometry reproduced 48, 39 and 32 one-tick floor flags at
 three positions. All separate flat, grade and crown controls had none,
 and every flagged rider still had the correct floor beneath it. This
-narrows the investigation without changing the controller.
+narrows the investigation without changing the controller. Re-encoding
+the same world triangles also changed the exact flagged ticks.
 
 [J08 independent native replay](J08_INDEPENDENT_HOST_REPLAY.md):
 all 11 protected samples at s393 and all 90 original cap states now
@@ -30,7 +31,7 @@ floor, opened route or road credit. A [compact replay](j08-native-macro-compact.
 reproduced all 13 exact old signatures; once-per-face clipping still changed
 all 13 even without a hole. The [immutable-face and dyadic trials](J08_MACRO_IMMUTABLE_LIMIT.md)
 found 3.737 m² asphalt overlap for preserving the three originals whole;
-smaller coupons restore five exact signatures but do not form a finished
+smaller coupons restore [six exact signatures](J08_DYADIC_ROTATION_SEARCH.md) but do not form a finished
 surface.
 
 [W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
@@ -78,7 +79,9 @@ hard-footway overlap. [Both direct end ties](N04_VA_Y04_S81_END_WITNESS.md)
 still exceed 5.3%. The tiny source void now has an exact probe for the
 next candidate’s support test. The [diagonal-lock screen](N04_VA_Y04_S81_DIAGONAL_LOCKS.md)
 found a 5.196% lower tie and confirmed the draft gap coverage in a compact
-Godot fixture. All 121 supported upper diagonals still exceed 5.3%.
+Godot fixture. A [source-pinned lower corner draft](N04_VA_Y04_S81_LOWER_CORNER.md)
+peaks at 5.017% in float32; a tiny macro support gap and the upper tie
+remain unresolved. All 121 supported upper diagonals still exceed 5.3%.
 No part was applied to the map.
 
 [W402 coordinated extension](W402_COORDINATED_JOIN_NATIVE_REPRODUCER.md):
@@ -88,8 +91,18 @@ guard check also passed. The inside panel remains installed. The [paired replay]
 found 11 changes in the original floor signatures (seven at the s10 seam),
 with no lost support and all 28 panel hits exact. The temporary [outer
 panel](w402-outer-native.json) passed 30 combined outward and inward
-sweeps with both old panels in place. Preserve the original s9.75–10.00
-incoming faces and repeat both tests. No opening or credit.
+sweeps with both old panels in place. Preserving the original s9.75–10.00
+incoming faces [restored all seven original seam samples](W402_S975_EXACT_NATIVE_WELD.md),
+but six downstream normals still differ. The [whole-original s9.00 test](w402-s900-intact-native.json)
+retained all 1,333 old native results, passed 1,657 approach checks and
+30 barrier sweeps, and left both original panels in place. The old
+[s9–10 blend](W402_OLD_BLEND_GRADE.md) still reaches 14.447%, so the
+tested geometry is not an accepted continuous path. The [side-entry screen and native source](W402_EAST_SIDE_BYPASS_SCREEN.md)
+finds room for a possible s12.25 approach without that ramp. A native
+dropped-kerb weld and separate protected entry are still required.
+The [source-pinned mouth](W402_EAST_MOUTH_GRADE_SCREEN.md) fits at
+5.099% in the plan without entering protected pavement. No opening or
+metre credit.
 
 [E05 s31 terminal source](E05_PC18_TERMINAL_SOURCE.md): the old 1.25 m
 fade overlaps the new hard ribbon by 13.62 m². It has 308 separable

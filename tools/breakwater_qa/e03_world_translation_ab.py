@@ -58,8 +58,41 @@ def summarise(arms):
             "profiles":result}
 
 
+def encoding_comparison(arms, baked):
+    if baked.get("position_encoding") != "baked_vertices" or arms[1].get("position_encoding"):
+        raise ValueError("Expected baked and translated-transform encodings")
+    a = summarise(arms)["profiles"]
+    b = summarise((arms[0], baked, arms[2]))["profiles"]
+    result = {}
+    for profile in PROFILES:
+        same = a[profile]["changed_or_notable_trials"]
+        alt = b[profile]["changed_or_notable_trials"]
+        pairs = []
+        baseline = {(x["dir"], x["speed_m_s"], x["lateral_m"]): x for x in same}
+        moved = {(x["dir"], x["speed_m_s"], x["lateral_m"]): x for x in alt}
+        for key in sorted(baseline.keys() | moved.keys()):
+            x = baseline.get(key, {"drops": [[], [], []]})
+            y = moved.get(key, {"drops": [[], [], []]})
+            xx = [(t, f) for t, f in x["drops"][1]]
+            yy = [(t, f) for t, f in y["drops"][1]]
+            if xx or yy:
+                pairs.append({"dir":key[0],"speed_m_s":key[1],"lateral_m":key[2],
+                              "body_transform_drops":xx,"baked_vertex_drops":yy,
+                              "shared_signature_count":len(set(xx)&set(yy))})
+        result[profile] = {
+            "samples": [a[profile]["total_samples"][1], b[profile]["total_samples"][1]],
+            "flags": [a[profile]["floor_flags"][1], b[profile]["floor_flags"][1]],
+            "notable_trials":pairs,
+        }
+    return {"scope":"same synthetic world triangles; shifted StaticBody vs baked XZ offsets",
+            "translation_xz_m":SHIFTS[1],"fixed_hz":60,"profiles":result}
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("logs", nargs=3)
-    print(json.dumps(summarise(tuple(record(x) for x in cli.parse_args().logs)),
-                     sort_keys=True,separators=(",",":")))
+    cli.add_argument("--baked", type=Path)
+    args=cli.parse_args()
+    arms=tuple(record(x) for x in args.logs)
+    result=encoding_comparison(arms, record(args.baked)) if args.baked else summarise(arms)
+    print(json.dumps(result,sort_keys=True,separators=(",",":")))

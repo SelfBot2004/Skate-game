@@ -8,6 +8,7 @@ var root3: Node3D
 var body: StaticBody3D
 var mode: String
 var origin_offset := Vector3.ZERO
+var bake_offset := false
 var issues: Array = []
 
 func _initialize() -> void:
@@ -43,7 +44,7 @@ func height(x: float,z: float) -> float:
 func make_support() -> int:
 	body = StaticBody3D.new()
 	body.name = "ABOnlyPavement"
-	body.position = origin_offset
+	body.position = Vector3.ZERO if bake_offset else origin_offset
 	body.collision_mask = 0
 	root3.add_child(body)
 	var faces := PackedVector3Array()
@@ -75,6 +76,11 @@ func make_support() -> int:
 		for i in range(faces.size() - 3, -1, -3):
 			reversed.append_array(PackedVector3Array([faces[i],faces[i+1],faces[i+2]]))
 		faces = reversed
+	# Fractional grid coordinates and the integer XZ shifts are exactly
+	# representable in both encodings in this fixture.
+	if bake_offset:
+		for k in faces.size():
+			faces[k] += origin_offset
 	var sh := ConcavePolygonShape3D.new()
 	sh.set_faces(faces)
 	var n := CollisionShape3D.new()
@@ -152,6 +158,7 @@ func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 	return {"dir":dir,"initial_speed_m_s":speed,"offset":lateral,"ticks":samples,"owner_failures":owner_fail,"side_ticks":side,"drops":drops}
 
 func run() -> void:
+	bake_offset = OS.get_environment("E03_AB_BAKE_TRANSLATION") == "1"
 	match OS.get_environment("E03_AB_TRANSLATION"):
 		"", "unchanged":
 			pass
@@ -201,5 +208,7 @@ func run() -> void:
 	var report := {"engine":Engine.get_version_info().string,"fixed_hz":Engine.physics_ticks_per_second,"results":results,"issues":issues}
 	if not OS.get_environment("E03_AB_TRANSLATION").is_empty():
 		report["translation_xz"]=[origin_offset.x,origin_offset.z]
+	if bake_offset:
+		report["position_encoding"]="baked_vertices"
 	print("E03_SYNTHETIC_SUPPORT_AB ",JSON.stringify(report))
 	quit(0 if issues.is_empty() else 1)

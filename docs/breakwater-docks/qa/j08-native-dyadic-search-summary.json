@@ -1,0 +1,483 @@
+{
+  "variants": [
+    {
+      "variant": "original",
+      "samples": 13,
+      "mismatches": [],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0
+    },
+    {
+      "variant": "once_per_face",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00286102294921875
+    },
+    {
+      "variant": "dyadic_depth1_rotation0",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        84,
+        87,
+        90,
+        91
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    },
+    {
+      "variant": "dyadic_depth1_rotation1",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        84,
+        87,
+        91,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth1_rotation2",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    },
+    {
+      "variant": "dyadic_depth2_rotation0",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    },
+    {
+      "variant": "dyadic_depth2_rotation1",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth2_rotation2",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth3_rotation0",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    },
+    {
+      "variant": "dyadic_depth3_rotation1",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth3_rotation2",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth4_rotation0",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    },
+    {
+      "variant": "dyadic_depth4_rotation1",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth4_rotation2",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth5_rotation0",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth5_rotation1",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth5_rotation2",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    },
+    {
+      "variant": "dyadic_depth6_rotation0",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth6_rotation1",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    },
+    {
+      "variant": "dyadic_depth6_rotation2",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth7_rotation0",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.00095367431640625
+    },
+    {
+      "variant": "dyadic_depth7_rotation1",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    },
+    {
+      "variant": "dyadic_depth7_rotation2",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        90,
+        91,
+        94,
+        95
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    },
+    {
+      "variant": "dyadic_coupon_only",
+      "samples": 13,
+      "mismatches": [
+        76,
+        77,
+        80,
+        81,
+        84,
+        87,
+        90,
+        91
+      ],
+      "missing": 0,
+      "worst_abs_y_delta_mm": 0.0019073486328125
+    }
+  ],
+  "mixed_projected_geometry": {
+    "triangle_count": 8,
+    "cutter_overlap_m2": 0.0,
+    "pairwise_overlap_m2": 0.0
+  }
+}

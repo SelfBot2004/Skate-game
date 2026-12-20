@@ -1,0 +1,529 @@
+diff --git a/examples/breakwater_r74/west_walk/W402JoinClosedQA.tscn b/examples/breakwater_r74/west_walk/W402JoinClosedQA.tscn
+new file mode 100644
+index 0000000..3c88e0b
+--- /dev/null
++++ b/examples/breakwater_r74/west_walk/W402JoinClosedQA.tscn
+@@ -0,0 +1,14 @@
++[gd_scene load_steps=4 format=3]
++
++[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch_followup/BreakwaterRoadReserveCompanionQA.tscn" id="1"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/west_walk/w402_join_terrain.gd" id="2"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/west_walk/west_walk_holds.gd" id="3"]
++
++[node name="W402JoinClosedQA" instance=ExtResource("1")]
++metadata/status = "CAPPED_WEST_PAVEMENT_PROTOTYPE_NO_JUNCTIONS_OPEN"
++
++[node name="R74Terrain" parent="." index="4"]
++script = ExtResource("2")
++
++[node name="WestFootwayHolds" type="Node3D" parent="."]
++script = ExtResource("3")
+diff --git a/examples/breakwater_r74/west_walk/w402_join_terrain.gd b/examples/breakwater_r74/west_walk/w402_join_terrain.gd
+new file mode 100644
+index 0000000..fe9b3c5
+--- /dev/null
++++ b/examples/breakwater_r74/west_walk/w402_join_terrain.gd
+@@ -0,0 +1,130 @@
++extends "res://examples/breakwater_r74/west_walk/west_walk_terrain.gd"
++## Opt-in only: replace the old lower blend, never open the old panel.
++const WELD_STATION:=9.75
++var exact_hard_faces:Dictionary = {}
++var exact_ring:Dictionary = {}
++
++func _asym(s: float,u: float)->float:
++	if is_equal_approx(u,1.50):
++		return lerpf(1.375,1.50,clampf(inverse_lerp(7.50,7.875,s),0.,1.))
++	return u
++
++func _prefix_point(row:Dictionary,s:float,u:float)->Vector3:
++	var old:=row.duplicate()
++	old.start=10.
++	var lateral:=_asym(s,u)
++	if s>=WELD_STATION:
++		return super.walk_point(old,s,lateral)
++	var proposal:=super.walk_point(row,s,lateral)
++	var baseline:=super.walk_point(old,s,lateral)
++	return proposal.lerp(baseline,smoothstep(8.75,WELD_STATION,s))
++
++func _walk_mesh(row:Dictionary)->Dictionary:
++	var old := super._walk_mesh(row)
++	if row.id != "W402LowerFootway" or old.is_empty(): return old
++	var spec := row.duplicate()
++	spec.start=7.75
++	var addition := _make_prefix(spec)
++	if addition.is_empty(): return {}
++	var pieces:Dictionary={}
++	for piece: String in old.pieces:
++		var data: Dictionary = old.pieces[piece]
++		var prefix: Dictionary = addition.pieces[piece]
++		var old_start := -1
++		for i in range(0,data.coords.size(),3):
++			if minf(data.coords[i].x,minf(data.coords[i+1].x,data.coords[i+2].x)) >= WELD_STATION:
++				old_start = i
++				break
++		if old_start < 0: return {}
++		var original_faces:PackedVector3Array = data.faces.slice(old_start)
++		var original_coords:PackedVector2Array = data.coords.slice(old_start)
++		pieces[piece]={"faces":original_faces,"coords":original_coords}
++		pieces["Approach"+piece]=prefix
++		var ring:Dictionary={}
++		for i in original_coords.size():
++			if original_coords[i].x==WELD_STATION: ring[original_coords[i].y]=original_faces[i]
++		var prefix_ring: Dictionary={}
++		for i in prefix.coords.size():
++			if prefix.coords[i].x==WELD_STATION: prefix_ring[prefix.coords[i].y]=prefix.faces[i]
++		if ring.size()!=prefix_ring.size(): return {}
++		for u:float in ring:
++			if not prefix_ring.has(u) or var_to_bytes(ring[u])!=var_to_bytes(prefix_ring[u]): return {}
++		exact_ring[piece]=ring.size()
++		exact_hard_faces[piece]={"faces":original_faces.size()/3.0,
++			"vertex_bytes_equal":var_to_bytes(pieces[piece].faces)==var_to_bytes(original_faces),
++			"coord_bytes_equal":var_to_bytes(pieces[piece].coords)==var_to_bytes(original_coords)}
++	var old_coords:PackedVector2Array=old.pieces.Pavement.coords
++	if old_coords.size()!=old.cuts.size()*12: return {}
++	for q in old.cuts.size():
++		var lo:=INF
++		for j in range(q*12,q*12+12):
++			lo=minf(lo,old_coords[j].x)
++		if lo>=WELD_STATION: addition.cuts.append(old.cuts[q])
++	print("W402_HARD_WITNESS ",JSON.stringify(exact_hard_faces))
++	print("W402_WELD_RING ",JSON.stringify(exact_ring))
++	return {"pieces":pieces,"cuts":addition.cuts}
++
++func _make_prefix(row:Dictionary)->Dictionary:
++	var w: float= row.half
++	var terms: Array[float]=[6.75,7.50,7.75,7.875,8.75,9.0,WELD_STATION]
++	for i in range(ceili(terms[0]*4.),floori(terms[-1]*4.)+1):
++		if float(i)/4. not in terms: terms.append(float(i)/4.)
++	for pin: Dictionary in row.axis:
++		for s: float in [pin.s-.65,pin.s,pin.s+.65]:
++			if 6.75<s and s<WELD_STATION and s not in terms:terms.append(s)
++	terms.sort()
++	# Resolve native-grid edge crossings on both outer feather faces;
++	# this keeps the single macro/path seam welded to the source lattice.
++	var knots: Array[float] = terms.duplicate()
++	for i in range(1,terms.size()):
++		for u: float in [-w-WALK_EDGE_M,w+WALK_EDGE_M]:
++			var a := walk_xz(row,terms[i-1],_asym(terms[i-1],u))
++			var b := walk_xz(row,terms[i],_asym(terms[i],u))
++			for line in [[a.x,b.x,grid.x_origin],[a.y,b.y,grid.z_origin],[a.x+a.y,b.x+b.y,grid.x_origin+grid.z_origin]]:
++				if absf(line[0]-line[1])<.0001:continue
++				var step: float = grid.step
++				for k in range(floori((minf(line[0],line[1])-line[2])/step)+1,ceili((maxf(line[0],line[1])-line[2])/step)):
++					var at := lerpf(terms[i-1],terms[i],inverse_lerp(line[0],line[1],line[2]+k*step))
++					if knots.all(func(prior: float):return absf(prior-at)>=.005):knots.append(at)
++	knots.sort()
++	var names := ["SouthTie","SouthKerb","SouthKerb","SouthKerb","Pavement","Pavement","NorthKerb","NorthKerb","NorthKerb","NorthTie"]
++	var offsets: Array[float]=[-w-.25,-w-.125,-w-.106,-w-.04,-w,0.,w,w+.04,w+.106,w+.125,w+.25]
++	var parts := {}
++	for name: String in names:parts[name]={"faces":PackedVector3Array(),"coords":PackedVector2Array()}
++	var cuts: Array[Dictionary]=[]
++	for i in range(1,knots.size()):
++		var a := knots[i-1]
++		var b := knots[i]
++		var rim: Array=[_prefix_point(row,a,w+.25),_prefix_point(row,a,-w-.25),_prefix_point(row,b,-w-.25),_prefix_point(row,b,w+.25)]
++		if not _is_convex(rim):
++			rim.reverse()
++			if not _is_convex(rim):return {}
++		var contour:=PackedVector2Array()
++		for p: Vector3 in rim:contour.append(Vector2(p.x,p.z))
++		var bounds:=_poly_box(rim)
++		if not _batch_cut_clear(row.route,bounds,contour):return {}
++		cuts.append({"verts":rim,"bounds":bounds})
++		for j in offsets.size()-1:
++			var u := offsets[j]
++			var v := offsets[j+1]
++			var p := _prefix_point(row,a,u)
++			var q := _prefix_point(row,b,u)
++			var r := _prefix_point(row,b,v)
++			var z := _prefix_point(row,a,v)
++			var part: Dictionary=parts[names[j]]
++			if (r-p).cross(q-p).y>0.:
++				part.faces.append_array([p,q,r,p,r,z])
++				part.coords.append_array([Vector2(a,u),Vector2(b,u),Vector2(b,v),Vector2(a,u),Vector2(b,v),Vector2(a,v)])
++			else:
++				part.faces.append_array([p,r,q,p,z,r])
++				part.coords.append_array([Vector2(a,u),Vector2(b,v),Vector2(b,u),Vector2(a,u),Vector2(a,v),Vector2(b,v)])
++	for name: String in parts:
++		var original:Dictionary=parts[name]
++		var valid:Dictionary={"faces":PackedVector3Array(),"coords":PackedVector2Array()}
++		for i in range(0,original.faces.size(),3):
++			if (original.faces[i+1]-original.faces[i]).cross(original.faces[i+2]-original.faces[i]).length_squared() <= 1e-14: continue
++			for j in range(i,i+3):
++				valid.faces.append(original.faces[j])
++				valid.coords.append(original.coords[j])
++		parts[name]=valid
++	return {"pieces":parts,"cuts":cuts}
+diff --git a/tests/w402_join_closed.gd b/tests/w402_join_closed.gd
+new file mode 100644
+index 0000000..846db24
+--- /dev/null
++++ b/tests/w402_join_closed.gd
+@@ -0,0 +1,183 @@
++extends SceneTree
++const ENTRY := "res://examples/breakwater_r74/west_walk/W402JoinClosedQA.tscn"
++var failures: Array = []
++var checks := 0
++var begun := Time.get_ticks_msec()
++
++func phase(label:String)->void:
++	print("W402_PHASE ",label," +",Time.get_ticks_msec()-begun,"ms")
++
++
++func _initialize() -> void:
++	run.call_deferred()
++
++func assert_gate(ok: bool, witness: Variant) -> void:
++	checks+=1
++	if not ok:failures.append(witness)
++
++func ray(from: Vector3,to:Vector3, exclusion:RID=RID())->Dictionary:
++	var query:=PhysicsRayQueryParameters3D.create(from,to,1)
++	if exclusion.is_valid():query.exclude=[exclusion]
++	query.hit_back_faces=false
++	return root.world_3d.direct_space_state.intersect_ray(query)
++
++func run() -> void:
++	phase("load_entry")
++	var packed:PackedScene=load(ENTRY)
++	phase("loaded_entry")
++	if packed==null:
++		quit(2)
++		return
++	var s: Node3D=packed.instantiate()
++	phase("instantiated_entry")
++	root.add_child(s)
++	phase("mount_returned")
++	for j in 36:await physics_frame
++	phase("physics_ready")
++	var t:=s.get_node("R74Terrain")
++	var h:=s.get_node("WestFootwayHolds")
++	var rh:=s.get_node("RoadBatchHolds")
++	assert_gate(t.walk_rejected.is_empty() and t.walk_rows.size()==4,t.walk_rejected)
++	assert_gate(h.closed_ready and h.installed.size()==8,"eight footway works closures")
++	assert_gate(rh.closed_ready and rh.installed.size()==86 and t.road_rows.size()==43 and is_equal_approx(float(t.stats.get("batch_length_m",0)),645.),
++		["previous routes/caps unchanged",rh.installed.size(),t.stats])
++	var old_row:Dictionary=t.walk_rows.get("W402LowerFootway",{})
++	var new_checked:=0
++	assert_gate(t.exact_ring.size()==5,["exact retained weld ring",t.exact_ring])
++	assert_gate(t.exact_hard_faces.size()==5,["exact hard components",t.exact_hard_faces])
++	for name:String in t.exact_hard_faces:
++		var proof:Dictionary=t.exact_hard_faces[name]
++		assert_gate(proof.vertex_bytes_equal and proof.coord_bytes_equal and proof.faces>0,["exact hard source bytes",name,proof])
++	if not old_row.is_empty():
++		var spec:=old_row.duplicate()
++		spec.start=7.75
++		for at:float in [7.76,7.875,8.0,8.25,8.5,8.75,9.0,9.25,9.50,9.748,9.752,9.999,10.001]:
++			for u:float in [-1.24,-.9,-.45,0.,.45,.9,1.24]:
++				var p:Vector3=t._prefix_point(spec,at,u)
++				var hit:=ray(p+Vector3.UP*.052,p-Vector3.UP*.035)
++				assert_gate(not hit.is_empty() and String(hit.collider.get_parent().name)==("W402LowerFootwayApproachPavement" if at<9.75 else "W402LowerFootwayPavement") and absf(hit.position.y-p.y)<=.008,["new pavement",at,u,hit.get("position")])
++				if not hit.is_empty():
++					assert_gate(ray(p+Vector3.UP*.052,p-Vector3.UP*.12,hit.rid).is_empty(),["new pavement double owner",at,u])
++				new_checked+=1
++	var all_road_controls:=0
++	for row: Dictionary in t.road_rows:
++		var id: String=row.id
++		var cs:float=lerpf(row.start_m,row.end_m,.53)
++		var c:Vector3=t.batch_center_at(id,cs)
++		var n:Vector2=t.batch_right_at(id,cs)
++		for u:float in [-.20,0.,.20]:
++			var z:=Vector3(c.x+n.x*u,t.batch_surface_y(id,cs,u),c.z+n.y*u)
++			var hit:=ray(z+Vector3.UP*.052,z-Vector3.UP*.035)
++			assert_gate(not hit.is_empty() and String(hit.collider.get_parent().name)==id+"Carriageway"
++				and absf(hit.position.y-z.y)<=.008,["existing road still first hit",id,cs,u])
++			all_road_controls+=1
++	var by_span := {}
++	var footprints: Dictionary={}
++	var total := 0.
++	for id: String in t.walk_rows:
++		var r: Dictionary=t.walk_rows[id]
++		var half:float=r.half
++		var yerr:=0.
++		var nativeerr:=0.
++		var reveal_min:=INF
++		var reveal_max:=-INF
++		var walked:=0
++		var native_cols:=0
++		var kerb_rays:=0
++		var caps:=0
++		total+=float(r.end)-float(r.start)
++		var n:=ceili((float(r.end)-float(r.start)-1.20)/.21)
++		for j in n+1:
++			var at:=lerpf(float(r.start)+.6,float(r.end)-.6,float(j)/n)
++			for scalar:float in [-.98,-.82,-.52,-.19,0.,.19,.52,.82,.98]:
++				var z:Vector3=t.walk_point(r,at,half*scalar)
++				var hit:=ray(z+Vector3.UP*.052,z-Vector3.UP*.035)
++				var d:=absf(hit.position.y-z.y) if not hit.is_empty() else INF
++				assert_gate(not hit.is_empty() and String(hit.collider.get_parent().name)==id+"Pavement" and d<=.008,
++					["pavement width/grade",id,at,scalar,d])
++				if is_finite(d):yerr=maxf(yerr,d)
++				if not hit.is_empty() and scalar==0.:
++					var below:=ray(z+Vector3.UP*.052,z-Vector3.UP*.12,hit.rid)
++					assert_gate(below.is_empty(),["overlapping substrate under pavement",id,at])
++				walked+=1
++			for side:float in [-1.,1.]:
++				for du:float in [.07,.11]:
++					var z:Vector3=t.walk_point(r,at,side*(half+du))
++					var hit:=ray(z+Vector3.UP*.052,z-Vector3.UP*.035)
++					assert_gate(not hit.is_empty() and "Kerb" in String(hit.collider.get_parent().name)
++						and absf(hit.position.y-z.y)<=.008,["modelled kerb top",id,at,side,du])
++					kerb_rays+=1
++				var toe:Vector3=t.walk_point(r,at,side*(half+.135))
++				var top:Vector3=t.walk_point(r,at,side*(half+.10))
++				var reveal:float=top.y-toe.y
++				reveal_min=minf(reveal_min,reveal)
++				reveal_max=maxf(reveal_max,reveal)
++				assert_gate(reveal>=.035 and reveal<=.14,["kerb reveal",id,at,side,reveal])
++				var p1:Vector3=t.walk_point(r,at,side*(half+.155))
++				var p2:Vector3=t.walk_point(r,at,side*(half+.09))
++				var y:=lerpf(toe.y,top.y,.55)
++				var side_hit:=ray(Vector3(p1.x,y,p1.z),Vector3(p2.x,y,p2.z))
++				assert_gate(not side_hit.is_empty() and "Kerb" in String(side_hit.collider.get_parent().name),
++					["physical raised kerb face",id,at,side])
++				kerb_rays+=1
++				for dist:float in [.235,.265]:
++					var z:Vector3=t.walk_point(r,at,side*(half+dist))
++					var hit:=ray(z+Vector3.UP*.052,z-Vector3.UP*.035)
++					var err:=absf(hit.position.y-t.macro_y(Vector2(z.x,z.z))) if not hit.is_empty() else INF
++					assert_gate(err<=.003,["macro seam outside curb",id,at,side,dist,err])
++					if is_finite(err):nativeerr=maxf(nativeerr,err)
++					native_cols+=1
++		var guards := []
++		for end:String in ["StartHold","EndHold"]:
++			var spec:Dictionary=h.installed.get(id+end,{})
++			assert_gate(not spec.is_empty(),["footway cap installed",id,end])
++			if spec.is_empty():continue
++			var poly: Array=[]
++			for p:Vector2 in spec.footprint:poly.append([p.x,p.y])
++			guards.append(poly)
++			var along:=Vector2(spec.axis.y,-spec.axis.x)
++			for q:float in [-.46,-.30,-.14,0.,.14,.30,.46]:
++				var xy:Vector2=spec.xz+spec.axis*(float(spec.width)*q)
++				var p:=Vector3(xy.x,spec.bottom+.60,xy.y)
++				for d:float in [-1.,1.]:
++					var v:=Vector3(along.x,0.,along.y)*(.33*d)
++					var hit:=ray(p+v,p-v)
++					assert_gate(not hit.is_empty() and hit.collider==spec.body,["physical path cap",id,end,q,d])
++					caps+=1
++		var cut := []
++		for item:Dictionary in r.cuts:
++			var poly: Array=[]
++			for p:Vector3 in item.verts:poly.append([p.x,p.z])
++			cut.append(poly)
++		footprints[id]={"cut":cut,"caps":guards}
++		by_span[id]={"route":r.route,"hard_s_m":[r.start,r.end],"clear_width_m":half*2.,
++			"paving_rays":walked,"kerb_top_and_face_rays":kerb_rays,"native_seam_rays":native_cols,"cap_rays":caps,
++			"max_surface_delta_mm":yerr*1000.,"max_native_seam_delta_mm":nativeerr*1000.,"kerb_reveal_mm":[reveal_min*1000.,reveal_max*1000.]}
++	var path:=OS.get_environment("WEST_WALK_FOOTPRINT")
++	if not path.is_empty():
++		var file:=FileAccess.open(path,FileAccess.WRITE)
++		assert_gate(file!=null,"native polygons export")
++		if file!=null:
++			var nearby := Rect2(-444.,85.,75.,114.)
++			var prior := []
++			var seen := {}
++			for data:Array in t._batch_bins.values():
++				for cut:Dictionary in data:
++					if not nearby.intersects(cut.bounds,true):continue
++					var polygon: Array=[]
++					for p:Vector3 in cut.verts:polygon.append([p.x,p.z])
++					var key := JSON.stringify(polygon)
++					if seen.has(key):continue
++					seen[key]=true
++					prior.append(polygon)
++			var old_caps := []
++			for id:String in rh.installed:
++				var spec:Dictionary=rh.installed[id]
++				if not nearby.has_point(spec.xz):continue
++				var hull: Array=[]
++				for p:Vector2 in spec.footprint:hull.append([p.x,p.y])
++				old_caps.append(hull)
++			file.store_string(JSON.stringify({"walk":footprints,"exact_prior_road_cuts":prior,"exact_prior_road_caps":old_caps}))
++	print("W402_JOIN ",JSON.stringify({"checks":checks,"exact_hard_faces":t.exact_hard_faces,"new_pavement_rays":new_checked,"failure_count":failures.size(),"failures":failures.slice(0,24),
++		"walk_hard_m":total,"existing_road_controls":all_road_controls,"rows":by_span}))
++	quit(int(not failures.is_empty()))
+diff --git a/tests/w402_join_paired_witness.gd b/tests/w402_join_paired_witness.gd
+new file mode 100644
+index 0000000..f283b9f
+--- /dev/null
++++ b/tests/w402_join_paired_witness.gd
+@@ -0,0 +1,83 @@
++extends SceneTree
++const OLD := "res://examples/breakwater_r74/west_walk/WestFootwayQA.tscn"
++const TRIAL := "res://examples/breakwater_r74/west_walk/W402JoinClosedQA.tscn"
++var started:=Time.get_ticks_msec()
++
++func _initialize()->void:
++	run.call_deferred()
++
++func phase(label:String)->void:
++	print("W402_PAIR_PHASE ",label," +",Time.get_ticks_msec()-started,"ms")
++
++func witness(a:Vector3,b:Vector3)->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(a,b,1)
++	q.hit_back_faces=false
++	var hit:=root.world_3d.direct_space_state.intersect_ray(q)
++	if hit.is_empty(): return {}
++	var p:Vector3=hit.position
++	var n:Vector3=hit.normal
++	return {"collider":String(hit.collider.get_path()).get_slice("/",4)+"/"+String(hit.collider.get_parent().name)+"/"+String(hit.collider.name),
++		"shape":hit.shape,"face":hit.face_index,"point":[p.x,p.y,p.z],"normal":[n.x,n.y,n.z]}
++
++func capture(entry:String,label:String)->Dictionary:
++	phase(label+"_load")
++	var pack:PackedScene=load(entry)
++	if pack==null: return {}
++	var scene:Node3D=pack.instantiate()
++	scene.name="PairedW402Host"
++	phase(label+"_mount")
++	root.add_child(scene)
++	for i in 36: await physics_frame
++	phase(label+"_ready")
++	var t:=scene.get_node("R74Terrain")
++	var h:=scene.get_node("WestFootwayHolds")
++	var info:Dictionary=t.walk_rows.get("W402LowerFootway",{})
++	if info.is_empty() or not h.closed_ready or h.installed.size()!=8:
++		scene.queue_free()
++		return {}
++	var out:Dictionary={}
++	for i in 87:
++		var s:=10.+float(i)*.125
++		for u:float in [-1.49,-1.386,-1.323,-1.251,-1.249,-.99,-.5,0.,.5,.99,1.249,1.251,1.323,1.386,1.49]:
++			var p:Vector3=t.walk_point(info,s,u)
++			out["floor:%s:%s"%[s,u]]=witness(p+Vector3.UP*.052,p-Vector3.UP*.035)
++	for end:String in ["StartHold","EndHold"]:
++		var panel:Dictionary=h.installed["W402LowerFootway"+end]
++		var along:=Vector2(panel.axis.y,-panel.axis.x)
++		for q:float in [-.46,-.30,-.14,0.,.14,.30,.46]:
++			var xy:Vector2=panel.xz+panel.axis*(float(panel.width)*q)
++			var p:=Vector3(xy.x,panel.bottom+.60,xy.y)
++			for d:float in [-1.,1.]:
++				var v:=Vector3(along.x,0.,along.y)*(.33*d)
++				out["panel:%s:%s:%s"%[end,q,d]]=witness(p+v,p-v)
++	var file:=FileAccess.open(OS.get_environment("W402_WITNESS") + "_" + label + ".json",FileAccess.WRITE)
++	if file!=null: file.store_string(JSON.stringify(out))
++	if file!=null: file.close()
++	phase(label+"_captured")
++	scene.queue_free()
++	for i in 4: await physics_frame
++	return out
++
++func run()->void:
++	var candidate:=await capture(TRIAL,"candidate")
++	var original:=await capture(OLD,"original")
++	var changed: Array=[]
++	var ordinal_only:=0
++	var changed_panels:=0
++	for key:String in original:
++		var a:Dictionary=original[key]
++		var b:Dictionary=candidate.get(key,{})
++		if a==b: continue
++		var ac:=a.duplicate()
++		var bc:=b.duplicate()
++		ac.erase("face")
++		bc.erase("face")
++		if ac==bc:
++			ordinal_only+=1
++			continue
++		if key.begins_with("panel"): changed_panels+=1
++		changed.append({"probe":key,"original":a,"candidate":b})
++	print("W402_PAIRED ",JSON.stringify({"candidate":candidate.size(),"original":original.size(),
++		"changed_semantic":changed.size(),"ordinal_only":ordinal_only,"changed_panel_semantic":changed_panels,
++		"first_mismatches":changed.slice(0,16)}))
++	quit(int(candidate.size()!=1333 or original.size()!=1333 or not changed.is_empty()))
+diff --git a/tests/w402_outer_stop_witness.gd b/tests/w402_outer_stop_witness.gd
+new file mode 100644
+index 0000000..3e7f778
+--- /dev/null
++++ b/tests/w402_outer_stop_witness.gd
+@@ -0,0 +1,89 @@
++extends SceneTree
++const ENTRY := "res://examples/breakwater_r74/west_walk/W402JoinClosedQA.tscn"
++const STATION := 7.97
++const WIDTH := 3.02
++const DEPTH := .18
++var started:=Time.get_ticks_msec()
++var failures:Array=[]
++var checks:=0
++
++func _initialize()->void:
++	run.call_deferred()
++
++func phase(label:String)->void:
++	print("W402_OUTER_PHASE ",label," +",Time.get_ticks_msec()-started,"ms")
++
++func guard_sweep(body:CharacterBody3D,t:Node,row:Dictionary,s:float,u:float,d:float,stop:StaticBody3D)->void:
++	var from:Vector3=t.walk_point(row,s-d*.72,u)+Vector3.UP*.83
++	var to:Vector3=t.walk_point(row,s+d*.45,u)
++	to.y=from.y
++	body.global_position=from
++	var hit:=body.move_and_collide(to-from,true,.001,true)
++	checks+=1
++	if hit==null or hit.get_collider()!=stop:
++		failures.append({"station":s,"u":u,"travel_direction":d,"hit":str(hit.get_collider().name) if hit!=null else ""})
++
++func run()->void:
++	phase("load")
++	var packed:PackedScene=load(ENTRY)
++	if packed==null:
++		quit(2)
++		return
++	var scene:Node3D=packed.instantiate()
++	phase("mount")
++	root.add_child(scene)
++	for i in 36: await physics_frame
++	phase("ready")
++	var t:=scene.get_node("R74Terrain")
++	var h:=scene.get_node("WestFootwayHolds")
++	if not t.walk_rows.has("W402LowerFootway") or not h.closed_ready or h.installed.size()!=8:
++		quit(3)
++		return
++	var row:Dictionary=t.walk_rows["W402LowerFootway"]
++	var current:Dictionary=h.installed["W402LowerFootwayStartHold"]
++	var far:Dictionary=h.installed["W402LowerFootwayEndHold"]
++	var candidate:=row.duplicate()
++	candidate.start=7.75
++	var stop:=StaticBody3D.new()
++	stop.name="W402AlternativeOutsideStop"
++	stop.collision_layer=1
++	stop.collision_mask=0
++	scene.add_child(stop)
++	var p:Vector3=t.walk_point(candidate,STATION,0.)
++	var n:Vector2=t.walk_axis(candidate,STATION)
++	var along:=Vector2(n.y,-n.x)
++	var base:=INF
++	for u:float in [-1.51,-.755,0.,.755,1.51]:
++		base=minf(base,t.walk_point(candidate,STATION,u).y)
++	const HEIGHT := 1.30
++	stop.position=Vector3(p.x,base-.14+HEIGHT*.5,p.z)
++	stop.rotation.y=atan2(along.x,along.y)
++	var box:=BoxShape3D.new()
++	box.size=Vector3(WIDTH,HEIGHT,DEPTH)
++	var shape:=CollisionShape3D.new()
++	shape.shape=box
++	stop.add_child(shape)
++	var rider:=CharacterBody3D.new()
++	rider.collision_layer=0
++	rider.collision_mask=1
++	var capsule:=CapsuleShape3D.new()
++	capsule.radius=.22
++	capsule.height=1.5
++	var fit:=CollisionShape3D.new()
++	fit.shape=capsule
++	rider.add_child(fit)
++	scene.add_child(rider)
++	await physics_frame
++	for u:float in [-1.18,-.59,0.,.59,1.18]:
++		for d:float in [-1.,1.]:
++			guard_sweep(rider,t,candidate,STATION,u,d,stop)
++			guard_sweep(rider,t,row,current.station,u,d,current.body)
++			guard_sweep(rider,t,row,far.station,u,d,far.body)
++	var corners:Array=[]
++	for off:Vector2 in [Vector2(-WIDTH/2.,-DEPTH/2.),Vector2(WIDTH/2.,-DEPTH/2.),Vector2(WIDTH/2.,DEPTH/2.),Vector2(-WIDTH/2.,DEPTH/2.)]:
++		var w:=Vector2(p.x,p.z)+n*off.x+along*off.y
++		corners.append([w.x,w.y])
++	print("W402_OUTER ",JSON.stringify({"checks":checks,"failure_count":failures.size(),"failures":failures,
++		"station_m":STATION,"physical_xz":corners,"old_start_station_m":current.station,
++		"old_end_station_m":far.station,"original_panels_never_removed":true}))
++	quit(int(not failures.is_empty()))
