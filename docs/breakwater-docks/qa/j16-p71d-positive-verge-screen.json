@@ -1,0 +1,47 @@
+{
+  "scope": "NONTRAVEL_VERGE_PLAN_ONLY_SOURCE_PROFILE_EMULATION",
+  "count": 3120,
+  "peak_resultant_ratio": 0.15491701705701838,
+  "footprint_m2": 4.549207161726372,
+  "guard": [
+    [
+      1.845835145413557,
+      "J16"
+    ],
+    [
+      2.4595680543079506,
+      "P71-D"
+    ],
+    [
+      3.4599237280432193,
+      "E02"
+    ],
+    [
+      6.192087087462447,
+      "E01"
+    ]
+  ],
+  "walk_overlap_m2": 0.0,
+  "old_fade_footprint_difference_m2": 0.0,
+  "end_y": [
+    0.30989999999999995,
+    0.20926109313964852
+  ],
+  "terminal_mean_ratio": 0.15482908747746366,
+  "min_width_at_053_m": 1.8988472992519139,
+  "inward_seam_y_error_m": 0.0,
+  "outer_macro_y_error_m": 2.7755575615628914e-17,
+  "start_macro_y_error_m": 0.0,
+  "old_cap_screen": {
+    "scope": "AUTHORED_CAP_EMULATION_NOT_RUNTIME_CAPTURE",
+    "inset_m": 0.16,
+    "terminal_min_clearance_m": 0.06996530518729024,
+    "original_sample_count": 99,
+    "floor_range_m": 0.14566093750000003,
+    "proposed_overlap_m2": 0.0,
+    "proposed_end_to_cap_m": 0.06996615276458253,
+    "old_walk_overlap_m2": 0.32398046316953355,
+    "p71_clearance_m": 0.7296367182654504,
+    "p71d_clearance_m": 2.0697307381706795
+  }
+}
