@@ -1,0 +1,38 @@
+diff --git a/tests/diagnostics/e03_synthetic_support_ab.gd b/tests/diagnostics/e03_synthetic_support_ab.gd
+index fd6b245..ab19d7c 100644
+--- a/tests/diagnostics/e03_synthetic_support_ab.gd
++++ b/tests/diagnostics/e03_synthetic_support_ab.gd
+@@ -8,6 +8,7 @@ var root3: Node3D
+ var body: StaticBody3D
+ var mode: String
+ var issues: Array = []
++var shift := Vector3(float(OS.get_environment("E03_SHIFT_X")),0.,float(OS.get_environment("E03_SHIFT_Z")))
+ 
+ func _initialize() -> void:
+ 	call_deferred("run")
+@@ -44,6 +45,7 @@ func make_support() -> int:
+ 	body.name = "ABOnlyPavement"
+ 	body.collision_mask = 0
+ 	root3.add_child(body)
++	body.position = shift
+ 	var faces := PackedVector3Array()
+ 	var nx := 1 if mode=="flat_two" else 144
+ 	var nz := 1 if mode=="flat_two" else 2
+@@ -93,7 +95,7 @@ func observed_sweep(r: Rider, at: Transform3D, delta: Vector3) -> Dictionary:
+ 		"normal":[n.x,n.y,n.z],"travel_m":result.get_travel().length()}
+ 
+ func ride(dir: float, speed: float, lateral: float) -> Dictionary:
+-	var p := Vector3(7. if dir>0 else 29.,0.,lateral)
++	var p := Vector3(7. if dir>0 else 29.,0.,lateral) + shift
+ 	var h := support(p)
+ 	if h.is_empty() or h.collider != body:
+ 		issues.append("wrong spawn owner")
+@@ -170,7 +172,7 @@ func run() -> void:
+ 		var rays := 0
+ 		for x in [1.,6.,7.,12.,18.,24.,29.,31.,35.]:
+ 			for z in [-2.,-1.505,0.,1.505,2.]:
+-				var hit := support(Vector3(x,height(x,z),z))
++				var hit := support(Vector3(x,height(x,z),z)+shift)
+ 				if hit.is_empty() or hit.collider != body or absf(hit.position.y-height(x,z))>.0001:
+ 					issues.append("incorrect calibration ray")
+ 				rays += 1
