@@ -1,4 +1,4 @@
-> **Road and civil acceleration:** [Mandatory civil tool workflow](../docs/breakwater-docks/qa/CIVIL_TOOL_EXECUTION.md) governs roads, pavements, terrain joins, junctions, markings, crossings, parking and street infrastructure. Use proven GIS/native generation and diagnostics actively; Road Generator is layout-only until an exact profile adapter passes native and stock tests. Preserve all holds and survey geometry.
+> **Construction sessions** follow [AGENTS.md](../AGENTS.md) for work order, batching and reporting. Use this reference for the affected features. Retain all design, hold, licensing and acceptance requirements.
 
 # Mandatory plugin-assisted production workflow
 2026-12-20 — user direction: start actually using the prepared tools to accelerate construction. This is an execution requirement, not another research/download pass. R8/R7.4 acceptance and holds remain unchanged.

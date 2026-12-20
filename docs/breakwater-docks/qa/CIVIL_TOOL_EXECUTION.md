@@ -1,3 +1,5 @@
+> **Construction sessions** follow [AGENTS.md](../../../AGENTS.md) for work order, batching and reporting. Use this reference for the affected features. Retain all design, hold, licensing and acceptance requirements.
+
 # Mandatory road, footway and civil infrastructure acceleration
 2026-12-20 — R8 execution only; R7.4 survey, reservations and holds unchanged.
 

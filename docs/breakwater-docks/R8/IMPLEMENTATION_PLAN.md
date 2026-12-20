@@ -1,6 +1,4 @@
-> **Road and civil acceleration:** [Mandatory civil tool workflow](../qa/CIVIL_TOOL_EXECUTION.md) governs roads, pavements, terrain joins, junctions, markings, crossings, parking and street infrastructure. Use proven GIS/native generation and diagnostics actively; Road Generator is layout-only until an exact profile adapter passes native and stock tests. Preserve all holds and survey geometry.
-
-> **Mandatory active plugin use (user direction, 2026-12-20):** Follow [plugin execution policy](../../../tools/PLUGIN_EXECUTION_POLICY.md) at P0 and during every applicable construction package. Reuse pinned caches, enable and smoke-test a useful subset, then apply it to real project tasks in the same session. Do not merely research or download tools. Record actual-use evidence and measured benefit; fall back to native automation if blocked. All R7.4 holds and QA gates remain binding.
+> **Construction sessions** follow [AGENTS.md](../../../AGENTS.md) for work order, batching and reporting. Use this reference for the affected features. Retain all design, hold, licensing and acceptance requirements.
 
 # Breakwater Docks — R8 construction and implementation
 2026-12-20. R8 is an execution revision, NOT a map redesign.
@@ -14,7 +12,7 @@ Road handoff a01dcdbd21611848efaf65afa91d10b2962d7b04; development 217912bf5f261
 ## Dependency-driven execution
 | Gate | Dependencies | Deliverable and acceptance |
 |---|---|---|
-| P0 Baseline | none | Inspect HEAD, source/locks and actual toolchain; import, reproduce existing native, stock rider and lab regressions; isolate development-only work. |
+| P0 Baseline | none | Check HEAD and relevant sources. Reuse valid baseline evidence and rerun affected checks. Isolate development-only work. |
 | P1 Civil geometry/contact | P0 | Finish station gaps, common terrain/junction owners, grades, kerbs, drainage, swept paths, markings and footways. Test contact/stopping, preserve closures. |
 | P2 Buildings | P0; local P1 | B-ID footprint/foundation, level thresholds, facade/roof, selected interiors, utilities/waste, parking, service and emergency access, collision and LOD. |
 | P3 Architectural stunts | local P1/P2 | Each T-ID host and envelope, continuous surface, independent rail/support, speed approach, clearance, recovery, bypass and stock gate. |
@@ -30,13 +28,5 @@ Road handoff a01dcdbd21611848efaf65afa91d10b2962d7b04; development 217912bf5f261
 - Build district-by-district: coherent road/footway/entrance/stunt loop with safe rolling return. Keep purposeful land use and clear public paths; every building has functional servicing, access, utilities, parking and a reason for interior scope. Integrated stunts belong in actual terraces, retaining walls, landscape, kerbs and other architecture, not generic freestanding replacements. Protect approach, landing, camera, bails and alternate exits.
 - Use existing builders, source manifests and asset locks first. Verify scale, pivots, author/license/source/hash, UV/materials, collision, surface/grind metadata, LOD, placement and clearances. Off-repo staged packages are not guaranteed available. Native fallbacks over incompatible add-ons. No paid or unlicensed assets.
 - Stream spatial chunks, use atlas/batching/MultiMesh, visible LOD independent of invariant skate collision, fast traversal prefetch and safe fallback. Baked AO/lighting, restrained normals and shadows; no expensive default effects. 540p/720p profiles, native UI. Legacy 150 draws, 150k visible tris, 250MB texture residency are provisional budgets. Profile physical Android p95 and thermal soak; do not infer phone FPS from desktop.
-- Never weaken stock acceptance or count geometry tests as rider passes. Reproduce contact flags with telemetry; compare unchanged stock and candidates. Three failed attempts per defect then change approach or hold. Every package records exact SHA, feature IDs, evidence, commands, version/exit, PASS/FAIL/NOT RUN, retained closures and next action. Separate planned/candidate/native/visual/stock/integrated/released. No map-wide completion percentage from isolated fixtures.
+- Never weaken stock acceptance or count geometry tests as rider passes. Reproduce contact flags with telemetry; compare unchanged stock and candidates. Three failed attempts per defect then change approach or hold. Keep reproducible evidence with the affected change. Separate planned/candidate/native/visual/stock/integrated/released. No map-wide completion percentage from isolated fixtures.
 
-## Immediate queue
-1. Re-read live ledgers, run CP22 and targeted failed stock tests plus legacy lab; record environment and actual results.
-2. Select a bounded district interface; solve grade/ownership/contact and walk access. Review N05/B03/B04 and N07/B05 entrances before building fit; preserve N04/Y04/Y05, E04/P71, E06/P72 and N10 parking reservations.
-3. Parallel where possible: B01–B27 evidence audit, A001–A315 manifest reconciliation, isolated development hero review, tool locks. No acquisition quota or redundant recreation.
-4. Assemble one closed district preview; prove approved pedestrian/skate return loops; expand incrementally.
-5. Reserve 30% of session resources for QA, commits, private artifact and handoff; stop new tasks at 40%, freeze at 30%. No APK or phone claim without actual evidence.
-
-This revision is planning and evidence indexing only, not new runtime approval.

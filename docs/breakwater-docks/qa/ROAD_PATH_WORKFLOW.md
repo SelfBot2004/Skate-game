@@ -1,4 +1,4 @@
-> **Road and civil acceleration:** [Mandatory civil tool workflow](CIVIL_TOOL_EXECUTION.md) governs roads, pavements, terrain joins, junctions, markings, crossings, parking and street infrastructure. Use proven GIS/native generation and diagnostics actively; Road Generator is layout-only until an exact profile adapter passes native and stock tests. Preserve all holds and survey geometry.
+> **Construction sessions** follow [AGENTS.md](../../../AGENTS.md) for work order, batching and reporting. Use this reference for the affected features. Retain all design, hold, licensing and acceptance requirements.
 
 # Breakwater Docks: continuous road and path delivery
 

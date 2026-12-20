@@ -1,19 +1,22 @@
-> **Road and civil acceleration:** [Mandatory civil tool workflow](docs/breakwater-docks/qa/CIVIL_TOOL_EXECUTION.md) governs roads, pavements, terrain joins, junctions, markings, crossings, parking and street infrastructure. Use proven GIS/native generation and diagnostics actively; Road Generator is layout-only until an exact profile adapter passes native and stock tests. Preserve all holds and survey geometry.
+# Breakwater Docks construction
 
-> **Mandatory active plugin use (user direction, 2026-12-20):** Follow [plugin execution policy](tools/PLUGIN_EXECUTION_POLICY.md) at P0 and during every applicable construction package. Reuse pinned caches, enable and smoke-test a useful subset, then apply it to real project tasks in the same session. Do not merely research or download tools. Record actual-use evidence and measured benefit; fall back to native automation if blocked. All R7.4 holds and QA gates remain binding.
+Use `breakwater-road-handoff`. Check its current head and preserve concurrent edits. This section governs work order and reporting across the R8 plan, tool policies and older handoffs. Keep R7.4 design, holds, tests, asset licensing and release restrictions intact.
 
-# Required R8 execution rules
+## Build one playable area at a time
 
-> **Current R8 authority (2026-12-20):** Start at [PROJECT_INDEX.md](PROJECT_INDEX.md) and [R8 implementation plan](docs/breakwater-docks/R8/IMPLEMENTATION_PLAN.md). Use `breakwater-road-handoff` as construction baseline, not `development`. Keep R7.4 geometry, all holds and prior tests. Material below is retained for historical requirements and commands; where branch selection, sequencing, map priority or progress conflict, R8 governs. No new runtime approval.
+1. Pick one connected stretch in the active district. Inspect its existing scene, builders and relevant ledger rows. Consult the source index for changed IDs only. Start with an edit to geometry, gameplay or integration. Reuse validated assets and tools. Cache unchanged setup checks and use native Godot automation when an add-on is blocked.
+2. Aim for 85% construction and 15% routine checks and reporting. Batch adjacent changes and run focused checks on the batch. Spend more time when safety or a regression requires it. Reserve full baseline, rider and device suites for affected integration and release gates. Keep the existing thresholds.
+3. When parallel work is available, split ownership across roads, pavements and junctions, buildings, street props, skateable structures, and integration with collision testing. Assign separate files and areas. Only the integrator edits shared scenes and terrain ownership. Use fewer workers when tasks overlap.
+4. Get a connected floor and return route working before detailing individual corners. Keep a blocked feature closed, isolate its failing case and continue adjacent work. Never bypass a hold or stack fixture colliders. A study mesh cannot replace engineered road geometry.
+5. Show the changed scene from the rider's perspective when rendering is available. Report the district, actual changes, tests and any remaining blocker in the same commit or reply. Track connected stock-ridden distance separately from preview length. Avoid new plans, policy commits, setup reports and duplicate trackers for routine construction.
 
-1. Read R8 plan, source index, tracker and branch integration before editing; recheck actual HEAD. Never blindly merge development.
-2. Use R7.1 → R7.2 → R7.3 → R7.4 overlay order. Preserve all stunt reservations, functional buildings and holds. R8 is execution only.
-3. Reuse existing assets and fixtures; one terrain collision owner. Native and stock tests are separate. Do not lower thresholds, open held features or call preview finished.
-4. Read setup locks, verify licenses, avoid paid tools, public releases and user-device installation without permission. Preserve 30% QA reserve and incremental commits; record failures and next actions.
+## Fast road inspection
 
----
+Run `godot --path . examples/breakwater_r74/road_network/RoadNetwork.tscn` in a source checkout. Drag to pan, wheel to zoom and Tab to hide unbuilt stations and junction IDs. This isolated scene uses the R7.1 macro profiles, R7.2 junctions and live road ledger. Reconcile any later road overrides before using new data. The display has no collision and confers no route approval.
 
-## Historical agent requirements (R8 supersedes conflicting instructions)
+Run `godot --headless --path . -s tests/diagnostics/road_network.gd` for mesh and station coverage. Use existing native and stock rider checks for gameplay. Follow [the index](PROJECT_INDEX.md) for specialist references as needed.
+
+## Archived launch instructions for the original lab only
 
 # Required execution order and usage reserve
 Read [EXTREME_HANDOFF.md](EXTREME_HANDOFF.md) FIRST. It supersedes older sequencing where they conflict. Protect 30% of the starting session budget for QA, commits, asset/APK uploads and handover. Commit/push incrementally. Do not redo committed QoL work except for actual defects. Inspect the current development HEAD, and verify rather than assume existing features work.
