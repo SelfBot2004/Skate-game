@@ -1,0 +1,32 @@
+--- a/examples/breakwater_r74/j08_one_owner/mounted.gd
++++ b/examples/breakwater_r74/j08_one_owner/mounted.gd
+@@ -42,7 +42,9 @@
+ 			for i in range(0,after.coords.size(),3):
+ 				var low:=minf(after.coords[i].x,minf(after.coords[i+1].x,after.coords[i+2].x))
+ 				var high:=maxf(after.coords[i].x,maxf(after.coords[i+1].x,after.coords[i+2].x))
+-				if low<SPLICE and high>SPLICE: return {}
++				if low<SPLICE and high>SPLICE:
++					print("SPLIT_REJECT straddle ",[name,low,high,i])
++					return {}
+ 			var old_faces:=PackedVector3Array()
+ 			var old_coords:=PackedVector2Array()
+ 			var new_faces:=PackedVector3Array()
+@@ -56,10 +58,14 @@
+ 						else:
+ 							new_faces.append(part.faces[i+j]); new_coords.append(part.coords[i+j])
+ 			if old_faces!=new_faces or old_coords!=new_coords:return {}
+-			# The original BVH must see the entire prior array, in original order.
+-			if old_faces != before.faces or old_coords != before.coords:
+-				return {}
+-			original_collision_parts[LIVE_ID+name]=old_faces
++			if name=="Carriageway":
++				# The original carriageway BVH must see its complete old face order.
++				# TieInCaps includes the old terminal terrain blend beyond the splice;
++				# it is deliberately not restored over the new through asphalt.
++				if old_faces != before.faces or old_coords != before.coords:
++					print("SPLIT_REJECT old slice ",[name,old_faces.size(),before.faces.size(),old_coords.size(),before.coords.size()])
++					return {}
++				original_collision_parts[LIVE_ID+name]=old_faces
+ 			n+=old_faces.size()/3
+ 		var old_breaks:=super._batch_stations(row,Vector2(span.x,SPLICE))
+ 		var cut_n:=old_breaks.find(SPLICE)

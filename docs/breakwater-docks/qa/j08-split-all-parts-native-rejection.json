@@ -1,0 +1,19 @@
+{
+  "checks": 2,
+  "errors": [
+    "full host shares no competing collision and passes native reserve checks",
+    "full host old caps plus new outside barrier"
+  ],
+  "rejected_native_spans": [
+    "N03CompactN12Approach: invalid or intersecting native cut"
+  ],
+  "splice": {},
+  "first_partition_rejection": {
+    "part": "TieInCaps",
+    "retained_face_vertices": 336,
+    "whole_original_face_vertices": 588,
+    "retained_station_coords": 336,
+    "whole_original_station_coords": 588
+  },
+  "scope": "all-part split; original s393 and macro rays not reached"
+}

@@ -13,6 +13,21 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Tool-assisted construction on the remaining gaps
 
+[E05 s31 terminal source](E05_PC18_TERMINAL_SOURCE.md): the old 1.25 m
+fade overlaps the new hard ribbon by 13.62 m². It has 308 separable
+triangles and 15 original seam pins. The next mounted trial must replace
+only that fade and preserve the previous road and barrier.
+
+[J08 native shape-partition preflight](J08_SPLIT_NATIVE_PARTITION.md):
+restoring all old shape parts rejects the mount because the old TieInCaps
+part extends over the splice. A separate carriageway-only trial remains
+unapplied; retain the original exact floor and cap requirements.
+
+[B03 full source replay](N05_B03_FULL_SOURCE_REPLAY.md): all 2,075
+old floor positions retained support, but nine exterior signatures and
+both exact witness signatures still failed. The apron was not installed
+and the interior gate did not run.
+
 The [next frontage footway batch](FRONTAGE_WALK_THIRD_NATIVE.md) adds
 **12.75 m of closed footway**: ACC-B13 (4 m), ACC-B15 (4 m) and a
 separate W6-P04 west leaf (4.75 m). All three retain 2 m clear width and
