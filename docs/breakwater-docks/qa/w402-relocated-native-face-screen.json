@@ -1,0 +1,164 @@
+{
+  "scope": "AUTHORITATIVE_EMITTED_PHYSICAL_ATLAS_ONLY_OFFLINE",
+  "unchanged_original_indices": [
+    19070,
+    19071,
+    19072,
+    19073,
+    19076,
+    19077,
+    19685,
+    19686
+  ],
+  "original_intersected_faces": [
+    {
+      "index": 19074,
+      "required_area_m2": 1.118744825536325,
+      "rounded_native_triangles": 49,
+      "projected_area_below_5e_minus_5_proxy": 0,
+      "exact_gap_m2": 0.0,
+      "exact_overcut_m2": 1.7191638086444527e-06,
+      "strict_same_face_projection": false
+    },
+    {
+      "index": 19075,
+      "required_area_m2": 0.139049959971274,
+      "rounded_native_triangles": 9,
+      "projected_area_below_5e_minus_5_proxy": 0,
+      "exact_gap_m2": 1.29724030203566e-06,
+      "exact_overcut_m2": 6.700907683198677e-07,
+      "strict_same_face_projection": false
+    },
+    {
+      "index": 19678,
+      "required_area_m2": 2.3500479223231423,
+      "rounded_native_triangles": 36,
+      "projected_area_below_5e_minus_5_proxy": 0,
+      "exact_gap_m2": 1.2743557178474755e-05,
+      "exact_overcut_m2": 1.4498306006048133e-05,
+      "strict_same_face_projection": false
+    },
+    {
+      "index": 19679,
+      "required_area_m2": 1.1159096331425644e-06,
+      "rounded_native_triangles": 1,
+      "projected_area_below_5e_minus_5_proxy": 1,
+      "exact_gap_m2": 6.313859515216791e-07,
+      "exact_overcut_m2": 2.254263183232297e-06,
+      "strict_same_face_projection": false
+    },
+    {
+      "index": 19680,
+      "required_area_m2": 0.00018070367275413446,
+      "rounded_native_triangles": 1,
+      "projected_area_below_5e_minus_5_proxy": 0,
+      "exact_gap_m2": 1.5702927250605542e-10,
+      "exact_overcut_m2": 1.3215073689068534e-05,
+      "strict_same_face_projection": false
+    },
+    {
+      "index": 19681,
+      "required_area_m2": 0.0015598404752807937,
+      "rounded_native_triangles": 4,
+      "projected_area_below_5e_minus_5_proxy": 2,
+      "exact_gap_m2": 8.083804019655633e-06,
+      "exact_overcut_m2": 6.197591996856371e-07,
+      "strict_same_face_projection": false
+    },
+    {
+      "index": 19682,
+      "required_area_m2": 7.329096812834052,
+      "rounded_native_triangles": 26,
+      "projected_area_below_5e_minus_5_proxy": 0,
+      "exact_gap_m2": 1.4240224123843181e-05,
+      "exact_overcut_m2": 1.3805842065395257e-07,
+      "strict_same_face_projection": false
+    }
+  ],
+  "crossing_count": 15,
+  "nearby_exact_f32_pins": [
+    {
+      "exact": [
+        -372.1593773105948,
+        147.1593773105948
+      ],
+      "pin": [
+        -372.15936279296875,
+        147.15936279296875
+      ]
+    },
+    {
+      "exact": [
+        -371.123585667717,
+        145.0
+      ],
+      "pin": [
+        -371.12359619140625,
+        145.0
+      ]
+    },
+    {
+      "exact": [
+        -371.0961839808937,
+        146.09618398089373
+      ],
+      "pin": [
+        -371.09619140625,
+        146.09619140625
+      ]
+    }
+  ],
+  "unrepresentable_unchanged_edges": [
+    [
+      -374.14431664676727,
+      144.20805356444635
+    ],
+    [
+      -374.1175444188505,
+      145.27882974234203
+    ],
+    [
+      -374.11052185932886,
+      145.55987096207778
+    ],
+    [
+      -374.08792418021204,
+      146.46335532097822
+    ],
+    [
+      -374.06930724878515,
+      147.20712208796914
+    ],
+    [
+      -374.06881019253996,
+      147.20710970405682
+    ],
+    [
+      -374.0686197474887,
+      147.20710495921188
+    ],
+    [
+      -374.06861125300355,
+      147.20710474757593
+    ],
+    [
+      -373.8765149821616,
+      144.20136691899464
+    ],
+    [
+      -372.1593857108132,
+      147.15937751977992
+    ],
+    [
+      -371.12941977843667,
+      144.76731884139443
+    ],
+    [
+      -371.09618408243693,
+      146.0961799243654
+    ]
+  ],
+  "required_macro_gap_after_f32_m2": 2.944355544672267e-05,
+  "unintended_macro_after_f32_m2": 5.575081351066359e-06,
+  "strict_projection": false
+}

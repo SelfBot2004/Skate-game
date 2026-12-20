@@ -1,0 +1,127 @@
+diff --git a/examples/breakwater_r74/west_walk/W402EastRelocatedMacroOriginalCapture.tscn b/examples/breakwater_r74/west_walk/W402EastRelocatedMacroOriginalCapture.tscn
+new file mode 100644
+index 0000000..3f2f037
+--- /dev/null
++++ b/examples/breakwater_r74/west_walk/W402EastRelocatedMacroOriginalCapture.tscn
+@@ -0,0 +1,14 @@
++[gd_scene load_steps=4 format=3]
++
++[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch_followup/BreakwaterRoadReserveCompanionQA.tscn" id="1"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/west_walk/w402_east_relocated_macro_capture.gd" id="2"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/west_walk/west_walk_holds.gd" id="3"]
++
++[node name="W402EastRelocatedMacroOriginalCapture" instance=ExtResource("1")]
++metadata/status = "CAPPED_WEST_PAVEMENT_PROTOTYPE_NO_JUNCTIONS_OPEN"
++
++[node name="R74Terrain" parent="." index="4"]
++script = ExtResource("2")
++
++[node name="WestFootwayHolds" type="Node3D" parent="."]
++script = ExtResource("3")
+diff --git a/examples/breakwater_r74/west_walk/w402_east_relocated_macro_capture.gd b/examples/breakwater_r74/west_walk/w402_east_relocated_macro_capture.gd
+new file mode 100644
+index 0000000..31953db
+--- /dev/null
++++ b/examples/breakwater_r74/west_walk/w402_east_relocated_macro_capture.gd
+@@ -0,0 +1,23 @@
++extends "res://examples/breakwater_r74/west_walk/west_walk_terrain.gd"
++## Read-only pre-east capture. The original emission result is passed through unchanged.
++const BOUNDS:=Rect2(-374.75,143.85,7.00,3.65)
++var captured:Array=[]
++
++func vec(p:Vector3)->Array:
++	return [p.x,p.y,p.z]
++
++func serialize(polys:Array)->Array:
++	var output:Array=[]
++	for poly:Array in polys:
++		var row:Array=[]
++		for p:Vector3 in poly:
++			row.append(vec(p))
++		output.append(row)
++	return output
++
++func cut_additional(polys:Array,cell:Rect2)->Array:
++	var result:=super.cut_additional(polys,cell)
++	if BOUNDS.intersects(cell,true):
++		captured.append({"cell":[cell.position.x,cell.position.y,cell.size.x,cell.size.y],
++			"original_base_input":serialize(polys),"original_pre_east_output":serialize(result)})
++	return result
+diff --git a/tests/w402_east_relocated_capture_original_macro.gd b/tests/w402_east_relocated_capture_original_macro.gd
+new file mode 100644
+index 0000000..b9bf64b
+--- /dev/null
++++ b/tests/w402_east_relocated_capture_original_macro.gd
+@@ -0,0 +1,72 @@
++extends SceneTree
++const ENTRY:="res://examples/breakwater_r74/west_walk/W402EastRelocatedMacroOriginalCapture.tscn"
++const BOUNDS:=Rect2(-374.75,143.85,7.00,3.65)
++var started:=Time.get_ticks_msec()
++
++func _initialize()->void:
++	run.call_deferred()
++
++func phase(label:String)->void:
++	print("W402_EAST_PRE_CUT_PHASE ",label," +",Time.get_ticks_msec()-started,"ms")
++
++func vec(p:Vector3)->Array:
++	return [p.x,p.y,p.z]
++
++func ray(p:Vector3)->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(p+Vector3.UP*1.7,p-Vector3.UP*.65,1)
++	q.hit_back_faces=false
++	var h:=root.world_3d.direct_space_state.intersect_ray(q)
++	if h.is_empty():return {}
++	return {"owner":String(h.collider.name),"parent":String(h.collider.get_parent().name),"face_index":h.face_index,
++		"shape":h.shape,"position":vec(h.position),"normal":vec(h.normal)}
++
++func run()->void:
++	phase("load")
++	var packed:PackedScene=load(ENTRY)
++	if packed==null:quit(2);return
++	var scene:Node3D=packed.instantiate()
++	phase("mount")
++	root.add_child(scene)
++	for i in 36:await physics_frame
++	phase("ready")
++	var t:=scene.get_node("R74Terrain")
++	var h:=scene.get_node("WestFootwayHolds")
++	var macro:=t.get_node("MacroFormationCollision")
++	var source:PackedVector3Array=macro.get_child(0).shape.get_faces()
++	var macro_faces:Array=[]
++	for i in range(0,source.size(),3):
++		var rect:=Rect2(Vector2(source[i].x,source[i].z),Vector2.ZERO)
++		for k in [1,2]:rect=rect.expand(Vector2(source[i+k].x,source[i+k].z))
++		if not BOUNDS.intersects(rect,true):continue
++		var tri:Array=[]
++		for k in 3:tri.append(vec(source[i+k]))
++		macro_faces.append({"native_face_index":int(i/3.),"xyz":tri})
++	var probes:Array=[]
++	var plan:Dictionary=JSON.parse_string(FileAccess.get_file_as_string(OS.get_environment("W402_EAST_GUARD_PLAN")))
++	var axis:=Vector2(plan.axis_origin[0],plan.axis_origin[1])
++	var dir:=Vector2(plan.forward[0],plan.forward[1])
++	var across:=Vector2(-dir.y,dir.x)
++	for ds:float in [-1.5,-1.25,-1.,-.75,-.5,-.25,0.,.25,.5,.75,1.,1.25,1.5]:
++		for du:float in [-3.,-2.5,-2.,-1.5,-1.,-.5,-.0625,0.,.0625,.5,1.5,2.75]:
++			var s:=15.75+ds
++			var u:=-4.5+du
++			var p:=axis+dir*s+across*u
++			var row:=ray(Vector3(p.x,1.02,p.y))
++			probes.append({"s":s,"u":u,"xz":[p.x,p.y],"actual":row})
++	var caps:Array=[]
++	for id:String in ["W402LowerFootwayStartHold","W402LowerFootwayEndHold"]:
++		var q:Dictionary=h.installed[id]
++		var pts:Array=[]
++		for p:Vector2 in q.footprint:pts.append([p.x,p.y])
++		caps.append({"id":id,"s":q.station,"xz":pts})
++	var out:=FileAccess.open(OS.get_environment("W402_PRE_EAST_CAPTURE"),FileAccess.WRITE)
++	if out==null:quit(3);return
++	var body:Dictionary={"baseline_macro_native_faces":macro_faces,"exact_cells":t.captured,
++		"physical_witnesses":probes,"original_cap_polygons":caps,
++		"original_w402_cut_quads":t.walk_rows.W402LowerFootway.cuts.size()}
++	out.store_string(JSON.stringify(body))
++	out.close()
++	print("W402_EAST_PRE_CUT ",JSON.stringify({"source_faces":macro_faces.size(),"pre_east_cells":t.captured.size(),
++		"rays":probes.size(),"missing":probes.filter(func(r):return r.actual.is_empty()).size(),
++		"outer_midpoint_original_hit":probes.filter(func(r):return r.s==15.75 and r.u==-4.5)}))
++	quit()
