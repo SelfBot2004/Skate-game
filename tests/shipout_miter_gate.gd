@@ -50,14 +50,21 @@ func vertical(p:Vector3, except:Array[RID])->Dictionary:
 		PhysicsRayQueryParameters3D.create(p+Vector3.UP*.3,p-Vector3.UP*.25,1,except))
 
 
+func phase(_tag: String) -> void:
+	pass
+
+
 func run()->void:
 	var full := OS.get_cmdline_user_args().has("--full-host")
 	var host: Node3D
 	if full:
+		phase("before_resource_load")
 		var source := load("res://examples/breakwater_r74/shipout_miter/ShipOutMiterClosedQA.tscn") as PackedScene
+		phase("after_resource_load")
 		if source==null:
 			print("missing full scene")
 			quit(1);return
+		phase("before_instantiate")
 		host=source.instantiate() as Node3D
 	else:
 		host=Node3D.new()
@@ -73,8 +80,11 @@ func run()->void:
 		var reviewed:=M.new()
 		reviewed.name="ShipOutMiter"
 		host.add_child(reviewed)
+	phase("before_enter_tree")
 	root.add_child(host)
+	phase("after_enter_tree")
 	for i in range(18): await physics_frame
+	phase("after_physics_warmup")
 	var m:=host.get_node_or_null("ShipOutMiter")
 	var terrain:=host.get_node_or_null("R74Terrain")
 	ck(m!=null and m.get("installed")==true,"miter mounted: "+str(m.get("reason") if m!=null else null))

@@ -1,0 +1,59 @@
+{
+  "credit_m": 0,
+  "footprint_m2": 0.0010725502589484237,
+  "full_2d_graded_triangles": [
+    [
+      [
+        -80.0944213867188,
+        0.210881412029266,
+        221.666519165039
+      ],
+      [
+        -80.0892715454102,
+        0.21117852689225514,
+        221.671371459961
+      ],
+      [
+        -80.15669303,
+        0.2149996843888356,
+        221.85504600000002
+      ]
+    ],
+    [
+      [
+        -80.0892715454102,
+        0.21117852689225514,
+        221.671371459961
+      ],
+      [
+        -80.0857391357422,
+        0.21142060993712086,
+        221.674682617188
+      ],
+      [
+        -80.15669303,
+        0.2149996843888356,
+        221.85504600000002
+      ]
+    ]
+  ],
+  "joint_inner_y_range_m": [
+    0.21183354761386827,
+    0.21816582116380293
+  ],
+  "max_grade_percent": 4.99999999999958,
+  "needs_actual_outer_perimeter_heights": true,
+  "original_authored_inner_y_m": 0.2109407459739997,
+  "owner_cut_areas_m2": {
+    "MacroFormationCollision": 0.001012355844906665,
+    "N04Arm3RightFeather": 6.0194414041058884e-05,
+    "N04Arm3RightFootway": 0.0
+  },
+  "proposed_inner_shift_mm": 4.0589384148359,
+  "scope": "PLAN_ONLY_LOCAL_TWO_FACETS_NOT_PERIMETER_OR_WALK_CONNECTION",
+  "triangle_grade_percent": [
+    4.211981283964965,
+    4.99999999999958
+  ],
+  "unassigned_area_m2": 0.0
+}

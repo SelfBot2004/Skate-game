@@ -1,0 +1,44 @@
+{
+  "checks": 430,
+  "errors": [],
+  "outer_swept_stops": 12,
+  "restored_inner_panels": true,
+  "retained_road_caps": 80,
+  "scope": "stock SkateRider steered by input only; test-only panels",
+  "traverses": [
+    {
+      "finish_distance_m": 0.183024361729622,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "reverse": false,
+      "ticks": 346,
+      "waypoint": 36,
+      "waypoint_count": 37
+    },
+    {
+      "finish_distance_m": 0.192414060235023,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "reverse": true,
+      "ticks": 343,
+      "waypoint": 36,
+      "waypoint_count": 37
+    }
+  ],
+  "baseline": "c95e670ddf65d1da4f12a5c9c29f1466807df258",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "process_exit": 0,
+  "log_sha256": "7ba3cefb604224d2acda92a5258c769ee49d096dee22f09fa7f457cab362bb68",
+  "phase_ms": {
+    "before_resource_load": 601,
+    "after_resource_load": 8683,
+    "before_instantiate": 8687,
+    "before_enter_tree": 8705,
+    "after_enter_tree": 76659,
+    "after_physics_warmup": 81283,
+    "seam_gate_report": 81291,
+    "before_outer_sweeps": 81292,
+    "stock_trial_reverse_false": 81296,
+    "stock_trial_reverse_true": 82152
+  }
+}

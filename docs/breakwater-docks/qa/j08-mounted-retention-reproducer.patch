@@ -1,0 +1,215 @@
+diff --git a/examples/breakwater_r74/j08_one_owner/J08OneOwnerMountedQA.tscn b/examples/breakwater_r74/j08_one_owner/J08OneOwnerMountedQA.tscn
+new file mode 100644
+index 0000000..e4923e3
+--- /dev/null
++++ b/examples/breakwater_r74/j08_one_owner/J08OneOwnerMountedQA.tscn
+@@ -0,0 +1,14 @@
++[gd_scene load_steps=4 format=3]
++
++[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n03_compact_batch/N03CompactApproachesQA.tscn" id="base"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/j08_one_owner/mounted.gd" id="terrain"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/j08_one_owner/mounted_holds.gd" id="holds"]
++
++[node name="J08OneOwnerMountedQA" instance=ExtResource("base")]
++metadata/status = "QA_ONLY_J08_SINGLE_OWNER_KEEP_BOTH_CAPS"
++
++[node name="R74Terrain" parent="." index="4"]
++script = ExtResource("terrain")
++
++[node name="RoadBatchHolds" parent="."]
++script = ExtResource("holds")
+diff --git a/examples/breakwater_r74/j08_one_owner/mounted.gd b/examples/breakwater_r74/j08_one_owner/mounted.gd
+new file mode 100644
+index 0000000..8e4098e
+--- /dev/null
++++ b/examples/breakwater_r74/j08_one_owner/mounted.gd
+@@ -0,0 +1,21 @@
++extends "res://examples/breakwater_r74/j08_one_owner/compact.gd"
++const LIVE_ID := "N03CompactN12Approach"
++const TRIAL_SPANS := "res://examples/breakwater_r74/j08_one_owner/mounted_spans.json"
++var j08_cuts: Array[Dictionary] = []
++func _batch_sources()->PackedStringArray:
++	var out:=super._batch_sources()
++	out[out.find(N03_SPANS)]=TRIAL_SPANS
++	return out
++func _batch_build(row:Dictionary,span:Vector2)->Dictionary:
++	if row.id!=LIVE_ID:
++		return super._batch_build(row,span)
++	if span!=Vector2(386.75,398.25) or row.road!="N03" or row.section!="maintenance" or not is_equal_approx(float(row.width_m),7.3):
++		return {}
++	row.left_cut_m=4.19
++	row.right_cut_m=4.19
++	var draft:=row.duplicate()
++	draft.id=CANDIDATE
++	var out:=super._batch_build(draft,span)
++	if not out.is_empty():
++		j08_cuts.assign(out.cuts)
++	return out
+diff --git a/examples/breakwater_r74/j08_one_owner/mounted_holds.gd b/examples/breakwater_r74/j08_one_owner/mounted_holds.gd
+new file mode 100644
+index 0000000..92eba4d
+--- /dev/null
++++ b/examples/breakwater_r74/j08_one_owner/mounted_holds.gd
+@@ -0,0 +1,26 @@
++extends "res://examples/breakwater_r74/road_batch/road_batch_holds.gd"
++const TARGET := "N03CompactN12Approach"
++func _cap_spec(terrain:Node,span:Dictionary,terminal:float,side:float,id:String)->Dictionary:
++	if span.id==TARGET and side>0.:
++		return super._cap_spec(terrain,span,394.25,side,id)
++	return super._cap_spec(terrain,span,terminal,side,id)
++func _install()->void:
++	if closed_ready: return
++	super._install()
++	if not closed_ready: return
++	var terrain:=get_parent().get_node("R74Terrain")
++	for span:Dictionary in terrain.road_rows:
++		if span.id!=TARGET: continue
++		var spec:=super._cap_spec(terrain,span,398.25,1.,"J08TestNewOutside")
++		if spec.is_empty():
++			closed_ready=false
++			return
++		for id:String in installed:
++			var other:Dictionary=installed[id]
++			if other.has("footprint") and not Geometry2D.intersect_polygons(spec.footprint,other.footprint).is_empty():
++				closed_ready=false
++				return
++		route="N03"
++		_network_panel(spec)
++		break
++	closed_ready=installed.has("J08TestNewOutside")
+diff --git a/examples/breakwater_r74/j08_one_owner/mounted_spans.json b/examples/breakwater_r74/j08_one_owner/mounted_spans.json
+new file mode 100644
+index 0000000..cdad268
+--- /dev/null
++++ b/examples/breakwater_r74/j08_one_owner/mounted_spans.json
+@@ -0,0 +1,5 @@
++{"spans":[
++{"id":"N03CompactP03Approach","road":"N03","start_m":289.5,"end_m":296.5,"section":"maintenance","lateral_m":1.5},
++{"id":"N03CompactN12Approach","road":"N03","start_m":386.75,"end_m":398.25,"section":"maintenance","lateral_m":2.0},
++{"id":"N03CompactShipOutApproach","road":"N03","start_m":531.0,"end_m":539.5,"section":"maintenance","lateral_m":-1.0}
++]}
+diff --git a/tests/j08_one_owner_mounted.gd b/tests/j08_one_owner_mounted.gd
+new file mode 100644
+index 0000000..5b3b8ad
+--- /dev/null
++++ b/tests/j08_one_owner_mounted.gd
+@@ -0,0 +1,119 @@
++extends SceneTree
++const BASE := "res://examples/breakwater_r74/n03_compact_batch/N03CompactApproachesQA.tscn"
++const TRIAL := "res://examples/breakwater_r74/j08_one_owner/J08OneOwnerMountedQA.tscn"
++const ROAD := "N03CompactN12Approach"
++var proof: Dictionary={}
++var errors: Array[String]=[]
++var checks := 0
++
++func _initialize()->void:
++	run.call_deferred()
++
++func check(ok:bool,note:String)->void:
++	checks+=1
++	if not ok: errors.append(note)
++
++func point(t:Node,s:float,u:float)->Vector3:
++	var p:Vector3=t.batch_center_at(ROAD,s)
++	var side:Vector2=t.batch_right_at(ROAD,s)
++	return Vector3(p.x+u*side.x,t.batch_surface_y(ROAD,s,u),p.z+u*side.y)
++
++func ray(a:Vector3,b:Vector3,omit:Array[RID]=[])->Dictionary:
++	return root.world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(a,b,1,omit))
++
++func xyz(p:Vector3)->Array:
++	return [p.x,p.y,p.z]
++
++func cap_state(holds:Node)->Dictionary:
++	var out:Dictionary={}
++	for name:String in holds.installed:
++		var spec:Dictionary=holds.installed[name]
++		var body:StaticBody3D=spec.body
++		var shape:BoxShape3D=body.get_child(0).shape
++		out[name]=[xyz(body.position),body.rotation.y,xyz(shape.size)]
++	return out
++
++func exterior(t:Node,omit:Array[RID])->Array:
++	var out:Array=[]
++	for s:float in [386.5,387.,390.,393.,394.,394.20,394.5,395.,396.,397.,398.,399.,400.,402.]:
++		var offsets:Array=[-6.3,-5.1,5.1,6.3]
++		if s<394.25:
++			offsets.append_array([-4.1,-3.55,-2.,0.,2.,3.55,4.1])
++		for u:float in offsets:
++			var p:=point(t,s,u)
++			var hit:=ray(Vector3(p.x,10.,p.z),Vector3(p.x,-5.,p.z),omit)
++			out.append([s,u] if hit.is_empty() else [s,u,str(hit.collider.get_path()),xyz(hit.position),xyz(hit.normal)])
++	return out
++
++func omit_caps(holds:Node)->Array[RID]:
++	var ids:Array[RID]=[]
++	for spec:Dictionary in holds.installed.values(): ids.append(spec.body.get_rid())
++	return ids
++
++func finish()->void:
++	proof["checks"]=checks
++	proof["errors"]=errors
++	print("J08_MOUNTED ",JSON.stringify(proof))
++	quit(int(not errors.is_empty()))
++
++func run()->void:
++	var candidate:Node3D=load(TRIAL).instantiate()
++	root.add_child(candidate)
++	for i in 12: await physics_frame
++	var t:=candidate.get_node("R74Terrain")
++	var holds:=candidate.get_node("RoadBatchHolds")
++	proof["rejected_native_spans"]=t.batch_rejected
++	check(t.batch_rejected.is_empty() and t.j08_cuts.size()>0,"full host shares no competing collision and passes native reserve checks")
++	check(holds.closed_ready and holds.installed.has("J08TestNewOutside"),"full host old caps plus new outside barrier")
++	if not errors.is_empty():
++		finish()
++		return
++	var same_caps:=cap_state(holds)
++	same_caps.erase("J08TestNewOutside")
++	var omit:=omit_caps(holds)
++	var side_after:=exterior(t,omit)
++	var max_error:=0.
++	for j in range(16):
++		var s:=394.25+.125+j*.25
++		for i in 19:
++			var u:=lerpf(-3.55,3.55,float(i)/18.)
++			var p:=point(t,s,u)
++			var hit:=ray(p+Vector3.UP,p-Vector3.UP,omit)
++			var e:=INF if hit.is_empty() else absf(hit.position.y-p.y)
++			check(not hit.is_empty() and str(hit.collider.name).begins_with(ROAD) and e<.006,"native floor "+str([s,u,hit.get("collider"),e]))
++			if is_finite(e): max_error=maxf(max_error,e)
++	proof["max_error_mm"]=max_error*1000.
++	proof["station_travel_m"]=[394.25,398.25]
++	proof["native_cut_vertices_xz"]=[]
++	for quad:Dictionary in t.j08_cuts:
++		var poly:Array=[]
++		for v:Vector3 in quad.verts: poly.append([v.x,v.z])
++		proof.native_cut_vertices_xz.append(poly)
++	proof["cap_hits"]=0
++	for name:String in [ROAD+"EndHold","J08TestNewOutside"]:
++		var guard:Dictionary=holds.installed[name]
++		for sign_:float in [-1.,1.]:
++			for i in 21:
++				var u:=lerpf(-4.17,4.17,float(i)/20.)
++				var c:=Vector3(guard.xz.x+guard.axis.x*u,float(guard.bottom)+.45,guard.xz.y+guard.axis.y*u)
++				var d:=Vector3(guard.axis.y,0.,-guard.axis.x)*.5*sign_
++				var hit:=ray(c-d,c+d)
++				var ok:bool=not hit.is_empty() and hit.collider==guard.body
++				check(ok,"physical barrier "+name)
++				proof.cap_hits+=int(ok)
++	candidate.free()
++	for i in 4: await physics_frame
++	var old:Node3D=load(BASE).instantiate()
++	root.add_child(old)
++	for i in 12: await physics_frame
++	var original_holds:=old.get_node("RoadBatchHolds")
++	var old_caps := cap_state(original_holds)
++	proof["retained_cap_count"]=old_caps.size()
++	for name:String in old_caps:
++		check(same_caps.has(name) and same_caps[name]==old_caps[name],"exact original cap "+name)
++	check(same_caps.size()==old_caps.size(),"no other old barrier changes")
++	var before:=exterior(old.get_node("R74Terrain"),omit_caps(original_holds))
++	proof["protected_floor_samples"]=before.size()
++	for i in before.size():
++		check(before[i]==side_after[i],"retained outside or upstream floor "+str([before[i],side_after[i]]))
++	finish()

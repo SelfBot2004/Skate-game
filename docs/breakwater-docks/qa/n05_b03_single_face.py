@@ -68,10 +68,13 @@ def run(plan, source):
         g.AddPoint_2D(x,z)
         return g
     audit = [{"xz": list(p), "in_cutter": cutter.Contains(point(*p)),
-              "old_faces":0, "retained_faces":0} for p in witnesses]
+              "distance_to_cutter_m": cutter.Distance(point(*p)), "old_faces":0, "retained_faces":0} for p in witnesses]
     changes = []
     retained = 0
     max_error = 0.
+    max_symmetric_difference = 0.
+    maximum_cut_leak = 0.
+    checked_controls = set()
     for row in source["selected_faces"]:
         vs = row["vertices"]
         xy = [(x,z) for x,_,z in vs]
@@ -101,19 +104,45 @@ def run(plan, source):
                 if winding(*coords)*winding(*xy)<0:
                     coords.reverse()
                 triangles.append([lift(vs,*p) for p in coords])
-            error=abs(sum(poly([(x,z) for x,_,z in t]).GetArea() for t in triangles)-keep.GetArea())
+            tri_polys = ogr.Geometry(ogr.wkbMultiPolygon)
+            for triangle in triangles:
+                tri_polys.AddGeometry(poly([(x, z) for x, _, z in triangle]))
+            union = tri_polys.UnionCascaded()
+            error=abs(sum(tri_polys.GetGeometryRef(i).GetArea()
+                          for i in range(tri_polys.GetGeometryCount()))-keep.GetArea())
+            sym=union.SymDifference(keep).GetArea()
+            leak=union.Intersection(cutter).GetArea()
+            max_symmetric_difference=max(max_symmetric_difference, sym)
+            maximum_cut_leak=max(maximum_cut_leak, leak)
+            for i,(px,pz) in enumerate(plan.get("controls", [])):
+                q=point(px,pz)
+                if not face.Contains(q) or cutter.Distance(q)<1e-6:
+                    continue
+                if not union.Intersects(q):
+                    raise ValueError(f"outside native witness lost in offline geometry: {px}, {pz}")
+                checked_controls.add(i)
+            if sym>1e-8 or leak>1e-8:
+                raise ValueError(f"non-conforming geometry: symmetric difference {sym}, cutter leak {leak}")
             max_error=max(error,max_error)
             if error>1e-8:
                 raise ValueError(f"non-conforming area {error}")
         changes.append({"face_index":row["face_index"],"new_faces":triangles})
     if not changes or not all(a["old_faces"]>=1 for a in audit):
         raise ValueError("missing source faces for exact witnesses")
-    if audit[0]["in_cutter"] or audit[0]["retained_faces"]<1 or not audit[1]["in_cutter"] or audit[1]["retained_faces"]!=0:
-        raise ValueError(f"unexpected witness ownership: {audit}")
+    if audit[0]["in_cutter"] or audit[0]["retained_faces"]<1:
+        raise ValueError(f"exterior source not retained: {audit}")
+    if "interior_witness" not in source:
+        if not audit[1]["in_cutter"] or audit[1]["retained_faces"]:
+            raise ValueError(f"synthetic interior point not vacated: {audit}")
+    elif audit[1]["in_cutter"] or not 0 < audit[1]["distance_to_cutter_m"] < 2e-6 or not audit[1]["retained_faces"]:
+        raise ValueError(f"unexpected full-host residual relation to original cutter: {audit}")
     return {"scope":"offline_single_original_tile_no_native_mount","shape":source["shape"],
             "selected_faces":len(source["selected_faces"]), "tile_faces":source["tile_faces"],
             "unchanged_selected_faces":retained,"area_error_m2":max_error,
-            "changes":changes,"witnesses":audit}
+            "changes":changes,"witnesses":audit,
+            "max_symmetric_difference_m2": max_symmetric_difference,
+            "max_cut_leak_m2": maximum_cut_leak,
+            "exterior_protected_controls_on_changed_faces": len(checked_controls)}
 
 if __name__ == "__main__":
     with open(sys.argv[1]) as p, open(sys.argv[2]) as s:

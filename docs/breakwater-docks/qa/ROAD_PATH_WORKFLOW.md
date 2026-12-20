@@ -116,6 +116,10 @@ different option: a 0.028 mm correction to each of two feather anchors
 brings all 21 anchor-pair grades within 5.0%. This does not prove the
 full 2D surface grade or seam; replace the feather once with its perimeter
 outside the corrected points and rerun the native controls.
+A [two-facet surface screen](N04_VA_Y04_S81_FEATHER_SURFACE.md) now finds
+a 2D grade of 5.0% on the pair with its inner point raised 4.059 mm.
+It consumes only macro and feather area, not the walk. The adjoining
+old perimeter still needs new native height pins before installation.
 
 For [N05 / B03](N05_B03_APRON_NATIVE_TRIAL.md), the lower trial apron
 preserved every one of 1,796 protected floor probes in the actual held
@@ -144,6 +148,11 @@ The [offline single-face reducer](N05_B03_SINGLE_FACE_REDUCER.md) unifies
 the cutter and keeps each output vertex on its source plane. It is not a
 replacement collision tile; the mounted no-apron regression still has to
 pass all original protected and interior controls.
+The reduced extractor now matches both original native witnesses, and
+offline clipping preserves all 579 exterior points on changed faces.
+The leftover point is 0.832 µm outside the exact cutter, so it is
+correctly retained. Resolve the cutter-to-apron boundary before the
+next full-host collision test.
 
 The [J08 west portal kernel check](J08-WEST-PORTAL-TOPOLOGY.md)
 measured the existing N03 cap and native terminal in 94 checks,
@@ -164,7 +173,11 @@ A [reduced Godot test](../../../examples/breakwater_r74/j08_one_owner/README.md)
 now proves the proposed 4 m road extension in the native road generator.
 All 82 checks passed, including 55 asphalt hits and 21 hits on the original
 barrier. This did not include the surrounding map, so the overlap and
-original terrain still need a full-host test. No metres credited.
+original terrain were then checked in the [full-host trial](J08_MOUNTED_RETENTION_REJECTION.md).
+All 304 new-road probes had support, the shared feather cleared its OGR
+checks and all 90 existing barriers matched exactly. But 34 of 98 old
+floor probes changed slightly. Keep the original approach and preserve its
+native triangles in the next candidate. No metres credited.
 
 The [Ship Out corner fixture](../../../examples/breakwater_r74/shipout_miter/README.md)
 fits a 4.021 m infill between W3-06 and W3-07 without overlapping either
@@ -173,16 +186,29 @@ old deck. The [full opt-in map test](shipout-miter-full-host.json) passed
 footway panels. The [guarded traversal test](SHIPOUT_GUARDED_TRAVERSE.md) passed all 432
 checks, including 12 sweeps against the outside barriers. A guided capsule
 crossed the deck in both directions; the two inside panels were restored.
-The [stock-rider trial](SHIPOUT_STOCK_TRAVERSE.md) timed out before
-producing a result; the uninstalled harness is saved for an isolated rerun. No route
-approval or extra footway credit.
+The [stock-rider trial](SHIPOUT_STOCK_TRAVERSE.md) also passed: 430
+checks, zero floor losses and zero off-deck ticks across two input-only
+runs. The outside barriers stopped both tests and the two inside panels
+were restored afterward. This verifies the closed test fixture, not a
+public opening or extra footway credit.
 
 The [west E05 crossing partition](E05_PC18_SHARED_GRADE_PRECONDITION.md)
 finds 27.914 m² of surveyed K3-18 path inside the proposed asphalt at
 PC18. Grade it as one crossing surface with dropped kerbs. The existing
 barrier remains and no road length is credited.
+The [grade screen](E05_PC18_AUTHORED_GRADE.md) shows both kerb openings
+extend about a metre beyond the reserved pad. The longer recovery taper
+needs a new clearance screen and a native test as part of the shared
+crossing, not a separate patch.
 
 ## Latest installed footway evidence
+
+The [ACC-B14 footway](ACC_B14_MIDDLE_LEAF_SCREEN.md) adds **25.50 m** at
+2 m clear width. All 2,300 mounted checks passed, including 1,632 deck
+and kerb probes, 56 two-way panel hits, 120 unchanged road probes and
+284 approach and exterior probes. All 80 original road barriers and
+the existing W6-B14 footway remain intact. The building and crossing
+holds stay in place; no road or crossing credit.
 
 The [W6-B04 middle footway](W6_B04_MIDDLE_LEAF_SCREEN.md) adds **6.25 m**
 at 2 m clear width. All 2,252 mounted checks passed, including 1,470

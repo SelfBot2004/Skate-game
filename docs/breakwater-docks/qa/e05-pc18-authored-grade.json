@@ -1,0 +1,79 @@
+{
+  "authoritative_crossing_hold_s_m": [
+    38.983,
+    42.983
+  ],
+  "crown_shoulder_crossfall_percent": 2.0,
+  "kernel_sample_step_m": 0.005,
+  "s31_full_kerb_y": 0.6012000000000001,
+  "s31_native_generator_crown_y": 0.5488000000000001,
+  "s31_native_generator_edge_y": 0.48120000000000007,
+  "sides": {
+    "-3.5": {
+      "connector_average_rise_pct": 1.2289370305852647,
+      "connector_chord_m": 6.7674338009322295,
+      "flush_edge_mid_height_m": 0.444832,
+      "flush_edge_mid_xz_m": [
+        -64.5605,
+        87.5
+      ],
+      "max_kerb_long_grade_pct": 4.319996,
+      "opening_s_m": [
+        41.04,
+        44.005
+      ],
+      "outside_existing_hard_end_margin_m": 5.54,
+      "path_tie_station_m": 89.069370605385,
+      "path_tie_xz_m": [
+        -60.0,
+        82.5
+      ],
+      "path_tie_y_m": 0.528,
+      "survey_path_projection": [
+        0.48011028910645503,
+        81.069370605385,
+        0.5226040559080776
+      ],
+      "taper_limits_s_m": [
+        36.54,
+        48.505
+      ]
+    },
+    "3.5": {
+      "connector_average_rise_pct": 0.6749924678853145,
+      "connector_chord_m": 8.018743955123295,
+      "flush_edge_mid_height_m": 0.454128,
+      "flush_edge_mid_xz_m": [
+        -67.62113688222033,
+        94.50015555167874
+      ],
+      "max_kerb_long_grade_pct": 4.319996,
+      "opening_s_m": [
+        37.995,
+        40.925
+      ],
+      "outside_existing_hard_end_margin_m": 2.495,
+      "path_tie_station_m": 65.49216456781775,
+      "path_tie_xz_m": [
+        -72.97224694957744,
+        100.47224694957745
+      ],
+      "path_tie_y_m": 0.5082539177160912,
+      "survey_path_projection": [
+        0.49696555488587074,
+        73.49216456781775,
+        0.5122382468517266
+      ],
+      "taper_limits_s_m": [
+        33.495,
+        45.425
+      ]
+    }
+  },
+  "stage": "AUTHORED_GRADE_SCREEN_NO_NATIVE_OR_CREDIT",
+  "survey_path_at_nominal_crossing": [
+    0.0005144957554299831,
+    77.27611044417768,
+    0.5172761104441777
+  ]
+}

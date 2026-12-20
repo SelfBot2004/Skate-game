@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/w6_b14_pavement/W6B14PavementQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/acc_b14_walk/acc_b14_walk.gd" id="walk"]
+
+[node name="AccB14WalkQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_AccB14_CAPPED_INTERIOR"
+
+[node name="AccB14Walk" type="Node3D" parent="."]
+script = ExtResource("walk")
