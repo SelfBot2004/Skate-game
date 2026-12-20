@@ -1,0 +1,12 @@
+{
+  "scope": "PROPOSED_PACKED_TWO_SURFACE_SEAM_ONLY_NO_MACRO_OR_ROUTE_OPENING",
+  "apron_faces": 22120,
+  "sidewalk_faces": 349,
+  "shared_edge_segments": 70,
+  "shared_xz_length_m": 4.0816650390625,
+  "packed_shared_z_m": 85.54000091552734,
+  "positive_projected_overlap_m2": 0.0,
+  "apron_max_grade_pct": 5.023725053399146,
+  "sidewalk_max_grade_pct": 4.422442599714775,
+  "sidewalk_min_triangle_m2": 0.0001476284087402746
+}

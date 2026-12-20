@@ -1,0 +1,70 @@
+{
+  "scope": "PACKED_XZ_TAPER_AND_FROZEN_HEIGHT_SENSITIVITY_NOT_NATIVE_WELD",
+  "tapers": [
+    {
+      "contraction_m": 0.025,
+      "mode": "Y_FROZEN_SENSITIVITY_ONLY",
+      "faces": 1616,
+      "max_grade_ratio": 0.051556142352454315,
+      "pavement_overlap_m2": 0.0,
+      "old_shoulders_uncovered_m2": 0.0,
+      "old_caps_overlap_m2": 0.0,
+      "unchanged_19070_to_19073_overlap_m2": 0.0,
+      "strict_intersections": 16,
+      "shadow_outer_contacts": 2,
+      "nonlocal_pins_over_125mm": 10
+    },
+    {
+      "contraction_m": 0.05,
+      "mode": "Y_FROZEN_SENSITIVITY_ONLY",
+      "faces": 1616,
+      "max_grade_ratio": 0.05196615833866699,
+      "pavement_overlap_m2": 0.0,
+      "old_shoulders_uncovered_m2": 0.0,
+      "old_caps_overlap_m2": 0.0,
+      "unchanged_19070_to_19073_overlap_m2": 0.0,
+      "strict_intersections": 16,
+      "shadow_outer_contacts": 2,
+      "nonlocal_pins_over_125mm": 11
+    },
+    {
+      "contraction_m": 0.075,
+      "mode": "Y_FROZEN_SENSITIVITY_ONLY",
+      "faces": 1616,
+      "max_grade_ratio": 0.05243445194125398,
+      "pavement_overlap_m2": 0.0,
+      "old_shoulders_uncovered_m2": 0.0,
+      "old_caps_overlap_m2": 0.0,
+      "unchanged_19070_to_19073_overlap_m2": 0.0,
+      "strict_intersections": 16,
+      "shadow_outer_contacts": 2,
+      "nonlocal_pins_over_125mm": 11
+    },
+    {
+      "contraction_m": 0.1,
+      "mode": "Y_FROZEN_SENSITIVITY_ONLY",
+      "faces": 1616,
+      "max_grade_ratio": 0.05288492532559865,
+      "pavement_overlap_m2": 0.0,
+      "old_shoulders_uncovered_m2": 0.0,
+      "old_caps_overlap_m2": 0.0,
+      "unchanged_19070_to_19073_overlap_m2": 0.0,
+      "strict_intersections": 16,
+      "shadow_outer_contacts": 2,
+      "nonlocal_pins_over_125mm": 11
+    },
+    {
+      "contraction_m": 0.125,
+      "mode": "Y_FROZEN_SENSITIVITY_ONLY",
+      "faces": 1616,
+      "max_grade_ratio": 0.0533432059892593,
+      "pavement_overlap_m2": 0.0,
+      "old_shoulders_uncovered_m2": 0.0,
+      "old_caps_overlap_m2": 0.0,
+      "unchanged_19070_to_19073_overlap_m2": 0.0,
+      "strict_intersections": 16,
+      "shadow_outer_contacts": 2,
+      "nonlocal_pins_over_125mm": 11
+    }
+  ]
+}

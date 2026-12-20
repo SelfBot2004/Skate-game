@@ -1,0 +1,40 @@
+{
+  "original_native_observers": 156,
+  "closest_original_native_observer": [
+    0.008620884981852575,
+    15.75,
+    -5.0,
+    19682
+  ],
+  "original_native_observers_in_sleeve": 0,
+  "scope": "LITERAL_SHADOW_SLEEVE_OPTIONAL_OFFLINE_NO_PHYSICAL_CHANGE",
+  "endpoints_xyz": [
+    [
+      -370.0,
+      0.9739999771118164,
+      145.0
+    ],
+    [
+      -374.02264404296875,
+      0.978827178478241,
+      149.0226287841797
+    ],
+    [
+      -374.02392578125,
+      0.9788287281990051,
+      149.02392578125
+    ]
+  ],
+  "sliver_area_m2": 3.0700117349624634e-05,
+  "overlap_old_deck_and_shoulder_m2": 0.0,
+  "overlap_original_caps_m2": 0.0,
+  "overlap_any_emitted_original_face_m2": 0.0,
+  "inside_candidate_mouth_m2": 6.56475998539463e-06,
+  "outside_candidate_mouth_m2": 2.413535750633855e-05,
+  "original_cutoff_cross2": 3.7699917326018215e-09,
+  "standalone_native_cutoff_acceptable": false,
+  "retriangulated_pair_native_input_triangles": 61,
+  "retessellation_gap_m2": 6.88022568362534e-08,
+  "retessellation_overlap_m2": 1.3726107068366255e-05,
+  "retessellation_both_boundaries_exact": false
+}

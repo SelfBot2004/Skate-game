@@ -1,0 +1,96 @@
+{
+  "engine_caveat": "Pinned Godot floor snap uses MAX(floor_snap_length, safe_margin). Any no-fallback claim comes from collider-matched reported slide contacts, not zero setting alone.",
+  "native": {
+    "arms": [
+      {
+        "arm": "stock",
+        "flags": [
+          43
+        ],
+        "floor_ticks_without_reported_direct_hit": 0,
+        "progress_m": 3.51719045639038,
+        "sole_support": 52,
+        "stable": true,
+        "stock_reported_direct_floor_ticks": 51
+      },
+      {
+        "arm": "normal_load_default_snap",
+        "flags": [],
+        "floor_ticks_without_reported_direct_hit": 0,
+        "progress_m": 3.51799011230469,
+        "sole_support": 52,
+        "stable": true,
+        "stock_reported_direct_floor_ticks": 52
+      },
+      {
+        "arm": "normal_load_min_snap_margin",
+        "flags": [],
+        "floor_ticks_without_reported_direct_hit": 0,
+        "progress_m": 3.51799011230469,
+        "sole_support": 52,
+        "stable": true,
+        "stock_reported_direct_floor_ticks": 52
+      },
+      {
+        "arm": "normal_load_shallow_witness",
+        "flags": [],
+        "floor_ticks_without_reported_direct_hit": 0,
+        "progress_m": 3.51799011230469,
+        "sole_support": 52,
+        "stable": true,
+        "stock_reported_direct_floor_ticks": 52
+      }
+    ],
+    "native_triangles": 1188,
+    "scope": "actual source asphalt only, no guard or mounted route; 52 pre-terminal steps"
+  },
+  "release_stock_hash": "eb7d7b4f88bc9725175b117946356e9a84845f36a552ff12caa02c459fbd0f85",
+  "scope": "Actual Central source asphalt only. No route, cap or full host mount.",
+  "shallow": {
+    "changed_cases": [],
+    "exact_match_with_stock": true,
+    "hash": "eb7d7b4f88bc9725175b117946356e9a84845f36a552ff12caa02c459fbd0f85"
+  },
+  "unbounded": {
+    "changed_cases": [
+      {
+        "differences": {
+          "longest_air_ticks": [
+            48,
+            47
+          ],
+          "max_excess_gap_m": [
+            0.767343729734421,
+            0.766889095306396
+          ],
+          "release_x": [
+            18.0360050201416,
+            17.884729385376
+          ]
+        },
+        "direction": -1.0,
+        "profile": "convex_grid"
+      },
+      {
+        "differences": {
+          "longest_air_ticks": [
+            48,
+            47
+          ],
+          "max_excess_gap_m": [
+            0.767363995313644,
+            0.767004907131195
+          ],
+          "release_x": [
+            17.9640865325928,
+            18.1153411865234
+          ]
+        },
+        "direction": 1.0,
+        "profile": "convex_grid"
+      }
+    ],
+    "exact_match_with_stock": false,
+    "hash": "eccd86b51034ebf86c17d3a293f5f382c3f0193793fd551a4e2b1e99932a4b0c"
+  }
+}
