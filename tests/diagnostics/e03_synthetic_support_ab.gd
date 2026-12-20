@@ -25,6 +25,10 @@ func height(x: float,z: float) -> float:
 		return x*.012-absf(z)*.022
 	if mode == "grade_only_grid":
 		return x*.012
+	if mode == "crossfall_left_grid":
+		return x*.012-z*.022
+	if mode == "crossfall_right_grid":
+		return x*.012+z*.022
 	if mode == "crown_only_grid":
 		return -absf(z)*.022
 	return 0.
@@ -103,6 +107,8 @@ func run() -> void:
 	var profiles := ["flat_two","flat_grid","graded_grid"]
 	if OS.get_environment("E03_SPLIT_GRADE_CROWN") == "1":
 		profiles = ["flat_grid","grade_only_grid","crown_only_grid","graded_grid"]
+	if OS.get_environment("E03_SPLIT_GRADE_CROWN") == "ridge":
+		profiles = ["crossfall_left_grid","crossfall_right_grid","graded_grid"]
 	for m in profiles:
 		mode=m
 		var triangles := make_support()

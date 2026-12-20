@@ -69,3 +69,21 @@ E03_CONTACT_QA=0 E03_TRACE_ORDER=0 godot --headless --disable-render-loop --fixe
 ```
 
 See the [split-grade native evidence](e03-grade-crown-native.json) and the [takeoff/crest native evidence](e03-stock-release-controls-native.json). The base three-profile command remains unchanged when the split flag is unset. No rider setting, thresholds, road geometry, cap, road mileage, build or Android results changed.
+
+## Centre ridge versus uniform crossfall
+
+At 60 Hz, two matched test surfaces kept 1.2% uphill grade and 2.2% transverse slope, but extended one side's plane across the full width instead of joining mirror slopes at the centre. Each used the original 576 triangles, XZ coordinates, stock rider, prior inputs and same pavement owner. The single-slope sections were mirror controls, not flat roads.
+
+| Geometry | Floor-loss ticks | Sampled ticks |
+| --- | ---: | ---: |
+| Grade + uniform left crossfall | 0 | 1,575 |
+| Grade + uniform right crossfall | 0 | 1,575 |
+| Grade + sharp centre crown | 48 | 1,575 |
+
+All 135 preflight support rays and all in-motion owner checks passed. There were no wall-contact ticks. The 48 crowned flags matched the previous run in tick and pose; both clean runs agreed exactly. The six stock takeoff and crest results remained unchanged. The centre change of slope, rather than simply travelling uphill on an oblique plane or crossing the middle row of triangles, was necessary to reproduce these failures on this test grid. This does not establish one universal cause for the real road or justify removing its crown. Before choosing a remedy, compare height-continuous ridge controls with alternate triangulation and inspect the capsule's actual contact normals across the change of slope.
+
+```sh
+E03_CONTACT_QA=0 E03_TRACE_ORDER=0 E03_SPLIT_GRADE_CROWN=ridge godot --headless --disable-render-loop --fixed-fps 60 --path . --script res://tests/diagnostics/e03_synthetic_support_ab.gd
+```
+
+[Native trial report](e03-centre-ridge-native.json). Test-only: no production controller, roads, closures, ledgers or Android build changed.

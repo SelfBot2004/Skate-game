@@ -1,0 +1,836 @@
+{
+  "engine": "4.8-stable (official)",
+  "engine_build": "4.8.stable.official.6b1d9928d",
+  "evidence_line_sha256": "df947ace6db611bcb688ce8e0396a2e49b53ff377587b5be1f68cd9f762e46fe",
+  "fixed_hz": 60,
+  "identical_clean_runs": 2,
+  "issues": [],
+  "results": {
+    "crossfall_left_grid": {
+      "preflight_rays": 45,
+      "trials": [
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 167
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 167
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 167
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 87
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 87
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 87
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 180
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 180
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 180
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 91
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 91
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 91
+        }
+      ],
+      "triangles": 576
+    },
+    "crossfall_right_grid": {
+      "preflight_rays": 45,
+      "trials": [
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 167
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 167
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 167
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 87
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 87
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 87
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 180
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 180
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 180
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 91
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 91
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 91
+        }
+      ],
+      "triangles": 576
+    },
+    "graded_grid": {
+      "preflight_rays": 45,
+      "trials": [
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 167
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 167
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 167
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 87
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 87
+        },
+        {
+          "dir": -1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 87
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 180
+        },
+        {
+          "dir": 1.0,
+          "drops": [
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                7.03593158721924,
+                0.385403901338577,
+                -8.7394009824493e-06
+              ],
+              "tick": 0
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                7.57036399841309,
+                0.391814053058624,
+                -9.95892551145516e-05
+              ],
+              "tick": 15
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                8.05661582946777,
+                0.397659808397293,
+                -0.000141069263918325
+              ],
+              "tick": 29
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                8.12512302398682,
+                0.39847806096077,
+                -0.000137746232212521
+              ],
+              "tick": 31
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                8.29558086395264,
+                0.400519102811813,
+                -0.000112806708784774
+              ],
+              "tick": 36
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                8.53188800811768,
+                0.4033542573452,
+                -0.000121278157166671
+              ],
+              "tick": 43
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                8.79848575592041,
+                0.406556129455566,
+                -0.000122603378258646
+              ],
+              "tick": 51
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                9.19120788574219,
+                0.411274701356888,
+                -0.00014204355829861
+              ],
+              "tick": 63
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                9.48005485534668,
+                0.414741665124893,
+                -0.000147733866469935
+              ],
+              "tick": 72
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                9.57529830932617,
+                0.415882915258408,
+                -0.000146288541145623
+              ],
+              "tick": 75
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                9.63858795166016,
+                0.416632175445557,
+                -0.000153988759848289
+              ],
+              "tick": 77
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                9.98276233673096,
+                0.420779198408127,
+                -0.0001594510540599
+              ],
+              "tick": 88
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.0445718765259,
+                0.421502441167831,
+                -0.000169728533364832
+              ],
+              "tick": 90
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.198314666748,
+                0.423359751701355,
+                -0.000143365876283497
+              ],
+              "tick": 95
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.2594556808472,
+                0.424092054367065,
+                -0.000140596923301928
+              ],
+              "tick": 97
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.3812208175659,
+                0.425552546977997,
+                -0.000172814456163906
+              ],
+              "tick": 101
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.5622711181641,
+                0.427728235721588,
+                -0.000150690728332847
+              ],
+              "tick": 107
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.6221981048584,
+                0.42843559384346,
+                -0.000162541633471847
+              ],
+              "tick": 109
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.7712087631226,
+                0.430235683917999,
+                -0.000152675274875946
+              ],
+              "tick": 114
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.9188785552979,
+                0.432011663913727,
+                -0.000172737811226398
+              ],
+              "tick": 119
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.9775905609131,
+                0.432707846164703,
+                -0.000146263031638227
+              ],
+              "tick": 121
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.0944786071777,
+                0.43411386013031,
+                -0.000146856473293155
+              ],
+              "tick": 125
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.1526460647583,
+                0.434807538986206,
+                -0.000132879533339292
+              ],
+              "tick": 127
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.2684631347656,
+                0.436190575361252,
+                -0.000113275498733856
+              ],
+              "tick": 131
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.383472442627,
+                0.437570303678513,
+                -0.000115475486381911
+              ],
+              "tick": 135
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.497673034668,
+                0.438939869403839,
+                -9.27380970097147e-05
+              ],
+              "tick": 139
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.6673927307129,
+                0.440979987382889,
+                -0.000113209054688923
+              ],
+              "tick": 145
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.8628149032593,
+                0.44332492351532,
+                -0.000115927046863362
+              ],
+              "tick": 152
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.9732685089111,
+                0.444647520780563,
+                -9.62487756623887e-05
+              ],
+              "tick": 156
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                12.164457321167,
+                0.446945011615753,
+                -0.00011532413191162
+              ],
+              "tick": 163
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                12.299355506897,
+                0.448559939861298,
+                -9.15397104108706e-05
+              ],
+              "tick": 168
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                12.5122728347778,
+                0.45111870765686,
+                -0.000113055662950501
+              ],
+              "tick": 176
+            }
+          ],
+          "initial_speed_m_s": 2.17,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 180
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 2.17,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 180
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": -1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 91
+        },
+        {
+          "dir": 1.0,
+          "drops": [
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                7.06892919540405,
+                0.385799884796143,
+                -1.67209691426251e-05
+              ],
+              "tick": 0
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                7.68830108642578,
+                0.393229752779007,
+                -0.000120691358461045
+              ],
+              "tick": 9
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                7.96207189559937,
+                0.396512448787689,
+                -0.000102813392004464
+              ],
+              "tick": 13
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                8.3710765838623,
+                0.40142497420311,
+                -0.000118053525511641
+              ],
+              "tick": 19
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                8.84566688537598,
+                0.407119274139404,
+                -0.000114761009172071
+              ],
+              "tick": 26
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.0526180267334,
+                0.421608954668045,
+                -0.000136118978844024
+              ],
+              "tick": 44
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.2518854141235,
+                0.424002438783646,
+                -0.000144490346428938
+              ],
+              "tick": 47
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.3845062255859,
+                0.425583988428116,
+                -0.000126680999528617
+              ],
+              "tick": 49
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                10.7152185440063,
+                0.42955407500267,
+                -0.000113891721412074
+              ],
+              "tick": 54
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.0445423126221,
+                0.433515161275864,
+                -0.000149316299939528
+              ],
+              "tick": 59
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.2415170669556,
+                0.435869991779327,
+                -0.000133218942210078
+              ],
+              "tick": 62
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.4380769729614,
+                0.438227534294128,
+                -0.000109245302155614
+              ],
+              "tick": 65
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                11.6994533538818,
+                0.441361218690872,
+                -0.000103293088614009
+              ],
+              "tick": 69
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                12.2195129394531,
+                0.44760525226593,
+                -0.000120830445666797
+              ],
+              "tick": 77
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                12.4135866165161,
+                0.449932783842087,
+                -0.000117737210530322
+              ],
+              "tick": 80
+            },
+            {
+              "exact_owner": true,
+              "from_floor": true,
+              "pose": [
+                12.8003444671631,
+                0.454576402902603,
+                -0.000117131523438729
+              ],
+              "tick": 86
+            }
+          ],
+          "initial_speed_m_s": 4.15,
+          "offset": 0.0,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 91
+        },
+        {
+          "dir": 1.0,
+          "drops": [],
+          "initial_speed_m_s": 4.15,
+          "offset": 1.505,
+          "owner_failures": 0,
+          "side_ticks": 0,
+          "ticks": 91
+        }
+      ],
+      "triangles": 576
+    }
+  },
+  "scope": "Synthetic fixed-60 stock only; no road, closure, controller or Android changes.",
+  "unchanged_real_release_controls": 6
+}
