@@ -3,9 +3,10 @@ import json,sys
 from pathlib import Path
 from j08_macro_source_cut import area,f32,ogr,poly
 from j08_canonical_shoulder import run as right_run
+from j08_plane_compact import run as macro_run
 from n05_b03_single_face import lift
 
-def run(q, compact=None, road_mesh=None):
+def run(q, compact=None, road_mesh=None, upstream=None, corner_json=None):
  read=lambda n:json.loads((q/f"j08-native-{n}.json").read_text())
  projected=read("soft-packed-row")
  assert all(projected[f]==0 for f in ("f32_soft_missing_m2","f32_soft_excess_m2","f32_soft_intersection_released_macro_m2",
@@ -73,6 +74,34 @@ def run(q, compact=None, road_mesh=None):
   for x,z in available[:8]:
    probe.append({"tri":len(soft),"xyz":[x,f32(lift(xyz,x,z)[1]),z]})
   soft.append(xyz)
+ full=None
+ if upstream is not None:
+  full=macro_run(q,corner_json,splice=True)
+  i=0
+  full["declared_cyclic_change"]={"source_ordinal":33071,"source_subtriangle":0,"installed_ordinal":33087}
+  for source in full["source_faces"]:
+   rec=full["replacements"].get(source["source_triangle"])
+   if rec is None:
+    assert macro[i]==source["local"]
+    i+=1
+    continue
+   n=len(rec["replacement"])
+   for old,new in zip(rec["replacement"],macro[i:i+n]):
+    assert [[x,z] for x,y,z in old] in [[[x,z] for x,y,z in new[f:]+new[:f]] for f in range(3)]
+   rec["replacement"]=macro[i:i+n]
+   i+=n
+  assert i==len(macro)
+  full["upstream"]=json.loads(upstream.read_text())
+  full["downstream"]={k:hard[k] for k in ("Carriageway","LeftKerb","RightKerb","LeftFootway","RightFootway")}
+  full["downstream"]["RightFeather"]=right+detail["wedges"]
+  full["downstream"]["LeftFeather"]=soft
+  full["downstream"]["TieInCaps"]=[]
+  for k,rec in full["upstream"].items():
+   assert rec["original"]==rec["retained"] or k=="TieInCaps",k
+ if full is not None: return {"full":full,**result(projected,soft,probe,macro,locked,right,detail,changed,old_y,new_y,adjustments,ambiguities,unknown)}
+ return result(projected,soft,probe,macro,locked,right,detail,changed,old_y,new_y,adjustments,ambiguities,unknown)
+
+def result(projected,soft,probe,macro,locked,right,detail,changed,old_y,new_y,adjustments,ambiguities,unknown):
  return {"wanted_soft_triangles":len(projected["soft_world_xz"]),"soft":soft,"soft_probes":probe,
   "macro":macro,"locked":locked,"right":detail["right_regraded_faces"],"wedges":detail["wedges"],
   "right_probes":detail["wedge_probes"],"macro_witnesses":detail["macro_original_witnesses"],
@@ -84,5 +113,7 @@ if __name__=='__main__':
  p.add_argument('qa', type=Path)
  p.add_argument('--compact', type=Path)
  p.add_argument('--road-mesh', type=Path)
+ p.add_argument('--upstream', type=Path, help='emit full held load using the separately captured upstream road arrays')
+ p.add_argument('--corner-json', type=Path)
  a=p.parse_args()
- print(json.dumps(run(a.qa,a.compact,a.road_mesh),separators=(",",":")))
+ print(json.dumps(run(a.qa,a.compact,a.road_mesh,a.upstream,a.corner_json),separators=(",",":")))

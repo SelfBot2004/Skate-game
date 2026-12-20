@@ -18,7 +18,9 @@ interval does not prove that no surface exists or a separate piece will fit.
   road-side feather still needs a conforming native join; no route opened.
   The [right footway compact replay](J08_CANONICAL_RIGHT_FEATHER.md)
   separately preserved 42 original terrain contacts and hit all 48 new
-  shoulder probes. The full assembled road join is not approved.
+  shoulder probes. The [assembled closed test](J08_COMBINED_HELD_SOFT.md)
+  now passes all 720 road and pavement rays plus the old and new test
+  panels. Stock-rider and route approval remain separate.
 - **J19:** [North and south footways](J19_NORTH_SOUTH_WALK_FULL.md) cleared
   3,425 whole-map checks with the three caps unchanged. The [south crown
   flip](J19_SOUTH_CROWN_FLIP_REJECTED.md) was rejected after adding a

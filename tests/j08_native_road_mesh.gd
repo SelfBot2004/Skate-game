@@ -74,15 +74,50 @@ func run() -> void:
 	row.left_cut_m = float(route.width_m)*.5+t.BATCH_EDGE
 	row.right_cut_m = row.left_cut_m
 
+	var native_base:Node=SOURCE.new()
+	native_base.grid=survey.grid
+	native_base._batch_load_guards(traffic)
+	var baseline:Dictionary=native_base._batch_build(row.duplicate(true),SPAN)
+	native_base.free()
+	assert(not baseline.is_empty())
+	var upstream:Dictionary={}
+	for name:String in baseline.parts:
+		var previous:Array=[]
+		var retained:Array=[]
+		var data:Dictionary=baseline.parts[name]
+		for i in range(0,data.faces.size(),3):
+			var face:Array=[]
+			for j in 3:
+				var p:Vector3=data.faces[i+j]
+				face.append([p.x,p.y,p.z])
+			previous.append(face)
+			if maxf(data.coords[i].x,maxf(data.coords[i+1].x,data.coords[i+2].x))<=S:
+				retained.append(face)
+		upstream[name]={"original":previous,"retained":retained}
+	print("J08_NATIVE_UPSTREAM ",JSON.stringify(upstream,"",true,true))
 	var g:Dictionary=t._batch_build(row,TRIAL_SPAN)
 	if g.is_empty():
 		t.free()
 		quit(2)
 		return
 	var out:Dictionary={}
+	var pinned:Dictionary={}
 	for part:String in g.parts:
 		var data:Dictionary=g.parts[part]
 		var triangles:Array=[]
+		for i in data.coords.size():
+			var at:Vector2=data.coords[i]
+			if at.x!=S:continue
+			var projected:Vector3=data.faces[i]
+			var xz:=Vector2(projected.x,projected.z)
+			if not pinned.has(at.y):
+				pinned[at.y]={"xz":xz,"y":{}}
+			if pinned[at.y].xz!=xz:
+				push_error("Road row contains unequal packed XZ at the same lateral value")
+				t.free()
+				quit(2)
+				return
+			pinned[at.y].y[projected.y]=true
 		for i in range(0,data.faces.size(),3):
 			if minf(data.coords[i].x,minf(data.coords[i+1].x,data.coords[i+2].x))<S:
 				continue
@@ -94,4 +129,13 @@ func run() -> void:
 		out[part]=triangles
 	t.free()
 	print("J08_FULL_ROAD_METRIC ",JSON.stringify(out,"",true,true))
+	var offsets:=pinned.keys()
+	offsets.sort()
+	var row_native:Array=[]
+	for u:float in offsets:
+		var item:Dictionary=pinned[u]
+		var ys:Array=item.y.keys()
+		ys.sort()
+		row_native.append({"u":u,"xz":[item.xz.x,item.xz.y],"packed_source_y":ys})
+	print("J08_NATIVE_CHAINAGE_ROW ",JSON.stringify({"station_m":S,"native":row_native},"",true,true))
 	quit()

@@ -1,0 +1,20 @@
+{
+  "affected_apron_removed": 84,
+  "full_native_macro_window_overlap_m2": 0.0,
+  "input_sha256": "45763ea84aeed9fdeae0eb8b7c8e5b897bbd3c3c2b9d0feefe0dab2b584f2eef",
+  "literal_upstream_overlap_m2": 0.0,
+  "new_semantic_faces": {
+    "Carriageway": 132,
+    "LeftFeather": 46,
+    "LeftFootway": 22,
+    "LeftKerb": 44,
+    "RightFeather": 24,
+    "RightFootway": 22,
+    "RightKerb": 44,
+    "TieInCaps": 0
+  },
+  "new_soft_witnesses": 368,
+  "replacement_macro_ordinals": 13,
+  "retained_macro_witnesses": 42,
+  "retained_terminal_apron_overlap_m2": 0.0
+}
