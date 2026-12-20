@@ -1,0 +1,49 @@
+{
+  "all_originals_restored": true,
+  "alternate_sweep_hits": 24,
+  "alternates_removed_after_restoration": true,
+  "checks": 181,
+  "errors": [],
+  "native_held_floor_m": 52.5,
+  "nominal_window_m": 46.5,
+  "original_sweep_hits": 60,
+  "process_only_inner_released": true,
+  "scope": "isolated opt-in process only; no active route or released APK",
+  "stock_trials": [
+    {
+      "actual_x_travel_m": 46.3008880615234,
+      "direction": 1.0,
+      "finish_error_m": 0.199111938476562,
+      "floor_loss_ticks": 0,
+      "loss_samples": [],
+      "max_lateral_error_m": 0.02783203125,
+      "off_deck_ticks": 0,
+      "ordered_deck_owners": [
+        "K702SurveyClosedQALeaf2Solid",
+        "K702PanelProtectedGapSolid",
+        "K702SurveyClosedQALeaf3Solid"
+      ],
+      "peak_speed_mps": 1.68623185157776,
+      "ticks": 1665
+    },
+    {
+      "actual_x_travel_m": 46.3130798339844,
+      "direction": -1.0,
+      "finish_error_m": 0.186920166015625,
+      "floor_loss_ticks": 0,
+      "loss_samples": [],
+      "max_lateral_error_m": 0.0279541015625,
+      "off_deck_ticks": 0,
+      "ordered_deck_owners": [
+        "K702SurveyClosedQALeaf3Solid",
+        "K702PanelProtectedGapSolid",
+        "K702SurveyClosedQALeaf2Solid"
+      ],
+      "peak_speed_mps": 1.67642271518707,
+      "ticks": 1675
+    }
+  ],
+  "engine": "4.8.stable.official.6b1d9928d",
+  "fixed_fps": 60,
+  "fixture_source_commit": "7c64a5316bce127e4e817ed91d1809e9ec4b19fd"
+}

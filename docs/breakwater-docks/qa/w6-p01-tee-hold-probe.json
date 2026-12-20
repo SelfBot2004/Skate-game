@@ -1,0 +1,92 @@
+{
+  "status": "HELD_PLAN_ONLY",
+  "axis_z_m": -60.0,
+  "clear_width_m": 2.0,
+  "hard_width_m": 2.32,
+  "minimum_guard_m": 0.4,
+  "guard_source_group_sizes": {
+    "reserve": 851,
+    "traffic_hold": 77,
+    "survey_physical": 147
+  },
+  "guard_records_checked": 1071,
+  "b01_east_kerb_x_m": -325.84,
+  "env_ft02_x_bracket_m": [
+    -325.1321952385568,
+    -325.13219523855673
+  ],
+  "env_ft02_length_bracket_m": [
+    0.7078047614431853,
+    0.7078047614432421
+  ],
+  "env_ft02_distances_m": [
+    0.4000000000000329,
+    0.3999999999999794
+  ],
+  "samples": [
+    {
+      "x_m": -325.1321952385568,
+      "length_m": 0.7078047614431853,
+      "near_m": {
+        "reserve:ENV-FT02": 0.4000000000000329,
+        "reserve:R74:FT02": 0.48990168155490066
+      }
+    },
+    {
+      "x_m": -325.0,
+      "length_m": 0.839999999999975,
+      "near_m": {
+        "reserve:ENV-FT02": 0.27853964032295253,
+        "reserve:R74:FT02": 0.36852136980097294
+      }
+    },
+    {
+      "x_m": -324.0,
+      "length_m": 1.839999999999975,
+      "near_m": {
+        "reserve:ENV-FT02": 0.07800000000000296,
+        "reserve:R74:FT02": 0.16800000000000637
+      }
+    },
+    {
+      "x_m": -323.0,
+      "length_m": 2.839999999999975,
+      "near_m": {
+        "reserve:ENV-FT02": 0.07800000000000296,
+        "reserve:R74:FT02": 0.16800000000000637,
+        "reserve:R74-link:FT02": 1.0279999999999632
+      }
+    },
+    {
+      "x_m": -322.0,
+      "length_m": 3.839999999999975,
+      "near_m": {
+        "reserve:R74-link:FT02": 0.027999999999963162,
+        "reserve:ENV-FT02": 0.07800000000000296,
+        "reserve:R74:FT02": 0.16800000000000637
+      }
+    },
+    {
+      "x_m": -321.0,
+      "length_m": 4.839999999999975,
+      "near_m": {
+        "reserve:R74-link:FT02": 0.0,
+        "reserve:ENV-FT02": 0.07800000000000296,
+        "reserve:R74:FT02": 0.16800000000000634,
+        "reserve:P01": 2.0
+      }
+    },
+    {
+      "x_m": -319.0,
+      "length_m": 6.839999999999975,
+      "near_m": {
+        "reserve:P01": 0.0,
+        "reserve:R74-link:FT02": 0.0,
+        "reserve:ENV-FT02": 0.07800000000000296,
+        "reserve:R74:FT02": 0.16800000000000637
+      }
+    }
+  ],
+  "approved_connection": false,
+  "native_owner_or_barrier_change": false
+}

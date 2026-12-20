@@ -1,0 +1,30 @@
+{
+  "status": "PROJECTED_NONTRAVEL_ONLY_NATIVE_OWNERSHIP_STILL_HELD",
+  "stations_m": [
+    9.85,
+    13.7
+  ],
+  "rail_offsets_m": [
+    3.0101,
+    3.16
+  ],
+  "triangles": 154,
+  "projected_area_m2": 0.5770206362649333,
+  "current_terrain_beneath_m2": 0.5770206362649333,
+  "minimum_rise_mm": 25.221213698387146,
+  "maximum_rise_mm": 67.93245673179626,
+  "maximum_triangle_grade_ratio": 0.4532172603815548,
+  "maximum_longitudinal_rail_grade_ratio": 0.02629415662277129,
+  "lower_plane_f32_y_error_m": 7.3680432588485445e-09,
+  "p71_d_clearance_m": 0.5096664096539637,
+  "original_cap_clearance_m": 1.8697244131784048,
+  "sampled_eased_walk_bound": {
+    "ratio": 0.23628657146422027,
+    "station_m": 11.2875,
+    "rise_m": 0.064496501954427,
+    "run_m": 0.2729588124909307
+  },
+  "paired_native_cut": false,
+  "installed": false,
+  "opened": false
+}
