@@ -1,0 +1,36 @@
+{
+  "checks": 2252,
+  "clear_width_m": 2.0,
+  "errors": [],
+  "failure_count": 0,
+  "retained_approach_and_side_rays": 1470,
+  "retained_native_roadway_rays": 120,
+  "retained_road_caps": 80,
+  "spans": [
+    {
+      "deck_kerb_rays": 400,
+      "end_points_xz": [
+        [
+          -142.5,
+          -42.0
+        ],
+        [
+          -136.25,
+          -42.0
+        ]
+      ],
+      "max_longitudinal_grade_percent": 0.160026550292969,
+      "max_profile_error_mm": 0.000110092163052578,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        35.6195335388184,
+        41.8695335388184
+      ],
+      "walk_m": 6.25
+    }
+  ],
+  "walk_m": 6.25,
+  "godot": "4.8.stable.official.6b1d9928d",
+  "process_exit": 0,
+  "log_sha256": "7c9ece1d267887160ee89ffc1e7c46e3b08f262a2d4a616df5478227527d6465"
+}

@@ -111,6 +111,11 @@ The [GDAL bypass screen](N04_VA_Y04_S81_FEATHER_BYPASS.md) keeps the
 macro-only section 50 mm clear of that feather by shortening its end by
 178 mm. This bounds the usable surface; it does not bridge the gap to
 the original walk.
+The [height-envelope screen](N04_VA_Y04_S81_HEIGHT_ENVELOPE.md) bounds a
+different option: a 0.028 mm correction to each of two feather anchors
+brings all 21 anchor-pair grades within 5.0%. This does not prove the
+full 2D surface grade or seam; replace the feather once with its perimeter
+outside the corrected points and rerun the native controls.
 
 For [N05 / B03](N05_B03_APRON_NATIVE_TRIAL.md), the lower trial apron
 preserved every one of 1,796 protected floor probes in the actual held
@@ -135,6 +140,10 @@ reproduced all 13 protected mismatches without the apron. Both the
 exterior hole and the residual interior collision come from the same
 macro tile. Replace the trial's repeated clipping with a single
 subtraction per original face before reinstalling apron geometry.
+The [offline single-face reducer](N05_B03_SINGLE_FACE_REDUCER.md) unifies
+the cutter and keeps each output vertex on its source plane. It is not a
+replacement collision tile; the mounted no-apron regression still has to
+pass all original protected and interior controls.
 
 The [J08 west portal kernel check](J08-WEST-PORTAL-TOPOLOGY.md)
 measured the existing N03 cap and native terminal in 94 checks,
@@ -151,6 +160,11 @@ now proves that all 1.263 m² is outside the proposed asphalt. Preserve
 the old cap, build the strip with one terrain owner, and make future
 N12 end at that edge. This remains a plan until the retained floor,
 outside stops and new road have passed the mounted test.
+A [reduced Godot test](../../../examples/breakwater_r74/j08_one_owner/README.md)
+now proves the proposed 4 m road extension in the native road generator.
+All 82 checks passed, including 55 asphalt hits and 21 hits on the original
+barrier. This did not include the surrounding map, so the overlap and
+original terrain still need a full-host test. No metres credited.
 
 The [Ship Out corner fixture](../../../examples/breakwater_r74/shipout_miter/README.md)
 fits a 4.021 m infill between W3-06 and W3-07 without overlapping either
@@ -159,10 +173,23 @@ old deck. The [full opt-in map test](shipout-miter-full-host.json) passed
 footway panels. The [guarded traversal test](SHIPOUT_GUARDED_TRAVERSE.md) passed all 432
 checks, including 12 sweeps against the outside barriers. A guided capsule
 crossed the deck in both directions; the two inside panels were restored.
-The stock rider was not tested. No route
+The [stock-rider trial](SHIPOUT_STOCK_TRAVERSE.md) timed out before
+producing a result; the uninstalled harness is saved for an isolated rerun. No route
 approval or extra footway credit.
 
+The [west E05 crossing partition](E05_PC18_SHARED_GRADE_PRECONDITION.md)
+finds 27.914 m² of surveyed K3-18 path inside the proposed asphalt at
+PC18. Grade it as one crossing surface with dropped kerbs. The existing
+barrier remains and no road length is credited.
+
 ## Latest installed footway evidence
+
+The [W6-B04 middle footway](W6_B04_MIDDLE_LEAF_SCREEN.md) adds **6.25 m**
+at 2 m clear width. All 2,252 mounted checks passed, including 1,470
+inherited floor and exterior probes, 120 original road probes, 400 deck
+and kerb probes and 56 hits on the two new physical barriers. All 80 old
+road closures and existing ACC-B04 access controls remain unchanged.
+This is a capped test section, not a new road or crossing release.
 
 The [W3-08 footway](W308_WALK.md) adds **14.75 m** in two separate capped
 sections, 2.50 m clear. All 1,505 mounted checks passed: 944 deck/kerb

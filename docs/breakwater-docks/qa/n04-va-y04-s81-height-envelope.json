@@ -1,0 +1,61 @@
+{
+  "credit_m": 0,
+  "fixed_height_minimum_extra_run_mm": 0.7623003275151344,
+  "fixed_xz_minimum_symmetric_shift_mm": 0.020200958679151042,
+  "grade_limit_percent": 5.3,
+  "native_collision_changed": false,
+  "original_pair_grade_percent": 6.13446400347261,
+  "outside_anchors_modified": 0,
+  "pair_run_mm": 4.841660897314933,
+  "scope": "PLAN_ONLY_SEVEN_ANCHORS_NOT_A_NATIVE_SEAM_OR_CONNECTION",
+  "test_coordinates": [
+    [
+      -80.9065933227539,
+      0.216807663440704,
+      220.90657043457,
+      "R74Terrain"
+    ],
+    [
+      -80.8390960693359,
+      0.216314196586609,
+      220.970306396484,
+      "R74Terrain"
+    ],
+    [
+      -80.7715606689453,
+      0.21582043170929,
+      221.034072875977,
+      "R74Terrain"
+    ],
+    [
+      -80.5894165039062,
+      0.214491963386536,
+      221.204147338867,
+      "R74Terrain"
+    ],
+    [
+      -80.0944213867188,
+      0.210881412029266,
+      221.666519165039,
+      "N04Arm3RightFeather"
+    ],
+    [
+      -80.0892715454102,
+      0.21117852689225514,
+      221.671371459961,
+      "N04Arm3RightFeather"
+    ],
+    [
+      -80.0857391357422,
+      0.21142060993712086,
+      221.674682617188,
+      "N04Arm3RightFeather"
+    ]
+  ],
+  "test_peak_grade_across_all_21_anchor_pairs_percent": 4.99999999999958,
+  "test_symmetric_shift_mm": 0.027463450025123452,
+  "violating_pair_zero_based": [
+    5,
+    6
+  ]
+}

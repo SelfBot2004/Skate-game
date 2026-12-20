@@ -1,0 +1,11 @@
+{
+    "candidate_hard_m": 4.0,
+    "cap_hits": 21,
+    "cap_station_m": 394.09,
+    "checks": 82,
+    "cut_quads": 39,
+    "errors": [],
+    "floor_hits": 55,
+    "max_floor_error_mm": 0.0031888484954834,
+    "scope": "reduced compact kernel; no macro, map or coverage"
+}

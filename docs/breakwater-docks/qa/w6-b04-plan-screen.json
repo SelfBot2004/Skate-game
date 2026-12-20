@@ -1,0 +1,66 @@
+{
+  "scope": "UNMOUNTED_PLAN_ONLY_NO_CREDIT",
+  "path": "W6-B04",
+  "clear_width_m": 2.0,
+  "kerb_each_m": 0.16,
+  "cap_size_m": [
+    0.12,
+    1.14,
+    2.32
+  ],
+  "screened_objects": 2320,
+  "candidates": [
+    {
+      "endpoints_xz": [
+        [
+          -142.5,
+          -42
+        ],
+        [
+          -136.25,
+          -42
+        ]
+      ],
+      "plan_chainage_m": [
+        35.619533532057645,
+        41.869533532057645
+      ],
+      "length_m": 6.25,
+      "footprint_m2": 14.5,
+      "cap_centres_xz": [
+        [
+          -142.28,
+          -42
+        ],
+        [
+          -136.47,
+          -42
+        ]
+      ],
+      "nearest": [
+        [
+          "W6-B03",
+          0.477853
+        ],
+        [
+          "R74-link:FT04",
+          0.583001
+        ],
+        [
+          "E01",
+          3.829101
+        ],
+        [
+          "J11",
+          6.019346
+        ],
+        [
+          "PC02",
+          7.157039
+        ]
+      ],
+      "acc_b04_clearance_m": 31.500009,
+      "n05_plan_clearance_m": 11.266931
+    }
+  ]
+}

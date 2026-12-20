@@ -1,0 +1,30 @@
+{
+  "areas_conserved": true,
+  "asphalt_pc18_reserve_intersection_m2": 70.725568,
+  "existing_hard_end_retained_s_m": 31.0,
+  "old_crossing_to_path_centre_m": 0.0,
+  "other_guards_at_less_than_point4_m": {
+    "X71-018": {
+      "distance_m": 0.0,
+      "overlap_m2": 2.266156
+    }
+  },
+  "pc18_nominal_to_sampled_path_axis_m": 0.0,
+  "pc18_reserve_intersection_m2": 119.018354,
+  "proposed_formation_m2": 161.951644,
+  "registered_hold_s_m": [
+    38.983,
+    42.983
+  ],
+  "road_exclusive_m2": 117.000853,
+  "road_path_sampled_axis_intersections_wkt": "POINT (-66.1 91.0)",
+  "road_s_m": [
+    31.0,
+    44.233
+  ],
+  "scope": "conservative authored-axis partition; not a designed grade or admissible release",
+  "shared_k318_inside_asphalt_m2": 27.913663,
+  "shared_k318_outside_asphalt_m2": 17.037128,
+  "shared_road_k318_core_m2": 44.950791,
+  "status": "PLAN_ONLY_NO_NATIVE_CUT_OR_CREDIT"
+}
