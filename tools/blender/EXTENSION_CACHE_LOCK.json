@@ -314,5 +314,199 @@
       "reason": "Current stable Linux package declares Blender 5.0.0 minimum; installed 4.3.2. No engine upgrade or install.",
       "source": "https://hlorus.github.io/CAD_Sketcher-extensions/stable/index.json"
     }
+  ],
+  "pipeline_batch": [
+    {
+      "tool": "mat_baker",
+      "version": "1.2.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:7ffec1074ee48f02383c70f5500d8ca9692151959123cf67ca2378508d96fc5e/add-on-mat-baker-v1.2.0.zip",
+      "sha256": "7ffec1074ee48f02383c70f5500d8ca9692151959123cf67ca2378508d96fc5e",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 40034,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "asset_optimizer",
+      "version": "1.0.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:909b4c1e85e93f5c4aefbdd519d14e05a6435dbd5361301373c84c64c3f7fc2b/add-on-asset-optimizer-v1.0.2.zip",
+      "sha256": "909b4c1e85e93f5c4aefbdd519d14e05a6435dbd5361301373c84c64c3f7fc2b",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 19580,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "color_grid_texture_gen",
+      "version": "0.1.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:f5e0ad6b318cca21a773d071af6df303b1d4ec419bdd514e086aca95bc510a9f/add-on-color-grid-texture-gen-v0.1.2.zip",
+      "sha256": "f5e0ad6b318cca21a773d071af6df303b1d4ec419bdd514e086aca95bc510a9f",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 28692,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "apply_modifiers_with_shape_keys",
+      "version": "1.0.4",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.3.2",
+      "source": "https://extensions.blender.org/download/sha256:063ae9bfae007c27e2ba34b3d0a990a6bb68d923af828b1d06510c95972881ab/add-on-apply-modifiers-with-shape-keys-v1.0.4.zip",
+      "sha256": "063ae9bfae007c27e2ba34b3d0a990a6bb68d923af828b1d06510c95972881ab",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 19128,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "node_to_python",
+      "version": "4.3.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:2400ae6806596daf25c711f4a0267073c5b4360134ca63a1c1f5667c1cfe1e43/add-on-node-to-python-v4.3.0.zip",
+      "sha256": "2400ae6806596daf25c711f4a0267073c5b4360134ca63a1c1f5667c1cfe1e43",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 83240,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "modifier_tools",
+      "version": "0.2.7",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.3.0",
+      "source": "https://extensions.blender.org/download/sha256:68a98d3c992800dbb76d580835be0d4c023696d8fdcb41e590ec0c367876442a/add-on-modifier-tools-v0.2.7.zip",
+      "sha256": "68a98d3c992800dbb76d580835be0d4c023696d8fdcb41e590ec0c367876442a",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 2718,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "export_autocad_dxf_format_dxf",
+      "version": "2.3.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:15fbca721f7f1700c551a0b99a0e21e1953ab455e8ef674b4570086509ba8aa7/add-on-export-autocad-dxf-format-dxf-v2.3.0.zip",
+      "sha256": "15fbca721f7f1700c551a0b99a0e21e1953ab455e8ef674b4570086509ba8aa7",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 35498,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "align_tools",
+      "version": "0.3.6",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:741ca75b391bda65d2dc22160b4f594b7d4ed9a8772dd055535b7c2c7eb9b9de/add-on-align-tools-v0.3.6.zip",
+      "sha256": "741ca75b391bda65d2dc22160b4f594b7d4ed9a8772dd055535b7c2c7eb9b9de",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 6743,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "gridmap3d",
+      "version": "1.6.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:a80f22b08fb60955861320cbc37e0cedce4cae51cc85cb1dc33f91c9a07b91e1/add-on-gridmap3d-v1.6.2.zip",
+      "sha256": "a80f22b08fb60955861320cbc37e0cedce4cae51cc85cb1dc33f91c9a07b91e1",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 24688,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "tech_cables",
+      "version": "1.5.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:50710aa5c00cb5ced631d4bcd85601fc45d219609e293862935b57cc09cc95af/add-on-tech-cables-v1.5.2.zip",
+      "sha256": "50710aa5c00cb5ced631d4bcd85601fc45d219609e293862935b57cc09cc95af",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 26305,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "export_curve_to_json",
+      "version": "1.0.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:3646464bdf053849db751b2222790836064e5e268c70ef559f89bacde467c115/add-on-export-curve-to-json-v1.0.2.zip",
+      "sha256": "3646464bdf053849db751b2222790836064e5e268c70ef559f89bacde467c115",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 18907,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "curve_profile_creator",
+      "version": "0.4.4",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.3.0",
+      "source": "https://extensions.blender.org/download/sha256:2b1f2facb851381de4619d78bfaf3b2025a27f6f52023d828da7b74d8da88639/add-on-curve-profile-creator-v0.4.4.zip",
+      "sha256": "2b1f2facb851381de4619d78bfaf3b2025a27f6f52023d828da7b74d8da88639",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 136471,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "building-tools",
+      "version": "1.0.13",
+      "license": "MIT",
+      "commit": "3f871d45af42c7292e44222143b31c31668ece37",
+      "source": "https://codeload.github.com/ranjian0/building_tools/zip/3f871d45af42c7292e44222143b31c31668ece37",
+      "sha256": "82597dea14cf22f91b6bbea56de35f4ac98510e5eb0801ffadc645cfab096c32",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 1080252,
+      "status": "cached_source_not_installed",
+      "note": "Blender 4-era source; Blender 4.3.2 run not verified."
+    },
+    {
+      "tool": "fspy-blender",
+      "version": "1.0.3",
+      "license": "GPL-3.0",
+      "commit": "43c7d0db68439af2b07a1fee3faef7702afd55e1",
+      "source": "https://codeload.github.com/stuffmatic/fSpy-Blender/zip/43c7d0db68439af2b07a1fee3faef7702afd55e1",
+      "sha256": "69af4a68795c6d14866385a175516c4474803480cbaed68e4f20702034ce36bf",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 10804785,
+      "status": "cached_source_not_installed",
+      "note": "Legacy source for camera matching; Blender 4.3.2 compatibility not tested."
+    },
+    {
+      "tool": "gizmo3d",
+      "version": "main-f364d87",
+      "license": "MIT",
+      "commit": "f364d87912482a0ce81a9467c0f3c5e3c82dd385",
+      "source": "https://codeload.github.com/chrisizeful/Gizmo3D/zip/f364d87912482a0ce81a9467c0f3c5e3c82dd385",
+      "sha256": "7775662b3c1bbde9e98fbd691e212e669bba8b2147fb7a525dcf3683342f9772",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 36639,
+      "status": "cached_source_not_installed",
+      "note": "Godot 4 runtime transform gizmo candidate; upstream labels asset preview unstable. Test GDScript variant in isolation before integration."
+    }
   ]
 }
