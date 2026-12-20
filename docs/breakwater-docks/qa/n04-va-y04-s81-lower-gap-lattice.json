@@ -1,0 +1,45 @@
+{
+  "scope": "EXACT_BINARY32_LATTICE_NOT_COLLISION",
+  "credit_m": 0,
+  "collar_x": [
+    -80.95,
+    -80.625
+  ],
+  "edges": [
+    {
+      "edge": "A-B",
+      "delta_grid": [
+        605237,
+        -18310
+      ],
+      "gcd": 1,
+      "interior_pts": [],
+      "collar_pts": []
+    },
+    {
+      "edge": "A-T",
+      "delta_grid": [
+        428602,
+        -12966
+      ],
+      "gcd": 2,
+      "interior_pts": [
+        [
+          -83.3650131225586,
+          220.37069702148438
+        ]
+      ],
+      "collar_pts": []
+    },
+    {
+      "edge": "T-B",
+      "delta_grid": [
+        176635,
+        -5344
+      ],
+      "gcd": 1,
+      "interior_pts": [],
+      "collar_pts": []
+    }
+  ]
+}

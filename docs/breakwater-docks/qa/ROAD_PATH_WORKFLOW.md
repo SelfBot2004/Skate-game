@@ -35,8 +35,10 @@ reproduced all 13 exact old signatures; once-per-face clipping still changed
 all 13 even without a hole. The [immutable-face and dyadic trials](J08_MACRO_IMMUTABLE_LIMIT.md)
 found 3.737 m² asphalt overlap for preserving the three originals whole;
 smaller [non-isotropic coupons](J08_DYADIC_BISECTION_SEARCH.md) now restore
-11 of 13 exact native signatures; all have support, but they still do not
-form a complete surface.
+11 of 13 exact native signatures. An [exact-on-source lattice coupon](J08_EXACT_SOURCE_LATTICE.md)
+now restores the two remaining signatures without any projected overlap with the cutter
+or the other seven coupons. All 13 positions and normals are exact in compact Godot.
+The remainder of the full surface is not integrated and J08 stays held.
 
 [W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
 2 m clear capped pavement. All 1,814 Godot checks passed,
@@ -64,6 +66,11 @@ but takes 0.064 m² inside PC18, so it cannot install independently.
 A [separate off-hold seam design](e05-pc18-k307-off-hold.json) uses exact
 macro edge pins and stays 5.71 mm outside PC18. It fits locally below
 5.3% on both sides, but does not continue through PC18.
+The [full-width K3-18 approach screen](E05_PC18_APPROACH_BOUNDS.md) rejects
+70 of 71 negative-side chords on the existing shoulder. A 1.58 m envelope
+clears the external W3 keepouts in plan, but it overlaps two PC18 approach
+reservations. Design one coordinated held crossing surface rather than
+independent ramps through K3-07 and K3-08.
 
 [B03 compact native source seam](N05_B03_NATIVE_EDGE_KERNEL.md):
 12 actual source faces reproduce all 22 full-host ray signatures. Three
@@ -98,7 +105,13 @@ void. Exact GIS still finds a tiny crossing into old hard pavement and an
 old macro support gap. The [strict compact revision](N04_VA_Y04_S81_STRICT_COMBINED.md)
 passes 2,368 checks and restores exact projected zero overlap; the
 [original macro T-junction gap](N04_VA_Y04_S81_LOWER_GAP.md) still blocks
-full installation.
+full installation. The [widened full-host original capture](N04_VA_Y04_S81_LOWER_CATCHMENT.md)
+confirms the entire old band is missing, with all 220 original perimeter hits
+and 22 closure hits unchanged. The full-band split still changes 226 protected
+signatures and is too close to L-N04-03. A local collar passes the plan
+keepout, but the [exact packed-edge proof](N04_VA_Y04_S81_LOWER_GAP_LATTICE.md)
+rules out bounding it by interpolating the original crack. The junction
+needs a different shared topology, not an installed fix.
 
 [W402 coordinated extension](W402_COORDINATED_JOIN_NATIVE_REPRODUCER.md):
 the held 2.25 m candidate passed 11,691 mounted checks. All 1,120 original
@@ -132,7 +145,13 @@ support outside the mouth. [Cutter 27](W402_V3_SEQUENTIAL_CLIP_LOSS.md)
 creates a 1.037 µm gap at that original floor point despite lying 358 mm
 away. A [single-cut source replay](W402_EAST_MOUTH_V4_MACRO_SOURCE.md)
 restores all 156 compact collar probes, but fails the exact geometry and
-native triangle-size gates. None unlocks the stock test.
+native triangle-size gates. The [complete exact edge lattice](W402_EAST_MACRO_EDGE_LATTICE.md)
+proves that increasing the snap search cannot fix the original clipped
+fragment crossings: even the nearest eligible points are 0.4356–1.7228 m
+away. A [two-pin adjustment on the true atlas diagonal](W402_TWO_TRUE_DIAGONAL_PINS.md)
+keeps the offline binary32 mouth grade at 5.100274% and preserves the
+original hard footprint and repair outline; retained macro still needs
+an exact common partition. No result unlocks the stock test.
 The [shifted
 macro arm](w402-east-macro-arm.json) and [isolated six-panel guard](W402_EAST_GUARD_COMPACT.md)
 cleared their footprint guards; all 232 isolated capsule checks passed.

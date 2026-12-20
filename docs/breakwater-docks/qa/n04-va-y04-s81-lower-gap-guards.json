@@ -1,0 +1,43 @@
+{
+  "scope": "PLAN_SCREEN_ONLY_NOT_A_RESERVATION_RELEASE",
+  "credit_m": 0,
+  "guard_count": 903,
+  "trials": [
+    {
+      "name": "whole_band",
+      "x_window": null,
+      "proposed_band_m2": 1.1622788887777347e-05,
+      "remaining_band_m2": 0.0,
+      "min_distance_m": 0.3523809999229926,
+      "nearest": "L-N04-03",
+      "reaches_draft_rim": true,
+      "pass_0_40_plan_only": false
+    },
+    {
+      "name": "bounded_draft_rim",
+      "x_window": [
+        -80.95,
+        -80.625
+      ],
+      "proposed_band_m2": 4.918071500048526e-07,
+      "remaining_band_m2": 1.1130981745210988e-05,
+      "min_distance_m": 0.40702807055488466,
+      "nearest": "L-N04-03",
+      "reaches_draft_rim": true,
+      "pass_0_40_plan_only": true
+    },
+    {
+      "name": "wider_east_end",
+      "x_window": [
+        -80.95,
+        -80.6
+      ],
+      "proposed_band_m2": 5.132953114772576e-07,
+      "remaining_band_m2": 1.1109493585736985e-05,
+      "min_distance_m": 0.3994141381619123,
+      "nearest": "L-N04-03",
+      "reaches_draft_rim": true,
+      "pass_0_40_plan_only": false
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "scope": "EXACT_COMPLETE_W402_SAME_BINADE_XZ_LATTICE_NO_SURFACE_CHANGE",
+  "source_edges": 298,
+  "strict_crossing_count": 17,
+  "crossings": [
+    {
+      "crossing_xz": [
+        -374.23178041333074,
+        140.70915220691714
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.2442932128906,
+        140.2093048095703
+      ],
+      "nearest_pin_distance_m": 0.5000039907712843,
+      "collinear_pin_spacing_m": 3.937649836278094
+    },
+    {
+      "crossing_xz": [
+        -374.23140389295685,
+        140.70914282609687
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.2441711425781,
+        140.2093048095703
+      ],
+      "nearest_pin_distance_m": 0.5000010454270015,
+      "collinear_pin_spacing_m": 3.935639932871651
+    },
+    {
+      "crossing_xz": [
+        -374.23139921342647,
+        140.70914270950865
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.24951171875,
+        140.0
+      ],
+      "nearest_pin_distance_m": 0.7093739812668556,
+      "collinear_pin_spacing_m": 4.145012865775667
+    },
+    {
+      "crossing_xz": [
+        -374.156799335427,
+        143.70822067569028
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.15679931640625,
+        143.70822143554688
+      ],
+      "nearest_pin_distance_m": 7.600946100322993e-07,
+      "collinear_pin_spacing_m": 0.25000199535065326
+    },
+    {
+      "crossing_xz": [
+        -374.1567980761356,
+        143.70822064431567
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.1458435058594,
+        144.14581298828125
+      ],
+      "nearest_pin_distance_m": 0.4377294393883417,
+      "collinear_pin_spacing_m": 1.1877346654947254
+    },
+    {
+      "crossing_xz": [
+        -374.15676709545363,
+        143.7082198724472
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.14581298828125,
+        144.14578247070312
+      ],
+      "nearest_pin_distance_m": 0.4376996914054592,
+      "collinear_pin_spacing_m": 1.187704157474851
+    },
+    {
+      "crossing_xz": [
+        -374.156766702093,
+        143.70821986264679
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.14581298828125,
+        144.14578247070312
+      ],
+      "nearest_pin_distance_m": 0.4376996913584994,
+      "collinear_pin_spacing_m": 1.937710143525571
+    },
+    {
+      "crossing_xz": [
+        -374.1567353530368,
+        143.70821908160045
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 3,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.1457824707031,
+        144.145751953125
+      ],
+      "nearest_pin_distance_m": 0.43766994333165177,
+      "collinear_pin_spacing_m": 1.5938371791235804
+    },
+    {
+      "crossing_xz": [
+        -374.1567316843837,
+        143.70821899019776
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.1457824707031,
+        144.145751953125
+      ],
+      "nearest_pin_distance_m": 0.43766994291144873,
+      "collinear_pin_spacing_m": 1.456525803230488
+    },
+    {
+      "crossing_xz": [
+        -374.1567041958216,
+        143.70821830533373
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 3,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.145751953125,
+        144.14572143554688
+      ],
+      "nearest_pin_distance_m": 0.4376401953276032,
+      "collinear_pin_spacing_m": 1.5938219251133925
+    },
+    {
+      "crossing_xz": [
+        -374.1567040737968,
+        143.70821830229355
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.145751953125,
+        144.14572143554688
+      ],
+      "nearest_pin_distance_m": 0.4376401953131026,
+      "collinear_pin_spacing_m": 3.937649836278094
+    },
+    {
+      "crossing_xz": [
+        -374.1548003965613,
+        143.70817087310985
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.1436767578125,
+        144.14366149902344
+      ],
+      "nearest_pin_distance_m": 0.435632667046006,
+      "collinear_pin_spacing_m": 3.935639932871651
+    },
+    {
+      "crossing_xz": [
+        -374.1547998032055,
+        143.7081708583267
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.1436767578125,
+        144.14366149902344
+      ],
+      "nearest_pin_distance_m": 0.43563266667374706,
+      "collinear_pin_spacing_m": 4.145012865775667
+    },
+    {
+      "crossing_xz": [
+        -373.69674321950384,
+        143.69672960651513
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -374.1436767578125,
+        144.14366149902344
+      ],
+      "nearest_pin_distance_m": 0.6320583075999537,
+      "collinear_pin_spacing_m": 5.860033079405326
+    },
+    {
+      "crossing_xz": [
+        -373.69672925868826,
+        143.69672925868826
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 135853,
+      "pin_is_original_endpoint": false,
+      "nearest_pin_xz": [
+        -373.69671630859375,
+        143.69671630859375
+      ],
+      "nearest_pin_distance_m": 1.831419931125085e-05,
+      "collinear_pin_spacing_m": 4.315837287515549e-05
+    },
+    {
+      "crossing_xz": [
+        -371.21814013060725,
+        141.21813564489457
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 2,
+      "pin_is_original_endpoint": true,
+      "nearest_pin_xz": [
+        -370.0,
+        140.0
+      ],
+      "nearest_pin_distance_m": 1.7227071217007794,
+      "collinear_pin_spacing_m": 5.860033079405326
+    },
+    {
+      "crossing_xz": [
+        -371.2181400210641,
+        141.2181400210641
+      ],
+      "source_edge_count": 1,
+      "representable_points_including_endpoints": 135853,
+      "pin_is_original_endpoint": false,
+      "nearest_pin_xz": [
+        -371.2181396484375,
+        141.2181396484375
+      ],
+      "nearest_pin_distance_m": 5.269735849204971e-07,
+      "collinear_pin_spacing_m": 4.315837287515549e-05
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "native_hits": 13,
+  "native_exact": 13,
+  "source_face": 33082,
+  "combined_triangles": 8,
+  "f32_on_plane_replacement": true,
+  "pairwise_overlap_m2": 0.0,
+  "cutter_overlap_m2": 0.0,
+  "scope": "coupon only; not complete terrain or road clearance",
+  "single_digest_sha256": "414ce96e838f76f76ddc595c4808fda8ed399c85a0589ed5389d5bb9ed91812a"
+}

@@ -1,0 +1,89 @@
+{
+  "scope": "EXACT_CAPTURED_FLOOR_OWNERS_NOT_A_WELD",
+  "credit_m": 0,
+  "source_ids_local": [
+    18,
+    19,
+    20
+  ],
+  "source_ids_in_wider": [
+    14,
+    15,
+    16
+  ],
+  "covered_window": [
+    -85.25,
+    219.95,
+    -80.15,
+    220.75
+  ],
+  "old_perimeter_pair_count": 220,
+  "exact_band_area_m2": "99839/8589934592",
+  "coverage_by_captured_owner": {
+    "MacroFormationCollision": {
+      "faces": 27,
+      "candidate_pairs": 10,
+      "positive_area_m2": "0"
+    },
+    "N04Arm3Carriageway": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "N04Arm3RightFeather": {
+      "faces": 8,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "N04Arm3RightFootway": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "N04Arm3RightKerb": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "N04Arm3TieInCaps": {
+      "faces": 4,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "N04Y05JoinCarriageway": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "N04Y05JoinRightFeather": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "N04Y05JoinRightFootway": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "N04Y05JoinRightKerb": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "N04Y05JoinTieInCaps": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "VA_Y04HeldApproachSurface": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    },
+    "WorkshopApronSurface": {
+      "faces": 0,
+      "candidate_pairs": 0,
+      "positive_area_m2": "0"
+    }
+  }
+}

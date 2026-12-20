@@ -1,0 +1,52 @@
+{
+  "scope": "exact V3 two-pin candidate mouth offline only; no retained macro partition certified",
+  "v3_payload_sha256": "d2cace22c9e676c42b75ec9ab4a0b898708cc28afcaf2da607b588815c97d730",
+  "original_native_witnesses": 156,
+  "guard_count": 1128,
+  "before": {
+    "faces": 1401,
+    "worst_resultant_grade_pct": 5.100274024762041,
+    "smallest_projected_area_m2": 0.000836279708892107
+  },
+  "after": {
+    "faces": 1402,
+    "worst_resultant_grade_pct": 5.100274024762041,
+    "smallest_projected_area_m2": 0.000836279708892107
+  },
+  "old_pavement_overlap_m2": 0.0,
+  "old_repair_missing_m2": 0.0,
+  "old_repair_coverage_disagreement_m2": 0.0,
+  "added_cut_m2": 4.7730281949043274e-08,
+  "restored_cut_m2": 3.9441511034965515e-07,
+  "added_areas_touch_other_guards": [],
+  "exact_cap_clearances_m": [
+    0.4399969725496602,
+    6.690006294501131
+  ],
+  "on_land": true,
+  "min_deviation_to_native_witness_m": 0.4500280845946088,
+  "pin_old_outer_xyz": [
+    -371.2181396484375,
+    0.9744617938995361,
+    141.21815490722656
+  ],
+  "pin_new_outer_xyz": [
+    -371.2181396484375,
+    0.9744617938995361,
+    141.2181396484375
+  ],
+  "pin_new_far_xyz": [
+    -373.69671630859375,
+    1.0715830326080322,
+    143.69671630859375
+  ],
+  "exact_affected_outer_face_indices": [
+    214,
+    215
+  ],
+  "north_split_old_face_index": 1375,
+  "new_north_areas_m2": [
+    0.0049644464161247015,
+    0.002846306189894676
+  ]
+}
