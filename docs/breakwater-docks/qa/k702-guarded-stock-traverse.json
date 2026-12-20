@@ -11,7 +11,7 @@
   "scope": "isolated opt-in process only; no active route or released APK",
   "stock_trials": [
     {
-      "actual_x_travel_m": 46.3008880615234,
+      "actual_travel_m": 46.3008880615234,
       "direction": 1.0,
       "finish_error_m": 0.199111938476562,
       "floor_loss_ticks": 0,
@@ -27,7 +27,7 @@
       "ticks": 1665
     },
     {
-      "actual_x_travel_m": 46.3130798339844,
+      "actual_travel_m": 46.3130798339844,
       "direction": -1.0,
       "finish_error_m": 0.186920166015625,
       "floor_loss_ticks": 0,
@@ -43,7 +43,7 @@
       "ticks": 1675
     }
   ],
-  "engine": "4.8.stable.official.6b1d9928d",
   "fixed_fps": 60,
-  "fixture_source_commit": "7c64a5316bce127e4e817ed91d1809e9ec4b19fd"
+  "fixture_source_commit": "7c64a5316bce127e4e817ed91d1809e9ec4b19fd",
+  "engine": "4.8.stable.official.6b1d9928d"
 }

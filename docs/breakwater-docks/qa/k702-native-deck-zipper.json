@@ -1,0 +1,68 @@
+{
+  "scope": "binary32 literal deck seam only; no kerb, macro cut, guards, or traversability",
+  "basin_source_sha256": "7660d71d60337d8e53cb4232de9623526ddd0c312d0f12ad648d4e3eecef5963",
+  "corridor_source_sha256": "f673852302dba0af733f5f77eb875b4ddad73a91c8ef684f2020a1ece5e0084a",
+  "basin_pins": [
+    [
+      -252.36300659179688,
+      0.8578890562057495,
+      340.25
+    ],
+    [
+      -252.36300659179688,
+      0.8358690738677979,
+      342.0849914550781
+    ],
+    [
+      -252.36300659179688,
+      0.8158890604972839,
+      343.75
+    ]
+  ],
+  "corridor_pins": [
+    [
+      -248.75,
+      0.8360499739646912,
+      340.25
+    ],
+    [
+      -248.75,
+      0.8465499877929688,
+      341.125
+    ],
+    [
+      -248.75,
+      0.8570500016212463,
+      342.0
+    ],
+    [
+      -248.75,
+      0.8675500154495239,
+      342.875
+    ],
+    [
+      -248.75,
+      0.8780500292778015,
+      343.75
+    ]
+  ],
+  "triangles": 156,
+  "exact_footprint_m2": 12.645523071289062,
+  "max_grade_percent": 2.0976277894939908,
+  "max_long_cross_percent": [
+    1.7205925209487767,
+    1.2000046254719021
+  ],
+  "actual_corridor_rings_match_compact_emit": true,
+  "setup_note": "Regenerate mesh faces with k702_native_deck_zipper.py. No kerb, special cuts, clearance, or route approval.",
+  "compact_godot": {
+    "checks": 307,
+    "deck_samples": 288,
+    "failure_count": 0,
+    "first_failures": [],
+    "max_deck_error_m": 1.55699948711785e-07,
+    "paired_seam_rays": 36,
+    "physical_face_count": 156,
+    "scope": "compact sourced collision only; original host barriers and terrain not mounted"
+  }
+}

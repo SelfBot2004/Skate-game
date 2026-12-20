@@ -1,0 +1,50 @@
+{
+  "all_originals_restored": true,
+  "alternate_sweep_hits": 24,
+  "alternates_removed_after_restoration": true,
+  "checks": 184,
+  "errors": [],
+  "native_held_floor_m": 19.25,
+  "nominal_window_m": 13.25,
+  "original_sweep_hits": 60,
+  "process_only_inner_released": true,
+  "scope": "isolated opt-in process only; no active route or released APK",
+  "stock_trials": [
+    {
+      "actual_travel_m": 13.0642700195312,
+      "direction": 1.0,
+      "finish_error_m": 0.18572998046875,
+      "floor_loss_ticks": 0,
+      "loss_samples": [],
+      "max_lateral_error_m": 0.027862548828125,
+      "off_deck_ticks": 0,
+      "ordered_deck_owners": [
+        "W6B01ApproachPavement0",
+        "W6B01PanelProtectedGapSolid",
+        "W6B01ApproachPavement1"
+      ],
+      "peak_speed_mps": 1.68227243423462,
+      "ticks": 483
+    },
+    {
+      "actual_travel_m": 13.0722503662109,
+      "direction": -1.0,
+      "finish_error_m": 0.177749633789062,
+      "floor_loss_ticks": 0,
+      "loss_samples": [],
+      "max_lateral_error_m": 0.027923583984375,
+      "off_deck_ticks": 0,
+      "ordered_deck_owners": [
+        "W6B01ApproachPavement1",
+        "W6B01PanelProtectedGapSolid",
+        "W6B01ApproachPavement0"
+      ],
+      "peak_speed_mps": 1.6798220872879,
+      "ticks": 484
+    }
+  ],
+  "engine": "4.8.stable.official.6b1d9928d",
+  "fixed_fps": 60,
+  "closed_door_signature_preserved": true,
+  "fixture_source_commit": "7c64a5316bce127e4e817ed91d1809e9ec4b19fd"
+}

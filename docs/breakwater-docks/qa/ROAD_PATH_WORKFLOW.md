@@ -19,8 +19,11 @@ interval does not prove that no surface exists or a separate piece will fit.
   first; all originals were restored. The playable map was not changed.
 
 - **Next protected transitions:** the [K7-02 basin grade](K702_BASIN_INTERFACE_SCREEN.md)
-  passes the offline profile, but the two inherited N08 owners cannot be
-  merged. [B01's east tee](W6_P01_TEE_HOLD_PROBE.md) is blocked by FT02;
+  passes the offline profile. The [native basin capture](K702_BASIN_ORIGINAL_NATIVE_CAPTURE.md)
+  now supplies the exact hard end and four old fade quads without merging
+  the two inherited N08 owners. A [3.613 m precision deck](K702_NATIVE_DECK_ZIPPER.md)
+  passed 307 compact Godot checks; kerbs, terrain ownership and full-map
+  integration remain held. [B01's east tee](W6_P01_TEE_HOLD_PROBE.md) is blocked by FT02;
   [J16's nontravel kerb](J16_P71D_KERB_STRIP_PROBE.md) needs a matching native
   terrain cut. [N02's two kerb anchors](N02_INBOARD_EXACT_REANCHOR.md) and
   [W404's exact exterior signatures](W404_COMPACT_STRICT_REPLAY.md) are
@@ -28,7 +31,10 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 - **W6-B01 gatehouse:** [3.00 m joins the two approach floors](W6_B01_PROTECTED_GAP_NATIVE.md)
   into 19.25 m of floor geometry with the closed door and all four
-  original panels still in position. Only the enclosed infill is credited.
+  original panels still in position. The [stock rider](W6_B01_GUARDED_STOCK_TRAVERSE.md)
+  subsequently crossed both interior seams for 13.06 m in both directions
+  under two alternate test stops; the closed door never changed. Only the
+  original enclosed infill is credited.
 
 - **K7-02 floor join:** [2.50 m links two former leaves](K702_PROTECTED_GAP_NATIVE.md)
   into 52.50 m of matched floor. All four original inside/outside panels
