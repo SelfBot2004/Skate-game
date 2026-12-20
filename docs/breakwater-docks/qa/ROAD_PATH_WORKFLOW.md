@@ -25,6 +25,15 @@ still needs trimming in the real district, followed by a native portal tie.
 A naive full-width path overlaps the lamp reservation. No live access
 or ledger length is claimed for the detached specimen.
 
+The [N03 Arm 5 reach toward PC27](../../../examples/breakwater_r74/n03_pc27_reach/README.md)
+is an **uncredited closed candidate** for 4.75 m on the original surveyed
+axis. The exact cut cleared 854 OGR reservations, the old hard triangles
+are unchanged, and all ten caps passed 1,210 native assertions and 260 swept
+stops. The full protected-floor comparison timed out and is still required.
+The unchanged stock rider passed only 22/48 strict trials (111 transient
+floor-loss flags), although all 30 stopping trials passed. No snap,
+controller change, or relaxed threshold was applied. PC27 stays closed.
+
 ## Latest installed footway evidence
 
 The [W3-02 campus-to-welfare preview](../../../examples/breakwater_r74/w302_walk/README.md)

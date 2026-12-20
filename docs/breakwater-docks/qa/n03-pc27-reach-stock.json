@@ -1,0 +1,21 @@
+{
+  "source_baseline": "f28d583af12c0afb9770e84576b1c129292ec99a",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "fixed_fps": 60,
+  "stock_controller": true,
+  "exit": 1,
+  "raw_marker_sha256": "9c6598dc48d1891cc454048c5c16af3627eae29bafb02e44e68037d321060af7",
+  "strict_passes": 22,
+  "trial_count": 48,
+  "terminal_rays_passed": 10,
+  "terminal_rays": 10,
+  "floor_losses": 111,
+  "wheel_ray_misses": 0,
+  "stop_trials_passed": 30,
+  "stop_trials": 30,
+  "guard_contact_trials": 12,
+  "errors": {
+    "unexpected independently measured native floor losses": 26
+  },
+  "verdict": "HELD_GEOMETRY_CANDIDATE_NO_LEDGER_CREDIT_NO_RIDER_APPROVAL"
+}

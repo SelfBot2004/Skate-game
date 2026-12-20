@@ -1,0 +1,38 @@
+{
+  "cap_stations": [
+    41.66,
+    106.82,
+    118.16,
+    131.84,
+    195.18,
+    246.84,
+    348.16,
+    383.84,
+    425.41,
+    500.59
+  ],
+  "capsule_stops": 260,
+  "checks": 1210,
+  "errors": [],
+  "min_panel_before_true_hard_edge_m": 0.0225293597579002,
+  "minimum_capsule_stop_before_hard_end_m": 0.399575010240078,
+  "native_panel_rays": 870,
+  "reserve_anchor_clearance_m": {
+    "J04": 40.1992225646973,
+    "J08": 13.3808116912842,
+    "J09": 17.0274887084961,
+    "J10": 11.8856515884399,
+    "PC11": 17.9238452911377,
+    "PC21": 22.5054664611816,
+    "PC22": 22.0697364807129,
+    "PC23": 31.0702514648438,
+    "PC25": 12.0913705825806,
+    "PC27": 8.31029510498047,
+    "PC31": 21.7293834686279,
+    "PC47": 5.12621593475342
+  },
+  "status": "NO_NETWORK_JUNCTION_OR_CROSSING_OPENING",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "stock_fixed_fps": 60,
+  "source_baseline": "f28d583af12c0afb9770e84576b1c129292ec99a"
+}
