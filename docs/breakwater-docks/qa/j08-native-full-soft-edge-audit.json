@@ -1,0 +1,47 @@
+{
+  "hard": {
+    "all_exact": true,
+    "differing_segments": 0,
+    "height_endpoints": 46,
+    "largest_discrepancies": [],
+    "max_mm": 0,
+    "pair_segments": 23,
+    "unique_segments": 23
+  },
+  "macro": {
+    "all_exact": true,
+    "differing_segments": 0,
+    "height_endpoints": 40,
+    "largest_discrepancies": [],
+    "max_mm": 0,
+    "pair_segments": 20,
+    "unique_segments": 20
+  },
+  "right": {
+    "all_exact": true,
+    "differing_segments": 0,
+    "height_endpoints": 2,
+    "largest_discrepancies": [],
+    "max_mm": 0,
+    "pair_segments": 1,
+    "unique_segments": 1
+  },
+  "self": {
+    "all_exact": true,
+    "differing_segments": 0,
+    "height_endpoints": 90,
+    "largest_discrepancies": [],
+    "max_mm": 0,
+    "pair_segments": 45,
+    "unique_segments": 45
+  },
+  "upstream": {
+    "all_exact": true,
+    "differing_segments": 0,
+    "height_endpoints": 2,
+    "largest_discrepancies": [],
+    "max_mm": 0,
+    "pair_segments": 1,
+    "unique_segments": 1
+  }
+}

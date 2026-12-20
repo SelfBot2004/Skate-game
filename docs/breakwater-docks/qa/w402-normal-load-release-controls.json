@@ -1,0 +1,95 @@
+{
+  "scope": "UNCHANGED_REAL_RELEASE_PROFILE_CONTROLS_NOT_GAMEPLAY",
+  "stock_issues": [],
+  "modes": {
+    "normal_load_default_snap": {
+      "issues": [],
+      "cases": 12,
+      "any_change": [
+        {
+          "profile": "convex_grid",
+          "direction": -1.0,
+          "fields": {
+            "longest_air_ticks": [
+              48,
+              47
+            ],
+            "max_excess_gap_m": [
+              0.767343729734421,
+              0.766889095306396
+            ],
+            "release_x": [
+              18.0360050201416,
+              17.884729385376
+            ]
+          }
+        },
+        {
+          "profile": "convex_grid",
+          "direction": 1.0,
+          "fields": {
+            "longest_air_ticks": [
+              48,
+              47
+            ],
+            "max_excess_gap_m": [
+              0.767363995313644,
+              0.767004907131195
+            ],
+            "release_x": [
+              17.9640865325928,
+              18.1153411865234
+            ]
+          }
+        }
+      ]
+    },
+    "normal_load_min_snap_margin": {
+      "issues": [],
+      "cases": 12,
+      "any_change": [
+        {
+          "profile": "convex_grid",
+          "direction": -1.0,
+          "fields": {
+            "longest_air_ticks": [
+              48,
+              47
+            ],
+            "max_excess_gap_m": [
+              0.767343729734421,
+              0.766889095306396
+            ],
+            "release_x": [
+              18.0360050201416,
+              17.884729385376
+            ]
+          }
+        },
+        {
+          "profile": "convex_grid",
+          "direction": 1.0,
+          "fields": {
+            "longest_air_ticks": [
+              48,
+              47
+            ],
+            "max_excess_gap_m": [
+              0.767363995313644,
+              0.767004907131195
+            ],
+            "release_x": [
+              17.9640865325928,
+              18.1153411865234
+            ]
+          }
+        }
+      ]
+    },
+    "normal_load_shallow_witness": {
+      "issues": [],
+      "cases": 12,
+      "any_change": []
+    }
+  }
+}

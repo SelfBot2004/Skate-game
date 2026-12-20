@@ -19,6 +19,10 @@ checks show zero overlap of the new road with the retained upstream
 road, retained old upstream apron or compact macro faces. See the
 [projected preflight](j08-native-full-soft-preflight.json) and
 [full native log result](j08-native-full-soft-replay.json).
+An [exact edge-height audit](j08-native-full-soft-edge-audit.json)
+also found zero height differences at all 180 endpoints of 90
+shared projected edges, across the soft, hard, macro, right and
+upstream owners.
 
 This is a collision gate only. Neither the default dockyard nor its
 assets are changed. Stock-rider QA, visible surfaces, seamless open
@@ -45,6 +49,7 @@ sed -n 's/^J08_NATIVE_UPSTREAM //p' /tmp/j08-road-export.log >/tmp/j08-upstream.
  --corner-json /tmp/j08-corner.json --upstream /tmp/j08-upstream.json \
  >/tmp/j08-combined-full.json
 /usr/bin/python3 -B tools/breakwater_qa/j08_full_partition_preflight.py /tmp/j08-combined-full.json
+/usr/bin/python3 -B tools/breakwater_qa/j08_packed_edge_audit.py /tmp/j08-combined-full.json
 J08_FULL_SOFT_CANDIDATE=/tmp/j08-combined-full.json godot --headless --path . \
  --disable-render-loop --fixed-fps 60 -s tests/j08_full_held_soft_gate.gd
 ```
