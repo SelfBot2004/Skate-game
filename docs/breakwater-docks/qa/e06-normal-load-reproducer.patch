@@ -1,0 +1,16 @@
+diff --git a/scripts/rider.gd b/scripts/rider.gd
+index cbedc40..6c784b3 100644
+--- a/scripts/rider.gd
++++ b/scripts/rider.gd
+@@ -209,6 +209,11 @@ func _physics_process(delta: float) -> void:
+ 	# in world space. Don't let the ordinary floor snap cancel the jump.
+ 	if popped and incoming.dot(up_direction)<=0.0 and incoming.dot(prior_normal)>.001:
+ 		floor_snap_length=0.0
++	# Scratch A/B only: real gravity normal to an existing rolling contact.
++	if OS.get_environment("E06_NORMAL_LOAD") == "1" and grounded and not popped:
++		velocity += (Vector3.DOWN * G).project(prior_normal) * delta
++	if OS.get_environment("E06_NO_SNAP_CONTROL") == "1":
++		floor_snap_length = 0.0
+ 	move_and_slide()
+ 	floor_snap_length=snap
+ 	if rolling_contact_surface != null and grounded and not popped:
