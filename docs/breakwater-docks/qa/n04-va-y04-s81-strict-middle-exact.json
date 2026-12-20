@@ -1,0 +1,16 @@
+{
+  "scope": "STRICT_MIDDLE_RATIONAL_F32_PROJECTION_ONLY",
+  "draft_faces": 896,
+  "owners": {
+    "original_hard": {
+      "candidate_pairs": 28,
+      "face_count": 22,
+      "positive_overlap_m2": "0"
+    },
+    "original_cap": {
+      "candidate_pairs": 0,
+      "face_count": 16,
+      "positive_overlap_m2": "0"
+    }
+  }
+}

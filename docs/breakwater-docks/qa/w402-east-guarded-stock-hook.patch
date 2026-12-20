@@ -1,0 +1,26 @@
+--- a/tests/w402_east_held_cage_v2.gd
++++ b/tests/w402_east_held_cage_v2.gd
+@@ -323,4 +323,23 @@
+ 		"actual_outside_macro_cut_quads":terrain.east_macro_footprints,"original_caps":proven_old_caps,
+ 		"probe_floor_y_minmax":[relative_floor_min,relative_floor_max],
+ 		"all_panels_retained":true,"scope":"FULL_HELD_CAGE_NO_RIDER_OR_ROUTE_OPENING"}, "",true,true))
++	var stock_lock_path:=OS.get_environment("W402_GUARDED_STOCK_LOCK")
++	if not stock_lock_path.is_empty():
++		var lock:Variant=JSON.parse_string(FileAccess.get_file_as_string(stock_lock_path))
++		var verified:bool=lock is Dictionary and lock.get("schema")=="w402-v2-full-and-gdal-verified"
++		if verified:
++			var pinned_files:Dictionary={
++				"guard_plan":OS.get_environment("W402_EAST_GUARD_PLAN"),
++				"mouth_mesh":OS.get_environment("W402_MOUTH_NATIVE_JSON"),
++				"unchanged_witnesses":OS.get_environment("W402_EAST_WITNESSES"),
++			}
++			for k:String in pinned_files:
++				var filename:String=pinned_files[k]
++				verified=verified and not filename.is_empty() and FileAccess.file_exists(filename) and \
++					FileAccess.get_sha256(filename)==lock.get(k+"_sha256")
++			verified=verified and lock.get("panels")==extents and lock.get("original_caps")==proven_old_caps and \
++				lock.get("actual_outside_macro_cut_quads")==terrain.east_macro_footprints
++		var stock:Variant=load("res://tests/w402_east_guarded_stock_traverse.gd").new()
++		var passed:bool=await stock.run_verified(self,verified and failures.is_empty())
++		check(passed,"held east stock traversal passed and restored temporary mouth")
+ 	quit(0 if failures.is_empty() else 1)

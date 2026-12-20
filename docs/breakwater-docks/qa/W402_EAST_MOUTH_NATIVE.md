@@ -24,23 +24,6 @@ waived for new physical support. Only the two replaced region
 colliders may reindex faces: all positions, owners and normal
 components must still match outside the replacement rectangle.
 
-The full held host loaded and passed 4,817 checks. It removed exactly
-104 original replaceable faces and retained the entire 248-face original
-hard pavement, all 1,233 unaffected rays (609 original pavement and
-28 original barrier rays) and actual macro support at its outer seam.
-Its largest grade was 5.100274%, deck seam height change 0.045538 mm,
-macro seam 0.008225 mm, and new floor residual 0.002146 mm. The
-224 ordinal changes are only in the two deliberately repaired regions;
-protected positions, normals and owners all still match.
-
-The exact whole-mouth float32 GIS audit still **withholds** acceptance:
-3.259629e−9 m² overlaps the protected pavement plan, and 5.932525e−7 m²
-of the original replaceable footprint is not covered exactly. All
-1,128 other guards were clear. Native probe success does not waive
-either residual. Pin the new macro-edge breakpoint locally without
-reinterpolating the old deck/kerb ring and audit before another release
-trial. See [full result](w402-east-mouth-full-native.json).
-
 The old physical s10.22 and s20.53 stops never change. The planned
 east cage, arm, both abrupt longitudinal end lips and subsequent
 controlled traversal must be approved and mounted together before
@@ -56,3 +39,27 @@ W402_MOUTH_NATIVE_JSON=/tmp/w402-east-mouth.json W402_EAST_WITNESSES=/tmp/w402-e
   godot --headless --path . --disable-render-loop --fixed-fps 60 -s tests/w402_east_mouth_full.gd
 /usr/bin/python3 -B tools/breakwater_qa/w402_east_mouth_compare.py /tmp/w402-east-old.json HEAD
 ```
+
+## Held full-world diagnostic (V1)
+
+The real W402 host completed 4,817 native assertions with zero failures.
+Source-to-installed owner build removed exactly the 104 identified old
+kerb/shoulder triangles and preserved the entire 248-triangle hard deck.
+1,512 emitted physical mouth faces, 14 newly cut outside-macro spans,
+and real side-by-side contacts: deck seam Δ0.045538 mm; macro seam
+Δ0.008225 mm; max support residual 0.002146 mm and native peak grade
+5.100274%. The locked baseline compared 1,233 untouched witnesses
+with zero protected failures, including 609 exact hard-pavement rays
+and all 28 original closure rays. The edited kerb/tie collider face
+ordinal changed on 224 otherwise identical samples.
+
+**Do not accept or open V1:** independently projecting the actual
+float32 mouth buffer reveals 3.259629e-9 m² overlap with protected
+pavement and 5.932525e-7 m² of the replaced kerb/shoulder projection
+not covered. The guard footprint clears 1,128 other protections by
+at least 3.493080 m, but does not waive the exact old ownership
+constraint. Real ray passage is not permission to ignore tiny
+geometric residuals. Limit the extra macro pin to the outside
+triangle only and retain the exact source offset segments at both
+longitudinal ends in a separate V2 experiment. Keep both original
+physical stops and the temporary cage closed.

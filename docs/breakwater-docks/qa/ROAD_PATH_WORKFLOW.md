@@ -95,7 +95,10 @@ corner draft](N04_VA_Y04_S81_UPPER_CORNER.md) routes around that face at
 3.537% in float32. A [combined compact trial](N04_VA_Y04_S81_COMBINED_COMPACT.md)
 passes 1,502 checks including its two internal joins and the old support
 void. Exact GIS still finds a tiny crossing into old hard pavement and an
-old macro support gap, so a full installation remains held.
+old macro support gap. The [strict compact revision](N04_VA_Y04_S81_STRICT_COMBINED.md)
+passes 2,368 checks and restores exact projected zero overlap; the
+[original macro T-junction gap](N04_VA_Y04_S81_LOWER_GAP.md) still blocks
+full installation.
 
 [W402 coordinated extension](W402_COORDINATED_JOIN_NATIVE_REPRODUCER.md):
 the held 2.25 m candidate passed 11,691 mounted checks. All 1,120 original
@@ -117,8 +120,13 @@ The [source-pinned mouth](W402_EAST_MOUTH_GRADE_SCREEN.md) fits at
 5.099% in the plan without entering protected pavement. The [mounted
 mouth](W402_EAST_MOUTH_NATIVE.md) passed 4,817 native checks, including
 preservation of all 1,233 protected readings and both original panels.
-Its emitted float32 footprint still slightly crosses old pavement and
-leaves a tiny old-shoulder gap, so the exact plan gate rejects it.
+V1's emitted footprint slightly crossed old pavement. The [V2 held
+mouth and cage](w402-east-mouth-v2-full-native.json) remove that overlap
+and retain all 1,233 original witnesses. The 4,464 mouth and 681 cage
+checks pass, including 162 real supports and 20 original stop sweeps.
+An [exact emitted GIS check](w402-east-mouth-v2-actual-exterior-cut-audit.json)
+still rejects two tiny longitudinal terrain-edge mismatches (~0.0000117 m²
+uncut and overcut each). No stock traverse launched.
 The [shifted
 macro arm](w402-east-macro-arm.json) and [isolated six-panel guard](W402_EAST_GUARD_COMPACT.md)
 cleared their footprint guards; all 232 isolated capsule checks passed.

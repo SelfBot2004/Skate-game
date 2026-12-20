@@ -1,0 +1,42 @@
+{
+  "scope": "ORIGINAL_T_JUNCTION_LOCAL_SOURCE_ONLY",
+  "credit_m": 0,
+  "face_numbers": [
+    18,
+    19,
+    20
+  ],
+  "original_shared_a_xyz": [
+    -85.0,
+    0.241248607635498,
+    220.469619750977
+  ],
+  "original_shared_b_xyz": [
+    -80.3824081420898,
+    0.214913591742516,
+    220.190231323242
+  ],
+  "t_vertex_xyz": [
+    -81.7300262451172,
+    0.222599312663078,
+    220.271774291992
+  ],
+  "exact_whole_triangle_area_m2": "99839/8589934592",
+  "whole_triangle_area_m2": 1.1622789315879345e-05,
+  "whole_known_here_as_gap_m2": 6.017280869130559e-07,
+  "whole_beyond_capture_coverage_unknown_m2": 1.1021060787541614e-05,
+  "original_face20_plane_delta_at_t_m": 3.330414222180167e-09,
+  "local_probe_x_binary32": -80.6500015258789,
+  "local_open_z": [
+    220.206422120755,
+    220.2064231203713
+  ],
+  "local_width_m": 9.996163043979323e-07,
+  "representable_open_rim_z": [],
+  "nearest_representable_z": [
+    220.20640563964844,
+    220.2064208984375,
+    220.20643615722656,
+    220.20645141601562
+  ]
+}

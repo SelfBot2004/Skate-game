@@ -1,0 +1,23 @@
+{
+  "old_void_xz": [
+    -79.99968719482422,
+    222.03297424316406
+  ],
+  "new_middle_void_height_m": 0.2372611355437399,
+  "new_middle_void_exact_height_m": "51710211338555/217946404159488",
+  "void_middle_source_index": 252,
+  "scope": "STRICT_COMBINED_RATIONAL_F32_PROJECTION_ONLY",
+  "draft_faces": 2304,
+  "owners": {
+    "original_hard": {
+      "candidate_pairs": 42,
+      "face_count": 26,
+      "positive_overlap_m2": "0"
+    },
+    "original_cap": {
+      "candidate_pairs": 3,
+      "face_count": 16,
+      "positive_overlap_m2": "0"
+    }
+  }
+}

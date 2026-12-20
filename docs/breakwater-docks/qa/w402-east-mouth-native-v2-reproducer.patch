@@ -1,0 +1,1237 @@
+diff --git a/examples/breakwater_r74/west_walk/W402EastMouthClosedQA.tscn b/examples/breakwater_r74/west_walk/W402EastMouthClosedQA.tscn
+new file mode 100644
+index 0000000..f68ef87
+--- /dev/null
++++ b/examples/breakwater_r74/west_walk/W402EastMouthClosedQA.tscn
+@@ -0,0 +1,14 @@
++[gd_scene load_steps=4 format=3]
++
++[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch_followup/BreakwaterRoadReserveCompanionQA.tscn" id="1"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/west_walk/w402_east_mouth_terrain.gd" id="2"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/west_walk/west_walk_holds.gd" id="3"]
++
++[node name="W402EastMouthClosedQA" instance=ExtResource("1")]
++metadata/status = "CAPPED_WEST_PAVEMENT_PROTOTYPE_NO_JUNCTIONS_OPEN"
++
++[node name="R74Terrain" parent="." index="4"]
++script = ExtResource("2")
++
++[node name="WestFootwayHolds" type="Node3D" parent="."]
++script = ExtResource("3")
+diff --git a/examples/breakwater_r74/west_walk/w402_east_mouth_terrain.gd b/examples/breakwater_r74/west_walk/w402_east_mouth_terrain.gd
+new file mode 100644
+index 0000000..55f2212
+--- /dev/null
++++ b/examples/breakwater_r74/west_walk/w402_east_mouth_terrain.gd
+@@ -0,0 +1,130 @@
++extends "res://examples/breakwater_r74/west_walk/west_walk_terrain.gd"
++## Opt-in review fixture. Preserve the original asphalt, caps and W402 pavement owner.
++## The only old footway faces eligible for replacement are the 104 committed east kerb/tie faces.
++var mouth:Dictionary={}
++var exact_old_mouth_removals:=0
++var east_macro_footprints:Array=[]
++var east_macro_cells:Dictionary={}
++
++func _ready()->void:
++	var payload:=FileAccess.open(OS.get_environment("W402_MOUTH_NATIVE_JSON"),FileAccess.READ)
++	if payload==null:
++		push_error("Missing exact W402 east native fixture payload")
++		return
++	mouth=JSON.parse_string(payload.get_as_text())
++	super._ready()
++
++func xyz(coords:Array)->Vector3:
++	return Vector3(coords[0],coords[1],coords[2])
++
++func _walk_mesh(row:Dictionary)->Dictionary:
++	var prior:=super._walk_mesh(row)
++	if row.id!="W402LowerFootway" or prior.is_empty():return prior
++	var file:=FileAccess.open("res://docs/breakwater-docks/qa/w402-east-original-source.json",FileAccess.READ)
++	if file==null:return {}
++	var source:Dictionary=JSON.parse_string(file.get_as_text())
++	var result:Dictionary={}
++	for region:String in prior.pieces:
++		var data:Dictionary=prior.pieces[region]
++		if not mouth.original_replaced_face_indices.has(region):
++			# Preserve the entire original hard pavement, not only its nearby half.
++			result[region]=data
++			continue
++		var discard:Dictionary={}
++		for face:Dictionary in source.triangles[region]:
++			var i:=int(face.face_index)*3
++			for k in 3:
++				var r:Dictionary=face.v[k]
++				if data.faces[i+k]!=xyz(r.xyz) or data.coords[i+k]!=Vector2(r.station_m,r.offset_m):return {}
++			discard[int(face.face_index)]=true
++		var kept:Dictionary={"faces":PackedVector3Array(),"coords":PackedVector2Array()}
++		for i in range(0,data.faces.size(),3):
++			if discard.has(int(i/3.0)):
++				exact_old_mouth_removals+=1
++				continue
++			for k in 3:
++				kept.faces.append(data.faces[i+k])
++				kept.coords.append(data.coords[i+k])
++		result[region]=kept
++	if exact_old_mouth_removals!=104:return {}
++	var new_packed:=PackedVector3Array()
++	for f:Array in mouth.candidate_faces:
++		var a:=xyz(f[0]);var b:=xyz(f[1]);var c:=xyz(f[2])
++		if (c-a).cross(b-a).y>0.:
++			new_packed.append_array([a,b,c])
++		else:
++			new_packed.append_array([a,c,b])
++	var axes:=PackedVector2Array()
++	for p:Vector3 in new_packed:axes.append(Vector2(p.x,p.z))
++	result["EastMouth"]={"faces":new_packed,"coords":axes}
++	var cuts:Array=prior.cuts.duplicate()
++	var count:int=mouth.outer_ring.size()
++	for i in range(1,count):
++		# Only the formerly exposed macro, outside the existing u=-1.50 cut.
++		var pin:Vector3=Vector3.INF
++		if mouth.has("local_outside_macro_pin"):
++			var candidate:=xyz(mouth.local_outside_macro_pin)
++			var before:=xyz(mouth.outer_ring[i-1].xyz)
++			var after:=xyz(mouth.outer_ring[i].xyz)
++			if before.z<candidate.z and candidate.z<after.z:pin=candidate
++		var poly:Array=[xyz(mouth.outer_ring[i-1].xyz),xyz(mouth.original_cut_outer_ring[i-1].xyz),
++			xyz(mouth.original_cut_outer_ring[i].xyz),xyz(mouth.outer_ring[i].xyz)]
++		if not _is_convex(poly):
++			poly.reverse()
++			if not _is_convex(poly):return {}
++		if pin.is_finite():
++			# Insert only outside. Never split either actual old inner/source edge.
++			var outer_first:Vector3=xyz(mouth.outer_ring[i-1].xyz)
++			var outer_last:Vector3=xyz(mouth.outer_ring[i].xyz)
++			for k in poly.size():
++				var a:Vector3=poly[k]
++				var b:Vector3=poly[(k+1)%poly.size()]
++				if (a==outer_first and b==outer_last) or (a==outer_last and b==outer_first):
++					poly.insert(k+1,pin)
++					break
++		var bounds:=_poly_box(poly)
++		var contour:=PackedVector2Array()
++		for p:Vector3 in poly:contour.append(Vector2(p.x,p.z))
++		if not _batch_cut_clear(row.route,bounds,contour):return {}
++		if mouth.has("local_outside_macro_pin"):
++			for key:Vector2i in _batch_cells(bounds):
++				if not east_macro_cells.has(key):east_macro_cells[key]=[]
++				east_macro_cells[key].append({"verts":poly,"bounds":bounds})
++		else:
++			cuts.append({"verts":poly,"bounds":bounds})
++		var emitted:Array=[]
++		for p:Vector3 in poly:emitted.append([p.x,p.z])
++		east_macro_footprints.append(emitted)
++	print("W402_EAST_OWNER_BUILD ",JSON.stringify({"old_removed":exact_old_mouth_removals,
++		"new_face_count":new_packed.size()/3.,
++		"existing_pavement_faces":prior.pieces.Pavement.faces.size()/3.,
++		"new_macro_cut_cells":count-1}))
++	return {"pieces":result,"cuts":cuts}
++
++
++func cut_additional(polys:Array, cell:Rect2)->Array:
++	# Replay the untouched original terrain and existing W402 cut pipeline first.
++	# The new outside macro cut owns only its unmodified-tile intersection.
++	var out:=super.cut_additional(polys,cell)
++	var key:=Vector2i(((cell.position-Vector2(grid.x_origin,grid.z_origin))/float(grid.step)).round())
++	for data:Dictionary in east_macro_cells.get(key,[]):
++		var bounds:Rect2=data.bounds
++		if not bounds.intersects(cell,true):continue
++		var kept:Array=[]
++		for poly in out:
++			if poly.size()<3 or not bounds.intersects(_poly_box(poly)):
++				kept.append(poly)
++				continue
++			var inside:Array=poly
++			var outside:Array=[]
++			for k in data.verts.size():
++				var a:Vector3=data.verts[k]
++				var b:Vector3=data.verts[(k+1)%data.verts.size()]
++				var extra:=_clip_line(inside,a,b,-1.)
++				if _has_area(extra):outside.append(extra)
++				inside=_clip_line(inside,a,b,1.)
++				if inside.size()<3:break
++			if _has_area(inside):kept.append_array(outside)
++			else:kept.append(poly)
++		out=kept
++	return out
+diff --git a/tests/w402_east_held_cage.gd b/tests/w402_east_held_cage.gd
+new file mode 100644
+index 0000000..1a21075
+--- /dev/null
++++ b/tests/w402_east_held_cage.gd
+@@ -0,0 +1,213 @@
++extends SceneTree
++## Fully held W402 east mouth + real macro arm + six temporary cage panels.
++const ENTRY:="res://examples/breakwater_r74/west_walk/W402EastMouthClosedQA.tscn"
++var scene:Node3D
++var retained_gate_rids:Array[RID]=[]
++var relative_floor_min:=INF
++var relative_floor_max:=-INF
++var started:=Time.get_ticks_msec()
++
++## Emit actual float32 panel footprints for the original guard audit.
++
++var cage: Node3D
++var axis_a: Vector2
++var forward_xz: Vector2
++var lateral_xz: Vector2
++var bodies: Dictionary={}
++var widths: Dictionary={}
++var checks := 0
++var failures: Array=[]
++
++func _initialize() -> void:
++	run.call_deferred()
++
++func check(ok: bool, witness: Variant) -> void:
++	checks+=1
++	if not ok: failures.append(witness)
++
++func world(s: float,u: float,y: float) -> Vector3:
++	var xz:=axis_a+forward_xz*s+lateral_xz*u
++	return Vector3(xz.x,y,xz.y)
++
++func make_panel(row: Dictionary) -> Dictionary:
++	var ends: Array=row.bounds
++	var size:=Vector3(ends[1]-ends[0],row.top_y-row.bottom_y,ends[3]-ends[2])
++	var box:=BoxShape3D.new()
++	box.size=size
++	var col:=CollisionShape3D.new()
++	col.shape=box
++	var body:=StaticBody3D.new()
++	body.collision_layer=1
++	body.collision_mask=0
++	body.name=row.id
++	cage.add_child(body)
++	body.global_transform=Transform3D(
++		Basis(Vector3(forward_xz.x,0.,forward_xz.y),Vector3.UP,Vector3(lateral_xz.x,0.,lateral_xz.y)),
++		world((ends[0]+ends[1])*.5,(ends[2]+ends[3])*.5,(row.top_y+row.bottom_y)*.5))
++	body.add_child(col)
++	bodies[row.id]=body
++	widths[row.id]=size
++	var vertices: Array=[]
++	for corner: Vector2 in [Vector2(-.5,-.5),Vector2(.5,-.5),Vector2(.5,.5),Vector2(-.5,.5)]:
++		var p:=body.to_global(Vector3(size.x*corner.x,0.,size.z*corner.y))
++		vertices.append([p.x,p.z])
++	return {"id":row.id,"footprint_xz":vertices,"bottom_y":body.position.y-size.y*.5,"top_y":body.position.y+size.y*.5}
++
++func sweep(a: Vector3,b: Vector3, excluded: Array[RID]=[]) -> Dictionary:
++	var capsule:=CapsuleShape3D.new()
++	capsule.radius=.22
++	capsule.height=1.49
++	var q:=PhysicsShapeQueryParameters3D.new()
++	q.shape=capsule
++	q.transform=Transform3D(Basis.IDENTITY,a)
++	q.motion=b-a
++	q.collision_mask=1
++	q.exclude=excluded
++	q.margin=.001
++	var space:=cage.get_world_3d().direct_space_state
++	# cast_motion does not report initial overlaps, so prove a clean start.
++	var clear := space.intersect_shape(q,8).is_empty()
++	var travel:=space.cast_motion(q)
++	var result: Dictionary={"clear_start":clear,"travel":Array(travel),"contact":[]}
++	if travel.size()==2 and travel[1]<1.:
++		q.transform.origin=a+(b-a)*minf(1.,travel[1]+.0005)
++		q.motion=Vector3.ZERO
++		for hit in space.intersect_shape(q,8):
++			result.contact.append(String(hit.collider.name))
++	return result
++
++func floor_at(s:float,u:float)->Dictionary:
++	var p:=world(s,u,0.)
++	var q:=PhysicsRayQueryParameters3D.create(p+Vector3.UP*3.1,p-Vector3.UP*.25,1)
++	var skip:Array[RID]=retained_gate_rids.duplicate()
++	for node:StaticBody3D in bodies.values():skip.append(node.get_rid())
++	q.exclude=skip
++	q.hit_back_faces=false
++	return cage.get_world_3d().direct_space_state.intersect_ray(q)
++
++func relative_probe(s:float,u:float,height:float)->Vector3:
++	var hit:=floor_at(s,u)
++	check(not hit.is_empty(),["missing_real_probe_floor",s,u])
++	if hit.is_empty():return Vector3.INF
++	relative_floor_min=minf(relative_floor_min,hit.position.y)
++	relative_floor_max=maxf(relative_floor_max,hit.position.y)
++	return world(s,u,hit.position.y+height)
++
++func phase(label:String)->void:
++	print("W402_EAST_CAGE_PHASE ",label," +",Time.get_ticks_msec()-started,"ms")
++
++func prove_gate(a: Vector3,b: Vector3,allowed:Array,label:String)->void:
++	if not a.is_finite() or not b.is_finite():return
++	for rev: bool in [false,true]:
++		var z:=sweep(b if rev else a,a if rev else b)
++		check(z.clear_start and z.travel.size()==2 and 0.<z.travel[0] and z.travel[1]<1.
++			and z.contact.any(func(v:String)->bool:return v in allowed),[label,rev,z])
++
++func run() -> void:
++	var path:=OS.get_environment("W402_EAST_GUARD_PLAN")
++	if path.is_empty():
++		push_error("W402_EAST_GUARD_PLAN is required")
++		quit(2)
++		return
++	var data: Variant=JSON.parse_string(FileAccess.get_file_as_string(path))
++	if not data is Dictionary or not data.has("axis_origin") or data.panels.size()!=6:
++		push_error("Expected exact W402 test fence plan")
++		quit(2)
++		return
++	axis_a=Vector2(data.axis_origin[0],data.axis_origin[1])
++	forward_xz=Vector2(data.forward[0],data.forward[1])
++	lateral_xz=Vector2(-forward_xz.y,forward_xz.x)
++	phase("load")
++	var packed:PackedScene=load(ENTRY)
++	if packed==null:quit(2);return
++	scene=packed.instantiate()
++	phase("mount")
++	root.add_child(scene)
++	for i in 36:await physics_frame
++	phase("actual_mouth_ready")
++	var terrain:=scene.get_node("R74Terrain")
++	var old:=scene.get_node("WestFootwayHolds")
++	if not terrain.walk_rows.has("W402LowerFootway") or terrain.exact_old_mouth_removals!=104 or not old.closed_ready:
++		print("W402_EAST_CAGE_INVALID ",terrain.exact_old_mouth_removals," ",terrain.walk_rejected)
++		quit(3)
++		return
++	for spec:Dictionary in old.installed.values():retained_gate_rids.append(spec.body.get_rid())
++	cage=Node3D.new()
++	scene.add_child(cage)
++	var extents: Array=[]
++	for row: Dictionary in data.panels:
++		extents.append(make_panel(row))
++	for i in 5: await physics_frame
++	for row: Dictionary in data.panels:
++		var r:Array=row.bounds
++		var ds:float=r[1]-r[0]
++		var du:float=r[3]-r[2]
++		var slong:=ds>du
++		var cs: float=(r[0]+r[1])*.5
++		var cu: float=(r[2]+r[3])*.5
++		for u_frac:float in [-.25,0.,.25]:
++			for elevate:float in [0.,.18]:
++				var y:float=.82+elevate
++				var s:float=cs+(u_frac*ds if slong else 0.)
++				var u:float=cu+(u_frac*du if not slong else 0.)
++				for angle:float in [-.22,0.,.22]:
++					var k:=Vector2(angle if slong else .65,.65 if slong else angle)
++					var qa:=relative_probe(s-k.x,u-k.y,y)
++					var qb:=relative_probe(s+k.x,u+k.y,y)
++					prove_gate(qa,qb,[row.id],"direct "+row.id)
++	# Independently challenge the six connected turns, with diagonal motion
++	# into/out of candidate hard surface. Expected owners are adjacent arms.
++	for row:Dictionary in data.turns:
++		var a:=relative_probe(row.a[0],row.a[1],.82)
++		var b:=relative_probe(row.b[0],row.b[1],.82)
++		prove_gate(a,b,row.adjacent,"turn "+row.id)
++	# Actual prior physical stops are challenged independently; no panel is removed.
++	var old_sweeps:=0
++	var proven_old_caps:Array=[]
++	for suffix in ["StartHold","EndHold"]:
++		var panel:Dictionary=old.installed["W402LowerFootway"+suffix]
++		var footprint:Array=[]
++		for p:Vector2 in panel.footprint:footprint.append([p.x,p.y])
++		proven_old_caps.append({"id":String(panel.body.name),"s":panel.station,"actual_xz":footprint})
++		var along:=Vector2(panel.axis.y,-panel.axis.x)
++		for u:float in [-1.18,-.59,0.,.59,1.18]:
++			var xy:Vector2=panel.xz+panel.axis*u
++			for d:float in [-1.,1.]:
++				var a:=Vector3(xy.x-along.x*.8*d,0.,xy.y-along.y*.8*d)
++				var b:=Vector3(xy.x+along.x*.55*d,0.,xy.y+along.y*.55*d)
++				var sa:float=(Vector2(a.x,a.z)-axis_a).dot(forward_xz)
++				var ua:float=(Vector2(a.x,a.z)-axis_a).dot(lateral_xz)
++				var sb:float=(Vector2(b.x,b.z)-axis_a).dot(forward_xz)
++				var ub:float=(Vector2(b.x,b.z)-axis_a).dot(lateral_xz)
++				a=relative_probe(sa,ua,.82)
++				b=relative_probe(sb,ub,.82)
++				if not a.is_finite() or not b.is_finite():continue
++				var z:=sweep(a,b)
++				check(z.clear_start and z.travel.size()==2 and 0.<z.travel[0] and z.travel[1]<1.
++					and z.contact.has(String(panel.body.name)),["original_panel",suffix,u,d,z])
++				old_sweeps+=1
++	var support_hits:=0
++	var grade_max:=0.
++	var last:=Vector3.INF
++	for segment:Array in [[Vector2(8.33,-6.),Vector2(12.25,-6.),79],[Vector2(12.25,-6.),Vector2(12.25,-1.97),81]]:
++		var a:Vector2=segment[0]
++		var b:Vector2=segment[1]
++		for i in range(segment[2]+1):
++			var xz:=a.lerp(b,float(i)/segment[2])
++			var hit:=floor_at(xz.x,xz.y)
++			check(not hit.is_empty(),["joined_real_floor",xz])
++			if hit.is_empty():continue
++			support_hits+=1
++			var p:Vector3=hit.position
++			if last.is_finite():
++				var d:=Vector2(last.x,last.z).distance_to(Vector2(p.x,p.z))
++				if d>.005:grade_max=maxf(grade_max,absf(last.y-p.y)/d)
++			last=p
++	check(grade_max<=.053,["joined_approach_grade",grade_max])
++	print("W402_EAST_HELD_CAGE ",JSON.stringify({"checks":checks,"failure_count":failures.size(),
++		"failures":failures.slice(0,30),"panels":extents,"old_panel_sweeps":old_sweeps,
++		"arm_to_mouth_support_hits":support_hits,"path_grade_ratio":grade_max,
++		"actual_outside_macro_cut_quads":terrain.east_macro_footprints,"original_caps":proven_old_caps,
++		"probe_floor_y_minmax":[relative_floor_min,relative_floor_max],
++		"all_panels_retained":true,"scope":"FULL_HELD_CAGE_NO_RIDER_OR_ROUTE_OPENING"}, "",true,true))
++	quit(0 if failures.is_empty() else 1)
+diff --git a/tests/w402_east_held_cage_v2.gd b/tests/w402_east_held_cage_v2.gd
+new file mode 100644
+index 0000000..116b351
+--- /dev/null
++++ b/tests/w402_east_held_cage_v2.gd
+@@ -0,0 +1,326 @@
++extends SceneTree
++## Fully held W402 east mouth + real macro arm + six temporary cage panels.
++const ENTRY:="res://examples/breakwater_r74/west_walk/W402EastMouthClosedQA.tscn"
++var scene:Node3D
++var retained_gate_rids:Array[RID]=[]
++var relative_floor_min:=INF
++var relative_floor_max:=-INF
++var started:=Time.get_ticks_msec()
++
++## Emit actual float32 panel footprints for the original guard audit.
++
++var cage: Node3D
++var axis_a: Vector2
++var forward_xz: Vector2
++var lateral_xz: Vector2
++var bodies: Dictionary={}
++var widths: Dictionary={}
++var checks := 0
++var failures: Array=[]
++
++func _initialize() -> void:
++	run.call_deferred()
++
++func check(ok: bool, witness: Variant) -> void:
++	checks+=1
++	if not ok: failures.append(witness)
++
++func world(s: float,u: float,y: float) -> Vector3:
++	var xz:=axis_a+forward_xz*s+lateral_xz*u
++	return Vector3(xz.x,y,xz.y)
++
++func make_panel(row: Dictionary) -> Dictionary:
++	var ends: Array=row.bounds
++	var size:=Vector3(ends[1]-ends[0],row.top_y-row.bottom_y,ends[3]-ends[2])
++	var box:=BoxShape3D.new()
++	box.size=size
++	var col:=CollisionShape3D.new()
++	col.shape=box
++	var body:=StaticBody3D.new()
++	body.collision_layer=1
++	body.collision_mask=0
++	body.name=row.id
++	cage.add_child(body)
++	body.global_transform=Transform3D(
++		Basis(Vector3(forward_xz.x,0.,forward_xz.y),Vector3.UP,Vector3(lateral_xz.x,0.,lateral_xz.y)),
++		world((ends[0]+ends[1])*.5,(ends[2]+ends[3])*.5,(row.top_y+row.bottom_y)*.5))
++	body.add_child(col)
++	bodies[row.id]=body
++	widths[row.id]=size
++	var vertices: Array=[]
++	for corner: Vector2 in [Vector2(-.5,-.5),Vector2(.5,-.5),Vector2(.5,.5),Vector2(-.5,.5)]:
++		var p:=body.to_global(Vector3(size.x*corner.x,0.,size.z*corner.y))
++		vertices.append([p.x,p.z])
++	return {"id":row.id,"footprint_xz":vertices,"bottom_y":body.position.y-size.y*.5,"top_y":body.position.y+size.y*.5}
++
++func sweep(a: Vector3,b: Vector3, excluded: Array[RID]=[]) -> Dictionary:
++	var capsule:=CapsuleShape3D.new()
++	capsule.radius=.22
++	capsule.height=1.49
++	var q:=PhysicsShapeQueryParameters3D.new()
++	q.shape=capsule
++	q.transform=Transform3D(Basis.IDENTITY,a)
++	q.motion=b-a
++	q.collision_mask=1
++	q.exclude=excluded
++	q.margin=.001
++	var space:=cage.get_world_3d().direct_space_state
++	# cast_motion does not report initial overlaps, so prove a clean start.
++	var initial:Array=[]
++	for hit in space.intersect_shape(q,8):initial.append(String(hit.collider.name))
++	var travel:=space.cast_motion(q)
++	var result: Dictionary={"clear_start":initial.is_empty(),"initial_contact":initial,"travel":Array(travel),"contact":[]}
++	if travel.size()==2 and travel[1]<1.:
++		q.transform.origin=a+(b-a)*minf(1.,travel[1]+.0005)
++		q.motion=Vector3.ZERO
++		for hit in space.intersect_shape(q,8):
++			result.contact.append(String(hit.collider.name))
++	return result
++
++func floor_at(s:float,u:float)->Dictionary:
++	var p:=world(s,u,0.)
++	var q:=PhysicsRayQueryParameters3D.create(p+Vector3.UP*3.1,p-Vector3.UP*.25,1)
++	var skip:Array[RID]=retained_gate_rids.duplicate()
++	for node:StaticBody3D in bodies.values():skip.append(node.get_rid())
++	q.exclude=skip
++	q.hit_back_faces=false
++	return cage.get_world_3d().direct_space_state.intersect_ray(q)
++
++func relative_probe(s:float,u:float,height:float)->Vector3:
++	var hit:=floor_at(s,u)
++	check(not hit.is_empty(),["missing_real_probe_floor",s,u])
++	if hit.is_empty():return Vector3.INF
++	relative_floor_min=minf(relative_floor_min,hit.position.y)
++	relative_floor_max=maxf(relative_floor_max,hit.position.y)
++	return world(s,u,hit.position.y+height)
++
++func phase(label:String)->void:
++	print("W402_EAST_CAGE_PHASE ",label," +",Time.get_ticks_msec()-started,"ms")
++
++func prove_gate(a: Vector3,b: Vector3,allowed:Array,label:String)->void:
++	if not a.is_finite() or not b.is_finite():return
++	for rev: bool in [false,true]:
++		var z:=sweep(b if rev else a,a if rev else b)
++		check(z.clear_start and z.travel.size()==2 and 0.<z.travel[0] and z.travel[1]<1.
++			and z.contact.any(func(v:String)->bool:return v in allowed),[label,rev,z])
++
++func point(coords:Array)->Vector3:
++	return Vector3(coords[0],coords[1],coords[2])
++
++func ray(p:Vector3, exclude:RID=RID())->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(p+Vector3.UP*.12,p-Vector3.UP*.18,1)
++	q.hit_back_faces=false
++	if exclude.is_valid():q.exclude=[exclude]
++	return root.world_3d.direct_space_state.intersect_ray(q)
++
++func raw(a:Vector3,b:Vector3)->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(a,b,1)
++	q.hit_back_faces=false
++	return root.world_3d.direct_space_state.intersect_ray(q)
++
++func signature(hit:Dictionary)->Dictionary:
++	if hit.is_empty():return {}
++	var p:Vector3=hit.position
++	var n:Vector3=hit.normal
++	return {"collider":String(hit.collider.get_path()).get_slice("/",4)+"/"+String(hit.collider.get_parent().name)+"/"+String(hit.collider.name),
++		"shape":hit.shape,"face":hit.face_index,"point":[p.x,p.y,p.z],"normal":[n.x,n.y,n.z]}
++
++func audit_mouth(t:Node,h:Node)->void:
++	var before:=checks
++	var bad_before:=failures.size()
++	var row:Dictionary=t.walk_rows["W402LowerFootway"]
++	var witnesses:Dictionary={}
++	var omitted:=0
++	var nerr:=0.
++	var max_grade:=0.
++	var seam_error:=0.
++	var macro_seam_error:=0.
++	for f:Array in t.mouth.candidate_faces:
++		var a:=point(f[0]);var b:=point(f[1]);var c:=point(f[2])
++		var p:Vector3=(a+b+c)/3.
++		var hit:=ray(p)
++		var okay:=not hit.is_empty() and String(hit.collider.get_parent().name)=="W402LowerFootwayEastMouth"
++		check(okay,["east_floor_owner",p,signature(hit)])
++		if okay:
++			var err:=absf(hit.position.y-p.y)
++			var n:Vector3=hit.normal
++			max_grade=maxf(max_grade,Vector2(n.x,n.z).length()/absf(n.y))
++			nerr=maxf(nerr,err)
++			check(err<=.0001,["east_floor_height",p,err])
++			check(ray(p,hit.rid).is_empty(),["east_competing_floor",p,signature(ray(p,hit.rid))])
++	for i in range(1,t.mouth.deck_edge_ring.size()):
++		var a:=point(t.mouth.deck_edge_ring[i-1].xyz);var b:=point(t.mouth.deck_edge_ring[i].xyz)
++		var unit:=Vector2(b.x-a.x,b.z-a.z).normalized()
++		var side:=Vector3(-unit.y,0.,unit.x)
++		for weight:float in [.10,.25,.50,.75,.90]:
++			var p:=a.lerp(b,weight)
++			var left:=ray(p-side*.002)
++			var right:=ray(p+side*.002)
++			var two:=not left.is_empty() and not right.is_empty()
++			check(two and String(left.collider.get_parent().name)=="W402LowerFootwayEastMouth" and
++				String(right.collider.get_parent().name)=="W402LowerFootwayPavement",["deck_seam",i,weight,signature(left),signature(right)])
++			if two:
++				var d:=absf(left.position.y-right.position.y)
++				seam_error=maxf(seam_error,d)
++				check(d<=.00025,["deck_seam_delta",i,weight,d])
++	# Outer mouth boundary: real macro on the arm side, graded mouth on the inside.
++	for i in range(1,t.mouth.outer_ring.size()):
++		var a:=point(t.mouth.outer_ring[i-1].xyz);var b:=point(t.mouth.outer_ring[i].xyz)
++		var unit:=Vector2(b.x-a.x,b.z-a.z).normalized()
++		var side:=Vector3(-unit.y,0.,unit.x)
++		for weight:float in [.10,.25,.50,.75,.90]:
++			var p:=a.lerp(b,weight)
++			var left:=ray(p-side*.002)
++			var right:=ray(p+side*.002)
++			var two:=not left.is_empty() and not right.is_empty()
++			check(two and String(left.collider.get_parent().name)!="W402LowerFootwayEastMouth" and
++				String(right.collider.get_parent().name)=="W402LowerFootwayEastMouth",["actual_macro_seam",i,weight,signature(left),signature(right)])
++			if two:
++				var d:=absf(left.position.y-right.position.y)
++				macro_seam_error=maxf(macro_seam_error,d)
++				check(d<=.00025,["actual_macro_seam_delta",i,weight,d])
++	check(max_grade<=.053,["native_grade",max_grade])
++	# All protected hard and all other sampled kerbs/ties, except the explicitly replaced portion.
++	for i in 87:
++		var s:=10.+float(i)*.125
++		for u:float in [-1.49,-1.386,-1.323,-1.251,-1.249,-.99,-.5,0.,.5,.99,1.249,1.251,1.323,1.386,1.49]:
++			if s>=10.75 and s<=13.75 and u< -1.25:
++				omitted+=1
++				continue
++			var p:Vector3=t.walk_point(row,s,u)
++			witnesses["floor:%s:%s"%[s,u]]=signature(raw(p+Vector3.UP*.052,p-Vector3.UP*.035))
++	for end:String in ["StartHold","EndHold"]:
++		var panel:Dictionary=h.installed["W402LowerFootway"+end]
++		var along:=Vector2(panel.axis.y,-panel.axis.x)
++		for q:float in [-.46,-.30,-.14,0.,.14,.30,.46]:
++			var xy:Vector2=panel.xz+panel.axis*(float(panel.width)*q)
++			var p:=Vector3(xy.x,panel.bottom+.60,xy.y)
++			for d:float in [-1.,1.]:
++				var v:=Vector3(along.x,0.,along.y)*(.33*d)
++				witnesses["panel:%s:%s:%s"%[end,q,d]]=signature(raw(p+v,p-v))
++	var out:=FileAccess.open(OS.get_environment("W402_EAST_WITNESSES"),FileAccess.WRITE)
++	if out!=null:
++		out.store_string(JSON.stringify(witnesses))
++		out.close()
++	print("W402_EAST_FULL ",JSON.stringify({"checks":checks-before,"failure_count":failures.size()-bad_before,
++		"first_failures":failures.slice(bad_before,bad_before+25),"new_native_grade_ratio":max_grade,"new_floor_residual_m":nerr,
++		"maximum_deck_seam_delta_m":seam_error,"maximum_macro_seam_delta_m":macro_seam_error,"exact_old_removals":t.exact_old_mouth_removals,
++		"protected_witnesses":witnesses.size(),"intentionally_replaced_source_witnesses":omitted}))
++
++func run() -> void:
++	var path:=OS.get_environment("W402_EAST_GUARD_PLAN")
++	if path.is_empty():
++		push_error("W402_EAST_GUARD_PLAN is required")
++		quit(2)
++		return
++	var data: Variant=JSON.parse_string(FileAccess.get_file_as_string(path))
++	if not data is Dictionary or not data.has("axis_origin") or data.panels.size()!=6:
++		push_error("Expected exact W402 test fence plan")
++		quit(2)
++		return
++	axis_a=Vector2(data.axis_origin[0],data.axis_origin[1])
++	forward_xz=Vector2(data.forward[0],data.forward[1])
++	lateral_xz=Vector2(-forward_xz.y,forward_xz.x)
++	phase("load")
++	var packed:PackedScene=load(ENTRY)
++	if packed==null:quit(2);return
++	scene=packed.instantiate()
++	scene.name="PairedW402Host"
++	phase("mount")
++	root.add_child(scene)
++	for i in 36:await physics_frame
++	phase("actual_mouth_ready")
++	var terrain:=scene.get_node("R74Terrain")
++	var old:=scene.get_node("WestFootwayHolds")
++	if not terrain.walk_rows.has("W402LowerFootway") or terrain.exact_old_mouth_removals!=104 or not old.closed_ready:
++		print("W402_EAST_CAGE_INVALID ",terrain.exact_old_mouth_removals," ",terrain.walk_rejected)
++		quit(3)
++		return
++	audit_mouth(terrain,old)
++	for spec:Dictionary in old.installed.values():retained_gate_rids.append(spec.body.get_rid())
++	cage=Node3D.new()
++	scene.add_child(cage)
++	var cage_initial_checks:=checks
++	var cage_initial_failures:=failures.size()
++	var extents: Array=[]
++	for row: Dictionary in data.panels:
++		extents.append(make_panel(row))
++	for i in 5: await physics_frame
++	for row: Dictionary in data.panels:
++		var r:Array=row.bounds
++		var ds:float=r[1]-r[0]
++		var du:float=r[3]-r[2]
++		var slong:=ds>du
++		var cs: float=(r[0]+r[1])*.5
++		var cu: float=(r[2]+r[3])*.5
++		for u_frac:float in [-.25,0.,.25]:
++			for elevate:float in [0.,.18]:
++				var y:float=.82+elevate
++				var s:float=cs+(u_frac*ds if slong else 0.)
++				var u:float=cu+(u_frac*du if not slong else 0.)
++				for angle:float in [-.22,0.,.22]:
++					var k:=Vector2(angle if slong else .65,.65 if slong else angle)
++					var qa:=relative_probe(s-k.x,u-k.y,y)
++					var qb:=relative_probe(s+k.x,u+k.y,y)
++					prove_gate(qa,qb,[row.id],"direct "+row.id)
++	# Independently challenge the six connected turns, with diagonal motion
++	# into/out of candidate hard surface. Expected owners are adjacent arms.
++	for row:Dictionary in data.turns:
++		var a:=relative_probe(row.a[0],row.a[1],.82)
++		var b:=relative_probe(row.b[0],row.b[1],.82)
++		if row.id=="NearMouth":
++			var occupied:=sweep(b,a)
++			check(not occupied.clear_start and occupied.initial_contact.has("W402LowerFootwayStartHold"),
++				["negative legacy compact start remains inside old physical cap",occupied])
++			b=relative_probe(10.65,-.92,.82)
++		prove_gate(a,b,row.adjacent,"turn "+row.id)
++	# Actual prior physical stops are challenged independently; no panel is removed.
++	var old_sweeps:=0
++	var proven_old_caps:Array=[]
++	for suffix in ["StartHold","EndHold"]:
++		var panel:Dictionary=old.installed["W402LowerFootway"+suffix]
++		var footprint:Array=[]
++		for p:Vector2 in panel.footprint:footprint.append([p.x,p.y])
++		proven_old_caps.append({"id":String(panel.body.name),"s":panel.station,"actual_xz":footprint})
++		var along:=Vector2(panel.axis.y,-panel.axis.x)
++		for u:float in [-1.18,-.59,0.,.59,1.18]:
++			var xy:Vector2=panel.xz+panel.axis*u
++			for d:float in [-1.,1.]:
++				var a:=Vector3(xy.x-along.x*.8*d,0.,xy.y-along.y*.8*d)
++				var b:=Vector3(xy.x+along.x*.55*d,0.,xy.y+along.y*.55*d)
++				var sa:float=(Vector2(a.x,a.z)-axis_a).dot(forward_xz)
++				var ua:float=(Vector2(a.x,a.z)-axis_a).dot(lateral_xz)
++				var sb:float=(Vector2(b.x,b.z)-axis_a).dot(forward_xz)
++				var ub:float=(Vector2(b.x,b.z)-axis_a).dot(lateral_xz)
++				a=relative_probe(sa,ua,.82)
++				b=relative_probe(sb,ub,.82)
++				if not a.is_finite() or not b.is_finite():continue
++				var z:=sweep(a,b)
++				check(z.clear_start and z.travel.size()==2 and 0.<z.travel[0] and z.travel[1]<1.
++					and z.contact.has(String(panel.body.name)),["original_panel",suffix,u,d,z])
++				old_sweeps+=1
++	var support_hits:=0
++	var grade_max:=0.
++	var last:=Vector3.INF
++	for segment:Array in [[Vector2(8.33,-6.),Vector2(12.25,-6.),79],[Vector2(12.25,-6.),Vector2(12.25,-1.97),81]]:
++		var a:Vector2=segment[0]
++		var b:Vector2=segment[1]
++		for i in range(segment[2]+1):
++			var xz:=a.lerp(b,float(i)/segment[2])
++			var hit:=floor_at(xz.x,xz.y)
++			check(not hit.is_empty(),["joined_real_floor",xz])
++			if hit.is_empty():continue
++			support_hits+=1
++			var p:Vector3=hit.position
++			if last.is_finite():
++				var d:=Vector2(last.x,last.z).distance_to(Vector2(p.x,p.z))
++				if d>.005:grade_max=maxf(grade_max,absf(last.y-p.y)/d)
++			last=p
++	check(grade_max<=.053,["joined_approach_grade",grade_max])
++	print("W402_EAST_HELD_CAGE ",JSON.stringify({"checks":checks-cage_initial_checks,"failure_count":failures.size()-cage_initial_failures,
++		"failures":failures.slice(cage_initial_failures,cage_initial_failures+30),"panels":extents,"old_panel_sweeps":old_sweeps,
++		"arm_to_mouth_support_hits":support_hits,"path_grade_ratio":grade_max,
++		"actual_outside_macro_cut_quads":terrain.east_macro_footprints,"original_caps":proven_old_caps,
++		"probe_floor_y_minmax":[relative_floor_min,relative_floor_max],
++		"all_panels_retained":true,"scope":"FULL_HELD_CAGE_NO_RIDER_OR_ROUTE_OPENING"}, "",true,true))
++	quit(0 if failures.is_empty() else 1)
+diff --git a/tests/w402_east_mouth_compact.gd b/tests/w402_east_mouth_compact.gd
+new file mode 100644
+index 0000000..eecf274
+--- /dev/null
++++ b/tests/w402_east_mouth_compact.gd
+@@ -0,0 +1,109 @@
++extends SceneTree
++
++var failures:Array=[]
++var checks:=0
++
++func _initialize()->void:
++	run.call_deferred()
++
++func point(coords:Array)->Vector3:
++	return Vector3(coords[0],coords[1],coords[2])
++
++func body(world:Node3D, label:String, input:Array)->StaticBody3D:
++	var collider:=StaticBody3D.new()
++	collider.name=label
++	collider.collision_layer=1
++	collider.collision_mask=0
++	var cc:=CollisionShape3D.new()
++	var shape:=ConcavePolygonShape3D.new()
++	var faces:=PackedVector3Array()
++	for f:Array in input:
++		var a:=point(f[0]); var b:=point(f[1]); var c:=point(f[2])
++		if (c-a).cross(b-a).y > 0.:
++			faces.append_array([a,b,c])
++		else:
++			faces.append_array([a,c,b])
++	shape.set_faces(faces)
++	cc.shape=shape
++	collider.add_child(cc)
++	world.add_child(collider)
++	return collider
++
++func ray(at:Vector3, excluded:RID=RID())->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(at+Vector3.UP*.12,at-Vector3.UP*.18,1)
++	q.hit_back_faces=false
++	if excluded.is_valid(): q.exclude=[excluded]
++	return root.world_3d.direct_space_state.intersect_ray(q)
++
++func ck(ok:bool,payload:Variant)->void:
++	checks+=1
++	if not ok: failures.append(payload)
++
++func run()->void:
++	var path:=OS.get_environment("W402_MOUTH_NATIVE_JSON")
++	var file:=FileAccess.open(path,FileAccess.READ)
++	if file==null:
++		quit(2)
++		return
++	var model:Dictionary=JSON.parse_string(file.get_as_text())
++	var world:=Node3D.new()
++	root.add_child(world)
++	var prior_faces:Array=[]
++	for f:Dictionary in model.original_pavement_faces:
++		prior_faces.append(f.v.map(func(p:Dictionary):return p.xyz))
++	var prior:=body(world,"OriginalEastPavementUnmodified",prior_faces)
++	await physics_frame
++	await physics_frame
++	var baseline:Array=[]
++	var old_points:Array[Vector3]=[]
++	for f:Array in prior_faces:
++		var a:=point(f[0]);var b:=point(f[1]);var c:=point(f[2])
++		for weight:Vector2 in [Vector2(.333,.333),Vector2(.10,.10),Vector2(.10,.80),Vector2(.80,.10)]:
++			var p:=a+(b-a)*weight.x+(c-a)*weight.y
++			var hit:=ray(p)
++			ck(hit.get("collider")==prior,["original_owner",p])
++			if hit.get("collider")==prior:
++				baseline.append(hit)
++				old_points.append(p)
++	var approach:=body(world,"ProposedEastMouthOnly",model.candidate_faces)
++	await physics_frame
++	await physics_frame
++	for i in old_points.size():
++		ck(ray(old_points[i])==baseline[i],["prior_native_signature",old_points[i]])
++	var worst_support:=0.
++	var max_native_grade:=0.
++	for f:Array in model.candidate_faces:
++		var a:=point(f[0]);var b:=point(f[1]);var c:=point(f[2])
++		var p:Vector3=(a+b+c)/3.
++		var hit:=ray(p)
++		ck(hit.get("collider")==approach,["proposed_owner",p])
++		if hit.get("collider")==approach:
++			var residual:=absf(hit.position.y-p.y)
++			worst_support=maxf(residual,worst_support)
++			ck(residual<=.00010,["proposed_native_height",p,residual])
++			ck(ray(p,approach.get_rid()).is_empty(),["competing_compact_owner",p])
++			var n:Vector3=hit.normal
++			max_native_grade=maxf(max_native_grade,Vector2(n.x,n.z).length()/absf(n.y))
++	var edge:Array=model.deck_edge_ring
++	var max_seam:=0.
++	for i in range(1,edge.size()):
++		var a:=point(edge[i-1].xyz);var b:=point(edge[i].xyz)
++		var unit:=Vector2(b.x-a.x,b.z-a.z).normalized()
++		var across:=Vector3(-unit.y,0.,unit.x)
++		for weight:float in [.10,.25,.50,.75,.90]:
++			var p:=a.lerp(b,weight)
++			var left:=ray(p-across*.002)
++			var right:=ray(p+across*.002)
++			ck(left.get("collider")==approach and right.get("collider")==prior,
++				["paired_seam_ownership",i,weight,p])
++			if not left.is_empty() and not right.is_empty():
++				var step:=absf(left.position.y-right.position.y)
++				max_seam=maxf(max_seam,step)
++				ck(step<=.00025,["paired_seam_height",i,weight,step])
++	ck(max_native_grade<=.053,["native_grade",max_native_grade])
++	print("W402_MOUTH_COMPACT ",JSON.stringify({"checks":checks,"failure_count":failures.size(),
++		"failures":failures.slice(0,25),"original_physical_faces":prior_faces.size(),
++		"exact_original_ray_dicts":old_points.size(),"new_physical_faces":model.candidate_faces.size(),
++		"max_native_grade_ratio":max_native_grade,"max_native_support_error_m":worst_support,
++		"max_paired_seam_delta_m":max_seam,"scope":"COMPACT_ONLY_NO_MACRO_NO_ROUTE_NO_CAP_CHANGE"}))
++	quit(int(not failures.is_empty()))
+diff --git a/tests/w402_east_mouth_full.gd b/tests/w402_east_mouth_full.gd
+new file mode 100644
+index 0000000..0b016bd
+--- /dev/null
++++ b/tests/w402_east_mouth_full.gd
+@@ -0,0 +1,132 @@
++extends SceneTree
++const ENTRY:="res://examples/breakwater_r74/west_walk/W402EastMouthClosedQA.tscn"
++var checks:=0
++var failures:Array=[]
++var started:=Time.get_ticks_msec()
++
++func _initialize()->void:
++	run.call_deferred()
++
++func point(coords:Array)->Vector3:
++	return Vector3(coords[0],coords[1],coords[2])
++
++func ck(ok:bool,why:Variant)->void:
++	checks+=1
++	if not ok:failures.append(why)
++
++func ray(p:Vector3, exclude:RID=RID())->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(p+Vector3.UP*.12,p-Vector3.UP*.18,1)
++	q.hit_back_faces=false
++	if exclude.is_valid():q.exclude=[exclude]
++	return root.world_3d.direct_space_state.intersect_ray(q)
++
++func raw(a:Vector3,b:Vector3)->Dictionary:
++	var q:=PhysicsRayQueryParameters3D.create(a,b,1)
++	q.hit_back_faces=false
++	return root.world_3d.direct_space_state.intersect_ray(q)
++
++func signature(hit:Dictionary)->Dictionary:
++	if hit.is_empty():return {}
++	var p:Vector3=hit.position
++	var n:Vector3=hit.normal
++	return {"collider":String(hit.collider.get_path()).get_slice("/",4)+"/"+String(hit.collider.get_parent().name)+"/"+String(hit.collider.name),
++		"shape":hit.shape,"face":hit.face_index,"point":[p.x,p.y,p.z],"normal":[n.x,n.y,n.z]}
++
++func phase(label:String)->void:
++	print("W402_EAST_PHASE ",label," +",Time.get_ticks_msec()-started,"ms")
++
++func run()->void:
++	phase("load")
++	var packed:PackedScene=load(ENTRY)
++	if packed==null:quit(2);return
++	var scene:Node3D=packed.instantiate()
++	scene.name="PairedW402Host"
++	phase("mount")
++	root.add_child(scene)
++	for i in 36:await physics_frame
++	phase("ready")
++	var t:=scene.get_node("R74Terrain")
++	var h:=scene.get_node("WestFootwayHolds")
++	if not t.walk_rows.has("W402LowerFootway") or t.exact_old_mouth_removals!=104 or not h.closed_ready:
++		print("W402_EAST_INVALID_OWNER ",t.exact_old_mouth_removals," ",t.walk_rejected)
++		quit(3)
++		return
++	var row:Dictionary=t.walk_rows["W402LowerFootway"]
++	var witnesses:Dictionary={}
++	var omitted:=0
++	var nerr:=0.
++	var max_grade:=0.
++	var seam_error:=0.
++	var macro_seam_error:=0.
++	for f:Array in t.mouth.candidate_faces:
++		var a:=point(f[0]);var b:=point(f[1]);var c:=point(f[2])
++		var p:Vector3=(a+b+c)/3.
++		var hit:=ray(p)
++		var okay:=not hit.is_empty() and String(hit.collider.get_parent().name)=="W402LowerFootwayEastMouth"
++		ck(okay,["east_floor_owner",p,signature(hit)])
++		if okay:
++			var err:=absf(hit.position.y-p.y)
++			var n:Vector3=hit.normal
++			max_grade=maxf(max_grade,Vector2(n.x,n.z).length()/absf(n.y))
++			nerr=maxf(nerr,err)
++			ck(err<=.0001,["east_floor_height",p,err])
++			ck(ray(p,hit.rid).is_empty(),["east_competing_floor",p,signature(ray(p,hit.rid))])
++	for i in range(1,t.mouth.deck_edge_ring.size()):
++		var a:=point(t.mouth.deck_edge_ring[i-1].xyz);var b:=point(t.mouth.deck_edge_ring[i].xyz)
++		var unit:=Vector2(b.x-a.x,b.z-a.z).normalized()
++		var side:=Vector3(-unit.y,0.,unit.x)
++		for weight:float in [.10,.25,.50,.75,.90]:
++			var p:=a.lerp(b,weight)
++			var left:=ray(p-side*.002)
++			var right:=ray(p+side*.002)
++			var two:=not left.is_empty() and not right.is_empty()
++			ck(two and String(left.collider.get_parent().name)=="W402LowerFootwayEastMouth" and
++				String(right.collider.get_parent().name)=="W402LowerFootwayPavement",["deck_seam",i,weight,signature(left),signature(right)])
++			if two:
++				var d:=absf(left.position.y-right.position.y)
++				seam_error=maxf(seam_error,d)
++				ck(d<=.00025,["deck_seam_delta",i,weight,d])
++	# Outer mouth boundary: real macro on the arm side, graded mouth on the inside.
++	for i in range(1,t.mouth.outer_ring.size()):
++		var a:=point(t.mouth.outer_ring[i-1].xyz);var b:=point(t.mouth.outer_ring[i].xyz)
++		var unit:=Vector2(b.x-a.x,b.z-a.z).normalized()
++		var side:=Vector3(-unit.y,0.,unit.x)
++		for weight:float in [.10,.25,.50,.75,.90]:
++			var p:=a.lerp(b,weight)
++			var left:=ray(p-side*.002)
++			var right:=ray(p+side*.002)
++			var two:=not left.is_empty() and not right.is_empty()
++			ck(two and String(left.collider.get_parent().name)!="W402LowerFootwayEastMouth" and
++				String(right.collider.get_parent().name)=="W402LowerFootwayEastMouth",["actual_macro_seam",i,weight,signature(left),signature(right)])
++			if two:
++				var d:=absf(left.position.y-right.position.y)
++				macro_seam_error=maxf(macro_seam_error,d)
++				ck(d<=.00025,["actual_macro_seam_delta",i,weight,d])
++	ck(max_grade<=.053,["native_grade",max_grade])
++	# All protected hard and all other sampled kerbs/ties, except the explicitly replaced portion.
++	for i in 87:
++		var s:=10.+float(i)*.125
++		for u:float in [-1.49,-1.386,-1.323,-1.251,-1.249,-.99,-.5,0.,.5,.99,1.249,1.251,1.323,1.386,1.49]:
++			if s>=10.75 and s<=13.75 and u< -1.25:
++				omitted+=1
++				continue
++			var p:Vector3=t.walk_point(row,s,u)
++			witnesses["floor:%s:%s"%[s,u]]=signature(raw(p+Vector3.UP*.052,p-Vector3.UP*.035))
++	for end:String in ["StartHold","EndHold"]:
++		var panel:Dictionary=h.installed["W402LowerFootway"+end]
++		var along:=Vector2(panel.axis.y,-panel.axis.x)
++		for q:float in [-.46,-.30,-.14,0.,.14,.30,.46]:
++			var xy:Vector2=panel.xz+panel.axis*(float(panel.width)*q)
++			var p:=Vector3(xy.x,panel.bottom+.60,xy.y)
++			for d:float in [-1.,1.]:
++				var v:=Vector3(along.x,0.,along.y)*(.33*d)
++				witnesses["panel:%s:%s:%s"%[end,q,d]]=signature(raw(p+v,p-v))
++	var out:=FileAccess.open(OS.get_environment("W402_EAST_WITNESSES"),FileAccess.WRITE)
++	if out!=null:
++		out.store_string(JSON.stringify(witnesses))
++		out.close()
++	print("W402_EAST_FULL ",JSON.stringify({"checks":checks,"failure_count":failures.size(),
++		"first_failures":failures.slice(0,25),"new_native_grade_ratio":max_grade,"new_floor_residual_m":nerr,
++		"maximum_deck_seam_delta_m":seam_error,"maximum_macro_seam_delta_m":macro_seam_error,"exact_old_removals":t.exact_old_mouth_removals,
++		"protected_witnesses":witnesses.size(),"intentionally_replaced_source_witnesses":omitted}))
++	quit(int(not failures.is_empty()))
+diff --git a/tools/breakwater_qa/w402_east_mouth_compare.py b/tools/breakwater_qa/w402_east_mouth_compare.py
+new file mode 100644
+index 0000000..8969a9b
+--- /dev/null
++++ b/tools/breakwater_qa/w402_east_mouth_compare.py
+@@ -0,0 +1,57 @@
++"""Compare held east-mouth witness scope to the locked original record."""
++import argparse
++import base64
++import json
++import zlib
++from pathlib import Path
++
++from w402_capture_signatures import digest,fingerprint,validation
++
++BASE = Path("docs/breakwater-docks/qa/w402-original-native-signatures.json")
++
++
++def run(capture, commit):
++    saved=json.loads(BASE.read_text())
++    if saved["fingerprint"]!=fingerprint(commit):
++        raise SystemExit("Runtime source or engine changed; remount original")
++    raw=zlib.decompress(base64.b85decode(saved["encoded"]))
++    assert len(raw)==saved["native_bytes"] and digest(raw)==saved["native_sha256"]
++    original=validation(raw)
++    trial=json.loads(capture.read_text())
++    exempt=set()
++    for key in original:
++        if key.startswith("floor:"):
++            _,s,u=key.split(":")
++            if 10.75<=float(s)<=13.75 and float(u)<-1.25:
++                exempt.add(key)
++    assert len(exempt)==100 and set(trial)==set(original)-exempt
++    changes=[]
++    changed_removed_owner_indices=0
++    hard=0
++    cap=0
++    for key,b in trial.items():
++        a=original[key]
++        if "SouthKerb" in a["collider"] or "SouthTie" in a["collider"]:
++            # Only the repaired original regions can have reindexed faces.
++            ac={k:v for k,v in a.items() if k!="face"}
++            bc={k:v for k,v in b.items() if k!="face"}
++            if ac==bc:
++                changed_removed_owner_indices+=int(a!=b)
++                continue
++        if a!=b:
++            changes.append(dict(probe=key,original=a,candidate=b))
++        else:
++            hard+=int(key.startswith("floor:") and "Pavement" in a["collider"])
++            cap+=int(key.startswith("panel:"))
++    return dict(compared=len(trial),declared_replaced=len(exempt),exact_protected_pavement_rays=hard,
++                exact_original_panel_rays=cap,repaired_region_ordinal_only=changed_removed_owner_indices,
++                protected_signature_failures=len(changes),first_protected_failures=changes[:25])
++
++if __name__=="__main__":
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("capture",type=Path)
++    parser.add_argument("commit")
++    args=parser.parse_args()
++    report=run(args.capture,args.commit)
++    print(json.dumps(report,indent=2))
++    raise SystemExit(int(report["protected_signature_failures"]>0))
+diff --git a/tools/breakwater_qa/w402_east_mouth_emit.py b/tools/breakwater_qa/w402_east_mouth_emit.py
+new file mode 100644
+index 0000000..37f691f
+--- /dev/null
++++ b/tools/breakwater_qa/w402_east_mouth_emit.py
+@@ -0,0 +1,53 @@
++"""Emit exact W402 mouth vertices, pinning the newly shared outside macro edge."""
++import argparse
++import json
++import math
++from pathlib import Path
++from w402_east_mouth_grade import screen
++
++# Native macro arm's exact diagonally intersected plane pin; keep in sync with
++# W402_EAST_MACRO_ARM evidence before using this candidate on a different base.
++MACRO_EDGE_PIN=(-371.2181478166943,0.9744617773800331,141.21814781669428)
++
++def emit(pin_outer=True):
++    result=screen(result_with_mesh=True)
++    if not pin_outer:return result
++    rings=result["outer_ring"]
++    index=next(i for i in range(1,len(rings)) if rings[i-1]["xyz"][2]<MACRO_EDGE_PIN[2]<rings[i]["xyz"][2])
++    a,b=rings[index-1]["xyz"],rings[index]["xyz"]
++    f=(MACRO_EDGE_PIN[2]-a[2])/(b[2]-a[2])
++    lerp=lambda a,b:tuple(x+(y-x)*f for x,y in zip(a,b))
++    assert abs(lerp(a,b)[0]-MACRO_EDGE_PIN[0])<2e-5
++    station=rings[index-1]["s"]+(rings[index]["s"]-rings[index-1]["s"])*f
++    shaped=[lerp(a,b) for a,b in zip(result["profile_rows"][index-1],result["profile_rows"][index])]
++    shaped[0]=MACRO_EDGE_PIN
++    result["profile_rows"].insert(index,shaped)
++    result["outer_ring"].insert(index,dict(s=station,xyz=MACRO_EDGE_PIN))
++    for tag in ("deck_edge_ring","original_cut_outer_ring"):
++        chain=result[tag]
++        chain.insert(index,dict(s=station,xyz=lerp(chain[index-1]["xyz"],chain[index]["xyz"])))
++    result["knots"].insert(index,station)
++    faces=[]
++    rows=result["profile_rows"]
++    highest=0.
++    for r0,r1 in zip(rows,rows[1:]):
++        for j in range(len(r0)-1):
++            for face in ((r0[j],r1[j],r1[j+1]),(r0[j],r1[j+1],r0[j+1])):
++                faces.append(face)
++                a,b,c=face
++                e=[q-p for p,q in zip(a,b)]; g=[q-p for p,q in zip(a,c)]
++                n=(e[1]*g[2]-e[2]*g[1],e[2]*g[0]-e[0]*g[2],e[0]*g[1]-e[1]*g[0])
++                highest=max(highest,math.hypot(n[0],n[2])/abs(n[1]))
++    assert highest<=.053
++    result["candidate_faces"]=faces
++    result["pinned_candidate_grade_ratio"]=highest
++    result["native_outer_macro_edge_pin"]=dict(station_m=station,xyz=MACRO_EDGE_PIN)
++    return result
++
++if __name__=="__main__":
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("output",type=Path)
++    parser.add_argument("--plan-only-unpinned",action="store_true")
++    args=parser.parse_args()
++    result=emit(not args.plan_only_unpinned)
++    args.output.write_text(json.dumps(result,separators=(",",":"))+"\n")
+diff --git a/tools/breakwater_qa/w402_east_mouth_grade.py b/tools/breakwater_qa/w402_east_mouth_grade.py
+index 7e84a2e..b04ba7e 100644
+--- a/tools/breakwater_qa/w402_east_mouth_grade.py
++++ b/tools/breakwater_qa/w402_east_mouth_grade.py
+@@ -9,7 +9,7 @@ SOURCE = ROOT/"w402-east-original-source.json"
+ WIDTH = 3.25
+ GRADE = .053
+ 
+-def screen():
++def screen(result_with_mesh=False):
+     native=json.loads(SOURCE.read_text())
+     regions=native["triangles"]
+     assert native["actual_native_cut_matches"]
+@@ -93,6 +93,7 @@ def screen():
+     prof=[[ramp(s,u) for u in us] for s in knots]
+     max_grade=0.; witness={}
+     tri=[]
++    world_faces=[]
+     for i in range(1,len(knots)):
+         for j in range(1,len(us)):
+             quad=(prof[i-1][j-1],prof[i][j-1],prof[i][j],prof[i-1][j])
+@@ -102,13 +103,14 @@ def screen():
+                     max_grade=grade
+                     witness={"s":[knots[i-1],knots[i]],"u":[us[j-1],us[j]],"grade_ratio":grade}
+                 tri.append([(p[0],p[2]) for p in face])
++                world_faces.append(face)
+     footprint=union(tri)
+     clear=footprint_checks(footprint,[(key,p,p.GetEnvelope()) for key,p in guards.items()],5.)
+     original=lambda sub: union([[(w["xyz"][0],w["xyz"][2]) for w in tr["v"]]
+                                 for key in sub for tr in regions[key]])
+     owned=original(("SouthTie","SouthKerb"))
+     protected=original(("Pavement",))
+-    return dict(scope="SOURCE_EXACT_PROJECTION_ONLY_NO_NATIVE_WELD_OR_RELEASE",
++    report = dict(scope="SOURCE_EXACT_PROJECTION_ONLY_NO_NATIVE_WELD_OR_RELEASE",
+                 source_rings=len(knots),hypothetical_triangles=len(tri),retained_pavement_faces=len(regions["Pavement"]),
+                 replace_shoulders_and_kerbs_faces=len(regions["SouthTie"])+len(regions["SouthKerb"]),
+                 xz_area_m2=footprint.GetArea(),old_owned_area_m2=owned.GetArea(),
+@@ -120,5 +122,17 @@ def screen():
+                 land=bool(land.Contains(footprint)),nearest_road_gate_m=CLEAR,
+                 exact_deck_edge_y_minmax_m=[min(p[1] for p in pin.values()),max(p[1] for p in pin.values())])
+ 
++    if result_with_mesh:
++        report["candidate_faces"]=world_faces
++        report["original_pavement_faces"]=regions["Pavement"]
++        report["original_replaced_face_indices"]={k:[f["face_index"] for f in regions[k]] for k in ("SouthTie","SouthKerb")}
++        report["deck_edge_ring"]=[{"s":s,"xyz":pin[s]} for s in knots]
++        report["outer_ring"]=[{"s":s,"xyz":ramp(s,-4.5)} for s in knots]
++        report["original_cut_outer_ring"]=[{"s":s,"xyz":outer_pins[s]} for s in knots]
++        report["knots"]=knots
++        report["profile_rows"]=prof
++    return report
++
++
+ if __name__=="__main__":
+     print(json.dumps(screen(),indent=2))
+diff --git a/tools/breakwater_qa/w402_east_mouth_local_pin.py b/tools/breakwater_qa/w402_east_mouth_local_pin.py
+new file mode 100644
+index 0000000..39fd19e
+--- /dev/null
++++ b/tools/breakwater_qa/w402_east_mouth_local_pin.py
+@@ -0,0 +1,94 @@
++"""W402 V2 native-buffer projection: local outside macro pin, exact old end rings."""
++import argparse
++import json
++import math
++import struct
++from pathlib import Path
++from w402_east_mouth_emit import MACRO_EDGE_PIN
++from w402_east_mouth_grade import SOURCE,screen
++from w402_lower_extension_screen import context,footprint_checks,union
++
++
++def f32(n):
++    return struct.unpack('f',struct.pack('f',n))[0]
++
++def projected(points):
++    return [(f32(p[0]),f32(p[2])) for p in points]
++
++def build():
++    model=screen(result_with_mesh=True)
++    source=json.loads(SOURCE.read_text())["triangles"]
++    old_offsets=set(v["offset_m"] for fs in source.values() for f in fs for v in f["v"]
++                    if -1.50<=v["offset_m"]<=-1.25)
++    columns=sorted(set([-4.5+.0625*j for j in range(53)]) | old_offsets)
++    rows=model["profile_rows"]
++    rings=[]
++    for k,row in enumerate(rows):
++        rings.append([(u,p) for u,p in zip(columns,row) if not
++                      (k in (0,len(rows)-1) and -1.5<u<-1.25 and u not in old_offsets)])
++    mesh=[]
++    for r0,r1 in zip(rings,rings[1:]):
++        a=b=0
++        while a<len(r0)-1 or b<len(r1)-1:
++            na=r0[a+1][0] if a<len(r0)-1 else math.inf
++            nb=r1[b+1][0] if b<len(r1)-1 else math.inf
++            p=r0[a][1];q=r1[b][1]
++            if nb<na:
++                mesh.append([p,q,r1[b+1][1]])
++                b+=1
++            elif na<nb:
++                mesh.append([p,q,r0[a+1][1]])
++                a+=1
++            else:
++                mesh.append([p,q,r1[b+1][1]])
++                mesh.append([p,r1[b+1][1],r0[a+1][1]])
++                a+=1;b+=1
++    outer=model["outer_ring"]
++    i=next(i for i in range(1,len(outer)) if outer[i-1]["xyz"][2]<MACRO_EDGE_PIN[2]<outer[i]["xyz"][2])
++    a,b=outer[i-1]["xyz"],outer[i]["xyz"]
++    found=0
++    final=[]
++    for face in mesh:
++        if a in face and b in face:
++            found+=1
++            c=next(p for p in face if p!=a and p!=b)
++            final.extend([[a,MACRO_EDGE_PIN,c],[MACRO_EDGE_PIN,b,c]])
++        else:
++            final.append(face)
++    assert found==1
++    model["candidate_faces"]=final
++    model["local_outside_macro_pin"]=MACRO_EDGE_PIN
++    return model
++
++def audit(model):
++    source=json.loads(SOURCE.read_text())["triangles"]
++    original=lambda keys:union([projected([w["xyz"] for w in tr["v"]]) for k in keys for tr in source[k]])
++    footprint=union([projected(f) for f in model["candidate_faces"]])
++    replacement=original(("SouthTie","SouthKerb"))
++    retain=original(("Pavement",))
++    _,_,_,guards,land=context()
++    guards.pop("W402LowerFootway")
++    near=footprint_checks(footprint,[(key,geom,geom.GetEnvelope()) for key,geom in guards.items()],6.)
++    worst=0.
++    for f in model["candidate_faces"]:
++        a,b,c=[[f32(x) for x in p] for p in f]
++        e=[q-p for p,q in zip(a,b)];g=[q-p for p,q in zip(a,c)]
++        n=(e[1]*g[2]-e[2]*g[1],e[2]*g[0]-e[0]*g[2],e[0]*g[1]-e[1]*g[0])
++        worst=max(worst,math.hypot(n[0],n[2])/abs(n[1]))
++    overlap=footprint.Intersection(retain).GetArea()
++    residual=replacement.Difference(footprint).GetArea()
++    return dict(scope="NATIVE_BUFFER_F32_PROJECTION_ONLY",exact_original_rings=len(model["deck_edge_ring"]),
++                native_input_faces=len(model["candidate_faces"]),protected_pavement_overlap_m2=overlap,
++                old_replacement_uncovered_m2=residual,max_f32_face_grade_ratio=worst,
++                minimum_guard_clearance_m=near[0][0],guards=len(guards),on_land=bool(land.Contains(footprint)),
++                strictly_passed_projection=overlap==0. and residual==0. and worst<=.053 and near[0][0]>=.40)
++
++if __name__=="__main__":
++    cli=argparse.ArgumentParser()
++    cli.add_argument("--payload",type=Path)
++    args=cli.parse_args()
++    model=build()
++    r=audit(model)
++    if args.payload:args.payload.write_text(json.dumps(model,separators=(",",":"))+"\n")
++    print(json.dumps(r,indent=2))
++    raise SystemExit(int(not r["strictly_passed_projection"]))
