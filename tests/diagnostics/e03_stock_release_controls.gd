@@ -89,6 +89,9 @@ func run() -> void:
 		results.append(await run_control("flat_grid",dir,true))
 		results.append(await run_control("graded_grid",dir,true))
 		results.append(await run_control("convex_grid",dir,false))
+		if OS.get_environment("E03_BLEND_RELEASE") == "1":
+			for profile: String in ["dense_crown_sharp","dense_crown_round_50mm","dense_crown_round_150mm"]:
+				results.append(await run_control(profile,dir,true))
 	print("E03_STOCK_RELEASE_CONTROLS ",JSON.stringify({
 		"engine":Engine.get_version_info().string,"fixed_hz":Engine.physics_ticks_per_second,
 		"results":results,"issues":issues}))

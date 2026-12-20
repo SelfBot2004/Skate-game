@@ -21,6 +21,12 @@ func support(at: Vector3, excluded: Array[RID] = []) -> Dictionary:
 	return root3.get_world_3d().direct_space_state.intersect_ray(q)
 
 func height(x: float,z: float) -> float:
+	if mode in ["dense_crown_sharp","dense_crown_round_50mm","dense_crown_round_150mm"]:
+		var w := .05 if mode == "dense_crown_round_50mm" else .15
+		var a := absf(z)
+		if mode != "dense_crown_sharp" and a < w:
+			a = .5 * (w + a*a/w)
+		return x*.012-a*.022
 	if mode in ["graded_grid", "ridge_alt_diagonal", "ridge_reverse_order"]:
 		return x*.012-absf(z)*.022
 	if mode == "grade_only_grid":
@@ -41,12 +47,19 @@ func make_support() -> int:
 	var faces := PackedVector3Array()
 	var nx := 1 if mode=="flat_two" else 144
 	var nz := 1 if mode=="flat_two" else 2
+	var transverse := PackedFloat32Array()
+	if mode.begins_with("dense_crown_"):
+		transverse = PackedFloat32Array([-3.5,-.15,-.10,-.05,-.025,0.,.025,.05,.10,.15,3.5])
+		nz = transverse.size() - 1
 	for ix in nx:
 		for iz in nz:
 			var x0 := LENGTH*ix/nx
 			var x1 := LENGTH*(ix+1)/nx
 			var z0 := WIDTH*iz/nz-WIDTH*.5
 			var z1 := WIDTH*(iz+1)/nz-WIDTH*.5
+			if not transverse.is_empty():
+				z0 = transverse[iz]
+				z1 = transverse[iz+1]
 			var a := Vector3(x0,height(x0,z0),z0)
 			var b := Vector3(x1,height(x1,z0),z0)
 			var c := Vector3(x0,height(x0,z1),z1)
@@ -147,6 +160,8 @@ func run() -> void:
 		profiles = ["crossfall_left_grid","crossfall_right_grid","graded_grid"]
 	if OS.get_environment("E03_SPLIT_GRADE_CROWN") == "ridge_order":
 		profiles = ["graded_grid", "ridge_alt_diagonal", "ridge_reverse_order"]
+	if OS.get_environment("E03_SPLIT_GRADE_CROWN") == "crown_blend":
+		profiles = ["graded_grid","dense_crown_sharp","dense_crown_round_50mm","dense_crown_round_150mm"]
 	for m in profiles:
 		mode=m
 		var triangles := make_support()

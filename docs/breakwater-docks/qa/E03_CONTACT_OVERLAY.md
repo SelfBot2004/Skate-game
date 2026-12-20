@@ -105,3 +105,23 @@ E03_CONTACT_QA=0 E03_TRACE_ORDER=0 E03_SPLIT_GRADE_CROWN=ridge_order E03_RIDGE_W
 ```
 
 The [native summary](e03-ridge-capsule-native.json) includes reproducibility hashes, sample sweeps and counts. Observer-on and observer-off produced the same trial report. No production change. A matched sharp-versus-rounded shoulder-width section is a useful next diagnostic before any candidate fix; it must preserve the original surveyed road profile outside the centre strip and prove the sharp control still reproduces the issue on the matched denser grid.
+
+## Synthetic centreline blend
+
+The stock rider was tested on the original sharp reference and three surfaces on the same denser XZ grid. Extra rows were confined to ±150 mm from centre. The matched sharp arm retained its original profile. The two rounded arms blended the crossfall only inside ±50 mm and ±150 mm, respectively, lowering the very centre by 0.55 mm and 1.65 mm. Outside each strip the height and 2.2% crossfall were preserved; uphill grade remained 1.2%.
+
+| Profile | Triangles | Floor-loss ticks | Sampled ticks |
+| --- | ---: | ---: | ---: |
+| Original sharp reference | 576 | 48 | 1,575 |
+| Matched dense sharp | 2,880 | 62 | 1,575 |
+| 100 mm total blend width | 2,880 | 0 | 1,575 |
+| 300 mm total blend width | 2,880 | 0 | 1,575 |
+
+Both runs matched exactly, with all 180 support rays passing and no side or wrong-owner ticks. The three dense surfaces each passed a commanded ollie and landing in both directions, with 59 airborne ticks in each run. The original six launch and crest controls were unchanged. Rounding is a testable candidate, not a verified fix for either actual E03 scene, and it is not applied to any production road.
+
+```sh
+E03_SPLIT_GRADE_CROWN=crown_blend godot --headless --disable-render-loop --fixed-fps 60 --path . --script res://tests/diagnostics/e03_synthetic_support_ab.gd
+E03_BLEND_RELEASE=1 godot --headless --disable-render-loop --fixed-fps 60 --path . --script res://tests/diagnostics/e03_stock_release_controls.gd
+```
+
+[Native evidence](e03-crown-blend-native.json). Next try the smaller strip on disposable copies of the actual fixtures, preserving the surveyed crossfall outside it and verifying support ownership, faces, cap rays and strict rider gates before any proposed road edit.
