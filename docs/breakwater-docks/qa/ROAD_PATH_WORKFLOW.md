@@ -90,7 +90,12 @@ peaks at 5.017% in float32; a tiny macro support gap and the upper tie
 remain unresolved. All 121 supported upper diagonals still exceed 5.3%.
 No part was applied to the map. The [routed upper screen](N04_VA_Y04_S81_UPPER_ROUTED.md)
 found an interior 17.019% chord on a deceptively shallow boundary. New
-read-only source capture preserves the same gate and stops.
+read-only source capture preserves the same gate and stops. The [upper
+corner draft](N04_VA_Y04_S81_UPPER_CORNER.md) routes around that face at
+3.537% in float32. A [combined compact trial](N04_VA_Y04_S81_COMBINED_COMPACT.md)
+passes 1,502 checks including its two internal joins and the old support
+void. Exact GIS still finds a tiny crossing into old hard pavement and an
+old macro support gap, so a full installation remains held.
 
 [W402 coordinated extension](W402_COORDINATED_JOIN_NATIVE_REPRODUCER.md):
 the held 2.25 m candidate passed 11,691 mounted checks. All 1,120 original
@@ -109,9 +114,16 @@ tested geometry is not an accepted continuous path. The [side-entry screen and n
 finds room for a possible s12.25 approach without that ramp. A native
 dropped-kerb weld and separate protected entry are still required.
 The [source-pinned mouth](W402_EAST_MOUTH_GRADE_SCREEN.md) fits at
-5.099% in the plan without entering protected pavement. The [shifted
+5.099% in the plan without entering protected pavement. The [mounted
+mouth](W402_EAST_MOUTH_NATIVE.md) passed 4,817 native checks, including
+preservation of all 1,233 protected readings and both original panels.
+Its emitted float32 footprint still slightly crosses old pavement and
+leaves a tiny old-shoulder gap, so the exact plan gate rejects it.
+The [shifted
 macro arm](w402-east-macro-arm.json) and [isolated six-panel guard](W402_EAST_GUARD_COMPACT.md)
 cleared their footprint guards; all 232 isolated capsule checks passed.
+The [retained macro arm](w402-east-arm-compact.json) passed 493 compact
+support and capsule checks; no full arm-to-mouth traverse was run.
 The [south lip](w402-east-mouth-returns.json) needs at least 23.19% to tie
 before the old cap, so it must stay fenced off. No opening or credit.
 

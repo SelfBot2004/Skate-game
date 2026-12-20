@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+W402_EAST_PHASE load +24ms
+W402_EAST_PHASE mount +9578ms
+W402_EAST_OWNER_BUILD {"existing_pavement_faces":248.0,"new_face_count":1512.0,"new_macro_cut_cells":14,"old_removed":104}
+W402_EAST_PHASE ready +77419ms
+W402_EAST_FULL {"checks":4817,"exact_old_removals":104,"failure_count":0,"first_failures":[],"intentionally_replaced_source_witnesses":100,"maximum_deck_seam_delta_m":0.0000455379486083984,"maximum_macro_seam_delta_m":0.00000822544097900391,"new_floor_residual_m":0.00000214576721191406,"new_native_grade_ratio":0.0510027438554576,"protected_witnesses":1233}

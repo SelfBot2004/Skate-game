@@ -1,0 +1,12 @@
+{
+  "checks": 4885,
+  "exact_original_ray_dicts": 104,
+  "failure_count": 0,
+  "failures": [],
+  "max_native_grade_ratio": 0.0510027438554576,
+  "max_native_support_error_m": 2.14576721191406e-06,
+  "max_paired_seam_delta_m": 4.55379486083984e-05,
+  "new_physical_faces": 1512,
+  "original_physical_faces": 26,
+  "scope": "COMPACT_ONLY_NO_MACRO_NO_ROUTE_NO_CAP_CHANGE"
+}

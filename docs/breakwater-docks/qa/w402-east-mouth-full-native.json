@@ -1,0 +1,43 @@
+{
+  "native": {
+    "checks": 4817,
+    "exact_old_removals": 104,
+    "failure_count": 0,
+    "first_failures": [],
+    "intentionally_replaced_source_witnesses": 100,
+    "maximum_deck_seam_delta_m": 4.55379486083984e-05,
+    "maximum_macro_seam_delta_m": 8.22544097900391e-06,
+    "new_floor_residual_m": 2.14576721191406e-06,
+    "new_native_grade_ratio": 0.0510027438554576,
+    "protected_witnesses": 1233
+  },
+  "build": {
+    "existing_pavement_faces": 248.0,
+    "new_face_count": 1512.0,
+    "new_macro_cut_cells": 14,
+    "old_removed": 104
+  },
+  "cut_owner_emitted_f32_ogr": {
+    "guard_count": 1128,
+    "minimum_clearance_m": 3.4930800497381678,
+    "nearest": {
+      "BatchFormation:R401J23North": 3.4930800497381678,
+      "exact_prior_road_cuts": 3.4930830906851806,
+      "R401": 4.322659149176948,
+      "exact_prior_road_caps": 4.544380914082149
+    },
+    "on_land": true,
+    "floor_xz_area_m2": 9.75004236632958,
+    "old_pavement_overlap_m2": 3.259629011154175e-09,
+    "original_replaced_uncovered_m2": 5.932524800300598e-07
+  },
+  "locked_original_replay": {
+    "compared": 1233,
+    "declared_replaced": 100,
+    "exact_protected_pavement_rays": 609,
+    "exact_original_panel_rays": 28,
+    "repaired_region_ordinal_only": 224,
+    "protected_signature_failures": 0,
+    "first_protected_failures": []
+  }
+}

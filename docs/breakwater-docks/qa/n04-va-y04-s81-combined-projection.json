@@ -1,0 +1,25 @@
+{
+  "scope": "FLOAT32_DRAFT_COMBINATION_NOT_MOUNTED_HOST",
+  "credit_m": 0,
+  "num_faces": [
+    400,
+    30,
+    1008
+  ],
+  "areas_m2": [
+    0.7825522227212787,
+    1.5307136725750752,
+    1.6586750973947346
+  ],
+  "combined_area_m2": 3.9719409926910885,
+  "internal_holes": 0,
+  "inter_draft_overlap_m2": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "hard_overlap_m2": 1.2781961336583159e-07,
+  "cap_overlap_m2": 0.0,
+  "packed_same_xz_rows": 1,
+  "packed_same_xz_max_height_delta_m": 2.9802322387695312e-08
+}

@@ -1,0 +1,13 @@
+{
+    "atlas_cells": 4,
+    "atlas_faces": 8,
+    "blocked_side_sweeps": 2,
+    "capsule_axial_sweeps": 6,
+    "checks": 493,
+    "exact_mouth_edge_points": 15,
+    "failures": [],
+    "max_height_error_mm": 5.96046447753906e-05,
+    "overlay_negative_controls": 2,
+    "sampled_stem_points": 145,
+    "scope": "isolated original raster faces; no replacement floor, mounted map, closed end, route or rider certification"
+}
