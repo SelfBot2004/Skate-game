@@ -34,7 +34,12 @@ At the far hard end, the [native-source/GDAL recovery screen](e05-pc18-macro-rec
 finds that the first straight candidate within 5.3% needs 2.25 m and
 overlaps K3-07 by 0.584 m² entirely in the negative-side footway.
 That side needs its own coordinated return; trimming the shoulder alone
-does not resolve the clash.
+does not resolve the clash. A [staggered return screen](e05-pc18-stagger-screen.json)
+finds a grade-compliant candidate at 10 of 11 offsets before K3-07; the
+outer edge needs 1.20 m but reaches K3-07 after 0.745 m. All 11 offsets
+start within PC18, so even a staggered continuous surface needs coordinated
+ownership; the [shared-edge witness](E05_PC18_K307_SHARED_EDGE_WITNESS.md)
+sets a measured height target for a coordinated tie.
 
 [B03 compact native source seam](N05_B03_NATIVE_EDGE_KERNEL.md):
 12 actual source faces reproduce all 22 full-host ray signatures. Three
@@ -49,11 +54,16 @@ outlines keep the original hard footway but push excessive grade onto
 adjacent feather. The wider read-only source exporter is ready; the
 expanded native capture has not yet run. The [grade bounds](N04_VA_Y04_S81_BYPASS_BOUNDS.md)
 show both ends need longer transitions, not just a different mesh split.
+A [wider centre return](N04_VA_Y04_S81_LATERAL_CORRIDOR.md) peaks at 4.49%
+but needs exact hard-edge breaks, the existing support gap resolved,
+and validated returns at both ends.
 
-[W402 coordinated extension](W402_COORDINATED_JOIN_SCREEN.md): a 2.25 m
-shared-owner proposal fits with one asymmetric side tie and preserves
-the previous hard path in plan. The old blend and stop cannot be
-replaced until native seam and closure tests pass; no metre credit.
+[W402 coordinated extension](W402_COORDINATED_JOIN_NATIVE_REPRODUCER.md):
+the held 2.25 m candidate passed 11,691 mounted checks. All 1,120 original
+hard-face inputs and closure footprints were retained; the emitted OGR
+guard check also passed. The inside panel remains installed. Exact old
+native-hit pairing and a swept outside stop are still needed before any
+opening or metre credit.
 
 [E05 s31 terminal source](E05_PC18_TERMINAL_SOURCE.md): the old 1.25 m
 fade overlaps the new hard ribbon by 13.62 m². It has 308 separable

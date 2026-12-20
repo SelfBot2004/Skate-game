@@ -1,0 +1,503 @@
+{
+  "hard_end_s_m": 48.505,
+  "offsets": {
+    "-3.5": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.27922889407587,
+        "end_xz": [
+          -57.127555847168,
+          87.5
+        ],
+        "station_delta_m": 1.45,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.27922889407587,
+        "end_xz": [
+          -57.127555847168,
+          87.5
+        ],
+        "station_delta_m": 1.45,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 4.381552217052011,
+          "probe_end_xz": [
+            -54.188907623291,
+            87.5156402587891
+          ],
+          "probe_length_m": 4.375
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            87.5
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        87.5
+      ]
+    },
+    "-3.529": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.19473046753929,
+        "end_xz": [
+          -57.7779998779297,
+          87.4710006713867
+        ],
+        "station_delta_m": 0.8,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.19473046753929,
+        "end_xz": [
+          -57.7779998779297,
+          87.4710006713867
+        ],
+        "station_delta_m": 0.8,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 4.326774915476296,
+          "probe_end_xz": [
+            -54.2377128601074,
+            87.486457824707
+          ],
+          "probe_length_m": 4.325
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            87.4710006713867
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        87.4710006713867
+      ]
+    },
+    "-3.66": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.29304545141316,
+        "end_xz": [
+          -57.8029975891113,
+          87.3399963378906
+        ],
+        "station_delta_m": 0.775,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.29304545141316,
+        "end_xz": [
+          -57.8029975891113,
+          87.3399963378906
+        ],
+        "station_delta_m": 0.775,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 4.100649442945884,
+          "probe_end_xz": [
+            -54.4578094482422,
+            87.3544769287109
+          ],
+          "probe_length_m": 4.1
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            87.3399963378906
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        87.3399963378906
+      ]
+    },
+    "-3.885": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.29892466095465,
+        "end_xz": [
+          -57.7529983520508,
+          87.1149978637695
+        ],
+        "station_delta_m": 0.825,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.29892466095465,
+        "end_xz": [
+          -57.7529983520508,
+          87.1149978637695
+        ],
+        "station_delta_m": 0.825,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 3.7218536801205695,
+          "probe_end_xz": [
+            -54.8508110046387,
+            87.1271514892578
+          ],
+          "probe_length_m": 3.7
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            87.1149978637695
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        87.1149978637695
+      ]
+    },
+    "-4.11": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.16331209421775,
+        "end_xz": [
+          -57.6778678894043,
+          86.8899993896484
+        ],
+        "station_delta_m": 0.9,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.16331209421775,
+        "end_xz": [
+          -57.6778678894043,
+          86.8899993896484
+        ],
+        "station_delta_m": 0.9,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 3.3424523273553812,
+          "probe_end_xz": [
+            -55.2217864990234,
+            86.8995361328125
+          ],
+          "probe_length_m": 3.325
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            86.8899993896484
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        86.8899993896484
+      ]
+    },
+    "-4.335": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.17593686254197,
+        "end_xz": [
+          -57.628002166748,
+          86.6650085449219
+        ],
+        "station_delta_m": 0.95,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.17593686254197,
+        "end_xz": [
+          -57.628002166748,
+          86.6650085449219
+        ],
+        "station_delta_m": 0.95,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 2.9628499202670353,
+          "probe_end_xz": [
+            -55.5956344604492,
+            86.6717834472656
+          ],
+          "probe_length_m": 2.95
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            86.6650009155273
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        86.6650009155273
+      ]
+    },
+    "-4.56": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.18659997329722,
+        "end_xz": [
+          -57.577995300293,
+          86.4400024414062
+        ],
+        "station_delta_m": 1.0,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.18659997329722,
+        "end_xz": [
+          -57.577995300293,
+          86.4400024414062
+        ],
+        "station_delta_m": 1.0,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 2.552542992074927,
+          "probe_end_xz": [
+            -56.0238494873047,
+            86.4438323974609
+          ],
+          "probe_length_m": 2.525
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            86.4400024414062
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        86.4400024414062
+      ]
+    },
+    "-4.785": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.19560858549166,
+        "end_xz": [
+          -57.5278511047363,
+          86.2149963378906
+        ],
+        "station_delta_m": 1.05,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.19560858549166,
+        "end_xz": [
+          -57.5278511047363,
+          86.2149963378906
+        ],
+        "station_delta_m": 1.05,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 2.0978009429294633,
+          "probe_end_xz": [
+            -56.4568367004395,
+            86.2164764404297
+          ],
+          "probe_length_m": 2.1
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            86.2149963378906
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        86.2149963378906
+      ]
+    },
+    "-5.01": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.20511352208019,
+        "end_xz": [
+          -57.4780006408691,
+          85.9899978637695
+        ],
+        "station_delta_m": 1.1,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.20511352208019,
+        "end_xz": [
+          -57.4780006408691,
+          85.9899978637695
+        ],
+        "station_delta_m": 1.1,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 1.6451031879921483,
+          "probe_end_xz": [
+            -56.9214630126953,
+            85.9901123046875
+          ],
+          "probe_length_m": 1.65
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            85.9899978637695
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        85.9899978637695
+      ]
+    },
+    "-5.235": {
+      "first_clear_feasible": {
+        "chord_grade_pct": 5.21315165110377,
+        "end_xz": [
+          -57.4280014038086,
+          85.7649993896484
+        ],
+        "station_delta_m": 1.15,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_feasible": {
+        "chord_grade_pct": 5.21315165110377,
+        "end_xz": [
+          -57.4280014038086,
+          85.7649993896484
+        ],
+        "station_delta_m": 1.15,
+        "touches": [
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 1.1948789336623662,
+          "probe_end_xz": [
+            -57.3779983520508,
+            85.7649993896484
+          ],
+          "probe_length_m": 1.2
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            85.7649993896484
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        85.7649993896484
+      ]
+    },
+    "-5.46": {
+      "first_clear_feasible": null,
+      "first_feasible": {
+        "chord_grade_pct": 5.22051161415633,
+        "end_xz": [
+          -57.3779983520508,
+          85.5400009155273
+        ],
+        "station_delta_m": 1.2,
+        "touches": [
+          "K3-07",
+          "PC18:1"
+        ]
+      },
+      "first_protected": {
+        "K3-07": {
+          "distance_along_chord_m": 0.7448668311043033,
+          "probe_end_xz": [
+            -57.8279991149902,
+            85.5399932861328
+          ],
+          "probe_length_m": 0.75
+        },
+        "PC18:1": {
+          "distance_along_chord_m": 0.0,
+          "probe_end_xz": [
+            -58.5529975891113,
+            85.5400009155273
+          ],
+          "probe_length_m": 0.025
+        }
+      },
+      "start_xz": [
+        -58.5779991149902,
+        85.5400009155273
+      ]
+    }
+  },
+  "scope": "Godot source endpoints at .025m steps; necessary chord grade; straight chord intersection only. PC18 is reported even when an endpoint can avoid K3-07. No constructed mesh or closure change."
+}

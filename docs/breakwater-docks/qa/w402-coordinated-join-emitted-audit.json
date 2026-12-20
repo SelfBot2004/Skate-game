@@ -1,0 +1,18 @@
+{
+  "scope": "HELD_GEOMETRY_NO_METRES",
+  "native_prefix_quads": 17,
+  "exact_original_hard_cut_quads": 56,
+  "other_walks_exact": true,
+  "existing_caps_exact": true,
+  "prior_road_cuts_exact": true,
+  "native_prefix_area_m2": 9.632857984863854,
+  "prefix_old_envelope_overlap_m2": 2.999997546897305,
+  "guards": 1128,
+  "clearance_m": {
+    "exact_prior_road_cuts": 0.431049091307785,
+    "BatchFormation:R401J23North": 0.431073088421919,
+    "exact_prior_road_caps": 0.4387841343973957,
+    "R401": 1.2609658736372007
+  },
+  "land": true
+}

@@ -13,10 +13,17 @@ func _initialize() -> void:
 		quit(2)
 		return
 	var samples: Array = []
-	for length: float in [1.25,1.75,2.25,3.25,4.25,5.25]:
+	var lengths: Array[float] = [1.25,1.75,2.25,3.25,4.25,5.25]
+	var offsets: Array = U
+	if "--stagger" in OS.get_cmdline_user_args():
+		lengths.clear()
+		for i in range(1,211):
+			lengths.append(i*.025)
+		offsets = [-5.46,-5.235,-5.01,-4.785,-4.56,-4.335,-4.11,-3.885,-3.66,-3.529,-3.5]
+	for length: float in lengths:
 		var per_row: Array = []
 		var worst := 0.
-		for u: float in U:
+		for u: float in offsets:
 			var a := road._e05_west_xyz(S,u,Vector2(10.,S))
 			var xz := road._e05_west_xz(S+length,u)
 			var end_y: float = road.macro_y(xz)
