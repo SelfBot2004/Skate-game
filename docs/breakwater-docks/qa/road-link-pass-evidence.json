@@ -695,6 +695,20 @@
       "barriers": {
         "file": "docs/breakwater-docks/qa/n05-stores-join-native.json"
       }
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        496.0,
+        500.75
+      ],
+      "geometry": {
+        "file": "docs/breakwater-docks/qa/n03-pc27-reach-native.json",
+        "proof_chainage_field": "candidate_s_m"
+      },
+      "barriers": {
+        "file": "docs/breakwater-docks/qa/n03-pc27-reach-caps.json"
+      }
     }
   ],
   "junctions": [

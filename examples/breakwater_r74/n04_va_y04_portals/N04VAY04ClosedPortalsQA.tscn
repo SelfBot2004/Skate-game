@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n04_va_y04_integrated/N04VAY04HeldIntegratedQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n04_va_y04_portals/portal_splice.gd" id="2"]
+
+[node name="N04VAY04ClosedPortalsQA" instance=ExtResource("1")]
+script = ExtResource("2")
+metadata/status = "DETACHED_CLOSED_NATIVE_WALK_SPLICE_NO_RELEASE_OR_CREDIT"

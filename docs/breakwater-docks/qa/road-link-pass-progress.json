@@ -1,10 +1,10 @@
 {
   "compared_to_checkpoint": "a7f85c09a3e7a8447edaab95d5d05430b7cdca6c",
   "scope": "Native closed-test mileage across distinct optional fixtures; not a single open network.",
-  "verified_added_road_m": 257.771,
+  "verified_added_road_m": 262.521,
   "old_tested_closed_preview_total_m": 1937.4,
-  "tested_closed_preview_total_m": 2195.171,
-  "still_unbuilt_m": 1637.836,
+  "tested_closed_preview_total_m": 2199.921,
+  "still_unbuilt_m": 1633.086,
   "still_unbuilt_inside_registered_holds_m": 663.157,
   "counted_rows": [
     {
@@ -501,6 +501,17 @@
       "geometry": "docs/breakwater-docks/qa/n05-stores-join-native.json",
       "barrier_evidence": "docs/breakwater-docks/qa/n05-stores-join-native.json",
       "status": "closed native preview; not a default/ride-ready route"
+    },
+    {
+      "road": "N03",
+      "new_s_m": [
+        496.0,
+        500.75
+      ],
+      "unique_new_m": 4.75,
+      "geometry": "docs/breakwater-docks/qa/n03-pc27-reach-native.json",
+      "barrier_evidence": "docs/breakwater-docks/qa/n03-pc27-reach-caps.json",
+      "status": "closed native preview; not a default/ride-ready route"
     }
   ],
   "junctions": [
@@ -619,8 +630,8 @@
     },
     {
       "road": "N03",
-      "tested_closed_preview_m": 320.75,
-      "unbuilt_m": 230.122,
+      "tested_closed_preview_m": 325.5,
+      "unbuilt_m": 225.372,
       "unbuilt_intervals_s_m": [
         [
           0.0,
@@ -659,7 +670,7 @@
           425.25
         ],
         [
-          496.0,
+          500.75,
           531.0
         ],
         [

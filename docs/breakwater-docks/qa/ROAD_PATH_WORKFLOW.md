@@ -15,24 +15,25 @@ existing Godot-native grade and contact gates. No independently safe
 full-width window of at least 8 m survived the current OGR screening;
 larger gains now need coordinated joins at the surveyed holds.
 
-At [N04 / VA-Y04](../../../examples/breakwater_r74/n04_va_y04_integrated/README.md),
-the retained T-grade road and native driveway can now support the tested
-bypass and dropped transitions in one detached collision owner. All
-1,905 native checks passed, including 22 two-sided flush seams, 926
-floor probes and six physical stops; the existing 1,212 road triangles
-are unchanged. The 13.3621 m² overlapping west-verge construction area
-still needs trimming in the real district, followed by a native portal tie.
-A naive full-width path overlaps the lamp reservation. No live access
-or ledger length is claimed for the detached specimen.
+At [N04 / VA-Y04](../../../examples/breakwater_r74/n04_va_y04_portals/README.md),
+the tested bypass now joins the actual old west footway at s62 and s81 in
+an isolated native-source fixture. OGR removes 10.997 m² of overlapping
+footway and feather once; the 13.3621 m² figure was the wider construction
+envelope. Of 1,008 input faces, 934 are unchanged; none of the existing
+carriageway or kerb triangles is cut. All 961 mounted checks passed: 38
+same-owner seam pairs, 432 original road height probes, and six exact
+retained stops. The complete district still needs one macro/feather cut
+and the real locked gate and outside stops mounted together. No metre
+credit or route openings for the isolated splice.
 
 The [N03 Arm 5 reach toward PC27](../../../examples/breakwater_r74/n03_pc27_reach/README.md)
-is an **uncredited closed candidate** for 4.75 m on the original surveyed
-axis. The exact cut cleared 854 OGR reservations, the old hard triangles
-are unchanged, and all ten caps passed 1,210 native assertions and 260 swept
-stops. The full protected-floor comparison timed out and is still required.
-The unchanged stock rider passed only 22/48 strict trials (111 transient
-floor-loss flags), although all 30 stopping trials passed. No snap,
-controller change, or relaxed threshold was applied. PC27 stays closed.
+adds **4.75 m of verified closed road** on the original s496–500.75 axis.
+The split native replay passed 14,776 checks, including 12,252 unchanged
+floor probes and 640 single-owner asphalt probes. OGR cleared 854
+reservations, the old hard triangles are unchanged, and all ten caps
+passed 1,210 native assertions and 260 swept stops. Stock riding remains
+22/48 strict with 111 transient floor-loss flags. This adds no ride-ready
+or crossing release credit; PC27 stays physically closed.
 
 ## Latest installed footway evidence
 

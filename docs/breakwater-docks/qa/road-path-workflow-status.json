@@ -2,8 +2,8 @@
   "scope": "Coverage of surveyed work, not full-map connectivity, riding approval or real engineering certification.",
   "roads": {
     "count": 22,
-    "screened_preview_m": 2195.171,
-    "outstanding_m": 1637.836,
+    "screened_preview_m": 2199.921,
+    "outstanding_m": 1633.086,
     "by_road": [
       {
         "road": "N01",
@@ -57,8 +57,8 @@
       },
       {
         "road": "N03",
-        "tested_closed_preview_m": 320.75,
-        "unbuilt_m": 230.122,
+        "tested_closed_preview_m": 325.5,
+        "unbuilt_m": 225.372,
         "unbuilt_intervals_s_m": [
           [
             0.0,
@@ -97,7 +97,7 @@
             425.25
           ],
           [
-            496.0,
+            500.75,
             531.0
           ],
           [

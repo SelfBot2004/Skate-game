@@ -1,0 +1,21 @@
+{
+    "checks": 961,
+    "crossings_opened": 0,
+    "failures": [],
+    "hard_road_native_probes": 432,
+    "max_hard_road_error_mm": 0.00019371509552002,
+    "max_portal_delta_mm": 0.00530481338500977,
+    "modified_west_verge_native_faces": 74.0,
+    "new_ledger_metres": 0.0,
+    "old_west_walk_portal_stations_m": [
+        62.0,
+        81.0
+    ],
+    "prior_stop_rays": 12,
+    "retained_unchanged_native_faces": 934,
+    "same_owner_portal_probe_pairs": 38,
+    "trimmed_m2_by_region": {
+        "RightFeather": 2.79193945372762,
+        "RightFootway": 8.20499103551455
+    }
+}

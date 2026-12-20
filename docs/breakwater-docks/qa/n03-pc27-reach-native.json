@@ -1,0 +1,27 @@
+{
+  "access_probe_columns": 747,
+  "baseline_snapshot_sha256": "e1caad260cbd31b49108bce6d27f1d803b9d32e9e463dc5cbd48a28769739499",
+  "candidate_s_m": [
+    496.0,
+    500.75
+  ],
+  "candidate_snapshot_sha256": "c8340c2d2e10e7a2f33e3998f1cf3e5da122d3ad9bd2086f7dfed492daaa3f8b",
+  "changed_road_columns": 20,
+  "checks": 14776,
+  "errors": [],
+  "existing_exact_shapes": 591,
+  "failure_count": 0,
+  "max_floor_error_mm": 0.597841050465897,
+  "old_caps_preserved": 9,
+  "physical_caps": 10,
+  "road_probe_columns": 11525,
+  "same_arm_asphalt_rays": 640,
+  "unchanged_protected_columns": 12252,
+  "source_baseline": "e33b1c78beab7c8cbc1e11835f0b9cca4e265808",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "fixed_fps": 60,
+  "physics_ticks_per_second": 60,
+  "scope": "Exact mounted closed-preview geometry only; no stock, route or release approval",
+  "verdict": "CLOSED_NATIVE_GEOMETRY_VERIFIED",
+  "new_hard_length_m": 4.75
+}
