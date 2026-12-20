@@ -128,7 +128,11 @@ An [exact emitted GIS check](w402-east-mouth-v2-actual-exterior-cut-audit.json)
 still rejects two tiny longitudinal terrain-edge mismatches (~0.0000117 m²
 uncut and overcut each). [V3](w402-east-mouth-v3-held-native.json) eliminates
 both projected differences, but the same cutter leaves one missing real
-support outside the mouth. Neither result unlocks the stock test.
+support outside the mouth. [Cutter 27](W402_V3_SEQUENTIAL_CLIP_LOSS.md)
+creates a 1.037 µm gap at that original floor point despite lying 358 mm
+away. A [single-cut source replay](W402_EAST_MOUTH_V4_MACRO_SOURCE.md)
+restores all 156 compact collar probes, but fails the exact geometry and
+native triangle-size gates. None unlocks the stock test.
 The [shifted
 macro arm](w402-east-macro-arm.json) and [isolated six-panel guard](W402_EAST_GUARD_COMPACT.md)
 cleared their footprint guards; all 232 isolated capsule checks passed.

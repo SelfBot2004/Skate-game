@@ -1,0 +1,42 @@
+{
+  "checks": 3272,
+  "failure_count": 0,
+  "failures": [],
+  "max_new_centroid_y_residual_m": 2.14576721191406e-06,
+  "max_original_collar_height_delta_m": 2.9802322421002e-07,
+  "original_collar_probes": 156,
+  "retained_macro_only_collar_hits": 156,
+  "scope": "ACTUAL_CAPTURE_COMPACT_ONLY_NO_ROUTE",
+  "source_actual_failed_pose_recovered": {
+    "compact_face": 206,
+    "normal": [
+      0.00100001390092075,
+      0.999999523162842,
+      -0.000199993359274231
+    ],
+    "original": {
+      "face_index": 19073.0,
+      "normal": [
+        0.00099999946542084,
+        0.999999523162842,
+        -0.00019999330106657
+      ],
+      "owner": "MacroFormationCollision",
+      "parent": "R74Terrain",
+      "position": [
+        -370.939147949219,
+        0.974364638328552,
+        142.127304077148
+      ],
+      "shape": 0.0
+    },
+    "owner": "CapturedOldMacroOnceOnly",
+    "position": [
+      -370.939147949219,
+      0.974364578723907,
+      142.127304077148
+    ]
+  },
+  "source_existing_native_cutoff_area_m2": 0.000123200006783009,
+  "source_existing_native_cutoff_degenerate_fragments": 22
+}

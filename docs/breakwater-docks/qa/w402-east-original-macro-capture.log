@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+W402_EAST_PRE_CUT_PHASE load +31ms
+W402_EAST_PRE_CUT_PHASE mount +14708ms
+W402_EAST_PRE_CUT_PHASE ready +96746ms
+W402_EAST_PRE_CUT {"exact_failed_candidate_pose_original_hit":[{"actual":{"face_index":19073,"normal":[0.000999999465420842,0.999999523162842,-0.00019999330106657],"owner":"MacroFormationCollision","parent":"R74Terrain","position":[-370.939147949219,0.974364638328552,142.127304077148],"shape":0},"s":12.25,"u":-4.756173,"xz":[-370.939147949219,142.127304077148]}],"missing":0,"pre_east_cells":8,"rays":156,"source_faces":6}
