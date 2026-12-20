@@ -1,0 +1,11 @@
+{
+    "cap_hits": 112,
+    "checks": 415,
+    "errors": [],
+    "exterior_rays": 68,
+    "infill_support_rays": 204,
+    "max_floor_error_mm": 0.00479817390441895,
+    "retained_road_caps": 0,
+    "scope": "native_macro_and_exact_walks_only",
+    "seam_rays": 24
+}

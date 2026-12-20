@@ -1,0 +1,216 @@
+{
+  "scope": "TEST_ONLY_REJECTED_NATIVE_MIXED_RIM_NOT_ACCEPTED",
+  "native_exit_code": 1,
+  "native_event": {
+    "checks": 144,
+    "crossings_opened": 0,
+    "failures": [
+      "unchanged 0.35mm rim threshold across 6mm"
+    ],
+    "footprint_m2": 1.85116455797106,
+    "grade_percent": 2.34334514226424,
+    "interior": 64,
+    "nonpassing_rim": [
+      {
+        "after": {
+          "edge": 11,
+          "f": 0.25,
+          "gap_mm": 1.05750560760498,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "MacroFormationCollision"
+          ],
+          "query": [
+            -80.2108917236328,
+            221.556991577148
+          ]
+        },
+        "before": {
+          "edge": 11,
+          "f": 0.25,
+          "gap_mm": 0.0168681144714355,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "MacroFormationCollision"
+          ],
+          "query": [
+            -80.2108917236328,
+            221.556991577148
+          ]
+        }
+      },
+      {
+        "after": {
+          "edge": 11,
+          "f": 0.5,
+          "gap_mm": 2.17211246490479,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "MacroFormationCollision"
+          ],
+          "query": [
+            -80.1515197753906,
+            221.612823486328
+          ]
+        },
+        "before": {
+          "edge": 11,
+          "f": 0.5,
+          "gap_mm": 0.0168085098266602,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "MacroFormationCollision"
+          ],
+          "query": [
+            -80.1515197753906,
+            221.612823486328
+          ]
+        }
+      },
+      {
+        "after": {
+          "edge": 11,
+          "f": 0.75,
+          "gap_mm": 2.94381380081177,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "N04Arm3RightFeather"
+          ],
+          "query": [
+            -80.0921478271484,
+            221.668670654297
+          ]
+        },
+        "before": {
+          "edge": 11,
+          "f": 0.75,
+          "gap_mm": 0.324070453643799,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "N04Arm3RightFeather"
+          ],
+          "query": [
+            -80.0921478271484,
+            221.668670654297
+          ]
+        }
+      },
+      {
+        "after": {
+          "edge": 12,
+          "f": 0.25,
+          "gap_mm": 2.49063968658447,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "N04Arm3RightFeather"
+          ],
+          "query": [
+            -80.0637512207031,
+            221.757141113281
+          ]
+        },
+        "before": {
+          "edge": 12,
+          "f": 0.25,
+          "gap_mm": 0.281691551208496,
+          "ok": true,
+          "owners": [
+            "N04Arm3RightFeather",
+            "N04Arm3RightFeather"
+          ],
+          "query": [
+            -80.0637512207031,
+            221.757141113281
+          ]
+        }
+      },
+      {
+        "after": {
+          "edge": 12,
+          "f": 0.5,
+          "gap_mm": 2.2202730178833,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "MacroFormationCollision"
+          ],
+          "query": [
+            -80.0947265625,
+            221.789764404297
+          ]
+        },
+        "before": {
+          "edge": 12,
+          "f": 0.5,
+          "gap_mm": 0.0318288803100586,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "MacroFormationCollision"
+          ],
+          "query": [
+            -80.0947265625,
+            221.789764404297
+          ]
+        }
+      },
+      {
+        "after": {
+          "edge": 12,
+          "f": 0.75,
+          "gap_mm": 1.10578536987305,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "MacroFormationCollision"
+          ],
+          "query": [
+            -80.1257095336914,
+            221.822402954102
+          ]
+        },
+        "before": {
+          "edge": 12,
+          "f": 0.75,
+          "gap_mm": 0.0317692756652832,
+          "ok": true,
+          "owners": [
+            "MacroFormationCollision",
+            "MacroFormationCollision"
+          ],
+          "query": [
+            -80.1257095336914,
+            221.822402954102
+          ]
+        }
+      }
+    ],
+    "original_source_triangles": {
+      "MacroFormationCollision": 25855,
+      "N04Arm3RightFeather": 196
+    },
+    "outer_gate_rays_each": 10,
+    "outside_stop_rays_each": 12,
+    "peak_shape_correction_mm": 0.000178813934326172,
+    "retained_other_collision_signatures": 629,
+    "rim_pairs": 72,
+    "roads_or_paths_credited_m": 0.0,
+    "source_areas_m2": {
+      "MacroFormationCollision": 1.8488876381889,
+      "N04Arm3RightFeather": 0.00225365266669542
+    },
+    "untouched_source_triangles": {
+      "MacroFormationCollision": 25844,
+      "N04Arm3RightFeather": 193
+    },
+    "worst_interior_mm": 0.000163912773132324,
+    "worst_rim_across_6mm": 2.94381380081177
+  }
+}

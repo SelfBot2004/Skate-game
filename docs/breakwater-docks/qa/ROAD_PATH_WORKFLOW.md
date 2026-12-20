@@ -5,6 +5,12 @@ surveyed roads, 62 surveyed path records, 25 junctions and 52 crossing sites.
 It is a coverage ledger, not a statement that all previews fit together, are
 ride-ready, or represent a real public-highway approval.
 
+Footway rows show the credited closed-preview length and its individual
+native witnesses. The queue lists unverified station intervals only
+where the evidence uses the exact surveyed chainage; world-coordinate
+witnesses keep their measured metres but no inferred gaps. An unverified
+interval does not prove that no surface exists or a separate piece will fit.
+
 ## Tool-assisted construction on the remaining gaps
 
 [Road Generator fit](ROAD_GENERATOR_E06_FIT.md): the pinned add-on was
@@ -90,6 +96,13 @@ across 60 seam pairs measured 0.156 mm, 630 other collision shapes
 were unchanged, and the real locked gate and outside stops passed again.
 No full-width tie, new route access or ledger metres are implied.
 
+The [next s81 mixed-owner test](N04_VA_Y04_S81_MIXED_REJECTION.md)
+kept the accepted walk coupon, gate and outside panels. The new partial
+strip met the grade target but six rim probes at its east corner exceeded
+the seam tolerance, reaching 2.944 mm where the original measured
+0.324 mm. Use the exact old triangle edges for the next rim fit.
+This cut remains an uninstalled reproducer, without route or metre credit.
+
 For [N05 / B03](N05_B03_APRON_NATIVE_TRIAL.md), the lower trial apron
 preserved every one of 1,796 protected floor probes in the actual held
 scene but is not a continuous approach. The reserve seam opens to
@@ -104,7 +117,28 @@ mounted local terrain cut cleared 9,173 of 9,174 interior witnesses at
 4.83% peak native grade, but one terrain hit remained and 13 of 2,075
 protected witnesses changed. This candidate remains rejected and closed.
 
+The [J08 west portal kernel check](J08-WEST-PORTAL-TOPOLOGY.md)
+measured the existing N03 cap and native terminal in 94 checks,
+including 21 physical barrier rays. The tapered road draft lies below
+retained feather collision at 19 of 20 sampled points, by up to 59.14 mm.
+Only 1.939 m of hard distance would remain for a separate capped piece
+before the registered hold, below the current 4 m minimum. Build any future
+fit as a shared surface, not another stacked road. No ledger change.
+
+The [Ship Out corner diagnostic](SHIPOUT_MITER_DIAGNOSTIC.md) fits a
+4.021 m infill between the W3-06 and W3-07 walks without overlapping either
+old deck. The narrow native test passed 415 checks with all four existing
+panels. The full map mount timed out before producing a result. The
+candidate remains a reproducible patch only, with no added credited
+length or connection approval.
+
 ## Latest installed footway evidence
+
+The [W6-B01 gatehouse footway](../../../examples/breakwater_r74/w6_b01_walk/README.md)
+adds **16.25 m** across two separate 2 m-wide capped sections. All 1,615
+mounted checks passed, preserving 80 road cap footprints, 120 road
+surface probes, and the original closed B01 door. GDAL screened 902
+reserved footprints. J01, PC38, and the gap between the pieces stay closed.
 
 The [W3-01 gate-to-campus footway](../../../examples/breakwater_r74/w301_walk/README.md)
 adds **19.75 m** in two separate 2.5 m-wide capped sections. All 1,623
@@ -179,7 +213,7 @@ The [K7-02 southwest promenade](../../../examples/breakwater_r74/k702_promenade/
 adds 60 m of continuous 3.50 m-wide path between its two construction
 screens. All 17,729 native checks passed. The physical cut remains
 6 m inside the mapped shoreline edge.
-Total credited in separate closed footway fixtures is now **792.773 m**,
+Total credited in separate closed footway fixtures is now **809.023 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)

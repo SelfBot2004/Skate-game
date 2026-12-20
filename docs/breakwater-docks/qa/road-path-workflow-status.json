@@ -516,13 +516,291 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 792.772557,
+    "verified_new_standalone_m": 809.022557,
+    "station_scope": "Only exact same-alignment plan chainage is complemented. Gaps are unverified stations, not certified unbuilt; null means no safe station inference. Fixture lengths are retained as published, including world-axis evidence.",
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
       "K7-01": "skate_routes",
       "K7-02": "skate_routes",
       "K7-04": "skate_routes"
     },
+    "shared_corridor_station_coverage": [
+      {
+        "id": "K3-04",
+        "layer": "skate_routes",
+        "aligned_m": 195.454,
+        "verified_closed_preview_m": 73.75,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            57.75,
+            91.25
+          ],
+          [
+            103.0,
+            133.5
+          ],
+          [
+            153.0,
+            162.75
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            57.75
+          ],
+          [
+            91.25,
+            103.0
+          ],
+          [
+            133.5,
+            153.0
+          ],
+          [
+            162.75,
+            195.453749
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "east-footway-native.json",
+            "native_object": "integrated",
+            "axis": "plan_chainage",
+            "limits_m": [
+              153.0,
+              162.75
+            ],
+            "credited_m": 9.75
+          },
+          {
+            "native_report": "east-footway-native.json",
+            "native_object": "integrated",
+            "axis": "plan_chainage",
+            "limits_m": [
+              103.0,
+              133.5
+            ],
+            "credited_m": 30.5
+          },
+          {
+            "native_report": "east-footway-native.json",
+            "native_object": "integrated",
+            "axis": "plan_chainage",
+            "limits_m": [
+              57.75,
+              91.25
+            ],
+            "credited_m": 33.5
+          }
+        ]
+      },
+      {
+        "id": "K7-01",
+        "layer": "skate_routes",
+        "aligned_m": 159.58,
+        "verified_closed_preview_m": 78.25,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            4.25,
+            17.5
+          ],
+          [
+            74.0,
+            97.0
+          ],
+          [
+            102.0,
+            126.0
+          ],
+          [
+            131.0,
+            149.0
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            4.25
+          ],
+          [
+            17.5,
+            74.0
+          ],
+          [
+            97.0,
+            102.0
+          ],
+          [
+            126.0,
+            131.0
+          ],
+          [
+            149.0,
+            159.57982
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "k701-walk-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              4.25,
+              17.5
+            ],
+            "credited_m": 13.25
+          },
+          {
+            "native_report": "k701-walk-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              74.0,
+              97.0
+            ],
+            "credited_m": 23.0
+          },
+          {
+            "native_report": "k701-walk-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              102.0,
+              126.0
+            ],
+            "credited_m": 24.0
+          },
+          {
+            "native_report": "k701-walk-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              131.0,
+              149.0
+            ],
+            "credited_m": 18.0
+          }
+        ]
+      },
+      {
+        "id": "K7-02",
+        "layer": "skate_routes",
+        "aligned_m": 290.863,
+        "verified_closed_preview_m": 60.0,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            164.0,
+            224.0
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            164.0
+          ],
+          [
+            224.0,
+            290.863013
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "k702-walk-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              164.0,
+              224.0
+            ],
+            "credited_m": 60.0
+          }
+        ]
+      },
+      {
+        "id": "K7-04",
+        "layer": "skate_routes",
+        "aligned_m": 171.525,
+        "verified_closed_preview_m": 67.5,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            18.0,
+            36.5
+          ],
+          [
+            42.0,
+            57.0
+          ],
+          [
+            62.5,
+            80.0
+          ],
+          [
+            86.0,
+            102.5
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            18.0
+          ],
+          [
+            36.5,
+            42.0
+          ],
+          [
+            57.0,
+            62.5
+          ],
+          [
+            80.0,
+            86.0
+          ],
+          [
+            102.5,
+            171.525429
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "k704-walk-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              18.0,
+              36.5
+            ],
+            "credited_m": 18.5
+          },
+          {
+            "native_report": "k704-walk-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              42.0,
+              57.0
+            ],
+            "credited_m": 15.0
+          },
+          {
+            "native_report": "k704-walk-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              62.5,
+              80.0
+            ],
+            "credited_m": 17.5
+          },
+          {
+            "native_report": "k704-walk-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              86.0,
+              102.5
+            ],
+            "credited_m": 16.5
+          }
+        ]
+      }
+    ],
     "by_path": [
       {
         "id": "ACC-B01",
@@ -534,6 +812,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -546,6 +829,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -558,6 +846,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -570,6 +863,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -583,6 +881,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -596,6 +899,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -610,6 +918,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -622,6 +935,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -634,6 +952,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -648,6 +971,11 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -661,6 +989,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -674,6 +1007,11 @@
           "hold",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -686,6 +1024,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -699,6 +1042,11 @@
           "hold",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -712,6 +1060,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -725,6 +1078,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -738,6 +1096,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -751,6 +1114,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -764,6 +1132,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -775,6 +1148,35 @@
         "dependency_types": [
           "buildings",
           "paths"
+        ],
+        "verified_closed_preview_m": 7.75,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            1.0,
+            8.75
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            8.75,
+            11.375729
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "acc-b20-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              1.0,
+              8.75
+            ],
+            "credited_m": 7.75
+          }
         ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
@@ -788,6 +1190,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -801,6 +1208,11 @@
           "hold",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -814,6 +1226,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -827,6 +1244,11 @@
           "hold",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -839,6 +1261,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -851,6 +1278,11 @@
           "buildings",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -865,6 +1297,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -879,6 +1316,52 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 19.75,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            27.75,
+            43.0
+          ],
+          [
+            46.640873,
+            51.140873
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            27.75
+          ],
+          [
+            43.0,
+            46.640873
+          ],
+          [
+            51.140873,
+            97.634022
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "w301-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              27.75,
+              43.0
+            ],
+            "credited_m": 15.25
+          },
+          {
+            "native_report": "w301-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              46.640872965260115,
+              51.140872965260115
+            ],
+            "credited_m": 4.5
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -891,6 +1374,30 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 18.0,
+        "station_basis": "native_evidence_not_stationed",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [
+          {
+            "native_report": "w302-walk-native.json",
+            "axis": "world_x",
+            "limits_m": [
+              -183.0,
+              -176.0
+            ],
+            "credited_m": 7.0
+          },
+          {
+            "native_report": "w302-walk-native.json",
+            "axis": "world_x",
+            "limits_m": [
+              -168.5,
+              -157.5
+            ],
+            "credited_m": 11.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -902,6 +1409,30 @@
         "dependency_types": [
           "paths",
           "skate_routes"
+        ],
+        "verified_closed_preview_m": 44.5,
+        "station_basis": "native_evidence_not_stationed",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [
+          {
+            "native_report": "welfare-footway-native.json",
+            "axis": "world_z",
+            "limits_m": [
+              34.0,
+              59.0
+            ],
+            "credited_m": 25.0
+          },
+          {
+            "native_report": "welfare-footway-native.json",
+            "axis": "world_z",
+            "limits_m": [
+              69.5,
+              89.0
+            ],
+            "credited_m": 19.5
+          }
         ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
@@ -917,6 +1448,11 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -931,6 +1467,11 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -943,6 +1484,35 @@
           "hold",
           "paths",
           "skate_routes"
+        ],
+        "verified_closed_preview_m": 6.75,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            140.5,
+            147.25
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            140.5
+          ],
+          [
+            147.25,
+            149.27051
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "w306-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              140.5,
+              147.25
+            ],
+            "credited_m": 6.75
+          }
         ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
@@ -958,6 +1528,35 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 10.75,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            2.0,
+            12.75
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            2.0
+          ],
+          [
+            12.75,
+            145.480028
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "w307-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              2.0,
+              12.75
+            ],
+            "credited_m": 10.75
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -972,6 +1571,11 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -986,6 +1590,11 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1001,6 +1610,72 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 25.25,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            74.75,
+            84.75
+          ],
+          [
+            107.75,
+            113.25
+          ],
+          [
+            124.0,
+            133.75
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            74.75
+          ],
+          [
+            84.75,
+            107.75
+          ],
+          [
+            113.25,
+            124.0
+          ],
+          [
+            133.75,
+            168.070498
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "w3-10-quay-footway.json",
+            "native_object": "native",
+            "axis": "plan_chainage",
+            "limits_m": [
+              124.0,
+              133.75
+            ],
+            "credited_m": 9.75
+          },
+          {
+            "native_report": "w3-10-quay-footway.json",
+            "native_object": "native",
+            "axis": "plan_chainage",
+            "limits_m": [
+              107.75,
+              113.25
+            ],
+            "credited_m": 5.5
+          },
+          {
+            "native_report": "w3-10-quay-footway.json",
+            "native_object": "native",
+            "axis": "plan_chainage",
+            "limits_m": [
+              74.75,
+              84.75
+            ],
+            "credited_m": 10.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1014,6 +1689,35 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 22.5,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            12.75,
+            35.25
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            12.75
+          ],
+          [
+            35.25,
+            47.294688
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "w401-staff-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              12.75,
+              35.25
+            ],
+            "credited_m": 22.5
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1026,6 +1730,103 @@
           "hold",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 74.0,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            10.0,
+            20.75
+          ],
+          [
+            29.0,
+            63.75
+          ],
+          [
+            70.25,
+            77.25
+          ],
+          [
+            92.75,
+            103.25
+          ],
+          [
+            106.75,
+            117.75
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            10.0
+          ],
+          [
+            20.75,
+            29.0
+          ],
+          [
+            63.75,
+            70.25
+          ],
+          [
+            77.25,
+            92.75
+          ],
+          [
+            103.25,
+            106.75
+          ],
+          [
+            117.75,
+            152.524996
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "west-footway-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              10.0,
+              20.75
+            ],
+            "credited_m": 10.75
+          },
+          {
+            "native_report": "west-footway-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              29.0,
+              63.75
+            ],
+            "credited_m": 34.75
+          },
+          {
+            "native_report": "west-followup-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              70.25,
+              77.25
+            ],
+            "credited_m": 7.0
+          },
+          {
+            "native_report": "west-followup-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              92.75,
+              103.25
+            ],
+            "credited_m": 10.5
+          },
+          {
+            "native_report": "west-followup-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              106.75,
+              117.75
+            ],
+            "credited_m": 11.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1036,6 +1837,35 @@
         "has_native_segment_evidence": true,
         "dependency_types": [
           "paths"
+        ],
+        "verified_closed_preview_m": 18.0,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            16.25,
+            34.25
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            16.25
+          ],
+          [
+            34.25,
+            37.0
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "west-followup-length-proof.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              16.25,
+              34.25
+            ],
+            "credited_m": 18.0
+          }
         ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
@@ -1051,6 +1881,52 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 65.75,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            112.0,
+            150.75
+          ],
+          [
+            159.0,
+            186.0
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            112.0
+          ],
+          [
+            150.75,
+            159.0
+          ],
+          [
+            186.0,
+            202.0
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "west-footway-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              112.0,
+              150.75
+            ],
+            "credited_m": 38.75
+          },
+          {
+            "native_report": "west-footway-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              159.0,
+              186.0
+            ],
+            "credited_m": 27.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1058,11 +1934,57 @@
         "label": "B01 entrance to continuous circulation",
         "aligned_m": 42.736,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths",
           "skate_routes"
+        ],
+        "verified_closed_preview_m": 16.25,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            18.15804,
+            26.40804
+          ],
+          [
+            29.40804,
+            37.40804
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            18.15804
+          ],
+          [
+            26.40804,
+            29.40804
+          ],
+          [
+            37.40804,
+            42.736467
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "w6-b01-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              18.158040093489443,
+              26.408040093489443
+            ],
+            "credited_m": 8.25
+          },
+          {
+            "native_report": "w6-b01-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              29.408040093489443,
+              37.40804009348944
+            ],
+            "credited_m": 8.0
+          }
         ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
@@ -1078,6 +2000,52 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 40.0,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            10.466509,
+            28.466509
+          ],
+          [
+            49.466509,
+            71.466509
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            10.466509
+          ],
+          [
+            28.466509,
+            49.466509
+          ],
+          [
+            71.466509,
+            72.329207
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "w6-b02-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              10.466508646335193,
+              28.466508646335193
+            ],
+            "credited_m": 18.0
+          },
+          {
+            "native_report": "w6-b02-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              49.46650864633519,
+              71.4665086463352
+            ],
+            "credited_m": 22.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1091,6 +2059,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1104,6 +2077,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1116,6 +2094,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1128,6 +2111,22 @@
           "hold",
           "paths",
           "skate_routes"
+        ],
+        "verified_closed_preview_m": 25.5,
+        "station_basis": "native_evidence_not_stationed",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [
+          {
+            "native_report": "w6-b08-pavement-native.json",
+            "native_object": "native_candidate",
+            "axis": "world_x",
+            "limits_m": [
+              -140.0,
+              -114.5
+            ],
+            "credited_m": 25.5
+          }
         ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
@@ -1143,6 +2142,21 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 17.022557,
+        "station_basis": "native_evidence_not_stationed",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [
+          {
+            "native_report": "w6-b14-pavement-native.json",
+            "axis": "world_z",
+            "limits_m": [
+              236.5,
+              253.0
+            ],
+            "credited_m": 17.022557
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1155,6 +2169,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1167,6 +2186,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1179,6 +2203,11 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1193,6 +2222,36 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 22.0,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            6.0,
+            28.0
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            6.0
+          ],
+          [
+            28.0,
+            35.692609
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "east-footway-native.json",
+            "native_object": "integrated",
+            "axis": "plan_chainage",
+            "limits_m": [
+              6.0,
+              28.0
+            ],
+            "credited_m": 22.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1205,6 +2264,72 @@
           "paths",
           "roads",
           "skate_routes"
+        ],
+        "verified_closed_preview_m": 67.25,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            7.5,
+            16.75
+          ],
+          [
+            24.0,
+            40.75
+          ],
+          [
+            48.75,
+            90.0
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            7.5
+          ],
+          [
+            16.75,
+            24.0
+          ],
+          [
+            40.75,
+            48.75
+          ],
+          [
+            90.0,
+            95.069944
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "w6-b21-workshop.json",
+            "native_object": "native",
+            "axis": "plan_chainage",
+            "limits_m": [
+              7.5,
+              16.75
+            ],
+            "credited_m": 9.25
+          },
+          {
+            "native_report": "w6-b21-workshop.json",
+            "native_object": "native",
+            "axis": "plan_chainage",
+            "limits_m": [
+              24.0,
+              40.75
+            ],
+            "credited_m": 16.75
+          },
+          {
+            "native_report": "w6-b21-workshop.json",
+            "native_object": "native",
+            "axis": "plan_chainage",
+            "limits_m": [
+              48.75,
+              90.0
+            ],
+            "credited_m": 41.25
+          }
         ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
@@ -1219,6 +2344,21 @@
           "paths",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 28.5,
+        "station_basis": "native_evidence_not_stationed",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [
+          {
+            "native_report": "w6-b22-walk-native.json",
+            "axis": "world_x",
+            "limits_m": [
+              52.5,
+              81.0
+            ],
+            "credited_m": 28.5
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1232,6 +2372,11 @@
           "paths",
           "roads"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1246,6 +2391,11 @@
           "roads",
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1258,6 +2408,11 @@
           "hold",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1269,6 +2424,11 @@
         "dependency_types": [
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1281,6 +2441,11 @@
           "hold",
           "paths"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1294,6 +2459,11 @@
           "paths",
           "roads"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1305,6 +2475,11 @@
         "dependency_types": [
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1316,6 +2491,11 @@
         "dependency_types": [
           "skate_routes"
         ],
+        "verified_closed_preview_m": 0.0,
+        "station_basis": "no_native_evidence",
+        "verified_station_intervals_m": null,
+        "unverified_station_intervals_m": null,
+        "native_fixture_evidence": [],
         "note": "Partial evidence only; do not extrapolate to full route."
       }
     ]

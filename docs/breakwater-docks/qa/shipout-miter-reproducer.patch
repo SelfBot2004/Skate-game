@@ -1,0 +1,350 @@
+diff --git a/examples/breakwater_r74/shipout_miter/README.md b/examples/breakwater_r74/shipout_miter/README.md
+new file mode 100644
+index 0000000..9e331e4
+--- /dev/null
++++ b/examples/breakwater_r74/shipout_miter/README.md
+@@ -0,0 +1,19 @@
++# Ship Out closed miter review
++
++This opt-in scene mounts the exact W306 fixture and the unchanged W307 fixture together, filling their surveyed corner with the original 2.50 m concrete width plus two 160 mm kerbs. It does not remove any original panel or duplicate vertical end faces. W306 remains credited for only 6.75 m, W307 for 10.75 m. The 4.02051 m infill along the two survey legs is explicitly **trapped and not credited**: the two interior cross-width panels remain where they were, and the two outer ones remain as well. No road, walking or riding route is opened.
++
++GDAL/OGR measured an 18.434949-degree turn, 11.337838 m² candidate deck, zero overlapping area with either prior deck, and 0.160 m between each original interior closure panel and the new deck. The new footprint stays at least 6.812 m from K3-24/K3-25/K3-26 and 1.854 m from LB19. Its crossfall is the original +1.2% along each trim, with corresponding offsets carried through the intermediate miter row. The splice borrows real endpoint vertices and places no walls on the shared cut lines. Full stem/kerb volumes do not overlap in the plan. Testing does not certify skating, pedestrian accessibility or traffic.
++
++Fallback for subsequent substantial isolated work: candidate K3-24 chainage 26.50–38.25 (11.75 m), all 3.50 m width plus 0.16 m kerbs, an independently clear 44.885 m² footprint; closest B08 at 3.217 m, PC26 27.720 m. Design guards would be centred at chainages 26.72 and 38.03, both within the footprint (see plan witness). Not constructed or credited here.
++
++## Reproduce
++
++```sh
++/usr/bin/python3 tools/breakwater_qa/shipout_miter_screen.py --verify
++godot --headless --path . --fixed-fps 60 --disable-render-loop -s tests/shipout_miter_gate.gd
++godot --headless --path . --fixed-fps 60 --disable-render-loop -s tests/shipout_miter_gate.gd -- --full-host
++```
++
++[Native evidence](../../../docs/breakwater-docks/qa/shipout-miter-native.json) is the pinned Godot 4.8 fixed-60 authoritative macro plus exact approaches fixture: 415 assertions, 204 new deck/kerb contacts, 24 bilateral seam rays with distinct owners, 68 outside macro rays and 112 bilateral cap hits across the original four panels. Maximum between-row floor discrepancy was 0.0048 mm. The narrow fixture does not include the inherited road closures; use the explicit full-host mode to check all 80.
++
++Full-host attempt: bounded 165-second run exited 124 before returning a result. Integration and inherited road closures therefore remain unverified for this combined scene; do not count or open the infill.
+diff --git a/examples/breakwater_r74/shipout_miter/ShipOutMiterClosedQA.tscn b/examples/breakwater_r74/shipout_miter/ShipOutMiterClosedQA.tscn
+new file mode 100644
+index 0000000..cb4f0a8
+--- /dev/null
++++ b/examples/breakwater_r74/shipout_miter/ShipOutMiterClosedQA.tscn
+@@ -0,0 +1,14 @@
++[gd_scene load_steps=4 format=3]
++
++[ext_resource type="PackedScene" path="res://examples/breakwater_r74/w306_walk/W306ShipOutApproachQA.tscn" id="1"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/w307_walk/w307_walk.gd" id="2"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/shipout_miter/shipout_miter.gd" id="3"]
++
++[node name="ShipOutMiterClosedQA" instance=ExtResource("1")]
++metadata/status = "QA_ONLY_MITER_TRAPPED_BY_FOUR_UNCHANGED_PANELS"
++
++[node name="W307SouthQuayApproach" type="Node3D" parent="."]
++script = ExtResource("2")
++
++[node name="ShipOutMiter" type="Node3D" parent="."]
++script = ExtResource("3")
+diff --git a/examples/breakwater_r74/shipout_miter/shipout_miter.gd b/examples/breakwater_r74/shipout_miter/shipout_miter.gd
+new file mode 100644
+index 0000000..ec6b4ac
+--- /dev/null
++++ b/examples/breakwater_r74/shipout_miter/shipout_miter.gd
+@@ -0,0 +1,145 @@
++extends Node3D
++## Opt-in, trapped infill. Keep old endpoint faces and all four physical panels.
++## Never add duplicate vertical faces at either exact seam.
++const FINISH := preload("res://examples/breakwater_r74/w6_b14_pavement/w6_paving_finish.gdshader")
++const HUB := Vector2(-50.0,305.0)
++const OFFSETS := [-1.41,-1.25,-1.25,-.5,0.,.5,1.25,1.25,1.41]
++const ROLES := [1,1,0,0,0,0,1,1]
++var installed := false
++var reason := ""
++var terrain: Node3D
++var old: Array[Node3D] = []
++var stations: Array[PackedVector3Array] = []
++var infill: StaticBody3D
++var max_slope := 0.0
++var min_lift := INF
++
++
++func _ready() -> void:
++	assemble.call_deferred()
++
++
++func row_at(approach: Node3D, station: float) -> PackedVector3Array:
++	var edge := PackedVector3Array()
++	for j in OFFSETS.size():
++		var u: float = OFFSETS[j]
++		var p: Vector2 = approach.point_at(station,u)
++		var y: float = approach.top_y(station,u) + (.004 if j in [1,7] else 0.)
++		edge.append(Vector3(p.x,y,p.y))
++	return edge
++
++
++func hub_row(a: PackedVector3Array, b: PackedVector3Array) -> PackedVector3Array:
++	var na := Vector2(a[8].x-a[0].x,a[8].z-a[0].z).normalized()
++	var nb := Vector2(b[8].x-b[0].x,b[8].z-b[0].z).normalized()
++	var bisector := (na+nb).normalized()
++	var result := PackedVector3Array()
++	for j in OFFSETS.size():
++		var u: float = OFFSETS[j]
++		var p := HUB + bisector * (u / bisector.dot(na))
++		var y: float = terrain.macro_y(HUB) + (.120 if absf(u)>1.25 else .116) + .012*u
++		result.append(Vector3(p.x,y+(.004 if j in [1,7] else 0.),p.y))
++	return result
++
++
++func assemble() -> void:
++	terrain=get_parent().get_node_or_null("R74Terrain")
++	var a:=get_parent().get_node_or_null("W306ShipOutApproach") as Node3D
++	var b:=get_parent().get_node_or_null("W307SouthQuayApproach") as Node3D
++	if terrain==null or a==null or b==null or not terrain.has_method("macro_y"):
++		reason="missing original approach or macro terrain"
++		return
++	old.assign([a,b])
++	for i in range(10):
++		if a.get("installed")==true and b.get("installed")==true:
++			break
++		await get_tree().physics_frame
++	if a.get("installed")!=true or b.get("installed")!=true or a.caps.size()!=2 or b.caps.size()!=2:
++		reason="failed to install the four original physical holds"
++		return
++	var e0:=row_at(a,a.limits().y)
++	var e1:=row_at(b,b.limits().x)
++	var middle:=hub_row(e0,e1)
++	var base_rows: Array[PackedVector3Array] = [e0,middle,e1]
++	var space:=get_world_3d().direct_space_state
++	var excluded: Array[RID]=[a.pavement_body.get_rid(),b.pavement_body.get_rid()]
++	for approach in old:
++		for cap: StaticBody3D in approach.caps:
++			excluded.append(cap.get_rid())
++	for k in range(2):
++		var prev:=base_rows[k]
++		var next:=base_rows[k+1]
++		var metres:=Vector2(next[4].x-prev[4].x,next[4].z-prev[4].z).length()
++		var count:=ceili(metres/.125)
++		if metres<=.0 or absf(next[4].y-prev[4].y)/metres>.05:
++			reason="invalid segment pitch"
++			return
++		max_slope=maxf(max_slope,absf(next[4].y-prev[4].y)/metres)
++		for i in range(1 if k==1 else 0,count+1):
++			var row:=PackedVector3Array()
++			for j in OFFSETS.size():
++				var v:=prev[j].lerp(next[j],float(i)/count)
++				var soil: float=terrain.macro_y(Vector2(v.x,v.z))
++				var g:=space.intersect_ray(PhysicsRayQueryParameters3D.create(
++					Vector3(v.x,soil+1.,v.z),Vector3(v.x,soil-.5,v.z),1,excluded))
++				if g.is_empty() or g.collider.name!="MacroFormationCollision" 						or absf(g.position.y-soil)>.014 or v.y-g.position.y<=.030:
++					reason="unsupported infill at "+str(v)
++					return
++				min_lift=minf(min_lift,v.y-g.position.y)
++				row.append(v)
++			stations.append(row)
++	var deck:=SurfaceTool.new()
++	var trim:=SurfaceTool.new()
++	deck.begin(Mesh.PRIMITIVE_TRIANGLES)
++	trim.begin(Mesh.PRIMITIVE_TRIANGLES)
++	var faces:=PackedVector3Array()
++	for i in range(1,stations.size()):
++		var p:=stations[i-1]
++		var q:=stations[i]
++		for j in ROLES.size():
++			var target:=deck if ROLES[j]==0 else trim
++			if j in [1,6]:
++				quad(target,faces,p[j],q[j],q[j+1],p[j+1],false)
++			else:
++				quad(target,faces,p[j],p[j+1],q[j+1],q[j],true)
++		quad(trim,faces,buried(p[0]),buried(q[0]),q[0],p[0],false)
++		quad(trim,faces,p[8],q[8],buried(q[8]),buried(p[8]),false)
++	var paved:=ShaderMaterial.new()
++	paved.shader=FINISH
++	deck.set_material(paved)
++	var concrete:=StandardMaterial3D.new()
++	concrete.albedo_color=Color("#6c706b")
++	concrete.roughness=.83
++	trim.set_material(concrete)
++	for tool in [deck,trim]:
++		var visual:=MeshInstance3D.new()
++		visual.mesh=tool.commit()
++		add_child(visual)
++	infill=StaticBody3D.new()
++	infill.name="ShipOutClosedMiterInfill"
++	infill.collision_mask=0
++	var body:=CollisionShape3D.new()
++	var shape:=ConcavePolygonShape3D.new()
++	shape.set_faces(faces)
++	body.shape=shape
++	infill.add_child(body)
++	add_child(infill)
++	installed=true
++
++
++func buried(p: Vector3) -> Vector3:
++	return Vector3(p.x,terrain.macro_y(Vector2(p.x,p.z))-.035,p.z)
++
++
++func quad(tool: SurfaceTool, faces: PackedVector3Array,a:Vector3,b:Vector3,c:Vector3,d:Vector3,up:bool)->void:
++	var normal:=(c-a).cross(b-a).normalized()
++	if normal.length_squared()<.5:return
++	var vertices: Array[Vector3]=[a,b,c,a,c,d]
++	if up and normal.y<0.:
++		normal=-normal
++		vertices=[a,c,b,a,d,c]
++	for p in vertices:
++		tool.set_normal(normal)
++		tool.set_uv(Vector2(p.x,p.z))
++		tool.add_vertex(p)
++		faces.append(p)
+diff --git a/tests/shipout_miter_gate.gd b/tests/shipout_miter_gate.gd
+new file mode 100644
+index 0000000..db0f9ee
+--- /dev/null
++++ b/tests/shipout_miter_gate.gd
+@@ -0,0 +1,148 @@
++extends SceneTree
++const A := preload("res://examples/breakwater_r74/w306_walk/w306_walk.gd")
++const B := preload("res://examples/breakwater_r74/w307_walk/w307_walk.gd")
++const M := preload("res://examples/breakwater_r74/shipout_miter/shipout_miter.gd")
++
++# Native authoritative terrain generator, with the same triangular grid
++# calculation as expanded_terrain_tiein.gd; not the full street host.
++class NarrowTerrain extends "res://examples/breakwater_r74/terrain/breakwater_terrain.gd":
++	var grid: Dictionary
++	func _ready() -> void:
++		grid = load_json(TERRAIN).grid
++		super()
++	func macro_y(at: Vector2) -> float:
++		var p := (at-Vector2(grid.x_origin,grid.z_origin))/float(grid.step)
++		var ix := floori(p.x)
++		var iz := floori(p.y)
++		var x := p.x-ix
++		var z := p.y-iz
++		var rows: Array = grid.rows_z_cols_x
++		var v0 = rows[iz][ix]
++		var v1 = rows[iz][ix+1]
++		var v2 = rows[iz+1][ix]
++		var v3 = rows[iz+1][ix+1]
++		return (v0+(v1-v0)*x+(v2-v0)*z) if x+z<=1. else (v3+(v2-v3)*(1.-x)+(v1-v3)*(1.-z))
++
++var checks:=0
++var errors: Array = []
++var max_floor_error_mm:=0.0
++var cap_hits:=0
++var infill_rays:=0
++var exterior_rays:=0
++var seam_rays:=0
++var retained_road_caps:=0
++
++
++func _initialize()->void: run.call_deferred()
++
++
++func ck(ok: bool, label: Variant) -> void:
++	checks+=1
++	if not ok: errors.append(label)
++
++
++func world_point(p:Vector2,y:float)->Vector3:
++	return Vector3(p.x,y,p.y)
++
++
++func vertical(p:Vector3, except:Array[RID])->Dictionary:
++	return root.world_3d.direct_space_state.intersect_ray(
++		PhysicsRayQueryParameters3D.create(p+Vector3.UP*.3,p-Vector3.UP*.25,1,except))
++
++
++func run()->void:
++	var full := OS.get_cmdline_user_args().has("--full-host")
++	var host: Node3D
++	if full:
++		var source := load("res://examples/breakwater_r74/shipout_miter/ShipOutMiterClosedQA.tscn") as PackedScene
++		if source==null:
++			print("missing full scene")
++			quit(1);return
++		host=source.instantiate() as Node3D
++	else:
++		host=Node3D.new()
++		var terrain:=NarrowTerrain.new()
++		terrain.name="R74Terrain"
++		host.add_child(terrain)
++		var first:=A.new()
++		first.name="W306ShipOutApproach"
++		host.add_child(first)
++		var last:=B.new()
++		last.name="W307SouthQuayApproach"
++		host.add_child(last)
++		var reviewed:=M.new()
++		reviewed.name="ShipOutMiter"
++		host.add_child(reviewed)
++	root.add_child(host)
++	for i in range(18): await physics_frame
++	var m:=host.get_node_or_null("ShipOutMiter")
++	var terrain:=host.get_node_or_null("R74Terrain")
++	ck(m!=null and m.get("installed")==true,"miter mounted: "+str(m.get("reason") if m!=null else null))
++	if full:
++		var holds:=host.get_node_or_null("RoadBatchHolds")
++		if holds!=null: retained_road_caps=holds.installed.size()
++		ck(retained_road_caps==80 and holds.get("closed_ready")==true and terrain.batch_rejected.is_empty(),"all 80 full host road caps retained")
++	if not errors.is_empty():
++		report(full)
++		return
++	var omit: Array[RID]=[]
++	for approach: Node3D in m.old:
++		for cap: StaticBody3D in approach.caps: omit.append(cap.get_rid())
++		for i in range(2):
++			var at: float=approach.limits().x+.22 if i==0 else approach.limits().y-.22
++			for u:float in [-1.395,-1.14,-.55,0.,.55,1.14,1.395]:
++				for direct:float in [-1.,1.]:
++					for lift:float in [.30,.81]:
++						var p:=world_point(approach.point_at(at+direct*.32,u),approach.top_y(at,u)+lift)
++						var q:=world_point(approach.point_at(at-direct*.32,u),approach.top_y(at,u)+lift)
++						var h:=root.world_3d.direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(p,q,1))
++						var ok:bool=not h.is_empty() and h.collider==approach.caps[i]
++						ck(ok,["original bilateral hold",approach.label(),at,u,direct,lift])
++						cap_hits+=int(ok)
++	for i in range(1,m.stations.size()):
++		var a: PackedVector3Array=m.stations[i-1]
++		var b: PackedVector3Array=m.stations[i]
++		for j: int in [0,2,3,4,5,7]:
++			var p:=a[j].lerp(a[j+1],.4).lerp(b[j].lerp(b[j+1],.4),.37)
++			var h:=vertical(p,omit)
++			var e:=absf(float(h.position.y)-p.y) if not h.is_empty() else INF
++			ck(not h.is_empty() and h.collider==m.infill and e<.005,["unique miter deck/kerb",i,j])
++			if e<INF:max_floor_error_mm=maxf(max_floor_error_mm,e*1000.)
++			infill_rays+=1
++		for j in [0,8]:
++			var p:=a[j].lerp(b[j],.34)
++			var outward:=(a[j]-a[4]).normalized()
++			p+=outward*.30
++			var h:=vertical(p,omit)
++			ck(not h.is_empty() and h.collider.name=="MacroFormationCollision",["retained outside terrain",i,j])
++			exterior_rays+=1
++	for i in range(2):
++		var approach: Node3D=m.old[i]
++		var edge:float=approach.limits().y if i==0 else approach.limits().x
++		var near:float=edge-.003 if i==0 else edge+.003
++		var row: PackedVector3Array=m.stations[0 if i==0 else m.stations.size()-1]
++		var adjacent: PackedVector3Array=m.stations[1 if i==0 else m.stations.size()-2]
++		var exact:PackedVector3Array=m.row_at(approach,edge)
++		for j in row.size():
++			ck(row[j].distance_to(exact[j])<.00001,["coincident finish vertices",i,j])
++		for pair: Vector2i in [Vector2i(0,1),Vector2i(2,3),Vector2i(3,4),Vector2i(4,5),Vector2i(5,6),Vector2i(7,8)]:
++			var p:=row[pair.x].lerp(row[pair.y],.5)
++			var q:=adjacent[pair.x].lerp(adjacent[pair.y],.5)
++			var w:=p.lerp(q,.003/p.distance_to(q))
++			var u:float=(M.OFFSETS[pair.x]+M.OFFSETS[pair.y])*.5
++			var v:=world_point(approach.point_at(near,u),approach.top_y(near,u))
++			var old:=vertical(v,omit)
++			var added:=vertical(w,omit)
++			ck(not old.is_empty() and not added.is_empty() and old.collider==approach.pavement_body
++				and added.collider==m.infill and absf(old.position.y-added.position.y)<.003,
++				["either side of physical seam",i,u])
++			seam_rays+=2
++	report(full)
++
++
++func report(full:bool)->void:
++	print("SHIPOUT_MITER "+JSON.stringify({"scope":"full_opt_in_host" if full else "native_macro_and_exact_walks_only",
++		"checks":checks,"errors":errors,"cap_hits":cap_hits,"infill_support_rays":infill_rays,
++		"exterior_rays":exterior_rays,"seam_rays":seam_rays,"retained_road_caps":retained_road_caps,
++		"max_floor_error_mm":max_floor_error_mm}))
++	quit(int(not errors.is_empty()))

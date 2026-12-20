@@ -1,0 +1,489 @@
+diff --git a/examples/breakwater_r74/n04_va_y04_s81_mixed/N04VAY04HeldS81MixedQA.tscn b/examples/breakwater_r74/n04_va_y04_s81_mixed/N04VAY04HeldS81MixedQA.tscn
+new file mode 100644
+index 0000000..0a91290
+--- /dev/null
++++ b/examples/breakwater_r74/n04_va_y04_s81_mixed/N04VAY04HeldS81MixedQA.tscn
+@@ -0,0 +1,11 @@
++[gd_scene load_steps=3 format=3]
++
++[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n04_va_y04_s81_coupon/N04VAY04HeldS81CouponQA.tscn" id="1"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/n04_va_y04_s81_mixed/mixed_fit.gd" id="2"]
++
++[node name="N04VAY04HeldS81MixedQA" instance=ExtResource("1")]
++metadata/status="REJECTED_MIXED_OWNER_COUPON_TEST_ONLY"
++
++[node name="MixedNativeSupport" type="Node3D" parent="."]
++script=ExtResource("2")
++stage_automatically = false
+diff --git a/examples/breakwater_r74/n04_va_y04_s81_mixed/README.md b/examples/breakwater_r74/n04_va_y04_s81_mixed/README.md
+new file mode 100644
+index 0000000..e1375e5
+--- /dev/null
++++ b/examples/breakwater_r74/n04_va_y04_s81_mixed/README.md
+@@ -0,0 +1,50 @@
++# N04 / VA-Y04: rejected mixed support splice
++
++**Native gate failed, so the scene disables automatic mixed installation.**
++The test deliberately attempts the candidate in a disposable held instance.
++It exits 1 with the rejection, rather than weakening or skipping the rim gate.
++
++The test-only held specimen consumes the earlier exact s81 owner grid.
++It retains **and mounts** the previously accepted s81 walk coupon
++(rows 24–29) before trying the new, separate rows **12–16** section.
++The new **1.44 m** strip is only the left 80% of the reviewed 1.80 m
++return. The full-width rim does not meet the grade limit near the old
++feather. This is not a completed link between the sections.
++
++GDAL partitions the new **1.851165 m²** footprint into the original
++macro and a small but real Arm3 west feather cut (**0.002253 m²**).
++No original west footway, hard road, VA floor or kerb is cut. The
++unassigned source gap at original row 16, lateral band 2 is
++**59.650 mm outside this footprint with zero overlap**. It is excluded
++from this specimen, not filled or marked solved for a later full tie.
++
++In the held native host the proposed edge heights are taken from live
++source rays, the two actual source shapes are clipped once, and both
++source meshes retain their material. The existing macro owner alone
++receives the new inset faces. The original walk coupon's collision
++signature, gate, road/kerb, VA and stop collision must stay unchanged.
++No default, threshold, Android build, openings or metre credit
++changes. The actual path and larger unowned gap remain closed and
++unverified.
++
++Native mixed trial, Godot 4.8: 144 checks, 64 interior and 72 paired
++rim samples, 629 unchanged collision signatures, 10 locked gate and
++12 outside-stop hits before and after. Interior errors were under
++0.000164 mm and actual candidate grade was 2.34335%. However, six paired
++samples exclusively on terminal east rim edges 11–12 failed the unchanged
++0.35 mm across 6 mm limit. The worst pair at X −80.092147827, Z
++221.668670654 measured 0.324070 mm before and 2.943814 mm after.
++The other failures include macro-to-macro pairs as well as mixed ones.
++Source rim endpoint heights were not enough: the replacement chords span
++old source triangle/owner breakpoints. The precise next engineering job is
++to split those two segments at the old projected triangle boundaries and
++assign the inserted rim vertices to their original source planes. The
++rejection report records both sides of every failed pair.
++
++```sh
++godot --headless --disable-render-loop --fixed-fps 60 --path . \
++  -s tests/n04_va_y04_macro_edge_source.gd | sed -n 's/^SOURCE //p' >/tmp/n04-s81-mixed-source.json
++/usr/bin/python3 tools/breakwater_qa/n04_va_y04_s81_mixed.py /tmp/n04-s81-mixed-source.json --verify
++godot --headless --disable-render-loop --fixed-fps 60 --path . \
++  -s tests/n04_va_y04_s81_mixed_gate.gd
++```
+diff --git a/examples/breakwater_r74/n04_va_y04_s81_mixed/mixed-spec.json b/examples/breakwater_r74/n04_va_y04_s81_mixed/mixed-spec.json
+new file mode 100644
+index 0000000..e39f66b
+--- /dev/null
++++ b/examples/breakwater_r74/n04_va_y04_s81_mixed/mixed-spec.json
+@@ -0,0 +1 @@
++{"scope":"CLOSED_MIXED_S81_COUPON_ONLY","primary":"MacroFormationCollision","row_range":[12,16],"width_fraction":[0.0,0.8],"source_areas_m2":{"MacroFormationCollision":1.8489119655287212,"N04Arm3RightFeather":0.0022526329967818004,"N04Arm3RightFootway":0.0},"expected_footprint_m2":1.8511646202252194,"max_detached_grade_percent":2.3433865384451003,"sliver_distance_m":0.0596499215589587,"sliver_overlap_m2":0.0,"rows":[[[-81.9638976,0.22136869216000005,221.8886962],[-81.83960581,0.2208561167699997,221.75849808],[-81.71531402,0.22034354137999998,221.62829996],[-81.59102223,0.21983096599000024,221.49810184],[-81.46673043999999,0.21931839059999989,221.36790372],[-81.34243864999999,0.21880581520999964,221.2377056],[-81.21814686,0.21829323982,221.10750748],[-81.09385507,0.21778066443,220.97730936],[-80.96956328,0.2172680890399998,220.84711124]],[[-81.7250263,0.21962234901999977,222.1142522],[-81.60201314,0.21911912146939982,221.98284535000002],[-81.47899998,0.21861589636980006,221.8514385],[-81.35598682,0.21811267127020006,221.72003165],[-81.23297366,0.21760944617059982,221.5886248],[-81.1099605,0.21710622107099983,221.45721795],[-80.98694734,0.21660299597140026,221.3258111],[-80.86393418,0.2160997708718,221.19440425],[-80.74092102,0.2155965460759997,221.0629974]],[[-81.4873056,0.2178892177600002,222.3357217],[-81.36477623,0.21738951932490028,222.20386362],[-81.24224686,0.21688982177780033,222.07200554],[-81.11971749,0.2163901242306999,221.94014746],[-80.99718812,0.21589042668360026,221.80828938],[-80.87465875000001,0.21539072913649993,221.6764313],[-80.75212938,0.21489103158939998,221.54457322],[-80.62960001,0.2143913340423001,221.41271514],[-80.50707064000001,0.21389163841600006,221.28085706]],[[-81.2529426,0.21618104691999973,222.5537626],[-81.13010873,0.21567912762950003,222.42218814],[-81.00727486,0.21517721068499987,222.29061368],[-80.88444099,0.21467529374049996,222.15903922],[-80.76160712,0.21417337679600018,222.02746476000002],[-80.63877325,0.2136714598515,221.89589030000002],[-80.51593938,0.21316954290700021,221.76431584],[-80.39310551,0.2126676259625,221.63274138],[-80.27027164,0.2121657084400002,221.50116692]],[[-81.0241709,0.21450999234000012,222.7688743],[-80.90024549,0.21400010000199995,222.63832739999998],[-80.77632008,0.2134902076640002,222.5077805],[-80.65239467,0.21298031532600023,222.3772336],[-80.52846926000001,0.21247042298800004,222.2466867],[-80.40454385000001,0.2119605306499999,222.11613979999998],[-80.28061844,0.2114506383119999,221.9855929],[-80.15669303,0.2109407459739997,221.85504600000002],[-80.03276762,0.21488885039655792,221.7244991]]]}
+diff --git a/examples/breakwater_r74/n04_va_y04_s81_mixed/mixed_fit.gd b/examples/breakwater_r74/n04_va_y04_s81_mixed/mixed_fit.gd
+new file mode 100644
+index 0000000..917420f
+--- /dev/null
++++ b/examples/breakwater_r74/n04_va_y04_s81_mixed/mixed_fit.gd
+@@ -0,0 +1,168 @@
++extends "res://examples/breakwater_r74/n04_va_y04_macro_edge/macro_edge_fit.gd"
++## Opt-in owner-bounded support splice. Do not open held routes.
++const PATCH := "res://examples/breakwater_r74/n04_va_y04_s81_mixed/mixed-spec.json"
++const PATHS := {
++	"MacroFormationCollision":"MacroFormationCollision",
++	"N04Arm3RightFootway":"N04Arm3RightFootway/Collision",
++	"N04Arm3RightFeather":"N04Arm3RightFeather/Collision",
++}
++var source_areas: Dictionary={}
++var old_owner_faces: Dictionary={}
++var retained_counts: Dictionary={}
++var owner_paths: Array[String]=[]
++var supporting_owner: StaticBody3D
++var peak_grade := 0.
++var max_intended_shift := 0.
++
++func split_one(faces: PackedVector3Array, cells: Array, boxes: Array[Rect2], bound: Rect2, terrain:Node3D) -> Dictionary:
++	var retained:=PackedVector3Array()
++	var removed:=0.
++	var keep_count:=0
++	for i:int in range(0,faces.size(),3):
++		var base:Array=[faces[i],faces[i+1],faces[i+2]]
++		var box:Rect2=terrain._poly_box(base)
++		var keep:Array=[base]
++		if box.intersects(bound):
++			for j:int in cells.size():
++				if not box.intersects(boxes[j]):
++					continue
++				var next:Array=[]
++				for p:Array in keep:
++					next.append_array(subtract(p,cells[j],terrain))
++				keep=next
++				if keep.is_empty():break
++		if keep==[base]:
++			retained.append_array(PackedVector3Array(base))
++			keep_count+=1
++			continue
++		removed+=polygon_area(base)
++		for p:Array in keep:
++			removed-=polygon_area(p)
++			for j:int in range(1,p.size()-1):
++				append_face(retained,p[0],p[j],p[j+1])
++	return {"retained":retained,"removed":removed,"unchanged":keep_count}
++
++func y_at(space:PhysicsDirectSpaceState3D,p:Vector3)->Dictionary:
++	return space.intersect_ray(PhysicsRayQueryParameters3D.create(p+Vector3.UP*.65,p-Vector3.UP*.65,1))
++
++func stage() -> bool:
++	var site:=get_parent()
++	if installed or site==null or site.get_parent()!=get_tree().root:
++		status="wrong host or already installed"
++		return false
++	var terrain:=site.get_node("R74Terrain") as Node3D
++	if not terrain.n04_installed or not site.get_node("N04BasinHolds").closed_ready or not site.get_node("WorkshopDressing").installed:
++		status="missing original held road or workshop"
++		return false
++	var plan:Variant=JSON.parse_string(FileAccess.get_file_as_string(PATCH))
++	if not plan is Dictionary or plan.get("scope")!="CLOSED_MIXED_S81_COUPON_ONLY":
++		status="unreviewed footprint"
++		return false
++	var owners:Dictionary={}
++	for key:String in PATHS:
++		var owner:=terrain.get_node(PATHS[key]) as StaticBody3D
++		var leaf:=owner.get_child(0) as CollisionShape3D
++		if leaf.global_transform!=Transform3D.IDENTITY:
++			status="unexpected source transform"
++			return false
++		owners[key]=owner
++	var space:=get_world_3d().direct_space_state
++	var rows:Array=[]
++	var observed:Dictionary={}
++	var source_rows:Array=plan.rows
++	for i:int in source_rows.size():
++		var row:Array=[]
++		for j:int in source_rows[i].size():
++			var p:=v(source_rows[i][j])
++			var h:=y_at(space,p)
++			if h.is_empty() or h.collider not in owners.values():
++				status="unsupported or protected footprint vertex"
++				return false
++			observed[h.collider]=true
++			if i==0 or i==source_rows.size()-1 or j==0 or j==source_rows[i].size()-1:
++				p.y=h.position.y
++			max_intended_shift=maxf(max_intended_shift,absf(p.y-h.position.y))
++			row.append(p)
++		rows.append(row)
++	var boxes:Array[Rect2]=[]
++	var cells:Array=[]
++	var bound:=Rect2()
++	var faces:=PackedVector3Array()
++	for i:int in range(1,rows.size()):
++		var a:Array=rows[i-1]
++		var b:Array=rows[i]
++		for j:int in range(1,a.size()):
++			var p0:Vector3=a[j-1]
++			var p1:Vector3=a[j]
++			var p2:Vector3=b[j]
++			var p3:Vector3=b[j-1]
++			var q:Array=[p0,p1,p2,p3]
++			if (p1-p0).cross(p2-p0).y>0.:
++				q.reverse()
++			var box:Rect2=terrain._poly_box(q)
++			cells.append(q)
++			boxes.append(box)
++			bound=box if boxes.size()==1 else bound.merge(box)
++			expected_area_m2+=polygon_area(q)
++			append_face(faces,p0,p1,p3)
++			append_face(faces,p1,p2,p3)
++	for i:int in range(0,faces.size(),3):
++		var n:Vector3=(faces[i+1]-faces[i]).cross(faces[i+2]-faces[i])
++		if absf(n.y)<1e-9:
++			status="degenerate terrain cell"
++			return false
++		peak_grade=maxf(peak_grade,100.*Vector2(n.x,n.z).length()/absf(n.y))
++		var v0:Vector3=(faces[i]+faces[i+1]+faces[i+2])/3.
++		var hit:=y_at(space,v0)
++		if hit.is_empty() or hit.collider not in owners.values():
++			status="protected or missing face under coupon"
++			return false
++	if peak_grade>5.3 or max_intended_shift>.02:
++		status="local grade or shift too great"
++		return false
++	var prepared:Dictionary={}
++	for key:String in owners:
++		var leaf:CollisionShape3D=owners[key].get_child(0)
++		var old:PackedVector3Array=leaf.shape.get_faces()
++		var cut:=split_one(old,cells,boxes,bound,terrain)
++		if cut.removed<.0001:
++			continue
++		source_areas[key]=cut.removed
++		removed_m2+=cut.removed
++		old_owner_faces[key]=old.size()/3
++		retained_counts[key]=cut.unchanged
++		owner_paths.append(PATHS[key])
++		prepared[key]=cut.retained
++	if prepared.size()<2 or absf(removed_m2-expected_area_m2)>.0003:
++		status="not a balanced real mixed-owner footprint"
++		return false
++	for p:Vector3 in rows[0]:rim.append(p)
++	for i:int in range(1,rows.size()-1):rim.append(rows[i][-1])
++	for j:int in range(rows[-1].size()-1,-1,-1):rim.append(rows[-1][j])
++	for i:int in range(rows.size()-2,0,-1):rim.append(rows[i][0])
++	# All guards passed. Replace these exact existing owners, assigning
++	# the new patch to only one of them; keep hard ground and gates.
++	var primary:String=plan.primary
++	if not prepared.has(primary):
++		status="single replacement owner absent"
++		return false
++	supporting_owner=owners[primary]
++	for key:String in prepared:
++		var owner:StaticBody3D=owners[key]
++		var leaf:CollisionShape3D=owner.get_child(0)
++		var remain:PackedVector3Array=prepared[key]
++		var shape:=ConcavePolygonShape3D.new()
++		var native_faces:=remain.duplicate()
++		if key==primary:native_faces.append_array(faces)
++		shape.set_faces(native_faces)
++		leaf.shape=shape
++		var mesh:MeshInstance3D=terrain.get_node("MacroFormation") if key=="MacroFormationCollision" else owner.get_parent()
++		mesh.mesh=new_mesh(remain)
++	var view:=MeshInstance3D.new()
++	view.mesh=new_mesh(faces)
++	view.material_override=terrain.get_node("N04Arm3RightFootway").material_override
++	add_child(view)
++	staged_faces=faces
++	installed=true
++	status="one replacement owner over exclusive existing cuts"
++	return true
+diff --git a/tests/n04_va_y04_s81_mixed_gate.gd b/tests/n04_va_y04_s81_mixed_gate.gd
+new file mode 100644
+index 0000000..5483413
+--- /dev/null
++++ b/tests/n04_va_y04_s81_mixed_gate.gd
+@@ -0,0 +1,139 @@
++extends SceneTree
++const MAP := preload("res://examples/breakwater_r74/n04_va_y04_s81_mixed/N04VAY04HeldS81MixedQA.tscn")
++var checks := 0
++var failures: Array[String] = []
++var world: PhysicsDirectSpaceState3D
++
++func _initialize() -> void:
++	run.call_deferred()
++
++func ck(ok: bool,label: String) -> void:
++	checks+=1
++	if not ok and failures.size()<25:failures.append(label)
++
++func take(scene: Node3D) -> Dictionary:
++	var out: Dictionary={}
++	for s: CollisionShape3D in scene.find_children("*","CollisionShape3D",true,false):
++		if s.get_parent().name=="MacroFormationCollision" or s.get_parent().get_parent().name=="N04Arm3RightFeather":
++			continue
++		var shape:=s.shape
++		var signature:Variant=""
++		if shape is ConcavePolygonShape3D:signature=hash(shape.get_faces())
++		elif shape is BoxShape3D:signature=shape.size
++		elif shape is ConvexPolygonShape3D:signature=hash(shape.points)
++		else:signature=shape
++		out[scene.get_path_to(s)]=[s.global_transform,s.disabled,shape.get_class(),signature]
++	return out
++
++func ray(a:Vector3,b:Vector3) -> Dictionary:
++	return world.intersect_ray(PhysicsRayQueryParameters3D.create(a,b,1))
++
++func grade(p:Vector3) -> Dictionary:
++	return ray(p+Vector3.UP*.5,p-Vector3.UP*.5)
++
++func stop_hits(scene:Node3D) -> Array[int]:
++	var gate:=scene.get_node("WorkshopDressing/LockedServiceGate")
++	var terrain:=scene.get_node("R74Terrain")
++	var hits: Array[int]=[0,0]
++	for z: float in [212.2,213.6,215.,216.4,217.8]:
++		var point:=Vector3(-89.22,terrain.macro(-89.22,z)+1.1,z)
++		for s:float in [-1.,1.]:
++			var d:=Vector3.RIGHT*.48*s
++			var h:=ray(point+d,point-d)
++			hits[0]+=int(not h.is_empty() and gate.is_ancestor_of(h.collider))
++	for row:Dictionary in scene.get_node("N04BasinHolds").installed.values():
++		var cap:StaticBody3D=row.body
++		var p:=cap.global_position+Vector3.UP*.8
++		for s:float in [-1.,1.]:
++			var d:=cap.global_basis.z*.35*s
++			hits[1]+=int(ray(p+d,p-d).get("collider")==cap)
++	return hits
++
++func authored_rim(fit:Node3D)->Array[Vector3]:
++	var spec:Variant=JSON.parse_string(FileAccess.get_file_as_string(fit.PATCH))
++	var rows:Array=spec.rows
++	var out:Array[Vector3]=[]
++	for r:Array in rows[0]:out.append(fit.v(r))
++	for i:int in range(1,rows.size()-1):out.append(fit.v(rows[i][-1]))
++	for j:int in range(rows[-1].size()-1,-1,-1):out.append(fit.v(rows[-1][j]))
++	for i:int in range(rows.size()-2,0,-1):out.append(fit.v(rows[i][0]))
++	return out
++
++func owner_label(h:Dictionary)->String:
++	if h.is_empty():return "missing"
++	if h.collider.name=="Collision":return str(h.collider.get_parent().name)
++	return str(h.collider.name)
++
++func samples(rim:Array[Vector3])->Array:
++	var out:Array=[]
++	for i:int in rim.size():
++		var a:Vector3=rim[i]
++		var b:Vector3=rim[(i+1)%rim.size()]
++		var d:=Vector3(-(b.z-a.z),0.,b.x-a.x).normalized()*.003
++		for t:float in [.25,.5,.75]:
++			var p:=a.lerp(b,t)
++			var h:=grade(p+d)
++			var j:=grade(p-d)
++			var ok:=not h.is_empty() and not j.is_empty()
++			out.append({"edge":i,"f":t,"query":[p.x,p.z],"ok":ok,"owners":[owner_label(h),owner_label(j)],
++				"gap_mm":1000.*absf(h.position.y-j.position.y) if ok else -1.})
++	return out
++
++func run() -> void:
++	print("N04_MIXED_COUPON_LOADING")
++	var scene:=MAP.instantiate() as Node3D
++	var coupon:=scene.get_node("NativeRampEdgeFit")
++	var fit:=scene.get_node("MixedNativeSupport")
++	coupon.stage_automatically=false
++	fit.stage_automatically=false
++	root.add_child(scene)
++	for i:int in 8:await physics_frame
++	world=scene.get_world_3d().direct_space_state
++	var prior:bool=coupon.stage()
++	ck(prior,"existing s81 west walk fit still loads")
++	for i:int in 4: await physics_frame
++	var signature:=take(scene)
++	var stops:=stop_hits(scene)
++	ck(stops==[10,12],"original gates and stops")
++	var before_rim:=samples(authored_rim(fit))
++	var ready:bool=prior and fit.stage()
++	ck(ready,"mixed support accepted: "+fit.status)
++	if not ready:
++		print("N04_S81_MIXED "+JSON.stringify({"checks":checks,"failures":failures,"grade_percent":fit.peak_grade,
++			"removed_m2":fit.source_areas,"footprint_m2":fit.expected_area_m2}))
++		quit(1)
++		return
++	for i:int in 4: await physics_frame
++	ck(signature==take(scene),"preserved actual roads, walk coupon, kerb, VA approach and other owners")
++	ck(stops==stop_hits(scene),"existing locked gate and physical holds unchanged")
++	ck(fit.source_areas.size()==2 and fit.source_areas.has("MacroFormationCollision") and fit.source_areas.has("N04Arm3RightFeather"),"clipped exactly actual macro and feather, not the walk")
++	var rise:=0.
++	var error:=0.
++	var pairs:=0
++	var interior:=0
++	for i:int in range(0,fit.staged_faces.size(),3):
++		var p:Vector3=(fit.staged_faces[i]+fit.staged_faces[i+1]+fit.staged_faces[i+2])/3.
++		var h:=grade(p)
++		ck(h.get("collider")==fit.supporting_owner,"single replacement owner at every face")
++		if h.get("collider")==fit.supporting_owner:
++			error=maxf(error,absf(h.position.y-p.y))
++			interior+=1
++	ck(error<.00010,"installed centres follow fit")
++	var after_rim:=samples(fit.rim)
++	var failures_by_edge:Array=[]
++	for i:int in after_rim.size():
++		var q:Dictionary=after_rim[i]
++		ck(q.ok,"native support either side of rim")
++		if q.ok:
++			rise=maxf(rise,q.gap_mm*.001)
++			pairs+=1
++		if q.gap_mm>.35:
++			failures_by_edge.append({"after":q,"before":before_rim[i]})
++	ck(rise<.00035,"unchanged 0.35mm rim threshold across 6mm")
++	print("N04_S81_MIXED "+JSON.stringify({"checks":checks,"failures":failures,"grade_percent":fit.peak_grade,
++			"source_areas_m2":fit.source_areas,"footprint_m2":fit.expected_area_m2,
++			"original_source_triangles":fit.old_owner_faces,"untouched_source_triangles":fit.retained_counts,
++			"retained_other_collision_signatures":signature.size(),"outer_gate_rays_each":stops[0],"outside_stop_rays_each":stops[1],
++			"interior":interior,"rim_pairs":pairs,"worst_interior_mm":1000*error,"worst_rim_across_6mm":1000*rise,
++			"peak_shape_correction_mm":1000*fit.max_intended_shift,"nonpassing_rim":failures_by_edge,"roads_or_paths_credited_m":0.,"crossings_opened":0}))
++	quit(int(not failures.is_empty()))
+diff --git a/tools/breakwater_qa/n04_va_y04_s81_mixed.py b/tools/breakwater_qa/n04_va_y04_s81_mixed.py
+new file mode 100644
+index 0000000..a4fe9b1
+--- /dev/null
++++ b/tools/breakwater_qa/n04_va_y04_s81_mixed.py
+@@ -0,0 +1,84 @@
++"""Reproduce the fixed rows 12–16 mixed-owner QA splice, without modifying the plan."""
++import argparse
++import json
++from pathlib import Path
++
++from j17_preflight import get, polygon
++from j19_surface_export import derivative, macro_height, union
++from n04_va_y04_macro_edge import RAMP, xz
++from n04_va_y04_mounted_cut_bound import area
++from n04_va_y04_portal_edge_screen import surface
++from n04_va_y04_s81_owner_cells import OUT as OWNER_CELLS
++
++# Fixed reviewed sub-strip of the earlier exact owner partitions. The
++# last 20% physically reaches the steeper existing old feather ramp.
++LOW, HIGH, LEFT, RIGHT = 12, 16, 0, 16
++WEIGHT = .05
++OUT = Path("examples/breakwater_r74/n04_va_y04_s81_mixed/mixed-spec.json")
++MACRO = "MacroFormationCollision"
++FEATHER = "N04Arm3RightFeather"
++WALK = "N04Arm3RightFootway"
++
++
++def partition(polygons):
++    return union(polygon(g[0]) for g in polygons)
++
++
++def build(native):
++    local=[(k,t) for k,t in native if k in ("RightFeather","RightFootway")]
++    grid=get("Breakwater_Docks_R7_1_Terrain_and_Levels.json")["grid"]
++    reference=json.loads(RAMP.read_text())["ramps"][1]
++    packet=json.loads(OWNER_CELLS.read_text())
++    assert packet["scope"]=="exclusive replacement inputs only; not installed"
++    cells=packet["cells"]
++    rows=[]
++    for i in range(LOW,HIGH+1):
++        r=[]
++        for col in range(LEFT,RIGHT+1,2):
++            f=col/20
++            q=tuple(a+(b-a)*f for a,b in zip(reference[i][0],reference[i][-1]))
++            native_h=surface(local,xz(q))
++            y=native_h[0] if native_h else macro_height(grid,xz(q))
++            if i not in (LOW,HIGH) and col not in (LEFT,RIGHT):
++                y+=WEIGHT*(q[1]-y)
++            r.append([q[0],y,q[2]])
++        rows.append(r)
++    scope=polygon([xz(r[0]) for r in rows]+[xz(r[-1]) for r in rows[::-1]])
++    assert scope.IsValid()
++    source={}
++    for key in (MACRO,FEATHER,WALK):
++        polygons=partition(g for cell in cells for g in cell["cut"].get(key,[]))
++        source[key]=area(scope.Intersection(polygons))
++    assert source[WALK]<1e-8 and source[FEATHER]>.002
++    assert abs(sum(source.values())-area(scope))<1e-7
++    row=[c for c in cells if c["previous_row"]==16 and c["lateral_cell"]==2][0]
++    e,f=reference[16:18]
++    cell=polygon([xz(e[2]),xz(e[3]),xz(f[3]),xz(f[2])])
++    known=partition(g for record in row["cut"].values() for g in record)
++    sliver=cell.Difference(known)
++    sliver_dist=sliver.Distance(scope)
++    sliver_overlap=area(sliver.Intersection(scope))
++    assert sliver_dist>.05 and sliver_overlap==0.
++    grade=max(derivative(*t) for a,b in zip(rows,rows[1:])
++              for p,q,r,s in zip(a,a[1:],b,b[1:]) for t in [(p,q,r),(q,s,r)])
++    assert grade<5.3
++    return dict(scope="CLOSED_MIXED_S81_COUPON_ONLY",primary=MACRO,
++                row_range=[LOW,HIGH],width_fraction=[LEFT/20,RIGHT/20],
++                source_areas_m2=source,expected_footprint_m2=area(scope),
++                max_detached_grade_percent=grade,sliver_distance_m=sliver_dist,
++                sliver_overlap_m2=sliver_overlap,rows=rows)
++
++
++def main():
++    parser=argparse.ArgumentParser()
++    parser.add_argument("native_source",type=Path)
++    parser.add_argument("--verify",action="store_true")
++    args=parser.parse_args()
++    data=json.dumps(build(json.loads(args.native_source.read_text())),separators=(",",":"))+"\n"
++    if args.verify:
++        assert OUT.read_text()==data
++    else:
++        OUT.write_text(data)
++
++
++if __name__=="__main__":main()
