@@ -13,11 +13,11 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Tool-assisted construction on the remaining gaps
 
-[J08 two-host checkpoint](J08_TWO_HOST_CHECKPOINT.md): the candidate
-mounted and completed its probe phase, but the original baseline timed
-out before exact comparison. The split runner and exact comparator are
-now checked separately so neither process needs to load both hosts.
-No result on the centre ray and no road credit.
+[J08 independent native replay](J08_INDEPENDENT_HOST_REPLAY.md):
+all 11 protected samples at s393 and all 90 original cap states now
+match exactly. All seven GIS gates passed. The join remains held:
+13 of 98 terrain witnesses still differ slightly on the original
+terrain owner. No missing floor, opened route or road credit.
 
 [W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
 2 m clear capped pavement. All 1,814 Godot checks passed,
