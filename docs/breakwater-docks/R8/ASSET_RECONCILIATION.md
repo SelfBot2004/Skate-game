@@ -1,0 +1,6 @@
+# Asset reconciliation queue
+2026-12-20: 315 types; 33 native preview, 7 visual-only, 1 candidate, 1 held, 273 unmapped. 67 evidence entries are not 67 distinct approved types.
+1. Start with A-ID coverage and evidence. Search actual art/bd04, art/docks_props, assets/library and placement manifests; record exact mesh path, author/source/license/hash, scale, materials/LOD/collision, district/host coordinates and native test. ASSET_SOURCE and CREDITS are leads, not proof of clearance. Map exact IDs to instances; do not infer matching from names. Unmapped does not mean absent.
+2. Prioritize architecture/roof/frontage, road/parking, utilities/waste, marine/rail, then dressing/audio. Preserve all approach and circulation envelopes.
+3. Use cached resources if present, tools/SETUP_QUICKSTART.md and RESOURCE_FALLBACK_CATALOGUE.md. Verify official package, version, license and digest; native fallback if unavailable. Never commit restricted assets. No generic acquisition quotas.
+4. Record per-instance route clearance, collision, visual parity and performance before promoting to native preview. Visual-only machinery/vessels do not imply operational access. Run tools/breakwater_qa/asset_plan_coverage.py --verify and test_asset_plan_coverage.py; update evidence then regenerate ledger. No new placement or downloads claimed by this planning revision.

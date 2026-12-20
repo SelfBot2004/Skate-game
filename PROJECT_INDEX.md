@@ -1,0 +1,9 @@
+# SkateLab / Breakwater Docks — start here
+R8 execution revision, R7.4 design preserved. Use breakwater-road-handoff; development is divergent legacy/hero prototype branch.
+1. [R8 implementation plan](docs/breakwater-docks/R8/IMPLEMENTATION_PLAN.md)
+2. [Source index](docs/breakwater-docks/R8/SOURCE_INDEX.md)
+3. [Construction tracker](docs/breakwater-docks/R8/CONSTRUCTION_TRACKER.json)
+4. [Branch integration](docs/breakwater-docks/R8/BRANCH_INTEGRATION.md)
+5. [Asset reconciliation](docs/breakwater-docks/R8/ASSET_RECONCILIATION.md)
+6. [Construction handoff](BREAKWATER_HANDOFF.md), [toolchain](tools/BREAKWATER_TOOLCHAIN_OVERRIDE.md), [setup results](tools/TOOLCHAIN_SETUP_RESULTS.md), [fallbacks](tools/RESOURCE_FALLBACK_CATALOGUE.md).
+7. DEVELOPMENT_PLAN.md, EXTREME_HANDOFF.md, AGENTS.md for retained requirements. R8 overrides conflicting historical branch/roster/sequence. Update live evidence first; never waive holds.

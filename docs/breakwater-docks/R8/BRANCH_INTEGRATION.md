@@ -1,0 +1,9 @@
+# Selective branch integration
+Snapshot road handoff a01dcdbd21611848efaf65afa91d10b2962d7b04; development 217912bf5f261eed90d017f20bb7a47b559bbef5; merge base ac189258663ff54ea7cfc9088d47e712a3dbc767. 198 road-only, 19 development-only commits.
+- Fetch and compare latest refs; create local r8-integration branch from road handoff. Do not reset either original or main.
+- Review development-only scenes/r74_hero_fixture.tscn, scenes/r74_secondary_hero_fixture.tscn, scripts/r74_hero_fixture.gd, scripts/r74_secondary_hero_fixture.gd, tests/r74_hero_fixture_gate.gd, docs/breakwater-docks/R7.1/R74_Hero_Construction_Checkpoint_01.md and _02.md. Copy only compatible missing files/dependencies as opt-in; do not replace existing road prototypes. Checkpoint 02 explicitly incomplete and runtime-unvalidated. Verify dimensions, common datum, access/support, collision and stock rider; retain holds.
+- Compare development PROJECT_INDEX.md, tools/KNOWLEDGE_INDEX.json and tools/PROJECT_STATUS.md; road branch's newer toolchain/asset docs prevail. Integrate genuinely missing research only, not stale statuses.
+- Run existing tests before/after each coherent commit; track exact files, dependencies and rollback SHA. No blind merge or force push. Production default/Android unchanged until approved.
+- Private repo main exposed README only in prior inspection; verify private artifact location and SHA before packaging. No private APK equivalence assumed.
+
+Local inspection: git fetch --all; git switch -c r8-integration origin/breakwater-road-handoff; git log --left-right --cherry-pick --oneline origin/breakwater-road-handoff...origin/development; git diff --name-status origin/breakwater-road-handoff...origin/development. Review each patch before applying. Revert rather than rewrite history. No source cherry-pick or merge performed by planning.
