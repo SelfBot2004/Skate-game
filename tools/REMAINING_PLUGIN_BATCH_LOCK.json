@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-20",
+  "hosts": {
+    "blender": "4.3.2",
+    "blender_python": "3.13.5",
+    "godot": "4.8.stable.official.6b1d9928d",
+    "renderer": "gl_compatibility"
+  },
+  "downloaded": [
+    {
+      "tool": "antlandscape",
+      "version": "0.2.0",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:230571bc14c50952f3af99b70fdb365cf0cee503382975dc38149407a5a4c8c0/add-on-antlandscape-v0.2.0.zip",
+      "sha256": "230571bc14c50952f3af99b70fdb365cf0cee503382975dc38149407a5a4c8c0",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 60899,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "Bagapie",
+      "version": "11.0.10",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:2e55574dcb37ca4a86e1942317906f769e269d382d6a82d0b1330cfb94707c9c/add-on-bagapie-v11.0.10.zip",
+      "sha256": "2e55574dcb37ca4a86e1942317906f769e269d382d6a82d0b1330cfb94707c9c",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 10833751,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "Terrain3D",
+      "version": "v1.1.0-stable",
+      "source": "https://github.com/TokisanGames/Terrain3D/releases/download/v1.1.0-stable/Terrain3D_v1.1.0-stable.zip",
+      "commit": null,
+      "license": "MIT",
+      "license_notices": [
+        "addons/terrain_3d/LICENSE.txt"
+      ],
+      "archive": "Terrain3D_v1.1.0-stable.zip",
+      "sha256": "51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243",
+      "checksum_basis": "publisher_release",
+      "size_bytes": 45665295,
+      "status": "cached_package_not_installed",
+      "note": "Upstream release supports Godot 4.8; Android experimental; no map replacement."
+    },
+    {
+      "tool": "cyclopsLevelBuilder",
+      "version": "v1.5.3",
+      "source": "https://github.com/blackears/cyclopsLevelBuilder/releases/download/v1.5.3/cyclops_level_builder_1.5.3_for_Godot_4.7.zip",
+      "commit": null,
+      "license": "MIT",
+      "license_notices": [
+        "addons/cyclops_level_builder/art/fonts/Roboto/LICENSE.txt",
+        "addons/cyclops_level_builder/LICENSE.md"
+      ],
+      "archive": "cyclops_level_builder_1.5.3_for_Godot_4.7.zip",
+      "sha256": "aa9cba46e84b52012020e29b420f831663ddb2d997d2b9fc5a0ca41a1ea0f2b6",
+      "checksum_basis": "publisher_release",
+      "size_bytes": 4655684,
+      "status": "cached_package_not_installed",
+      "note": "Publisher targets 4.7; Godot 4.8 usability not verified."
+    },
+    {
+      "tool": "Sky3D",
+      "version": "v2.1.0",
+      "source": "https://github.com/TokisanGames/Sky3D/releases/download/v2.1.0/Sky3D_v2.1.0.zip",
+      "commit": null,
+      "license": "MIT code; separate third-party notices",
+      "license_notices": [
+        "addons/sky_3d/assets/thirdparty/textures/milkyway/LICENSE.md",
+        "addons/sky_3d/assets/thirdparty/textures/moon/LICENSE.md",
+        "addons/sky_3d/LICENSE.txt",
+        "addons/sky_3d/shaders/LICENSE"
+      ],
+      "archive": "Sky3D_v2.1.0.zip",
+      "sha256": "3d7d9f989097efab3a2eb3b5d515c4024e86130eeff2c46fe408bbf54586e990",
+      "checksum_basis": "publisher_release",
+      "size_bytes": 11455928,
+      "status": "cached_package_not_installed",
+      "note": "Do not redistribute bundled demo or texture content automatically."
+    },
+    {
+      "tool": "godot-road-generator",
+      "version": "0.9.5",
+      "source": "https://codeload.github.com/TheDuckCow/godot-road-generator/zip/7cbefde04e57a84499c5d8ba636c9cb4fd7d22c0",
+      "commit": "7cbefde04e57a84499c5d8ba636c9cb4fd7d22c0",
+      "license": "MIT",
+      "license_notices": [
+        "godot-road-generator-7cbefde04e57a84499c5d8ba636c9cb4fd7d22c0/addons/road-generator/LICENSE"
+      ],
+      "archive": "godot-road-generator-0.9.5-source.zip",
+      "sha256": "c9c95701c05e7d56f612c119b703056a0873352ec4e4031ff10111f510acbf8c",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 16484483,
+      "status": "cached_source_not_installed",
+      "note": "Upstream tested Godot 4.4 and 4.8 beta; evaluation only. Preserve existing coordinate-driven roads."
+    },
+    {
+      "tool": "Gut",
+      "version": "v9.7.1",
+      "source": "https://codeload.github.com/bitwes/Gut/zip/aeb5d4f3f7f0a6c9b5e178876d6c99b791fda605",
+      "commit": "aeb5d4f3f7f0a6c9b5e178876d6c99b791fda605",
+      "license": "MIT",
+      "license_notices": [
+        "Gut-aeb5d4f3f7f0a6c9b5e178876d6c99b791fda605/addons/gut/LICENSE.md"
+      ],
+      "archive": "Gut-v9.7.1-source.zip",
+      "sha256": "840382c1f3170ad9f039f4bbbcf94c922547792ea290227ec09c7b509e899d58",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 1136993,
+      "status": "cached_source_not_installed",
+      "note": "Optional test framework. Not a production dependency or replacement for native fixtures."
+    },
+    {
+      "tool": "BlenderGIS",
+      "version": "2213",
+      "source": "https://codeload.github.com/domlysz/BlenderGIS/zip/233f96586dcfb372ac64f54464336028ad502727",
+      "commit": "233f96586dcfb372ac64f54464336028ad502727",
+      "license": "GPL-3.0-or-later",
+      "license_notices": [
+        "BlenderGIS-233f96586dcfb372ac64f54464336028ad502727/LICENSE"
+      ],
+      "archive": "BlenderGIS-2213-source.zip",
+      "sha256": "80edfa3b9bffe50927c6ab3c4c3501e44a2d9306bc88b445390fcd3d38b92db5",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 433492,
+      "status": "cached_source_not_installed",
+      "note": "2.2.13 source, Blender 4.x compatibility release; external GIS/web features not tested."
+    },
+    {
+      "tool": "func_godot_plugin",
+      "version": "2025.12",
+      "source": "https://github.com/func-godot/func_godot_plugin/releases/download/2025.12/func_godot_2025_12.zip",
+      "commit": null,
+      "license": "MIT",
+      "license_notices": [
+        "addons/func_godot/LICENSE"
+      ],
+      "archive": "func_godot_2025_12.zip",
+      "sha256": "b818776d58b4677f1f7d2734d02890af79093bd89e10e7a4ed695b1853aee136",
+      "checksum_basis": "publisher_release",
+      "size_bytes": 8937082,
+      "status": "cached_package_not_installed",
+      "note": "Alternative editor workflow for Quake/Valve maps. Do not replace existing scenes."
+    },
+    {
+      "tool": "HTerrain",
+      "version": "1.8",
+      "source": "https://codeload.github.com/Zylann/godot_heightmap_plugin/zip/3de1a90a412be8d75131063a35e6d8f2d806f633",
+      "commit": "3de1a90a412be8d75131063a35e6d8f2d806f633",
+      "license": "MIT",
+      "license_notices": [
+        "godot_heightmap_plugin-3de1a90a412be8d75131063a35e6d8f2d806f633/addons/zylann.hterrain/LICENSE.md"
+      ],
+      "archive": "HTerrain-1.8-source.zip",
+      "sha256": "c26b430983996b145842aa872e7395765fe949464639eb9009d0a646078a3d1d",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 12171067,
+      "status": "cached_source_not_installed",
+      "note": "1.8 version bump commit; upstream documents Godot 4.6+. Pinned author source, not store package or game integration."
+    }
+  ],
+  "smoke": {
+    "blender_isolated_profile": {
+      "bool_tool": {
+        "functional_test": "Headless Boolean operator did not initialize cutters; interactive test pending",
+        "registered": "OBJECT_OT_boolean_auto_difference"
+      },
+      "f2": {
+        "registered": "MESH_OT_f2"
+      },
+      "looptools": {
+        "positions_moved": 8,
+        "registered": "MESH_OT_looptools_circle",
+        "test": "irregular loop circle",
+        "vertices": 8
+      },
+      "ucupaint": {
+        "registered": "WM_OT_y_new_bake_target"
+      }
+    },
+    "godot_isolated_road_manager_instantiated": true,
+    "gut": {
+      "status": "isolated_test_pass",
+      "version": "9.7.1",
+      "godot": "4.8.0",
+      "tests": 1,
+      "assertions": 2,
+      "scope": "instantiated RoadManager and confirmed gl_compatibility; not integrated into SkateLab or run on Android",
+      "raw_log_sha256": "eecb001c98559ef62d1e416b86669b68934d661efbfbe9c53da9efd0621566b4"
+    }
+  },
+  "held_or_already_covered": [
+    {
+      "name": "Auto Bake",
+      "status": "upstream_404",
+      "source": "https://github.com/Sketch494/Auto-Bake",
+      "fallback": "Existing cached Mat Baker or native Blender Bake; neither counted as new."
+    },
+    {
+      "name": "CAD Sketcher",
+      "status": "incompatible_current_release",
+      "source": "https://hlorus.github.io/CAD_Sketcher/installation/",
+      "reason": "Current stable Linux package requires Blender 5.0+; 4.3.2 host embeds Python 3.13.5 and no compatible legacy solver path was verified. No engine upgrade."
+    },
+    {
+      "name": "Waterways",
+      "status": "held_for_non_dotnet_godot4",
+      "source": "https://godotengine.org/asset-library/asset/2607",
+      "reason": "Original Godot 3 package, known Godot 4 port requires .NET. Use native water or existing shader; no engine switch."
+    },
+    {
+      "name": "GdUnit4",
+      "status": "held_alternate_test_framework",
+      "source": "https://github.com/godot-gdunit-labs/gdUnit4",
+      "reason": "Latest stable reviewed version lacks verified upstream Godot 4.8 support; native QA and optional GUT candidate already available."
+    },
+    {
+      "name": "Jolt",
+      "status": "already_built_in_no_backend_switch",
+      "source": "https://docs.godotengine.org/en/stable/tutorials/physics/using_jolt_physics.html",
+      "reason": "Bundled in Godot; no separate plugin needed and existing physics backend unchanged."
+    }
+  ],
+  "spend_gbp": 0
+}
