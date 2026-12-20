@@ -54,3 +54,12 @@ J16_PREFIX_RING=/tmp/j16-prefix-ring.json godot --headless --path . \
 /usr/bin/python3 -B tools/breakwater_qa/j16_p71d_macro_owner_screen.py \
  "$q/j16-p71d-native-macro-capture.json" "$q/j16-p71d-native-source-capture.json"
 ```
+
+The [packed rim rejection screen](j16-p71d-literal-rim-screen.json)
+finds eight crossings with exact on-edge pins within 2.25 µm, three
+clipped edges whose nearest exact pins are 0.230–0.767 m away, and
+one near the immutable terminal seam. Snapping all of them produces a
+self-intersection. The nearest alternative at the inward rim leaves
+only about 1.19 m of the 1.80 m walk. Keep the terminal seam and width
+unchanged; a new scoped source-plane transition must pass exact
+ownership and guard checks before any mount.
