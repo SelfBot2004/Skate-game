@@ -16,16 +16,27 @@ interval does not prove that no surface exists or a separate piece will fit.
 - **J08:** [Full-host terrain splice](J08_FULL_HELD_MACRO_SPLICE.md) preserves 98
   exact original floor signatures, 90 cap records and 42 cap rays. The
   road-side feather still needs a conforming native join; no route opened.
+  The [right footway compact replay](J08_CANONICAL_RIGHT_FEATHER.md)
+  separately preserved 42 original terrain contacts and hit all 48 new
+  shoulder probes. The full assembled road join is not approved.
 - **J19:** [North and south footways](J19_NORTH_SOUTH_WALK_FULL.md) cleared
   3,425 whole-map checks with the three caps unchanged. The [south crown
   flip](J19_SOUTH_CROWN_FLIP_REJECTED.md) was rejected after adding a
-  contact dropout in each of three compact rider lanes.
+  contact dropout in each of three compact rider lanes. The [east
+  contact replay](J19_EAST_CROWN_EDGE.md) reproduced the same full-map
+  down-facing solver contact with the explicitly pinned diagnostic mode;
+  this is not a stock controller fix.
 - **W402:** The [corrected full-map held join](W402_WIDE_CLOSED_HOST.md)
   passed 983 floor, barrier and capsule checks. Both old stops stay
-  active; stock-rider clearance and route approval remain separate.
+  active. The [stock-rider replay](W402_WIDE_HELD_STOCK.md) completed
+  all six crossings, but the three uphill cases dropped strict floor
+  contact while still ray-supported. No route approval.
 - **J16:** A [7 m positive footway draft](j16-p71d-positive-footway-emit.json)
   stays under 4.11% in the packed offline screen. The old fade still
   needs a coordinated native ownership change; no mounted mileage.
+  The [curved footway and verge screen](J16_P71D_FOOTWAY_VERGE_PARTITION.md)
+  retains the proposed plan-width and old cap seating. The verge is
+  not travel space.
 - **E05:** [Isolated PC18 collar](E05_PC18_REBASED_MACRO_NATIVE.md) found
   support across the tested fixture, but recutting the retained parent
   planes changed their exact native signatures. The unchanged two-face
