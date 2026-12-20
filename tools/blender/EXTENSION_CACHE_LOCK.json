@@ -692,5 +692,202 @@
       "size_bytes": 20602,
       "status": "cached_package_not_installed"
     }
+  ],
+  "animation_camera_material_batch": [
+    {
+      "tool": "camera_aspect_ratio_guides",
+      "version": "1.0.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:9dfefb61d7e48eb92568e463a25f59974d3145182e29306e10ebf676d3210c88/add-on-camera-aspect-ratio-guides-v1.0.2.zip",
+      "sha256": "9dfefb61d7e48eb92568e463a25f59974d3145182e29306e10ebf676d3210c88",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 6933,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "bone_widget",
+      "version": "2.4.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:7b220e05fca1fd3fcef5b190848b846edad98c2c698489fdf7111e7261ce0344/add-on-bone-widget-v2.4.0.zip",
+      "sha256": "7b220e05fca1fd3fcef5b190848b846edad98c2c698489fdf7111e7261ce0344",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 630322,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "bake_instance_animation",
+      "version": "1.0.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:eea61c5dfe87559ead85806327ea8dcf1c3c9a8e650d35650a6b624f82a94ad4/add-on-bake-instance-animation-v1.0.3.zip",
+      "sha256": "eea61c5dfe87559ead85806327ea8dcf1c3c9a8e650d35650a6b624f82a94ad4",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 8497,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "sync_material_viewport_color",
+      "version": "1.0.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:1e6302ca53e77ca3163ef07be912988880d13574b20cec5d5fb3735c4eac9cc9/add-on-sync-material-viewport-color-v1.0.2.zip",
+      "sha256": "1e6302ca53e77ca3163ef07be912988880d13574b20cec5d5fb3735c4eac9cc9",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 7318,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "remove_static_fcurves",
+      "version": "0.4.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:3cd0f3e31abab7e43f94fe836167b818f5e9de0f62563c635abbf2da976b120d/add-on-remove-static-fcurves-v0.4.0.zip",
+      "sha256": "3cd0f3e31abab7e43f94fe836167b818f5e9de0f62563c635abbf2da976b120d",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 6729,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "ambientcg_material_importer",
+      "version": "1.5.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:e6c8d6243c731ce2be49de5213c5ae2bb7641d27abd85dbd250ef54e92023575/add-on-ambientcg-material-importer-v1.5.0.zip",
+      "sha256": "e6c8d6243c731ce2be49de5213c5ae2bb7641d27abd85dbd250ef54e92023575",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 4572,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "motion_inspector",
+      "version": "0.2.9",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:693f63eb2e2f8bb04e8dbe703dfd7dd1404026ce5dbe2474fe25eae06381db53/add-on-motion-inspector-v0.2.9.zip",
+      "sha256": "693f63eb2e2f8bb04e8dbe703dfd7dd1404026ce5dbe2474fe25eae06381db53",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 4834,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "motionpath",
+      "version": "2.1.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:6afd3b0e6f7e740b6603a8e5773c306cefe0f26da628685184ef5dda92a2189f/add-on-motionpath-v2.1.2.zip",
+      "sha256": "6afd3b0e6f7e740b6603a8e5773c306cefe0f26da628685184ef5dda92a2189f",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 6955,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "pose_shape_keys",
+      "version": "1.0.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:f90f6365a515d7ddd60f8e8410a4a4d1fb36594ae20e3b989f09d9d4360849f6/add-on-pose-shape-keys-v1.0.0.zip",
+      "sha256": "f90f6365a515d7ddd60f8e8410a4a4d1fb36594ae20e3b989f09d9d4360849f6",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 35835,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "easyweight",
+      "version": "1.1.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:6a608ee3bf5f8ca5fa9ed6596d19416b40944be33cfaecd26080259eadd507d5/add-on-easyweight-v1.1.3.zip",
+      "sha256": "6a608ee3bf5f8ca5fa9ed6596d19416b40944be33cfaecd26080259eadd507d5",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 45501,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "quick_lighting_environment",
+      "version": "1.8.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:561863f28ac7d0df9e815a800796efaca126ad78cd23741ac28807f262031883/add-on-quick-lighting-environment-v1.8.0.zip",
+      "sha256": "561863f28ac7d0df9e815a800796efaca126ad78cd23741ac28807f262031883",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 105787,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "material_library",
+      "version": "0.6.0",
+      "license": [
+        "SPDX:GPL-2.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:baf00c107c5f938e6401cc9d30ab2226b2e1a9f8e92607335d19f1e4492e8019/add-on-material-library-v0.6.0.zip",
+      "sha256": "baf00c107c5f938e6401cc9d30ab2226b2e1a9f8e92607335d19f1e4492e8019",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 594898,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "add_camera_rigs",
+      "version": "1.9.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:548ecf6372563948f5b3cf292dd01a3209f77ef730eb38b0197cd50ffd7377cd/add-on-add-camera-rigs-v1.9.2.zip",
+      "sha256": "548ecf6372563948f5b3cf292dd01a3209f77ef730eb38b0197cd50ffd7377cd",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 15062,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "batch_camera_render",
+      "version": "2.4.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:aa8effa7597db0a287c0b79937ef6a0fe3b9a9ebf5068906440bfbf0c5e1f64d/add-on-batch-camera-render-v2.4.0.zip",
+      "sha256": "aa8effa7597db0a287c0b79937ef6a0fe3b9a9ebf5068906440bfbf0c5e1f64d",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 8057,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "animation_transform_offset",
+      "version": "1.0.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.3.2",
+      "source": "https://extensions.blender.org/download/sha256:8b5beb3a69b3a1923a4be6dfbd5089b9cca27fdaa23b035d43508c479dbf58fc/add-on-animation-transform-offset-v1.0.0.zip",
+      "sha256": "8b5beb3a69b3a1923a4be6dfbd5089b9cca27fdaa23b035d43508c479dbf58fc",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 15793,
+      "status": "cached_package_not_installed"
+    }
   ]
 }
