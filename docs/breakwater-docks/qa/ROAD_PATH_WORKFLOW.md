@@ -53,7 +53,28 @@ time- and distance-based forward support, so that witness is not safe
 for automatically retaining contact. Physical cap arrivals remain
 separately verified. No controller or ledger changes.
 
+The [N04/VA-Y04 macro edge](../../../examples/breakwater_r74/n04_va_y04_macro_edge/README.md)
+now has a single-owner transition mounted in the actual held district:
+3.171 m at 1.80 m clear width in the middle of one ramp. All 545 native
+checks passed, including 114 paired rim probes (worst 0.033 mm across
+6 mm), 630 unchanged non-macro collider signatures, the locked gate
+and the six outside panels. It does not join the complete ramp or the
+original portals and earns no ledger metres.
+
+[Speed-varied stock crest controls](N03_CREST_CONTINUITY.md) reproduced
+all 38 outcomes with probes both on and off. Twelve faster rounded crests
+had genuine release and landing, even though some short-horizon samples
+resembled the mounted false losses. The eight slow rounded arms did not
+verify a sustained release. Do not use the longer-horizon separation in
+this fixture as a real-world classifier; no control settings were changed.
+
 ## Latest installed footway evidence
+
+The [W6-B22 transit shed frontage](../../../examples/breakwater_r74/w6_b22_walk/README.md)
+adds 28.5 m of 2.0 m-wide footway, stopping at physical barriers clear of
+J17 and the west elbow. All 2,193 native checks passed, with 80 existing
+road caps and 230 paired approach/exterior probes unchanged.
+
 
 The [W3-02 campus-to-welfare preview](../../../examples/breakwater_r74/w302_walk/README.md)
 adds 18.0 m of 2.5 m-wide footway in two independently capped sections.
@@ -107,7 +128,7 @@ The [K7-02 southwest promenade](../../../examples/breakwater_r74/k702_promenade/
 adds 60 m of continuous 3.50 m-wide path between its two construction
 screens. All 17,729 native checks passed. The physical cut remains
 6 m inside the mapped shoreline edge.
-Total credited in separate closed footway fixtures is now **704.523 m**,
+Total credited in separate closed footway fixtures is now **733.023 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)

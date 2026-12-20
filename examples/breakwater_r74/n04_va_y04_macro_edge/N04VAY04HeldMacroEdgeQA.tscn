@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N04Y05JoinTrialQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/n04_va_y04_macro_edge/macro_edge_fit.gd" id="2"]
+
+[node name="N04VAY04HeldMacroEdgeQA" instance=ExtResource("1")]
+metadata/status="CLOSED_BOUNDED_MACRO_EDGE_NO_CAP_GATE_OR_ROUTE_RELEASE"
+
+[node name="NativeRampEdgeFit" type="Node3D" parent="."]
+script=ExtResource("2")

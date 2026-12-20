@@ -1,0 +1,18 @@
+{
+  "checks": 2193,
+  "clear_width_m": 2.0,
+  "deck_kerb_rays": 1824,
+  "errors": [],
+  "failure_count": 0,
+  "limits_world_x_m": [
+    52.5,
+    81.0
+  ],
+  "max_profile_error_mm": 0.000147151947016422,
+  "maximum_longitudinal_grade_percent": 0.600051879882812,
+  "physical_cap_hits": 56,
+  "retained_approach_and_side_rays": 230,
+  "retained_road_caps": 80,
+  "walk_m": 28.5,
+  "world_z_m": -2.0
+}

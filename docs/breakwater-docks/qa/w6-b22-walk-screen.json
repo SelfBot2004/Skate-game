@@ -1,0 +1,67 @@
+{
+  "status": "CAPPED_STRAIGHT_FOOTWAY_NO_OPENING",
+  "path_id": "W6-B22",
+  "world_z_m": -2.0,
+  "limits_world_x_m": [
+    52.5,
+    81.0
+  ],
+  "length_m": 28.5,
+  "clear_width_m": 2.0,
+  "kerb_each_m": 0.16,
+  "footprint_area_m2": 66.12,
+  "guarded_reservations": 902,
+  "minimum_j17_distance_m": 5.105799,
+  "nearest": [
+    {
+      "id": "ENV-CV11",
+      "clearance_m": 0.59477
+    },
+    {
+      "id": "R74:CV11",
+      "clearance_m": 0.684763
+    },
+    {
+      "id": "B22",
+      "clearance_m": 0.84
+    },
+    {
+      "id": "R74-link:CV11",
+      "clearance_m": 2.1
+    },
+    {
+      "id": "E04",
+      "clearance_m": 2.240499
+    },
+    {
+      "id": "J17",
+      "clearance_m": 5.105799
+    },
+    {
+      "id": "K3-05",
+      "clearance_m": 7.25
+    },
+    {
+      "id": "E02",
+      "clearance_m": 7.853213
+    }
+  ],
+  "rejected_untrimmed_blockers": [
+    {
+      "id": "K3-05",
+      "clearance_m": 0.0
+    },
+    {
+      "id": "R74-link:CV11",
+      "clearance_m": 0.0
+    },
+    {
+      "id": "ENV-CV11",
+      "clearance_m": 0.24
+    },
+    {
+      "id": "R74:CV11",
+      "clearance_m": 0.33
+    }
+  ]
+}

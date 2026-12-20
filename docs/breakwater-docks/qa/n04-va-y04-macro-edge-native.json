@@ -1,0 +1,17 @@
+{
+    "checks": 545,
+    "crossings_opened": 0,
+    "failures": [],
+    "footprint_m2": 6.95547819016873,
+    "gate_rays_before_and_after_each": 10,
+    "interior_probes": 156,
+    "macro_source_triangles": 25855,
+    "outside_stop_rays_before_and_after_each": 12,
+    "removed_m2": 6.95547416940099,
+    "retained_nonmacro_collision_shapes": 630,
+    "roads_or_paths_credited_m": 0.0,
+    "same_owner_rim_probe_pairs": 114,
+    "unchanged_macro_source_triangles": 25825,
+    "worst_interior_mm": 0.000104308128356934,
+    "worst_rim_delta_mm_across_6mm": 0.0330507755279541
+}

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/n08_west_shift/N08CrossingApproachesQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_b22_walk/w6_b22_walk.gd" id="walk"]
+
+[node name="W6B22QuayFootwayQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_CAPPED_W6_B22_STRAIGHT_KEEP_J17_HELD"
+
+[node name="W6B22QuayFootway" type="Node3D" parent="."]
+script = ExtResource("walk")
