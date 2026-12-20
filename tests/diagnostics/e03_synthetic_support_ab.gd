@@ -23,6 +23,10 @@ func support(at: Vector3, excluded: Array[RID] = []) -> Dictionary:
 func height(x: float,z: float) -> float:
 	if mode == "graded_grid":
 		return x*.012-absf(z)*.022
+	if mode == "grade_only_grid":
+		return x*.012
+	if mode == "crown_only_grid":
+		return -absf(z)*.022
 	return 0.
 
 func make_support() -> int:
@@ -96,7 +100,10 @@ func run() -> void:
 	root3=Node3D.new()
 	root.add_child(root3)
 	var results: Dictionary = {}
-	for m in ["flat_two","flat_grid","graded_grid"]:
+	var profiles := ["flat_two","flat_grid","graded_grid"]
+	if OS.get_environment("E03_SPLIT_GRADE_CROWN") == "1":
+		profiles = ["flat_grid","grade_only_grid","crown_only_grid","graded_grid"]
+	for m in profiles:
 		mode=m
 		var triangles := make_support()
 		for i in 3:

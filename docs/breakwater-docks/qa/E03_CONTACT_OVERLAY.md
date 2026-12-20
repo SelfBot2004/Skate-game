@@ -47,3 +47,25 @@ On a disposable native scene, both arms kept the actual end barriers and the sam
 Each fixture and arm preserved 10/10 actual cap rays with zero alternate support owners in the harness. Both held trials touched the original caps at tick 58 and stopped in both arms; both coast trials reached their expected target without a guard contact. The selected flat trials meet the unchanged strict thresholds **only as a counterfactual**, not the real road. No road shape, rider code, graphics, playable scene, or acceptance threshold was changed in the branch.
 
 The [exact reduced evidence](e03-native-grade-control.json) is paired with a [disposable-checkout reproducer](e03-native-grade-control-reproducer.patch). Apply that patch only to an isolated checkout, not to production source. Use the two native commands earlier in this page with `E03_CONTACT_QA=0 E03_DEBUG_DRAW_QA=0 E03_TRACE_ORDER=1`, adding `E03_FLOOR_AB=crown` or `E03_FLOOR_AB=flat`; preserve the logged owners, original cap rays and thresholds. Do not apply the other ordering-trace patch to the same checkout. This comparison narrows causality to 3D road surface shape or its interaction with stock motion, not triangle count alone. It does not independently isolate crossfall, longitudinal grade or grade curvature. Test those separately and preserve real jump/crest release before trying changes.
+
+## Isolated grade/crown and genuine release controls
+
+The same stock rider and 576-triangle XZ mesh ran a four-way comparison at fixed 60 Hz. Only the vertex heights varied. Every profile retained the original two headings, two initial speeds, three lateral offsets and 45 support rays; there were no wrong-owner or side-contact ticks.
+
+| Height profile | Floor-loss ticks | Sampled ticks |
+| --- | ---: | ---: |
+| Flat | 0 | 1,614 |
+| 1.2% longitudinal grade only | 0 | 1,575 |
+| 2.2% lateral crown only | 0 | 1,614 |
+| Both grade and crown | 48 | 1,575 |
+
+An independent checkout reproduced all four trial reports exactly. Every flag was on the uphill centre line, with 32 at 2.17 m/s and 16 at 4.15 m/s. In this fixture neither component alone reproduced the defect; the untested question is whether the **split crown ridge** is required or whether a one-sided crossfall plus grade suffices. This does not establish that every real-road issue has the same cause. Uphill world-Y velocity is expected from projecting motion onto the floor normal; that velocity alone is not a takeoff criterion.
+
+The independent takeoff controls were clean in both directions: the stock ollie produced 59 consecutive air ticks on flat and combined grade/crown and landed again. A real no-input release on the synthetic 22% convex crest at 10 m/s produced 48 air ticks and re-landed in both headings, with a peak gap of about 0.77 m above the settled height. These checks protect intentional takeoff and natural crest release when assessing a future correction.
+
+```sh
+E03_CONTACT_QA=0 E03_TRACE_ORDER=0 E03_SPLIT_GRADE_CROWN=1 godot --headless --disable-render-loop --fixed-fps 60 --path . --script res://tests/diagnostics/e03_synthetic_support_ab.gd
+E03_CONTACT_QA=0 E03_TRACE_ORDER=0 godot --headless --disable-render-loop --fixed-fps 60 --path . --script res://tests/diagnostics/e03_stock_release_controls.gd
+```
+
+See the [split-grade native evidence](e03-grade-crown-native.json) and the [takeoff/crest native evidence](e03-stock-release-controls-native.json). The base three-profile command remains unchanged when the split flag is unset. No rider setting, thresholds, road geometry, cap, road mileage, build or Android results changed.
