@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74CustomAssetPass2QA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/west_wrapped_stock/west_wrapped_stock.gd" id="2"]
+
+[node name="BreakwaterR74WestWrappedStockQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_WRAPPED_STOCK_VISUAL_ONLY_ROUTE_HOLDS_UNCHANGED"
+
+[node name="WestWrappedStock" type="Node3D" parent="."]
+script = ExtResource("2")

@@ -1,0 +1,114 @@
+{
+  "native": {
+    "caps": 2,
+    "checks": 882,
+    "errors": [],
+    "failures": 0,
+    "last": [],
+    "models": [
+      {
+        "bounds": [
+          -284.096160888672,
+          -39.7722396850586,
+          -283.362213134766,
+          -39.3286514282227
+        ],
+        "centre_xz": [
+          -283.729187011719,
+          -39.5504455566406
+        ],
+        "id": "CampusStaffGateLamp",
+        "key": "A285",
+        "kind": "lamp",
+        "side_offset_m": -8.0,
+        "solid": true,
+        "station_m": 54.0
+      },
+      {
+        "bounds": [
+          -278.057189941406,
+          -40.2917289733887,
+          -277.442657470703,
+          -39.8050956726074
+        ],
+        "centre_xz": [
+          -277.749908447266,
+          -40.0484046936035
+        ],
+        "id": "CampusStaffServiceCover",
+        "key": "A015",
+        "kind": "cover",
+        "side_offset_m": -8.0,
+        "solid": false,
+        "station_m": 60.0
+      },
+      {
+        "bounds": [
+          -271.624572753906,
+          -40.2452812194824,
+          -270.939514160156,
+          -39.6397438049316
+        ],
+        "centre_xz": [
+          -271.273681640625,
+          -39.9425315856934
+        ],
+        "id": "CampusStaffVergeBin",
+        "key": "A141",
+        "kind": "bin",
+        "side_offset_m": -7.35,
+        "solid": true,
+        "station_m": 66.5
+      }
+    ],
+    "pavement_columns": 205,
+    "retained_collision_shapes": 659,
+    "route": "N05",
+    "status": "installed"
+  },
+  "reserved_shapes": 785,
+  "worst_separation_within_group_m": 5.305125,
+  "geometry_policy": "Conservative whole model AABBs projected to XZ against actual native cut and cap polygons.",
+  "layout": [
+    {
+      "id": "CampusStaffGateLamp",
+      "pavement_clearance_m": 2.388522,
+      "caps_clearance_m": 6.109064,
+      "nearest_m": {
+        "P01": 2.22776,
+        "native_road": 2.388522,
+        "CampusMaintenanceCover": 2.950873,
+        "native_caps": 6.109064,
+        "L-N05-02": 8.339323
+      },
+      "passes": true
+    },
+    {
+      "id": "CampusStaffServiceCover",
+      "pavement_clearance_m": 2.372029,
+      "caps_clearance_m": 9.315535,
+      "nearest_m": {
+        "P01": 1.708271,
+        "CampusMaintenanceCover": 2.007649,
+        "native_road": 2.372029,
+        "CampusInnerVergeChannel": 2.738682,
+        "native_caps": 9.315535
+      },
+      "passes": true
+    },
+    {
+      "id": "CampusStaffVergeBin",
+      "pavement_clearance_m": 1.658251,
+      "caps_clearance_m": 3.019616,
+      "nearest_m": {
+        "CampusInnerVergeChannel": 1.051361,
+        "native_road": 1.658251,
+        "P01": 1.754719,
+        "native_caps": 3.019616,
+        "J12": 6.891263
+      },
+      "passes": true
+    }
+  ],
+  "passes": true
+}

@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/architecture/Architecture.tscn" id="architecture"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/south_arrival/SouthArrivalDressing.tscn" id="arrivals"]
+
+[node name="SouthArrivalFacadeQA" type="Node3D"]
+metadata/status = "OPT_IN_VISUAL_FIXTURES_KEEP_STAFF_DOORS_CLOSED"
+
+[node name="R71Architecture" parent="." instance=ExtResource("architecture")]
+
+[node name="SouthArrival" parent="." instance=ExtResource("arrivals")]

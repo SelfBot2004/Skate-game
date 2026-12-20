@@ -1,0 +1,165 @@
+{
+  "status": "OPT_IN_VISUAL_ONLY",
+  "types": {
+    "crate": {
+      "asset": "res://art/bd04/premade_shared/plastic-crate-01-lod.glb",
+      "source_manifest": "art/bd04/premade_shared/plastic-crate-01-lod.ASSET_SOURCE.json",
+      "sha256": "a26b9cd25a6f51ab5736b09a3a3d3f7170ca1844b2e74632cef4a6cd10e4bdc1",
+      "size_xyz": [
+        0.299244,
+        0.264174,
+        0.412159
+      ],
+      "license": "CC0-1.0",
+      "role": "Returnable general stores crates; no formal registry type claimed",
+      "register": null
+    },
+    "bin": {
+      "asset": "res://art/bd04/freight/rail_twistlock/container-twistlock-bin-lod2.glb",
+      "source_manifest": "art/bd04/freight/rail_twistlock/ASSET_SOURCE.json",
+      "sha256": "bca3b577884ee3fe6ff188cbc68f5e513a47241a5ebcf6d429a7bacc563a6f69",
+      "size_xyz": [
+        1.3,
+        0.770074,
+        1.100043
+      ],
+      "license": "CC0-1.0",
+      "role": "Small twistlock inspection and sorting bin",
+      "register": "A162"
+    }
+  },
+  "placements": [
+    {
+      "id": "Y01NorthBufferA",
+      "host": "Y01",
+      "type": "crate",
+      "xz": [
+        -295,
+        84.4
+      ],
+      "yaw_deg": 4,
+      "count": 2
+    },
+    {
+      "id": "Y01PickStationA",
+      "host": "Y01",
+      "type": "bin",
+      "xz": [
+        -295.75,
+        90
+      ],
+      "yaw_deg": 5,
+      "count": 1
+    },
+    {
+      "id": "Y01OutboundOddLotsA",
+      "host": "Y01",
+      "type": "crate",
+      "xz": [
+        -296,
+        95
+      ],
+      "yaw_deg": -3,
+      "count": 3
+    },
+    {
+      "id": "Y01OutboundOddLotsB",
+      "host": "Y01",
+      "type": "crate",
+      "xz": [
+        -294.75,
+        94
+      ],
+      "yaw_deg": 6,
+      "count": 2
+    },
+    {
+      "id": "Y01OutboundOddLotsC",
+      "host": "Y01",
+      "type": "crate",
+      "xz": [
+        -294.75,
+        98.85
+      ],
+      "yaw_deg": 4,
+      "count": 2
+    },
+    {
+      "id": "Y01PickStationB",
+      "host": "Y01",
+      "type": "bin",
+      "xz": [
+        -300.85,
+        113.0
+      ],
+      "yaw_deg": -2,
+      "count": 1
+    },
+    {
+      "id": "Y01WestReturnsA",
+      "host": "Y01",
+      "type": "crate",
+      "xz": [
+        -301,
+        108
+      ],
+      "yaw_deg": 7,
+      "count": 2
+    },
+    {
+      "id": "Y01WestReturnsB",
+      "host": "Y01",
+      "type": "crate",
+      "xz": [
+        -301,
+        111
+      ],
+      "yaw_deg": -5,
+      "count": 3
+    },
+    {
+      "id": "Y02EastInspectionBin",
+      "host": "Y02",
+      "type": "bin",
+      "xz": [
+        -165,
+        88.5
+      ],
+      "yaw_deg": 0,
+      "count": 1
+    },
+    {
+      "id": "Y02EastReturnsA",
+      "host": "Y02",
+      "type": "crate",
+      "xz": [
+        -165,
+        92
+      ],
+      "yaw_deg": -3,
+      "count": 2
+    },
+    {
+      "id": "Y02EastReturnsB",
+      "host": "Y02",
+      "type": "crate",
+      "xz": [
+        -165,
+        95.5
+      ],
+      "yaw_deg": 5,
+      "count": 2
+    },
+    {
+      "id": "Y02EastReturnsC",
+      "host": "Y02",
+      "type": "crate",
+      "xz": [
+        -165,
+        108.5
+      ],
+      "yaw_deg": 2,
+      "count": 3
+    }
+  ]
+}

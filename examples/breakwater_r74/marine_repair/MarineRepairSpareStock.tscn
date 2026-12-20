@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://examples/breakwater_r74/marine_repair/marine_repair_spare_stock.gd" id="1"]
+
+[node name="MarineRepairSpareStock" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "ISOLATED_VISUAL_STOCK_KIT_NOT_FULL_TERRAIN"

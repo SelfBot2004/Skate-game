@@ -1,0 +1,90 @@
+{
+  "scope": "GDAL protection screen with compact placement separately; no full inherited terrain approval",
+  "guarded_register_geometries": 851,
+  "placements": {
+    "RailWrappedFreight": {
+      "yard": "Y41",
+      "nearest_register": [
+        0.589999999999975,
+        "B25"
+      ],
+      "nearest_existing_or_lane": [
+        0.5600000000000023,
+        "HoldBox3"
+      ],
+      "checked_local": 23
+    },
+    "Y01DispatchWrapped": {
+      "yard": "Y01",
+      "nearest_register": [
+        14.454048377286673,
+        "PC08:1"
+      ],
+      "nearest_existing_or_lane": [
+        1.3519999999999754,
+        "Y01ParkedForklift"
+      ],
+      "checked_local": 12
+    },
+    "Y01SecuredWrapped": {
+      "yard": "Y01",
+      "nearest_register": [
+        19.41057267689876,
+        "PC08:1"
+      ],
+      "nearest_existing_or_lane": [
+        1.089999999999975,
+        "western_freight_assets/PLACEMENT.json:0"
+      ],
+      "checked_local": 12
+    },
+    "Y01TransferWrapped": {
+      "yard": "Y01",
+      "nearest_register": [
+        19.80714988908322,
+        "PROP05"
+      ],
+      "nearest_existing_or_lane": [
+        1.089999999999975,
+        "western_freight_assets/PLACEMENT.json:0"
+      ],
+      "checked_local": 12
+    },
+    "Y02DispatchWrapped": {
+      "yard": "Y02",
+      "nearest_register": [
+        8.68999999999997,
+        "FT07-access"
+      ],
+      "nearest_existing_or_lane": [
+        1.200009161087933,
+        "Y02Pallet6"
+      ],
+      "checked_local": 28
+    },
+    "Y02ArrivalWrapped": {
+      "yard": "Y02",
+      "nearest_register": [
+        5.5900000000000025,
+        "B06"
+      ],
+      "nearest_existing_or_lane": [
+        1.0735455276791948,
+        "Y02GoodsBox1"
+      ],
+      "checked_local": 28
+    },
+    "Y02SecuredWrapped": {
+      "yard": "Y02",
+      "nearest_register": [
+        9.899999999999977,
+        "ENV-FT07"
+      ],
+      "nearest_existing_or_lane": [
+        0.9899999999999807,
+        "custom_freight/PLACEMENT.json:0"
+      ],
+      "checked_local": 28
+    }
+  }
+}

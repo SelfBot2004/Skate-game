@@ -1,0 +1,115 @@
+{
+  "scope": "OPT_IN_VISUAL_ASSETS_ONLY_NO_ROUTE_OR_NATIVE_FULL_MAP",
+  "registered_guards": 1216,
+  "model_instances": 24,
+  "placements": {
+    "Y01NorthBufferA": {
+      "host": "Y01",
+      "reserve_m": 6.183990478515597,
+      "reserve": "B05",
+      "previous_prop_m": 2.612753367747649,
+      "previous_prop": "Y01Pallet1",
+      "moving_lane_m": 1.036364746093966,
+      "parallel_group_m": 14.9739874267578
+    },
+    "Y01PickStationA": {
+      "host": "Y01",
+      "reserve_m": 11.185996627320993,
+      "reserve": "PROP05",
+      "previous_prop_m": 1.334433790387845,
+      "previous_prop": "Y01Pallet1",
+      "moving_lane_m": 1.2545349121089657,
+      "parallel_group_m": 8.985423889160202
+    },
+    "Y01OutboundOddLotsA": {
+      "host": "Y01",
+      "reserve_m": 15.577160926224863,
+      "reserve": "PROP05",
+      "previous_prop_m": 1.5999212203712896,
+      "previous_prop": "Y01Pallet3",
+      "moving_lane_m": 2.0398132324219773,
+      "parallel_group_m": 4.376376953125003
+    },
+    "Y01OutboundOddLotsB": {
+      "host": "Y01",
+      "reserve_m": 15.476297530324677,
+      "reserve": "PROP05",
+      "previous_prop_m": 1.0126120927096165,
+      "previous_prop": "Y01Pallet2",
+      "moving_lane_m": 0.7796508789060113,
+      "parallel_group_m": 5.369411315918001
+    },
+    "Y01OutboundOddLotsC": {
+      "host": "Y01",
+      "reserve_m": 19.515171474902594,
+      "reserve": "PROP05",
+      "previous_prop_m": 1.1150554697987152,
+      "previous_prop": "Y01Pallet3",
+      "moving_lane_m": 0.786364746093966,
+      "parallel_group_m": 0.5239904785156
+    },
+    "Y01PickStationB": {
+      "host": "Y01",
+      "reserve_m": 8.915960626003947,
+      "reserve": "PC08",
+      "previous_prop_m": 0.543213378905989,
+      "previous_prop": "Y01ParkedForklift",
+      "moving_lane_m": 1.1776351928709943,
+      "parallel_group_m": 4.30563279623621
+    },
+    "Y01WestReturnsA": {
+      "host": "Y01",
+      "reserve_m": 14.149027705681492,
+      "reserve": "PC08",
+      "previous_prop_m": 1.5036320943287604,
+      "previous_prop": "Y01ParkedForklift",
+      "moving_lane_m": 6.527221679687997,
+      "parallel_group_m": 3.734484292660332
+    },
+    "Y01WestReturnsB": {
+      "host": "Y01",
+      "reserve_m": 11.263490206042318,
+      "reserve": "PC08",
+      "previous_prop_m": 1.194977294921955,
+      "previous_prop": "Y01ParkedForklift",
+      "moving_lane_m": 3.531669616699005,
+      "parallel_group_m": 3.967623656028852
+    },
+    "Y02EastInspectionBin": {
+      "host": "Y02",
+      "reserve_m": 5.949981689453097,
+      "reserve": "B06",
+      "previous_prop_m": 0.805006103516007,
+      "previous_prop": "Y02LashingReturn",
+      "moving_lane_m": 0.3500061035159945,
+      "parallel_group_m": 49.24000610351598
+    },
+    "Y02EastReturnsA": {
+      "host": "Y02",
+      "reserve_m": 8.250923938315712,
+      "reserve": "K5-10",
+      "previous_prop_m": 1.1329756436997314,
+      "previous_prop": "Y02TwistlockReturn",
+      "moving_lane_m": 0.8397979736330115,
+      "parallel_group_m": 49.844284806063236
+    },
+    "Y02EastReturnsB": {
+      "host": "Y02",
+      "reserve_m": 6.436654797981148,
+      "reserve": "PROP08",
+      "previous_prop_m": 1.064259541520875,
+      "previous_prop": "Y02EmptyPalletB",
+      "moving_lane_m": 0.8329925537109943,
+      "parallel_group_m": 50.195575819164226
+    },
+    "Y02EastReturnsC": {
+      "host": "Y02",
+      "reserve_m": 7.84859313496262,
+      "reserve": "WST04",
+      "previous_prop_m": 2.3032116397779276,
+      "previous_prop": "Y02SteelPalletRack",
+      "moving_lane_m": 0.8432769775390057,
+      "parallel_group_m": 48.73327697753899
+    }
+  }
+}

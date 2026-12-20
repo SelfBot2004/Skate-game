@@ -1,0 +1,27 @@
+[
+  {
+    "path": "art/bd04/premade_shared/plastic-crate-01-lod.glb",
+    "bytes": 141080,
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "notices": []
+  },
+  {
+    "path": "art/bd04/freight/rail_twistlock/container-twistlock-bin-lod2.glb",
+    "bytes": 71472,
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "notices": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "severity": 2
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "severity": 2
+      }
+    ]
+  }
+]

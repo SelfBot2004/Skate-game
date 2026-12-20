@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/BreakwaterR74N05PublicRealmQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/streets/n05_campus/N05CampusAnnexFurniture.tscn" id="2"]
+
+[node name="BreakwaterR74N05CampusAnnexQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_N05_CAMPUS_ANNEX_DOES_NOT_OPEN_OR_MODIFY_ROUTE"
+
+[node name="N05CampusAnnexFurniture" parent="." instance=ExtResource("2")]
