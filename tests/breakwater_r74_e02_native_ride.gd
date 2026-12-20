@@ -285,6 +285,8 @@ func ride(dir:float, speed:float, u:float, kind:String) -> Dictionary:
 				1000.*(finish.y-before.y)])
 		if not r.is_on_floor():
 			floor_losses+=1
+			if OS.get_environment("E03_DEBUG_DRAW_QA") == "1" and str(center_method).begins_with("e03_"):
+				draw_floor_witness(r, finish, support, i, s)
 			if trace.size()<600:
 				trace.append({"tick":i,"station":s,"side":p.y,"xyz":[finish.x,finish.y,finish.z],
 					"support":body_label(support.collider) if not support.is_empty() else "missing",
@@ -387,3 +389,31 @@ func capsule(r:SkateRider) -> Dictionary:
 			return {"sweep_mm":d,"travel_mm":1000.*result.get_travel().length(),
 				"floor":body_label(result.get_collider()),"normal_y":result.get_collision_normal().y}
 	return {"sweep_mm":25.,"missing":true}
+
+## Optional overlays only. Geometry and controller state are read, never changed.
+func draw_floor_witness(r: SkateRider, finish: Vector3, support: Dictionary, tick: int, station: float) -> void:
+	if not Engine.has_singleton("DebugDraw3D"):
+		push_error("E03_DEBUG_DRAW_QA needs the DebugDraw3D GDExtension")
+		quit(2)
+		return
+	var dd: Object = Engine.get_singleton("DebugDraw3D")
+	var terminal_contacts := 0
+	var side_contacts := 0
+	for idx in r.get_slide_collision_count():
+		var col := r.get_slide_collision(idx)
+		if col.get_normal().y < 0.70:
+			side_contacts += 1
+			var collider := col.get_collider() as Node
+			if collider != null and collider.is_in_group(guard_group):
+				terminal_contacts += 1
+			var position := col.get_position()
+			dd.call("draw_line", position, position + col.get_normal() * 0.5, Color.CORAL, 8.0)
+	var marker_color := Color.ORANGE if terminal_contacts > 0 else Color.MAGENTA
+	dd.call("draw_line", finish, finish + Vector3.UP * 1.2, marker_color, 8.0)
+	if not support.is_empty():
+		var hit: Vector3 = support.position
+		var normal: Vector3 = support.normal
+		dd.call("draw_line", hit, hit + normal * 0.4, Color.CYAN if support.collider == paving else Color.RED, 8.0)
+	print("E03_DEBUG_DRAW_WITNESS ", JSON.stringify({"tick":tick, "station":station,
+		"terminal_contacts":terminal_contacts, "side_contacts":side_contacts,
+		"same_pavement":not support.is_empty() and support.collider==paving}))

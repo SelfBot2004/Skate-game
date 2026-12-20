@@ -1,0 +1,93 @@
+{
+  "extension": "Debug Draw 3D 1.7.3",
+  "host": "Godot 4.8.stable.official.6b1d9928d; Linux x86_64",
+  "results": {
+    "central- assist": {
+      "assist_capsule_sweeps": [
+        {
+          "capsule_sweep": {
+            "floor": "E03CentralCarriageway",
+            "normal_y": 0.999949872493744,
+            "sweep_mm": 3.0,
+            "travel_mm": 1.00799300707877
+          },
+          "station": 140.739791870117,
+          "tick": 58,
+          "trial": "held lower s 4.15 side +0.00"
+        }
+      ],
+      "assist_witnesses": [
+        {
+          "same_pavement": true,
+          "side_contacts": 2,
+          "station": 140.739791870117,
+          "terminal_contacts": 2,
+          "tick": 58
+        }
+      ],
+      "cap_rays_pass": 10,
+      "draw_events": 1,
+      "qa_contact_assist": true,
+      "raw_report_sha256": "a447f1d47498a0a314c9c105ef39cad1a6cb9b75e51563a94781075f2d75b51e",
+      "same_pavement_draw_events": 1,
+      "stock_controller": false,
+      "strict_pass": 47,
+      "terminal_draw_events": 1,
+      "trace_identical": true,
+      "trials": 48
+    },
+    "east- assist": {
+      "assist_capsule_sweeps": [
+        {
+          "capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.999788582324982,
+            "sweep_mm": 6.0,
+            "travel_mm": 3.00000002607703
+          },
+          "station": 210.256011962891,
+          "tick": 91,
+          "trial": "coast lower s 2.17 side +1.50"
+        },
+        {
+          "capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.99994033575058,
+            "sweep_mm": 3.0,
+            "travel_mm": 1.05470302514732
+          },
+          "station": 199.240936279297,
+          "tick": 58,
+          "trial": "held lower s 4.15 side +0.00"
+        }
+      ],
+      "assist_witnesses": [
+        {
+          "same_pavement": true,
+          "side_contacts": 0,
+          "station": 210.256011962891,
+          "terminal_contacts": 0,
+          "tick": 91
+        },
+        {
+          "same_pavement": true,
+          "side_contacts": 2,
+          "station": 199.240936279297,
+          "terminal_contacts": 2,
+          "tick": 58
+        }
+      ],
+      "cap_rays_pass": 10,
+      "draw_events": 2,
+      "qa_contact_assist": true,
+      "raw_report_sha256": "43547fb19ca4dccc4923f1be11942bf6c4936dea9779c9012415f34ed34d3ea6",
+      "same_pavement_draw_events": 2,
+      "stock_controller": false,
+      "strict_pass": 28,
+      "terminal_draw_events": 1,
+      "trace_identical": true,
+      "trials": 30
+    }
+  },
+  "scope": "Opt-in fixed-60 headless draw_line calls in closed native QA only; no rendered pixels/mobile/clearance or opening approval"
+}
