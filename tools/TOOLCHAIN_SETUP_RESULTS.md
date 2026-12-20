@@ -14,3 +14,8 @@ Package evidence: [toolchain setup lock](toolchain-setup-lock.json). Reuse the o
 - Phantom Camera 0.12.1.1 reached the exact target position in an isolated desktop Compatibility test after its initial tween. The package was pinned to the upstream commit and kept out of the game. No collision, render or Android claim.
 - The Blender registry tests still returned 403 for F2, LoopTools and Bool Tool. No fallback package was installed. Bundled Node Wrangler remains available.
 - The new asset intake CLI passed three tests and is the approval step for new staged assets only. Existing game assets and exporters were not modified.
+
+## Extra download pass
+Eight free tools are cached off-repo: Ucupaint and Texel Density Checker release packages; UniV and ND pinned Blender sources; Godot State Charts and ProtonScatter pinned sources; the official LimboAI 1.9.0 GDExtension package built for Godot 4.8; and KTX-Software 4.4.2. See the lock's `extra_downloads` entries for official URLs, exact versions/commits, licence evidence and integrity checks. Source archive digests are locally computed for the specified upstream commits rather than publisher-supplied release digests. ProtonScatter is a source candidate only; its Compatibility/Android behavior is unverified.
+
+Only KTX was executed in this pass, in isolation: it generated and validated a synthetic 16×16 KTX2 with five mip levels. The other seven are staged, not installed or enabled. F2, LoopTools and Bool Tool remain unstaged. No game dependencies, changes to playable assets, APK or spending.

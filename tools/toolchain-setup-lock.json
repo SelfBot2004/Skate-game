@@ -165,5 +165,146 @@
       "templates/android_release.apk"
     ],
     "status": "cached_checksum_verified_archive_not_installed"
-  }
+  },
+  "extra_downloads": [
+    {
+      "tool": "limboai",
+      "version": "v1.9.0",
+      "license": "MIT",
+      "source": "https://github.com/limbonaut/limboai/releases/download/v1.9.0/limboai%2Bv1.9.0.gdextension-4.8.zip",
+      "commit": null,
+      "archive": "limboai+v1.9.0.gdextension-4.8.zip",
+      "sha256": "c518d61e2d9e4e8a1224eb2f92181af6ad3f4f407948db5b584e9c1cc435da53",
+      "checksum_basis": "publisher_release",
+      "size_bytes": 22272765,
+      "members": 320,
+      "blender_manifest": {},
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "ucupaint",
+      "version": "3.0.2",
+      "license": "GPL-3.0-or-later",
+      "source": "https://github.com/ucupumar/ucupaint/releases/download/3.0.2/ucupaint-no-auto-update-3.0.2.zip",
+      "commit": null,
+      "archive": "ucupaint-no-auto-update-3.0.2.zip",
+      "sha256": "0f3d42b857c364a9d5559b9a3a9dc7b371cb11db9ef141ba3fabf957d9c68eb2",
+      "checksum_basis": "publisher_release",
+      "size_bytes": 2052972,
+      "members": 356,
+      "blender_manifest": {
+        "id": "ucupaint",
+        "version": "3.0.2",
+        "blender_version_min": "4.2.0",
+        "license": [
+          "SPDX:GPL-3.0-or-later"
+        ]
+      },
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "godot-statecharts",
+      "version": "v0.22.5",
+      "license": "MIT",
+      "source": "https://codeload.github.com/derkork/godot-statecharts/zip/76d226a3efac66a72aea825382b320c94808f409",
+      "commit": "76d226a3efac66a72aea825382b320c94808f409",
+      "archive": "godot-statecharts-v0.22.5-source.zip",
+      "sha256": "494edd30519d18f365d53eb4fd6f63dc5828bc9dcb2107b2897621741d38d899",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 1045156,
+      "members": 274,
+      "blender_manifest": {},
+      "status": "cached_source_not_installed"
+    },
+    {
+      "tool": "univ",
+      "version": "v4.0.0",
+      "license": "GPL-3.0-or-later",
+      "source": "https://codeload.github.com/Oxicid/UniV/zip/3fd288eadd1871f63e79fa005ac453916e5655ec",
+      "commit": "3fd288eadd1871f63e79fa005ac453916e5655ec",
+      "archive": "univ-v4.0.0-source.zip",
+      "sha256": "4e2d5ef77ff02335d37bdcbdedddd34f7a2a06ef6f17fa642b1d092c6e480149",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 653847,
+      "members": 407,
+      "blender_manifest": {
+        "id": "univ",
+        "version": "4.0.0",
+        "blender_version_min": "4.2.0",
+        "license": [
+          "SPDX:GPL-3.0-or-later"
+        ]
+      },
+      "status": "cached_source_not_installed"
+    },
+    {
+      "tool": "nd",
+      "version": "v2.2.1",
+      "license": "GPL-3.0-or-later",
+      "source": "https://codeload.github.com/hugemenace/nd/zip/f83e6f5ef751be6efe0093835fbb6697dd26d84c",
+      "commit": "f83e6f5ef751be6efe0093835fbb6697dd26d84c",
+      "archive": "nd-v2.2.1-source.zip",
+      "sha256": "42fd53192404a789535ecbe8f04175f87fe9d5982322c833aed76f4d19776280",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 1399891,
+      "members": 173,
+      "blender_manifest": {
+        "id": "nd",
+        "version": "2.2.1",
+        "blender_version_min": "4.2.0",
+        "license": [
+          "SPDX:GPL-3.0-or-later"
+        ]
+      },
+      "status": "cached_source_not_installed"
+    },
+    {
+      "tool": "protonscatter",
+      "version": "main-7198cc0",
+      "license": "MIT",
+      "source": "https://codeload.github.com/HungryProton/scatter/zip/7198cc00078ebde61307578137c3f35223c6e438",
+      "commit": "7198cc00078ebde61307578137c3f35223c6e438",
+      "archive": "protonscatter-main-7198cc0-source.zip",
+      "sha256": "485295fa4a97cb54bcd20d1b1304ed8a2fc0b28fe3215a07be62d26df9208d5f",
+      "checksum_basis": "local_sha256_of_commit_pinned_upstream_source",
+      "size_bytes": 10172373,
+      "members": 455,
+      "blender_manifest": {},
+      "status": "cached_source_not_installed"
+    },
+    {
+      "tool": "texel-density-checker",
+      "version": "v2026.1.1",
+      "license": "GPL-3.0-or-later",
+      "source": "https://github.com/mrven/Blender-Texel-Density-Checker/releases/download/v2026.1.1/texel_density_2026_1_1.zip",
+      "license_source": "https://github.com/mrven/Blender-Texel-Density-Checker/blob/3737a8c9d87b29bffa670a79828f49c4cd656599/LICENSE",
+      "archive": "texel_density_2026_1_1.zip",
+      "sha256": "e4636e8d39388fac189b3996a7e501651d1819c16652cbcc60d0f90d51d3eca3",
+      "checksum_basis": "publisher_release",
+      "size_bytes": 49051,
+      "members": 23,
+      "blender_manifest": {
+        "id": "texel_density_checker",
+        "version": "2026.1.1",
+        "blender_version_min": "4.2.0",
+        "license": [
+          "SPDX:GPL-3.0-or-later"
+        ]
+      },
+      "status": "cached_package_not_installed",
+      "note": "Tagged license retained separately; bundled native libraries not loaded or tested."
+    },
+    {
+      "version": "4.4.2",
+      "platform": "Linux x86_64",
+      "release": "https://github.com/KhronosGroup/KTX-Software/releases/download/v4.4.2/KTX-Software-4.4.2-Linux-x86_64.tar.bz2",
+      "sha256": "a8781bad05f9624edbf910b7f258cd0a4ba7d3e63b49ecc0a0ab440bf6a0a245",
+      "license": "Apache-2.0 core; upstream lists third-party exceptions",
+      "license_source": "https://github.com/KhronosGroup/KTX-Software/blob/v4.4.2/LICENSE.md",
+      "archive_entries": 680,
+      "tool": "ktx-software",
+      "status": "isolated_cli_smoke_pass",
+      "test": "Generated and validated one 16 x 16 KTX2 with five mip levels; no Godot or Android integration."
+    }
+  ]
 }
