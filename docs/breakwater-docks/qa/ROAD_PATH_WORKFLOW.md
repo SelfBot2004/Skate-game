@@ -13,6 +13,14 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Latest held integration checks
 
+- **P75-W:** [21.50 m of new closed footway](P75_STAFF_WALK_NATIVE.md)
+  passed 3,138 whole-map checks with both ends held, including
+  retained original court, driveway, gatehouse and road barriers.
+  The default scene is unchanged, and no road or crossing opened.
+- **J16:** [Actual native footway and verge capture](J16_P71D_NATIVE_SOURCE_CAPTURE.md)
+  preserves the original fade and barrier signatures. No candidate
+  was installed; exact prefix macro ownership is next.
+
 - **J08:** [Full-host terrain splice](J08_FULL_HELD_MACRO_SPLICE.md) preserves 98
   exact original floor signatures, 90 cap records and 42 cap rays. The
   road-side feather still needs a conforming native join; no route opened.

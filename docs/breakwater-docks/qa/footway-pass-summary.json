@@ -996,9 +996,33 @@
           "credited_m": 5.5
         }
       ]
+    },
+    {
+      "path_ids": [
+        "P75-W"
+      ],
+      "native_report": "p75-staff-walk-native.json",
+      "added_footway_m": 21.5,
+      "clear_width_m": [
+        2.0
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "P75-W",
+          "axis": "plan_chainage",
+          "limits_m": [
+            2.0,
+            23.5
+          ],
+          "credited_m": 21.5
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 950.522557,
+  "total_new_footway_m": 972.022557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

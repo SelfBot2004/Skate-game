@@ -1,0 +1,51 @@
+{
+  "scope": "HELD_ACTUAL_SOURCE_PROJECTED_REPLACEMENT_PLAN_ONLY",
+  "existing_fade_faces": [
+    10,
+    10
+  ],
+  "retained_toe_faces": 20,
+  "exact_shared_pins": [
+    6,
+    6
+  ],
+  "footway_m2": 12.598062787285016,
+  "nontravel_verge_m2": 4.549159824022354,
+  "old_fade_to_remove_m2": [
+    2.2495219012198504,
+    0.8122837093796988
+  ],
+  "prefix_to_cut_from_macro_m2": [
+    10.348540886065166,
+    3.736876114642655
+  ],
+  "old_new_prefix_plan_overlap_m2": [
+    0.0,
+    0.0
+  ],
+  "nearest_protected_m": [
+    [
+      0.6595680018872434,
+      "P71-D"
+    ],
+    [
+      1.0710633970575518,
+      "J16"
+    ],
+    [
+      3.4599237280432193,
+      "E02"
+    ],
+    [
+      5.4223205701992665,
+      "E01"
+    ]
+  ],
+  "retained_cap_min_clearance_m": 0.06995416045188904,
+  "candidate_to_cap_m": 0.0700446377500038,
+  "candidate_cap_overlap_m2": 0.0,
+  "existing_walk_cap_overlap_m2": 0.32395320391231763,
+  "max_rim_y_change_m": 0.09913537924289706,
+  "retained_cap_hits": 10,
+  "original_floor_rays": 72
+}

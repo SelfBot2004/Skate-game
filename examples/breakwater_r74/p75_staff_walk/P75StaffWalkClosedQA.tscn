@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/frontage_gate_walk/FrontageGateWalkQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/frontage_walk_batch/frontage_walk.gd" id="walk"]
+
+[node name="P75StaffWalkClosedQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_CLOSED_STAFF_WALK_TEST"
+
+[node name="P75StaffWalk" type="Node3D" parent="."]
+script = ExtResource("walk")
+survey_id = "P75-W"
+start_m = 2.0
+end_m = 23.5
+origin = Vector2(-66.11014102249192, 127.25507071441034)
+heading = Vector2(-0.7071067811865472, -0.7071067811865478)
