@@ -1,0 +1,207 @@
+{
+  "separate": {
+    "errors": [
+      {
+        "at": [
+          -85.04582977294922,
+          0.19388128817081451,
+          331.4434509277344
+        ],
+        "macro_only_y": 0.19388198852539062,
+        "owner": "MacroLocal",
+        "wedge": 1.0,
+        "wedge_only_y": 0.1927804946899414
+      }
+    ],
+    "macro_exact": 42,
+    "macro_face_rotation": 0,
+    "macro_total": 42,
+    "max_wedge_error_mm": 7.581084966659546,
+    "regraded_macro_faces": 2.0,
+    "regraded_right_faces": 7.0,
+    "road_adjust_mm": 5.9604644775390625e-05,
+    "wedge_support_hits": 47,
+    "wedge_total": 48
+  },
+  "merged_rotations": [
+    {
+      "errors": [
+        {
+          "at": [
+            -85.04582977294922,
+            0.1938813179731369,
+            331.4434509277344
+          ],
+          "macro_only_y": 0.19388198852539062,
+          "owner": "MacroLocal",
+          "wedge": 1.0,
+          "wedge_only_y": 0.19388103485107422
+        }
+      ],
+      "macro_exact": 42,
+      "macro_face_rotation": 0,
+      "macro_total": 42,
+      "max_wedge_error_mm": 0.0012218952178955078,
+      "regraded_macro_faces": 2.0,
+      "regraded_right_faces": 7.0,
+      "road_adjust_mm": 5.9604644775390625e-05,
+      "wedge_support_hits": 47,
+      "wedge_total": 48
+    },
+    {
+      "errors": [],
+      "macro_exact": 42,
+      "macro_face_rotation": 1,
+      "macro_total": 42,
+      "max_wedge_error_mm": 0.0012218952178955078,
+      "regraded_macro_faces": 2.0,
+      "regraded_right_faces": 7.0,
+      "road_adjust_mm": 5.9604644775390625e-05,
+      "wedge_support_hits": 48,
+      "wedge_total": 48
+    },
+    {
+      "errors": [],
+      "macro_exact": 42,
+      "macro_face_rotation": 2,
+      "macro_total": 42,
+      "max_wedge_error_mm": 0.0012218952178955078,
+      "regraded_macro_faces": 2.0,
+      "regraded_right_faces": 7.0,
+      "road_adjust_mm": 5.9604644775390625e-05,
+      "wedge_support_hits": 48,
+      "wedge_total": 48
+    }
+  ],
+  "false_hit_localization": {
+    "hits": [
+      {
+        "face": [
+          [
+            -85.0,
+            0.20065660774707791,
+            334.09869384765625
+          ],
+          [
+            -85.37861633300781,
+            0.19493870437145233,
+            331.49176025390625
+          ],
+          [
+            -85.0,
+            0.19373567402362823,
+            331.4367980957031
+          ]
+        ],
+        "face_index": 49,
+        "height": 0.19388198852539062,
+        "normal": [
+          0.002799988491460681,
+          0.9999927282333374,
+          -0.002599983010441065
+        ]
+      }
+    ],
+    "point": [
+      -85.04582977294922,
+      0.1938813179731369,
+      331.4434509277344
+    ],
+    "source_face_ordinal": 33071,
+    "replacement_subface": 0,
+    "full_spliced_ordinal": 33087,
+    "ordered_original_replacement_xyz": [
+      [
+        -85.0,
+        0.20065660774707794,
+        334.09869384765625
+      ],
+      [
+        -85.37861633300781,
+        0.19493870437145233,
+        331.49176025390625
+      ],
+      [
+        -85.0,
+        0.19373567402362823,
+        331.4367980957031
+      ]
+    ]
+  },
+  "endpoint_changes": [
+    {
+      "xz": [
+        -85.0,
+        334.09869384765625
+      ],
+      "old_road_y": [],
+      "old_macro_y": [
+        0.20065659284591675,
+        0.20065660774707794
+      ],
+      "shared_y": 0.20065660774707794
+    },
+    {
+      "xz": [
+        -85.37861633300781,
+        331.49176025390625
+      ],
+      "old_road_y": [
+        0.19493871927261353
+      ],
+      "old_macro_y": [
+        0.19493870437145233
+      ],
+      "shared_y": 0.19493870437145233
+    },
+    {
+      "xz": [
+        -85.87236785888672,
+        331.5635986328125
+      ],
+      "old_road_y": [
+        0.19650804996490479
+      ],
+      "old_macro_y": [
+        0.19650799036026
+      ],
+      "shared_y": 0.19650799036026
+    },
+    {
+      "xz": [
+        -85.0,
+        331.4367980957031
+      ],
+      "old_road_y": [],
+      "old_macro_y": [
+        0.19373567402362823
+      ],
+      "shared_y": 0.19373567402362823
+    },
+    {
+      "xz": [
+        -84.9998779296875,
+        331.436767578125
+      ],
+      "old_road_y": [
+        0.1937353014945984
+      ],
+      "old_macro_y": [
+        0.193735271692276
+      ],
+      "shared_y": 0.193735271692276
+    }
+  ],
+  "alternate_diagonal": {
+    "old_feather_index": 7,
+    "original_areas_m2": [
+      0.038267637602984905,
+      2.4226028472185135e-06
+    ],
+    "new_areas_m2": [
+      0.03825511981267482,
+      1.4940393157303333e-05
+    ],
+    "xz_partition_exact": true
+  }
+}
