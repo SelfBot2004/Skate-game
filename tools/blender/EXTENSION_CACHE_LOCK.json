@@ -1073,5 +1073,163 @@
       "size_bytes": 6971,
       "status": "cached_package_not_installed"
     }
+  ],
+  "asset_validation_batch": [
+    {
+      "tool": "polygraph",
+      "version": "1.2.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:778d59812fa7a71cd77d581fd3b03c0a63454df6aec570b23886e2476a56ba7d/add-on-polygraph-v1.2.0.zip",
+      "sha256": "778d59812fa7a71cd77d581fd3b03c0a63454df6aec570b23886e2476a56ba7d",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 183244,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "mesh_data_transfer",
+      "version": "2.1.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:9d8690a72d32cdc09fb923c87735204c4392cb0c5bd6feaf913ff314abd707cc/add-on-mesh-data-transfer-v2.1.0.zip",
+      "sha256": "9d8690a72d32cdc09fb923c87735204c4392cb0c5bd6feaf913ff314abd707cc",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 28759,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "export_object_dimensions",
+      "version": "2.0.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:879d4a5f8fac5c27d9d82d17d486532bce353bc1f81b23c02c772b267c011bd2/add-on-export-object-dimensions-v2.0.0.zip",
+      "sha256": "879d4a5f8fac5c27d9d82d17d486532bce353bc1f81b23c02c772b267c011bd2",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 15305,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "yl_meshcheckhud",
+      "version": "1.2.4",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:b49fcf8e5740e917ed0283599e8e3c871c0d9f743deb27b9054154b0a5c67c7e/add-on-yl-meshcheckhud-v1.2.4.zip",
+      "sha256": "b49fcf8e5740e917ed0283599e8e3c871c0d9f743deb27b9054154b0a5c67c7e",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 149652,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "render_profiler",
+      "version": "0.9.4",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:b8c9f95f6d2bd70e6f93ecda2f391b6a39293b3dc06262706f54cbe4e610bbb8/add-on-render-profiler-v0.9.4.zip",
+      "sha256": "b8c9f95f6d2bd70e6f93ecda2f391b6a39293b3dc06262706f54cbe4e610bbb8",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 38861,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "topology_doctor",
+      "version": "1.0.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:79c03ca9c72968c3badfb6ecd2e4aba1fbc6fd8818681c453ddc95ad1f4ad3dd/add-on-topology-doctor-v1.0.0.zip",
+      "sha256": "79c03ca9c72968c3badfb6ecd2e4aba1fbc6fd8818681c453ddc95ad1f4ad3dd",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 16947,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "manage_file_paths",
+      "version": "1.0.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:934b305fd815c3d3d82f26dbc1bf4a72fa5680df3941e261b42f6e5fe1f38906/add-on-manage-file-paths-v1.0.1.zip",
+      "sha256": "934b305fd815c3d3d82f26dbc1bf4a72fa5680df3941e261b42f6e5fe1f38906",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 3273,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "orient_and_origin_to_selected",
+      "version": "1.3.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:45e314b3f20708c6c745871bb6d04ead04bfde3d00e1e4732a1963fad6a11cf1/add-on-orient-and-origin-to-selected-v1.3.0.zip",
+      "sha256": "45e314b3f20708c6c745871bb6d04ead04bfde3d00e1e4732a1963fad6a11cf1",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 22674,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "godot_path3d_export",
+      "version": "1.0.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:bd6b2f00b49b4c493a19d4410f95f8fdcb2d299ff37f1c1660c37c5d08d4093d/add-on-godot-path3d-export-v1.0.0.zip",
+      "sha256": "bd6b2f00b49b4c493a19d4410f95f8fdcb2d299ff37f1c1660c37c5d08d4093d",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 14818,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "texture_relinker",
+      "version": "0.1.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:2159f7f4428a34e3dc58ac90927f31c0026361a45bed22d72b7a5dc20700c906/add-on-texture-relinker-v0.1.2.zip",
+      "sha256": "2159f7f4428a34e3dc58ac90927f31c0026361a45bed22d72b7a5dc20700c906",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 20399,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "glb_external_textures",
+      "version": "1.3.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:25fafb1d6e5cd2103c6c673cecbfdf706634012ab069f8d249d7f38fa501b1b5/add-on-glb-external-textures-v1.3.0.zip",
+      "sha256": "25fafb1d6e5cd2103c6c673cecbfdf706634012ab069f8d249d7f38fa501b1b5",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 17477,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "atlas2mesh",
+      "version": "1.1.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:c8d42883c682792056f9f666bfa24d32c05131ee33dde1e26ffd3143f57fe137/add-on-atlas2mesh-v1.1.0.zip",
+      "sha256": "c8d42883c682792056f9f666bfa24d32c05131ee33dde1e26ffd3143f57fe137",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 11560,
+      "status": "cached_package_not_installed"
+    }
   ]
 }
