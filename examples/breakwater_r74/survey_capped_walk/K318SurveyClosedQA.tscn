@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/p75_staff_walk/P75StaffWalkClosedQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/survey_capped_walk/survey_capped_walk.gd" id="walk"]
+
+[node name="K318SurveyClosedQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_SURVEY_INTERIORS_CAPPED"
+
+[node name="K318SurveyClosedQALeaf1" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K3-18"
+clear_width_m = 3.5
+start_m = 6.807886552931954
+end_m = 15.307886552931954
+origin = Vector2(-117.08283809405845, 137.29988114257404)
+heading = Vector2(0.9723873019805173, -0.2333729524753242)
+
+[node name="K318SurveyClosedQALeaf2" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K3-18"
+clear_width_m = 3.5
+start_m = 17.912846685114395
+end_m = 32.912846685114395
+origin = Vector2(-106.61611652351682, 134.1161165235168)
+heading = Vector2(0.7071067811865475, -0.7071067811865475)

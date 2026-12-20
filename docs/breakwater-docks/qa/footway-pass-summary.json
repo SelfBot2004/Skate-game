@@ -1044,9 +1044,77 @@
           "credited_m": 8.0
         }
       ]
+    },
+    {
+      "path_ids": [
+        "W3-10"
+      ],
+      "native_report": "w310-survey-interiors-native.json",
+      "added_footway_m": 19.25,
+      "clear_width_m": [
+        2.5,
+        2.5
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "W3-10",
+          "axis": "plan_chainage",
+          "limits_m": [
+            50.60660171779821,
+            59.35660171779821
+          ],
+          "credited_m": 8.75
+        },
+        {
+          "path": "W3-10",
+          "axis": "plan_chainage",
+          "limits_m": [
+            91.24506456314175,
+            101.74506456314175
+          ],
+          "credited_m": 10.5
+        }
+      ]
+    },
+    {
+      "path_ids": [
+        "K3-18"
+      ],
+      "native_report": "k318-survey-interiors-native.json",
+      "added_footway_m": 23.5,
+      "clear_width_m": [
+        3.5,
+        3.5
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "K3-18",
+          "axis": "plan_chainage",
+          "limits_m": [
+            6.807886552931954,
+            15.307886552931954
+          ],
+          "credited_m": 8.5
+        },
+        {
+          "path": "K3-18",
+          "axis": "plan_chainage",
+          "limits_m": [
+            17.912846685114395,
+            32.912846685114395
+          ],
+          "credited_m": 15.0
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 980.022557,
+  "total_new_footway_m": 1022.772557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

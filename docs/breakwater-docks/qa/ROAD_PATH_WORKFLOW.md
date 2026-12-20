@@ -13,6 +13,10 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Latest held integration checks
 
+- **W3-10 and K3-18:** [42.75 m of verified closed footway](W310_K318_SURVEY_INTERIORS_NATIVE.md)
+  across four separate leaves, with all eight new caps and the original
+  P75 court and barriers checked. No open connection or road credit.
+
 - **K3-25:** [8.00 m of closed footway](K325_WALK_NATIVE.md) passed all
   1,145 checks. Both ends remain held; the old K3-24 deck and barriers
   are unchanged.
