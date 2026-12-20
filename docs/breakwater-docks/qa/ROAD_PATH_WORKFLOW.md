@@ -11,6 +11,26 @@ where the evidence uses the exact surveyed chainage; world-coordinate
 witnesses keep their measured metres but no inferred gaps. An unverified
 interval does not prove that no surface exists or a separate piece will fit.
 
+## Latest held integration checks
+
+- **J08:** [Full-host terrain splice](J08_FULL_HELD_MACRO_SPLICE.md) preserves 98
+  exact original floor signatures, 90 cap records and 42 cap rays. The
+  road-side feather still needs a conforming native join; no route opened.
+- **J19:** [North and south footways](J19_NORTH_SOUTH_WALK_FULL.md) cleared
+  3,425 whole-map checks with the three caps unchanged. The [south crown
+  flip](J19_SOUTH_CROWN_FLIP_REJECTED.md) was rejected after adding a
+  contact dropout in each of three compact rider lanes.
+- **W402:** The [corrected full-map held join](W402_WIDE_CLOSED_HOST.md)
+  passed 983 floor, barrier and capsule checks. Both old stops stay
+  active; stock-rider clearance and route approval remain separate.
+- **J16:** A [7 m positive footway draft](j16-p71d-positive-footway-emit.json)
+  stays under 4.11% in the packed offline screen. The old fade still
+  needs a coordinated native ownership change; no mounted mileage.
+- **E05:** [Isolated PC18 collar](E05_PC18_REBASED_MACRO_NATIVE.md) found
+  support across the tested fixture, but recutting the retained parent
+  planes changed their exact native signatures. The unchanged two-face
+  rebased control was exact; no new terrain was installed.
+
 ## Tool-assisted construction on the remaining gaps
 
 [E03 stock contact translation](E03_WORLD_TRANSLATION_AB.md): identical local
@@ -26,8 +46,8 @@ without a missing floor.
 [J08 independent native replay](J08_INDEPENDENT_HOST_REPLAY.md):
 all 11 protected samples at s393 and all 90 original cap states now
 match exactly. All seven GIS gates passed. The join remains held:
-13 of 98 terrain witnesses still differ slightly on the original
-terrain owner. The [native source cut screen](J08_NATIVE_MACRO_SOURCE.md)
+in this earlier mounted trial, 13 of 98 terrain witnesses differed slightly
+on the original terrain owner (the newer macro-only test above resolves these). The [native source cut screen](J08_NATIVE_MACRO_SOURCE.md)
 pins all 13 to three partially clipped original faces, but float32
 rounding still leaves one collapsed triangle and overlap. No missing
 floor, opened route or road credit. A [compact replay](j08-native-macro-compact.json)
