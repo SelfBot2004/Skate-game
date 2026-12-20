@@ -1,0 +1,63 @@
+{
+  "changed_diagonal_max_height_mm": 0.5418870783666652,
+  "credits_m": 0,
+  "literal_source_vertices_xyz": [
+    [
+      -102.72000122070312,
+      0.6770825386047363,
+      70.4000015258789
+    ],
+    [
+      -102.59729766845703,
+      0.6783000230789185,
+      70.3880615234375
+    ],
+    [
+      -102.54956817626953,
+      0.6778079867362976,
+      70.4000015258789
+    ],
+    [
+      -102.4000015258789,
+      0.6748777031898499,
+      70.72000122070312
+    ]
+  ],
+  "new_face_positive_overlap_m2": 0,
+  "new_metrics": [
+    {
+      "cross_grade_pct": -1.000059175320861,
+      "inward_grade_pct": -0.25632917374471764,
+      "projected_area_m2": 0.006743798381648958,
+      "resultant_grade_pct": 1.032387014483201
+    },
+    {
+      "cross_grade_pct": 0.4461597296820683,
+      "inward_grade_pct": -1.6909331010493343,
+      "projected_area_m2": 0.021542948205024004,
+      "resultant_grade_pct": 1.7488033755421895
+    }
+  ],
+  "old_metrics": [
+    {
+      "cross_grade_pct": -0.9998680016747977,
+      "inward_grade_pct": -5.751695160312751,
+      "projected_area_m2": 0.0010174854833167046,
+      "resultant_grade_pct": 5.837956250793211
+    },
+    {
+      "cross_grade_pct": 0.14245892698886353,
+      "inward_grade_pct": -1.1846323972114654,
+      "projected_area_m2": 0.027269261103356257,
+      "resultant_grade_pct": 1.193167407093834
+    }
+  ],
+  "same_xz_area_and_boundary": true,
+  "scope": "exact emitted input XZ proof, no original ground, kerb, held gate or road owner edit",
+  "shared_outline_area_m2": 0.02828674658667296,
+  "source_faces": [
+    2512,
+    2515
+  ],
+  "source_sha256": "33f1d71595002137eaf75f5bca273f797807c9942bc715c2c0c991c547a093b4"
+}
