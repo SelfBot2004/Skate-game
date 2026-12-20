@@ -1,0 +1,36 @@
+{
+  "changed_face_ids": [
+    13631,
+    13632,
+    13633,
+    14358,
+    14359,
+    14360,
+    14361,
+    14362,
+    14364
+  ],
+  "untouched_local_shapes_exact": 163,
+  "retained_macro_missing_m2": 0.0,
+  "retained_macro_extra_m2": 0.0,
+  "retained_macro_border_missing_m": 0.0,
+  "retained_macro_border_extra_m": 0.0,
+  "retained_macro_duplicate_area_m2": 0.0,
+  "in_formation_macro_m2": 0.0,
+  "join_missing_m2": 0.0,
+  "join_extra_m2": 0.0,
+  "join_border_missing_m": 0.0,
+  "join_border_extra_m": 0.0,
+  "closed_plan_cap_ids": 94,
+  "old_interface": {
+    "W404EastArmFootway": {
+      "exact_native_hard_incident_triangles": 20,
+      "literal_pins": 11
+    },
+    "W404WestArmFootway": {
+      "exact_native_hard_incident_triangles": 20,
+      "literal_pins": 11
+    }
+  },
+  "scope": "compact plan/projected binary32 only; not a full-host acceptance"
+}

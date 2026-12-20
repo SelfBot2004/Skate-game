@@ -1,0 +1,301 @@
+{
+  "checks": 5275,
+  "exterior_deltas": [
+    {
+      "after_face_index": 13631,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -443.0,
+        88.3499984741211
+      ],
+      "before_face_index": 13631,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 3.76610742591765E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.0
+    },
+    {
+      "after_face_index": 14366,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -443.0,
+        92.1999969482422
+      ],
+      "before_face_index": 14358,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 0.0,
+      "same_owner_instance": true,
+      "shift_mm": 0.000476837158203125
+    },
+    {
+      "after_face_index": 14367,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -443.0,
+        94.0
+      ],
+      "before_face_index": 14359,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 7.4498984758975E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.000476837158203125
+    },
+    {
+      "after_face_index": 13631,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -441.0,
+        87.8000030517578
+      ],
+      "before_face_index": 13631,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 3.76610742591765E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.000476837158203125
+    },
+    {
+      "after_face_index": 13631,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -441.0,
+        88.3499984741211
+      ],
+      "before_face_index": 13631,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 3.76610742591765E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.000476837158203125
+    },
+    {
+      "after_face_index": 14367,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -441.0,
+        92.1999969482422
+      ],
+      "before_face_index": 14359,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 7.4498984758975E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.0
+    },
+    {
+      "after_face_index": 14367,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -441.0,
+        94.0
+      ],
+      "before_face_index": 14359,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 7.4498984758975E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.0
+    },
+    {
+      "after_face_index": 14961,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -441.0,
+        96.5
+      ],
+      "before_face_index": 14951,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 3.57627868652344E-7,
+      "same_owner_instance": true,
+      "shift_mm": 0.0
+    },
+    {
+      "after_face_index": 13631,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -440.799987792969,
+        87.8000030517578
+      ],
+      "before_face_index": 13631,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 3.76610742591765E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.00095367431640625
+    },
+    {
+      "after_face_index": 13631,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -440.799987792969,
+        88.3499984741211
+      ],
+      "before_face_index": 13631,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 3.76610742591765E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.000476837158203125
+    },
+    {
+      "after_face_index": 14367,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -440.799987792969,
+        92.1999969482422
+      ],
+      "before_face_index": 14359,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 7.4498984758975E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.000476837158203125
+    },
+    {
+      "after_face_index": 14367,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -440.799987792969,
+        94.0
+      ],
+      "before_face_index": 14359,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 7.4498984758975E-9,
+      "same_owner_instance": true,
+      "shift_mm": 0.00095367431640625
+    },
+    {
+      "after_face_index": 14370,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -437.200012207031,
+        92.1999969482422
+      ],
+      "before_face_index": 14360,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 4.81149271536196E-8,
+      "same_owner_instance": true,
+      "shift_mm": 0.0
+    },
+    {
+      "after_face_index": 14374,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -437.200012207031,
+        94.0
+      ],
+      "before_face_index": 14364,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 8.49553174475659E-8,
+      "same_owner_instance": true,
+      "shift_mm": 0.0
+    },
+    {
+      "after_face_index": 13634,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -436.600006103516,
+        85.0
+      ],
+      "before_face_index": 13632,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 1.43852139089518E-8,
+      "same_owner_instance": true,
+      "shift_mm": 0.0
+    },
+    {
+      "after_face_index": 14373,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -436.600006103516,
+        92.1999969482422
+      ],
+      "before_face_index": 14364,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 6.01168466118907E-8,
+      "same_owner_instance": true,
+      "shift_mm": 0.000476837158203125
+    },
+    {
+      "after_face_index": 14372,
+      "after_owner": "MacroFormationCollision",
+      "at_xz": [
+        -436.600006103516,
+        94.0
+      ],
+      "before_face_index": 14364,
+      "before_owner": "MacroFormationCollision",
+      "normal_distance": 6.06164221039762E-8,
+      "same_owner_instance": true,
+      "shift_mm": 0.000476837158203125
+    }
+  ],
+  "failure_count": 17,
+  "failures": [
+    [
+      "old exterior first hit exact",
+      "(-443.0, 1.115, 88.35)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-443.0, 1.115, 92.2)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-443.0, 1.115, 94.0)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-441.0, 1.115, 87.8)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-441.0, 1.115, 88.35)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-441.0, 1.115, 92.2)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-441.0, 1.115, 94.0)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-441.0, 1.115, 96.5)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-440.8, 1.115, 87.8)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-440.8, 1.115, 88.35)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-440.8, 1.115, 92.2)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-440.8, 1.115, 94.0)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-437.2, 1.115, 92.2)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-437.2, 1.115, 94.0)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-436.6, 1.115, 85.0)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-436.6, 1.115, 92.2)"
+    ],
+    [
+      "old exterior first hit exact",
+      "(-436.6, 1.115, 94.0)"
+    ]
+  ],
+  "old_caps_kept": 94,
+  "outside_probes": 177,
+  "owners_mutated_in_scratch_only": 11,
+  "scope": "opt-in process-only collision; original files/visuals untouched, all panels installed, no traversal or credit"
+}

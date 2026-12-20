@@ -1,0 +1,10 @@
+{
+  "checks": 604,
+  "exterior_deltas": [],
+  "failure_count": 0,
+  "failures": [],
+  "old_caps_kept": 94,
+  "outside_probes": 177,
+  "same_order_input_faces": 35470,
+  "scope": "bit-identical original macro resource reconstruction only; no candidate installed or released"
+}

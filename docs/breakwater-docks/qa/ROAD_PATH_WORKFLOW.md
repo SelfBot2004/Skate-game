@@ -95,7 +95,9 @@ float32-representable on the current rim. It stays unmounted.
 [W404 held miter priority](W404_HELD_MITER_PRIORITY.md): the 8.25 m
 non-skate footway gap could join two tested arms into a 74 m closed corridor.
 The original full host capture pinned the two exact boundaries and
-279 old cut outlines; no candidate mounted or credited yet.
+279 old cut outlines. The [rejected full-host collision trial](W404_FULL_MITER_COLLISION_REJECTED.md)
+retained all 94 panels, but changed 17 original exterior signatures.
+No joined footway was credited or opened.
 
 [E03 stock contact translation](E03_WORLD_TRANSLATION_AB.md): identical local
 grade-and-crown geometry reproduced 48, 39 and 32 one-tick floor flags at
