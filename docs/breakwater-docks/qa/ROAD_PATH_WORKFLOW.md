@@ -76,6 +76,20 @@ not give both sides an acceptable slope. This is a bounded search, not proof
 that no join is possible. Next, split at the owner boundaries and keep
 transition wedges inside the replaceable west verge.
 
+The [N04 s81 owner-cut layout](N04_VA_Y04_S81_OWNER_CELLS.md)
+divides the return into 68 explicit cells over three native owners,
+without cutting kerb or asphalt. The original gate and all outside
+panels passed the 247 mounted-source checks. A 1.296 m-wide partial
+grading coupon stays inside the old walk and under 4.89% grade; the
+full 1.8 m tie is not approved by this source-only layout.
+
+The [mounted s81 grading coupon](../../../examples/breakwater_r74/n04_va_y04_s81_coupon/README.md)
+replaces only a 1.232 m × 1.296 m strip of the old walk in the held
+district. All 225 native checks passed: the largest height difference
+across 60 seam pairs measured 0.156 mm, 630 other collision shapes
+were unchanged, and the real locked gate and outside stops passed again.
+No full-width tie, new route access or ledger metres are implied.
+
 For [N05 / B03](N05_B03_APRON_NATIVE_TRIAL.md), the lower trial apron
 preserved every one of 1,796 protected floor probes in the actual held
 scene but is not a continuous approach. The reserve seam opens to
@@ -84,7 +98,20 @@ probe points. Its approximately 2 mm nominal plan separation is a
 measurement, not accepted clearance. The fixture, road and holds are
 unchanged.
 
+The [curved B03 apron trial](N05_B03_CURVED_APRON_TRIAL.md) follows the
+surveyed reserve edge to produce a 4 mm approach-axis gap in plan. The
+mounted local terrain cut cleared 9,173 of 9,174 interior witnesses at
+4.83% peak native grade, but one terrain hit remained and 13 of 2,075
+protected witnesses changed. This candidate remains rejected and closed.
+
 ## Latest installed footway evidence
+
+The [W3-01 gate-to-campus footway](../../../examples/breakwater_r74/w301_walk/README.md)
+adds **19.75 m** in two separate 2.5 m-wide capped sections. All 1,623
+mounted checks passed, preserving 80 existing road caps and 161
+approach and edge probes. The bend, PC01 and PC28 remain closed.
+OGR screened all 902 reservations; the tighter section clears the
+nearest protected alignment by 0.429 m.
 
 The [W6-B02 administration approach](../../../examples/breakwater_r74/w6_b02_walk/README.md)
 adds **40 m** of verified 2.0 m-wide footway in two capped sections (18 m
@@ -152,7 +179,7 @@ The [K7-02 southwest promenade](../../../examples/breakwater_r74/k702_promenade/
 adds 60 m of continuous 3.50 m-wide path between its two construction
 screens. All 17,729 native checks passed. The physical cut remains
 6 m inside the mapped shoreline edge.
-Total credited in separate closed footway fixtures is now **773.023 m**,
+Total credited in separate closed footway fixtures is now **792.773 m**,
 not continuous route access or road centreline mileage.
 
 The [R402 service-road detail preview](../../../examples/breakwater_r74/r402_details/README.md)

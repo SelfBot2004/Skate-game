@@ -1,0 +1,485 @@
+{
+  "marker_sha256": "81367df2c8e1935e095891d29aa576c78343d7bceb615765cf3dbc619f4a39da",
+  "native": {
+    "after_apron_unexpected_owners": {
+      "R74Terrain/MacroFormationCollision": 1
+    },
+    "all_centroids": 9174,
+    "clipped_macro_tiles": 1,
+    "clipped_old_macro_triangles": 9,
+    "empty_after_local_clip": 9173,
+    "engine": {
+      "build": "official",
+      "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+      "hex": 264192,
+      "major": 4,
+      "minor": 8,
+      "patch": 0,
+      "status": "stable",
+      "string": "4.8-stable (official)",
+      "timestamp": 0
+    },
+    "exact_native_gate": false,
+    "head": "ba81ddba3606844aab0375ad6fc4715ae909824f",
+    "historical_column": [
+      [
+        [
+          -182.0,
+          -38.0
+        ],
+        [],
+        []
+      ],
+      [
+        [
+          -182.05,
+          -38.05
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883640289306641,
+          0.000799998291768134,
+          0.999999701976776,
+          1.17620277961805e-08
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883640289306641,
+          0.000799998291768134,
+          0.999999701976776,
+          1.17620277961805e-08
+        ]
+      ],
+      [
+        [
+          -182.05,
+          -38.0
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883640289306641,
+          0.000799998291768134,
+          0.999999701976776,
+          1.17620277961805e-08
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883640289306641,
+          0.000799998291768134,
+          0.999999701976776,
+          1.17620277961805e-08
+        ]
+      ],
+      [
+        [
+          -182.05,
+          -37.95
+        ],
+        [],
+        []
+      ],
+      [
+        [
+          -182.0,
+          -38.05
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883600234985352,
+          0.000799998291768134,
+          0.999999701976776,
+          1.17620277961805e-08
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883600234985352,
+          0.000799998291768134,
+          0.999999701976776,
+          1.17620277961805e-08
+        ]
+      ],
+      [
+        [
+          -182.0,
+          -38.0
+        ],
+        [],
+        []
+      ],
+      [
+        [
+          -182.0,
+          -37.95
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883599281311035,
+          0.000799997185822576,
+          0.999999701976776,
+          0.0
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883599281311035,
+          0.000799997185822576,
+          0.999999701976776,
+          0.0
+        ]
+      ],
+      [
+        [
+          -181.95,
+          -38.05
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883560180664062,
+          0.000799997185822576,
+          0.999999701976776,
+          0.0
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883560180664062,
+          0.000799997185822576,
+          0.999999701976776,
+          0.0
+        ]
+      ],
+      [
+        [
+          -181.95,
+          -38.0
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883560180664062,
+          0.000799997185822576,
+          0.999999701976776,
+          0.0
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883560180664062,
+          0.000799997185822576,
+          0.999999701976776,
+          0.0
+        ]
+      ],
+      [
+        [
+          -181.95,
+          -37.95
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883560180664062,
+          0.000799997185822576,
+          0.999999701976776,
+          0.0
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.883560180664062,
+          0.000799997185822576,
+          0.999999701976776,
+          0.0
+        ]
+      ]
+    ],
+    "max_apron_height_error_m": 3.51667404174805e-06,
+    "original_owners": {
+      "R74Terrain/MacroFormationCollision": 9174
+    },
+    "peak_native_resultant_grade_percent": 4.8269645337611,
+    "pinned_survey": {
+      "apron_relative_asphalt_step_mm": 81.155381530485,
+      "apron_y_m": 0.922899381530485,
+      "contour_sections": 139.0,
+      "cut_area_m2": 2.20840974894485,
+      "edge_along_axis_gap_mm": [
+        3.9999999994358,
+        4.00000000025944
+      ],
+      "entry_y_m": 0.894,
+      "inner_rim_controls": 279.0,
+      "longest_m": 1.84644646760032,
+      "minimum_outline_clearance_mm": 0.175863427239148,
+      "overlap_area_m2": 0.0,
+      "predecessor_rectangle_gap_mm_min_max": [
+        2.0,
+        951.4166
+      ],
+      "rise_grade_percent": 4.83277246069781,
+      "sampled_setback_points": 4587.0,
+      "shortest_m": 0.896981445914551,
+      "unchanged_control_count": 2075.0,
+      "width_m": 1.996
+    },
+    "protected_controls": 2075,
+    "protected_mismatch_count": 13,
+    "protected_mismatch_examples": [
+      [
+        [
+          -195.0,
+          -39.6
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894919395446777,
+          0.000999998534098268,
+          0.999999523162842,
+          0.000199997331947088
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894919395446777,
+          0.000799983157776296,
+          0.999999701976776,
+          0.000200000256882049
+        ]
+      ],
+      [
+        [
+          -195.0,
+          -39.4
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894880294799805,
+          0.000999998534098268,
+          0.999999523162842,
+          0.000199997331947088
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894880294799805,
+          0.000799983157776296,
+          0.999999701976776,
+          0.000200000256882049
+        ]
+      ],
+      [
+        [
+          -195.0,
+          -39.0
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894798278808594,
+          0.000999998534098268,
+          0.999999523162842,
+          0.000199997331947088
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894800186157227,
+          0.000799983157776296,
+          0.999999701976776,
+          0.000200000256882049
+        ]
+      ],
+      [
+        [
+          -195.0,
+          -38.6
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894720077514648,
+          0.000999998534098268,
+          0.999999523162842,
+          0.000199997331947088
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894720077514648,
+          0.000799983157776296,
+          0.999999701976776,
+          0.000200000256882049
+        ]
+      ],
+      [
+        [
+          -195.0,
+          -38.4
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894680023193359,
+          0.000999998534098268,
+          0.999999523162842,
+          0.000199997331947088
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894680023193359,
+          0.000799983157776296,
+          0.999999701976776,
+          0.000200000256882049
+        ]
+      ],
+      [
+        [
+          -195.0,
+          -37.8
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894559860229492,
+          0.000999998534098268,
+          0.999999523162842,
+          0.000199997331947088
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894559860229492,
+          0.000799983157776296,
+          0.999999701976776,
+          0.000200000256882049
+        ]
+      ],
+      [
+        [
+          -195.0,
+          -36.8
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894359588623047,
+          0.000999998534098268,
+          0.999999523162842,
+          0.000199997331947088
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.89436149597168,
+          0.000799983157776296,
+          0.999999701976776,
+          0.000200000256882049
+        ]
+      ],
+      [
+        [
+          -192.2,
+          -37.8
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.891759872436523,
+          0.000799999223090708,
+          0.999999701976776,
+          -6.27620577731136e-09
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.891761779785156,
+          0.00100000412203372,
+          0.999999463558197,
+          0.000200007008970715
+        ]
+      ],
+      [
+        [
+          -192.0,
+          -38.0
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.891600608825684,
+          0.000799999223090708,
+          0.999999701976776,
+          -6.27620577731136e-09
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.891600608825684,
+          0.00100000412203372,
+          0.999999463558197,
+          0.000200007008970715
+        ]
+      ],
+      [
+        [
+          -195.000057001067,
+          -36.4032596583377
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894280433654785,
+          0.000800009642262012,
+          0.999999701976776,
+          0.000199996051378548
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894280433654785,
+          0.000718970084562898,
+          0.999999761581421,
+          0.000200061855139211
+        ]
+      ],
+      [
+        [
+          -195.757302606711,
+          -36.7584292929259
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894957542419434,
+          0.000799982226453722,
+          0.999999701976776,
+          0.000200000271433964
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.894906044006348,
+          0.000805326679255813,
+          0.999999642372131,
+          0.000200111739104614
+        ]
+      ],
+      [
+        [
+          -195.991169912303,
+          -37.3719237212998
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.895265579223633,
+          0.000799982226453722,
+          0.999999701976776,
+          0.000200000271433964
+        ],
+        []
+      ],
+      [
+        [
+          -195.990106644973,
+          -37.3468625069089
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.895259857177734,
+          0.000799982226453722,
+          0.999999701976776,
+          0.000200000271433964
+        ],
+        [
+          "R74Terrain/MacroFormationCollision",
+          0.895262718200684,
+          0.000732823216821998,
+          0.999999701976776,
+          0.000198701905901544
+        ]
+      ]
+    ],
+    "remaining_other_floor_after_clip": {
+      "R74Terrain/MacroFormationCollision": 1
+    },
+    "scene": "res://examples/breakwater_r74/n06_reprofile/BreakwaterN06ReprofileQA.tscn",
+    "status": "HELD_EXPERIMENT_NOT_GAME_ROUTE"
+  },
+  "native_exit": 1,
+  "status": "REJECTED_NATIVE_MACRO_RESIDUE_AND_PROTECTED_DRIFT"
+}

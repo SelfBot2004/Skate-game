@@ -1,0 +1,181 @@
+{
+  "status": "TWO_CLOSED_SECTION_INTERIORS_NOT_AN_ACCESS_OPENING",
+  "path_id": "W3-01",
+  "walk_m": 19.75,
+  "clear_width_m": 2.5,
+  "kerb_each_m": 0.16,
+  "guarded_reservations": 902,
+  "minimum_required_clearance_m": 0.4,
+  "spans": [
+    {
+      "limits_plan_chainage_m": [
+        27.75,
+        43.0
+      ],
+      "walk_m": 15.25,
+      "endpoint_xz": [
+        [
+          -290.68108768097244,
+          -13.181087680972412
+        ],
+        [
+          -279.8977092678776,
+          -2.3977092678775627
+        ]
+      ],
+      "footprint_points_xz": [
+        [
+          -289.6840671194994,
+          -14.178108242445445
+        ],
+        [
+          -291.6781082424455,
+          -12.18406711949938
+        ],
+        [
+          -280.89472982935064,
+          -1.4006887064045306
+        ],
+        [
+          -278.90068870640454,
+          -3.3947298293505948
+        ]
+      ],
+      "retained_clearances_m": {
+        "K3-01": 2.143301,
+        "PC01": 9.592355,
+        "PC28": 13.89765,
+        "N05": 14.040022
+      },
+      "nearest": [
+        {
+          "id": "ENV-CV06",
+          "clearance_m": 0.481639
+        },
+        {
+          "id": "R74:CV06",
+          "clearance_m": 0.571639
+        },
+        {
+          "id": "ACC-B13",
+          "clearance_m": 0.623106
+        },
+        {
+          "id": "K3-01",
+          "clearance_m": 2.143301
+        },
+        {
+          "id": "W6-B02",
+          "clearance_m": 5.014621
+        },
+        {
+          "id": "B13",
+          "clearance_m": 5.400689
+        }
+      ],
+      "negative_untrimmed_blockers": [
+        {
+          "id": "ACC-B13",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "N05",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "PC01",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "PC28",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "PC28:1",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "R74-link:CV06",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "ENV-CV06",
+          "clearance_m": 0.075434
+        },
+        {
+          "id": "R74:CV06",
+          "clearance_m": 0.165434
+        }
+      ]
+    },
+    {
+      "limits_plan_chainage_m": [
+        46.640872965260115,
+        51.140872965260115
+      ],
+      "walk_m": 4.5,
+      "endpoint_xz": [
+        [
+          -277.25,
+          0.0
+        ],
+        [
+          -272.75,
+          0.0
+        ]
+      ],
+      "footprint_points_xz": [
+        [
+          -277.25,
+          -1.41
+        ],
+        [
+          -277.25,
+          1.41
+        ],
+        [
+          -272.75,
+          1.41
+        ],
+        [
+          -272.75,
+          -1.41
+        ]
+      ],
+      "retained_clearances_m": {
+        "K3-01": 0.428624,
+        "PC01": 27.176789,
+        "PC28": 31.736067,
+        "N05": 27.796619
+      },
+      "nearest": [
+        {
+          "id": "K3-01",
+          "clearance_m": 0.428624
+        },
+        {
+          "id": "ACC-B13",
+          "clearance_m": 0.5
+        },
+        {
+          "id": "B13",
+          "clearance_m": 2.59
+        },
+        {
+          "id": "W6-B02",
+          "clearance_m": 5.59
+        }
+      ],
+      "negative_untrimmed_blockers": [
+        {
+          "id": "K3-01",
+          "clearance_m": 0.0
+        },
+        {
+          "id": "ACC-B13",
+          "clearance_m": 0.25
+        }
+      ]
+    }
+  ]
+}
