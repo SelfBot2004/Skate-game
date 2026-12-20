@@ -1,0 +1,29 @@
+{
+  "scope": "Source-plane ownership polygons only, no emitted native collision",
+  "source_facets": 22120,
+  "fragments": {
+    "K3-07+18": {
+      "facets": 212,
+      "union_m2": 0.04259047078625442,
+      "target_m2": 0.042590470786259216,
+      "spill_m2": 0.0,
+      "missing_m2": 0.0
+    },
+    "K3-07+08+18": {
+      "facets": 91,
+      "union_m2": 0.02044685764155471,
+      "target_m2": 0.02044685764155396,
+      "spill_m2": 0.0,
+      "missing_m2": 0.0
+    }
+  },
+  "vertex_samples": 992,
+  "packed_vertex_keys": 233,
+  "packed_height_conflicts": 0,
+  "source_max_grade": 0.03259733354367126,
+  "height_range_m": [
+    0.5190854125906456,
+    0.5242902824933814
+  ],
+  "max_simplex_residual": 7.234057205486622e-13
+}
