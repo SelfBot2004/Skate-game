@@ -1,0 +1,371 @@
+{
+  "engine": "4.8.stable.official.6b1d9928d",
+  "scope": "Read-only observer on post-slide phase of targeted true-stock E03 closed fixtures; no runtime change.",
+  "env": {
+    "E03_CONTACT_QA": "0",
+    "E03_DEBUG_DRAW_QA": "0",
+    "E03_TRACE_ORDER": "1"
+  },
+  "command": "bash run-target.sh order-traced",
+  "replay_script": "#!/bin/bash\ncd \"$(dirname \"$0\")\"\nexport E03_CONTACT_QA=\"${E03_CONTACT_QA:-1}\"\nexport XDG_DATA_HOME=\"$PWD/out/xdg-data\" XDG_CACHE_HOME=\"$PWD/out/xdg-cache\" XDG_CONFIG_HOME=\"$PWD/out/xdg-config\"\nbase=(godot --headless --disable-render-loop --fixed-fps 60 --path . --script)\n\"${base[@]}\" res://tests/target_e02.gd -- res://examples/breakwater_r74/BreakwaterR74E03CentralRecoveredQA.tscn e03_central_center_at e03_central_right_at E03CentralCarriageway/Collision e03_central_terminal_guard 140.25 176.5 3.5 --unbraked-hold >\"out/central-${1:-stock}.log\" 2>&1\n\"${base[@]}\" res://tests/target_n04.gd -- res://examples/breakwater_r74/BreakwaterR74E03J17ApproachRecoveredQA.tscn e03_j17_approach_center_at e03_j17_approach_right_at E03J17ApproachCarriageway/Collision e03_j17_approach_terminal_guard e03_j17_approach_spans 0 3.5 --spot --unbraked-hold >\"out/east-${1:-stock}.log\" 2>&1\n",
+  "fixtures": {
+    "central": {
+      "unchanged": true,
+      "sha256_before": "14984e368651f1080aeeb98c21e8cec44e96e84476d983e403e57e970defc28d",
+      "sha256_after": "14984e368651f1080aeeb98c21e8cec44e96e84476d983e403e57e970defc28d",
+      "stock": true,
+      "assist": false,
+      "trials": 1,
+      "strict_pass": 0,
+      "witnesses": [
+        {
+          "floor": false,
+          "observer_frame": 32,
+          "pos": "(-76.18839, 1.012138, 24.5807)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 32,
+            "input": "(-3.512129, 0.001777, 2.194808)",
+            "normals": [],
+            "post": "(-76.18839, 1.012138, 24.5807)",
+            "pre": "(-76.12986, 1.012109, 24.54412)",
+            "snap": 0.349999994039536
+          },
+          "station": 144.470718383789,
+          "tick": 3,
+          "native_capsule_sweep": {
+            "floor": "E03CentralCarriageway",
+            "normal_y": 0.999949812889099,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.878906284924597
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 45,
+          "pos": "(-76.94129, 1.012182, 25.06462)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 45,
+            "input": "(-3.437934, 0.000317, 2.288903)",
+            "normals": [],
+            "post": "(-76.94129, 1.012182, 25.06462)",
+            "pre": "(-76.884, 1.012177, 25.02647)",
+            "snap": 0.349999994039536
+          },
+          "station": 143.57160949707,
+          "tick": 16,
+          "native_capsule_sweep": {
+            "floor": "E03CentralCarriageway",
+            "normal_y": 0.999949872493744,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.902343774214387
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 52,
+          "pos": "(-77.33942, 1.012144, 25.3352)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 52,
+            "input": "(-3.387529, 0.000011, 2.350724)",
+            "normals": [],
+            "post": "(-77.33942, 1.012144, 25.3352)",
+            "pre": "(-77.28296, 1.012144, 25.29602)",
+            "snap": 0.349999994039536
+          },
+          "station": 143.091690063477,
+          "tick": 23,
+          "native_capsule_sweep": {
+            "floor": "E03CentralCarriageway",
+            "normal_y": 0.999949872493744,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 54,
+          "pos": "(-77.45229, 1.012137, 25.41379)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 54,
+            "input": "(-3.384604, 0.000149, 2.365471)",
+            "normals": [],
+            "post": "(-77.45229, 1.012137, 25.41379)",
+            "pre": "(-77.39588, 1.012032, 25.37437)",
+            "snap": 0.349999994039536
+          },
+          "station": 142.954666137695,
+          "tick": 25,
+          "native_capsule_sweep": {
+            "floor": "E03CentralCarriageway",
+            "normal_y": 0.999949932098389,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.949218752793968
+          }
+        }
+      ]
+    },
+    "east": {
+      "unchanged": true,
+      "sha256_before": "5cb62caa02e5f2bdddad0453a405fd60f5fd2a53ae616f830415735b24d69780",
+      "sha256_after": "5cb62caa02e5f2bdddad0453a405fd60f5fd2a53ae616f830415735b24d69780",
+      "stock": true,
+      "assist": false,
+      "trials": 2,
+      "strict_pass": 0,
+      "witnesses": [
+        {
+          "floor": false,
+          "observer_frame": 52,
+          "pos": "(-9.487267, 0.803283, 22.64696)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 52,
+            "input": "(-1.999854, 0.009893, 0.645537)",
+            "normals": [],
+            "post": "(-9.487267, 0.803283, 22.64696)",
+            "pre": "(-9.453936, 0.803118, 22.6362)",
+            "snap": 0.349999994039536
+          },
+          "station": 212.37028503418,
+          "tick": 23,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.999788165092468,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.843750021886081
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 67,
+          "pos": "(-9.983675, 0.80568, 22.80245)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 67,
+            "input": "(-1.971926, 0.009705, 0.596029)",
+            "normals": [],
+            "post": "(-9.983675, 0.80568, 22.80245)",
+            "pre": "(-9.950809, 0.805518, 22.79252)",
+            "snap": 0.349999994039536
+          },
+          "station": 211.8740234375,
+          "tick": 38,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.999788284301758,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 83,
+          "pos": "(-10.50573, 0.80817, 22.95286)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 83,
+            "input": "(-1.943638, 0.009562, 0.530186)",
+            "normals": [],
+            "post": "(-10.50573, 0.80817, 22.95286)",
+            "pre": "(-10.47334, 0.80801, 22.94403)",
+            "snap": 0.349999994039536
+          },
+          "station": 211.363845825195,
+          "tick": 54,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.999788343906403,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 97,
+          "pos": "(-10.95636, 0.810296, 23.06925)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 97,
+            "input": "(-1.918722, 0.009685, 0.466535)",
+            "normals": [],
+            "post": "(-10.95636, 0.810296, 23.06925)",
+            "pre": "(-10.92438, 0.810134, 23.06147)",
+            "snap": 0.349999994039536
+          },
+          "station": 210.941055297852,
+          "tick": 68,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.999789595603943,
+            "sweep_mm": 3.0,
+            "travel_mm": 1.17187504656613
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 103,
+          "pos": "(-11.14772, 0.811185, 23.11466)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 103,
+            "input": "(-1.908791, 0.009334, 0.441189)",
+            "normals": [],
+            "post": "(-11.14772, 0.811185, 23.11466)",
+            "pre": "(-11.11591, 0.81103, 23.10731)",
+            "snap": 0.349999994039536
+          },
+          "station": 210.75,
+          "tick": 74,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.999789118766785,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 116,
+          "pos": "(-11.55865, 0.813061, 23.20355)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 116,
+            "input": "(-1.884133, 0.00893, 0.37918)",
+            "normals": [],
+            "post": "(-11.55865, 0.813061, 23.20355)",
+            "pre": "(-11.52724, 0.812912, 23.19724)",
+            "snap": 0.349999994039536
+          },
+          "station": 210.375396728516,
+          "tick": 87,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.999788582324982,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 134,
+          "pos": "(-12.1183, 0.815496, 23.30449)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 134,
+            "input": "(-1.846382, 0.007879, 0.294825)",
+            "normals": [],
+            "post": "(-12.1183, 0.815496, 23.30449)",
+            "pre": "(-12.08753, 0.815364, 23.29958)",
+            "snap": 0.349999994039536
+          },
+          "station": 209.867065429688,
+          "tick": 105,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.99979031085968,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 152,
+          "pos": "(-12.6662, 0.817704, 23.38152)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 152,
+            "input": "(-1.805619, 0.007687, 0.220202)",
+            "normals": [],
+            "post": "(-12.6662, 0.817704, 23.38152)",
+            "pre": "(-12.63611, 0.817576, 23.37785)",
+            "snap": 0.349999994039536
+          },
+          "station": 209.370132446289,
+          "tick": 123,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.999790132045746,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.855468737427145
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 233,
+          "pos": "(-14.95938, 0.827345, 23.52196)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 233,
+            "input": "(-1.587677, 0.0071, 0.030135)",
+            "normals": [],
+            "post": "(-14.95938, 0.827345, 23.52196)",
+            "pre": "(-14.93292, 0.827227, 23.52146)",
+            "snap": 0.349999994039536
+          },
+          "station": 207.231491088867,
+          "tick": 204,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.999790132045746,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.937500037252903
+          }
+        },
+        {
+          "floor": false,
+          "observer_frame": 308,
+          "pos": "(-22.25312, 0.88906, 22.01278)",
+          "slide": {
+            "delta": 0.0166666666666667,
+            "floor_after": false,
+            "floor_before": true,
+            "frame": 308,
+            "input": "(-4.130543, 0.019012, -0.006693)",
+            "normals": [],
+            "post": "(-22.25312, 0.88906, 22.01278)",
+            "pre": "(-22.18428, 0.888743, 22.01289)",
+            "snap": 0.349999994039536
+          },
+          "station": 199.94987487793,
+          "tick": 47,
+          "native_capsule_sweep": {
+            "floor": "E03J17ApproachCarriageway",
+            "normal_y": 0.99994033575058,
+            "sweep_mm": 3.0,
+            "travel_mm": 0.843750021886081
+          }
+        }
+      ]
+    }
+  }
+}
