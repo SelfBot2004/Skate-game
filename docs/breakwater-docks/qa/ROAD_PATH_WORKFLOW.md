@@ -13,6 +13,10 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Latest held integration checks
 
+- **K7-02 floor join:** [2.50 m links two former leaves](K702_PROTECTED_GAP_NATIVE.md)
+  into 52.50 m of matched floor. All four original inside/outside panels
+  remain, so through-traversal is neither enabled nor approved.
+
 - **K7 follow-up:** [159.00 m of further held footway](K7_FOLLOWUP_NATIVE.md)
   in 11 separate previews; 16,551 full native checks with original barriers retained.
 

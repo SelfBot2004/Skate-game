@@ -1,0 +1,15 @@
+{
+  "checks": 586,
+  "deck_rays": 160,
+  "errors": [],
+  "failure_count": 0,
+  "guard_rays": 40,
+  "joined_floor_m": 52.5,
+  "macro_peel_rays": 160,
+  "max_error_mm": 0.0002370834351062,
+  "old_floor_rays": 70,
+  "original_road_caps": 80,
+  "same_ring_pins": 18,
+  "scope": "all original interior and exterior panels remain; no traversal or public release",
+  "walk_m": 2.5
+}

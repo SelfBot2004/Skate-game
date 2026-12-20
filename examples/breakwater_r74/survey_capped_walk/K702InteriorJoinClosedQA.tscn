@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/survey_capped_walk/K702SurveyClosedQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/survey_capped_walk/k702_protected_gap.gd" id="gap"]
+
+[node name="K702InteriorJoinClosedQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_FLOOR_JOIN_WITH_ALL_FOUR_ORIGINAL_PANELS"
+
+[node name="K702PanelProtectedGap" type="Node3D" parent="."]
+script = ExtResource("gap")
+survey_id = "K7-02"
+clear_width_m = 3.5
+start_m = 255.11301329180446
+end_m = 257.61301329180446
+origin = Vector2(-221.25, 342)
+heading = Vector2(1, 0)

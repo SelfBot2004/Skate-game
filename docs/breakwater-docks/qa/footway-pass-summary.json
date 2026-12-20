@@ -1338,9 +1338,33 @@
           "credited_m": 26.0
         }
       ]
+    },
+    {
+      "path_ids": [
+        "K7-02"
+      ],
+      "native_report": "k702-protected-gap-native.json",
+      "added_footway_m": 2.5,
+      "clear_width_m": [
+        3.5
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "K7-02",
+          "axis": "plan_chainage",
+          "limits_m": [
+            255.11301329180446,
+            257.61301329180446
+          ],
+          "credited_m": 2.5
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 1344.772557,
+  "total_new_footway_m": 1347.272557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

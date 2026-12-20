@@ -1,0 +1,75 @@
+{
+  "scope": "closed projected footprint only; actual floor and all panels require native gate",
+  "checked_guards": 2580,
+  "clear_deck_m": 3.5,
+  "nominal_formation_m2": 9.550000000000182,
+  "gap_plan_chainage_m": [
+    255.11301329180446,
+    257.61301329180446
+  ],
+  "exact_xz": [
+    [
+      -221.25,
+      342
+    ],
+    [
+      -218.75,
+      342
+    ]
+  ],
+  "left_existing_m": 27.5,
+  "right_existing_m": 22.5,
+  "new_length_m": 2.5,
+  "join_floor_chainage_m": 52.5,
+  "old_boundary_lengths_m": [
+    3.82000000000005,
+    3.82000000000005
+  ],
+  "nearest_reservations": [
+    [
+      2.2189709214987374,
+      "PC25"
+    ],
+    [
+      4.491905873280416,
+      "K3-23"
+    ],
+    [
+      4.491905873280416,
+      "K5-12"
+    ],
+    [
+      4.776722894907737,
+      "L-N03-09"
+    ],
+    [
+      5.826572366647378,
+      "PC22"
+    ],
+    [
+      6.0842200473751715,
+      "ENV-CV16"
+    ],
+    [
+      6.174139616173257,
+      "R74:CV16"
+    ],
+    [
+      6.174139616173257,
+      "native-plan-CV16"
+    ],
+    [
+      6.8218682636437125,
+      "CV16-access"
+    ],
+    [
+      6.8218682636437125,
+      "R74-link:CV16"
+    ]
+  ],
+  "named_crossing_clearance_m": {
+    "PC25:1": 7.718562997560468,
+    "PC25:2": 7.718562997560468,
+    "PC25": 2.2189709214987374
+  }
+}
