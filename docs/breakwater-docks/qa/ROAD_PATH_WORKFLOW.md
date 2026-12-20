@@ -38,6 +38,8 @@ interval does not prove that no surface exists or a separate piece will fit.
   was installed. The [exact half-face ownership proof](J16_P71D_LITERAL_HALF_FACE.md)
   clears the original cap and P71-D with a partial collar, but the remaining
   required western strip cannot use the same protected native plane.
+  A [150 mm nontravel curb envelope](J16_P71D_NONTRAVEL_CURBBELT.md)
+  clears the asphalt, P71-D and original cap in plan; no native join yet.
 
 - **J08:** [Full-host terrain splice](J08_FULL_HELD_MACRO_SPLICE.md) preserves 98
   exact original floor signatures, 90 cap records and 42 cap rays. The
@@ -76,9 +78,15 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Tool-assisted construction on the remaining gaps
 
+[W6-B01 gatehouse tee](W6_B01_TEE_PRIORITY.md): captured both exact
+ends and all four original stops. A 3 m join would connect two tested
+leaves, but the gap is not installed or credited yet.
+
 [N02 inboard-kerb trial](N02_INBOARD_KERB_PRIORITY.md): a possible 4 m
 full-width asphalt strip if native work confirms a retaining kerb with
-no outward footing. The wider N02 link remains constrained by K3-20 and a lamp.
+no outward footing. The [packed trial](N02_INBOARD_KERB_PACKED_GATE.md)
+passed its plan guards, but two original macro intersections are not
+float32-representable on the current rim. It stays unmounted.
 
 [W404 held miter priority](W404_HELD_MITER_PRIORITY.md): the 8.25 m
 non-skate footway gap could join two tested arms into a 74 m closed corridor.

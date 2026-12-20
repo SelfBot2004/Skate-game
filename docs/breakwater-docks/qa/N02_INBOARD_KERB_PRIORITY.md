@@ -28,3 +28,18 @@ the kerb backing and support-owner contact, both end stops, and all
 original exclusions before any credit.
 
 No native fixture, old barrier change, asphalt credit or route opening.
+
+## Original full-host comparison
+
+The [unchanged native capture](n02-inboard-original-native.json)
+passed Godot 4.8 at fixed 60 Hz. It records 84 literal macro faces,
+76 original road cap IDs, 40 physical two-way panel rays on the four
+named stops, and ten original asphalt support samples on both sides.
+All 45 columns across the three candidate stations and both allowance
+ends hit the original macro owner as expected. No new collision was
+mounted in this check.
+
+```sh
+N02_INBOARD_SOURCE_OUT=/tmp/n02-inboard-source.json godot --headless --path . \
+  --disable-render-loop --fixed-fps 60 -s tests/diagnostics/n02_inboard_original_source.gd
+```

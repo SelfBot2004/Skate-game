@@ -1,0 +1,303 @@
+{
+  "anchor_rows": [
+    {
+      "delta_mm": -5.029141902923584e-05,
+      "emitted_y": 0.014306328259408474,
+      "native_face_plane_f32_y": 0.014306378550827503,
+      "source_ordinals": [
+        18517
+      ],
+      "xz": [
+        57.85935592651367,
+        142.83236694335938
+      ]
+    },
+    {
+      "delta_mm": -2.514570951461792e-05,
+      "emitted_y": 0.014372417703270912,
+      "native_face_plane_f32_y": 0.014372442848980427,
+      "source_ordinals": [
+        18517
+      ],
+      "xz": [
+        57.98957824707031,
+        142.82235717773438
+      ]
+    },
+    {
+      "delta_mm": -5.029141902923584e-05,
+      "emitted_y": 0.014559105038642883,
+      "native_face_plane_f32_y": 0.014559155330061913,
+      "source_ordinals": [
+        18517
+      ],
+      "xz": [
+        58.357852935791016,
+        142.7940673828125
+      ]
+    },
+    {
+      "delta_mm": -2.514570951461792e-05,
+      "emitted_y": 0.014812007546424866,
+      "native_face_plane_f32_y": 0.01481203269213438,
+      "source_ordinals": [
+        18517
+      ],
+      "xz": [
+        58.85657501220703,
+        142.75575256347656
+      ]
+    },
+    {
+      "delta_mm": 0.0,
+      "emitted_y": 0.01493852213025093,
+      "native_face_plane_f32_y": 0.01493852213025093,
+      "source_ordinals": [
+        18517
+      ],
+      "xz": [
+        59.10582733154297,
+        142.73658752441406
+      ]
+    },
+    {
+      "delta_mm": -2.514570951461792e-05,
+      "emitted_y": 0.01506478525698185,
+      "native_face_plane_f32_y": 0.015064810402691364,
+      "source_ordinals": [
+        18517
+      ],
+      "xz": [
+        59.355079650878906,
+        142.7174530029297
+      ]
+    },
+    {
+      "delta_mm": 2.514570951461792e-05,
+      "emitted_y": 0.015317813493311405,
+      "native_face_plane_f32_y": 0.01531778834760189,
+      "source_ordinals": [
+        18517
+      ],
+      "xz": [
+        59.85359573364258,
+        142.6791229248047
+      ]
+    },
+    {
+      "delta_mm": 5.029141902923584e-05,
+      "emitted_y": 0.015391959808766842,
+      "native_face_plane_f32_y": 0.015391909517347813,
+      "source_ordinals": [
+        18517
+      ],
+      "xz": [
+        59.99967956542969,
+        142.6678924560547
+      ]
+    },
+    {
+      "delta_mm": 0.0,
+      "emitted_y": 0.015570968389511108,
+      "native_face_plane_f32_y": 0.015570968389511108,
+      "source_ordinals": [
+        18518
+      ],
+      "xz": [
+        60.35236358642578,
+        142.64076232910156
+      ]
+    },
+    {
+      "delta_mm": 0.0,
+      "emitted_y": 0.01578447036445141,
+      "native_face_plane_f32_y": 0.01578447036445141,
+      "source_ordinals": [
+        18518
+      ],
+      "xz": [
+        60.772918701171875,
+        142.60841369628906
+      ]
+    },
+    {
+      "delta_mm": -2.421438694000244e-05,
+      "emitted_y": 0.015824124217033386,
+      "native_face_plane_f32_y": 0.015824148431420326,
+      "source_ordinals": [
+        18518
+      ],
+      "xz": [
+        60.85091018676758,
+        142.60240173339844
+      ]
+    },
+    {
+      "delta_mm": 0.0,
+      "emitted_y": 0.01607752963900566,
+      "native_face_plane_f32_y": 0.01607752963900566,
+      "source_ordinals": [
+        18518
+      ],
+      "xz": [
+        61.349491119384766,
+        142.5640106201172
+      ]
+    },
+    {
+      "delta_mm": -2.421438694000244e-05,
+      "emitted_y": 0.01633118838071823,
+      "native_face_plane_f32_y": 0.01633121259510517,
+      "source_ordinals": [
+        18518
+      ],
+      "xz": [
+        61.84831619262695,
+        142.52557373046875
+      ]
+    },
+    {
+      "delta_mm": -2.421438694000244e-05,
+      "emitted_y": 0.016584469005465508,
+      "native_face_plane_f32_y": 0.016584493219852448,
+      "source_ordinals": [
+        18518
+      ],
+      "xz": [
+        62.3466911315918,
+        142.48719787597656
+      ]
+    },
+    {
+      "delta_mm": 0.0,
+      "emitted_y": 0.016676239669322968,
+      "native_face_plane_f32_y": 0.016676239669322968,
+      "source_ordinals": [
+        18519
+      ],
+      "xz": [
+        62.52699279785156,
+        142.47329711914062
+      ]
+    },
+    {
+      "delta_mm": 0.0,
+      "emitted_y": 0.016838379204273224,
+      "native_face_plane_f32_y": 0.016838379204273224,
+      "source_ordinals": [
+        18519
+      ],
+      "xz": [
+        62.84579849243164,
+        142.44873046875
+      ]
+    },
+    {
+      "delta_mm": -5.029141902923584e-05,
+      "emitted_y": 0.016965018585324287,
+      "native_face_plane_f32_y": 0.016965068876743317,
+      "source_ordinals": [
+        18519
+      ],
+      "xz": [
+        63.094879150390625,
+        142.42953491210938
+      ]
+    },
+    {
+      "delta_mm": 0.0,
+      "emitted_y": 0.017092162743210793,
+      "native_face_plane_f32_y": 0.017092162743210793,
+      "source_ordinals": [
+        18519
+      ],
+      "xz": [
+        63.34467315673828,
+        142.4102783203125
+      ]
+    },
+    {
+      "delta_mm": -5.029141902923584e-05,
+      "emitted_y": 0.017124641686677933,
+      "native_face_plane_f32_y": 0.017124691978096962,
+      "source_ordinals": [
+        18519
+      ],
+      "xz": [
+        63.4085807800293,
+        142.4053497314453
+      ]
+    },
+    {
+      "delta_mm": 0.0,
+      "emitted_y": 0.01734544336795807,
+      "native_face_plane_f32_y": 0.01734544336795807,
+      "source_ordinals": [
+        18519
+      ],
+      "xz": [
+        63.84280014038086,
+        142.3719024658203
+      ]
+    },
+    {
+      "delta_mm": 5.029141902923584e-05,
+      "emitted_y": 0.01759897544980049,
+      "native_face_plane_f32_y": 0.017598925158381462,
+      "source_ordinals": [
+        18519
+      ],
+      "xz": [
+        64.34142303466797,
+        142.33349609375
+      ]
+    }
+  ],
+  "back_endpoints": 21,
+  "literal_height_matches": 8,
+  "max_anchor_difference_mm": 5.029141902923584e-05,
+  "named_old_caps": {
+    "NorthServiceN02S34750EndHold": {
+      "distance_m": 12.236751339696461,
+      "overlap_m2": 0
+    },
+    "NorthServiceN02S34750StartHold": {
+      "distance_m": 19.56112487993007,
+      "overlap_m2": 0
+    },
+    "NorthServiceN02S37800EndHold": {
+      "distance_m": 9.999504482922253,
+      "overlap_m2": 0
+    },
+    "NorthServiceN02S37800StartHold": {
+      "distance_m": 4.069055264259294,
+      "overlap_m2": 0
+    }
+  },
+  "original_macro_faces": 84,
+  "scope": "exact raw original face triangles, not native candidate runtime; endpoint only",
+  "source_plane_transitions": [
+    {
+      "at_rim_xz_exact": [
+        "60",
+        "144072322255/1009844224"
+      ],
+      "packed_representable": false,
+      "source_ordinals": [
+        18517,
+        18518
+      ]
+    },
+    {
+      "at_rim_xz_exact": [
+        "89373941757/1429372928",
+        "203647508483/1429372928"
+      ],
+      "packed_representable": false,
+      "source_ordinals": [
+        18518,
+        18519
+      ]
+    }
+  ]
+}

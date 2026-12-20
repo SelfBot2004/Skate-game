@@ -1,0 +1,58 @@
+{
+  "scope": "projected tee candidate only; no native ride or route opening",
+  "world_z_m": [
+    -61.5,
+    -58.5
+  ],
+  "available_clear_width_m": 2.0,
+  "candidate_hard_m": 3.0,
+  "previously_tested_m": [
+    8.25,
+    8.0
+  ],
+  "potential_held_continuous_m": 19.25,
+  "candidate_formation_m2": 6.960000000000036,
+  "intended_w6_p01_reserve_overlap_m2": 3.8882742452728962,
+  "guards_checked": 902,
+  "nearest_unrelated_reserves_m": [
+    [
+      1.0779999999999745,
+      "ENV-FT02"
+    ],
+    [
+      1.1679999999999495,
+      "R74:FT02"
+    ],
+    [
+      3.191965214760992,
+      "N01"
+    ],
+    [
+      3.5283846269874646,
+      "L-N01-02"
+    ],
+    [
+      3.867999999999938,
+      "R74-link:FT02"
+    ],
+    [
+      6.839999999999975,
+      "P01"
+    ],
+    [
+      7.0652519418171265,
+      "PC38"
+    ],
+    [
+      7.937661677303797,
+      "J01"
+    ]
+  ],
+  "named_guards_m": {
+    "J01": 7.937661677303797,
+    "PC38": 7.0652519418171265,
+    "P01": 6.839999999999975,
+    "N01": 3.191965214760992,
+    "L-N01-02": 3.5283846269874646
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "scope": "projected nontravel curb design envelope only; zero route, credit or installed collision",
+  "original_native_face": 5633,
+  "candidate_nominal_m2": 2.1901868367723125,
+  "preexisting_40cm_buffer_conflict_m2": 0.639058250564787,
+  "sample_count": 3547,
+  "minimum_grade_if_unmodified_nearest_edge": {
+    "ratio": 0.262932010336739,
+    "mismatch_m": 0.06824878384136124,
+    "run_m": 0.25956818172863205,
+    "station": 11.0,
+    "offset": 3.16,
+    "point_xz": [
+      37.17009353637695,
+      -31.49375343322754
+    ]
+  },
+  "maximum_sampled_mismatch_m": 0.0785477993433697,
+  "width_trials": [
+    {
+      "width_m": 0.15,
+      "area_m2": 2.8217355531140362,
+      "added_allowance_m2": 0.631548716341728,
+      "hard_overlap_m2": 0.0,
+      "toe_overlap_m2": 0.6289418070067198,
+      "hard_clearance_m": 0.00999702105147854,
+      "p71_d_clearance_m": 0.5095680019290635,
+      "original_cap_clearance_m": 1.791487906283636,
+      "closest_literal_anchor": [
+        0.47176276861360694,
+        [
+          14.25,
+          3.0290000438690186
+        ],
+        [
+          39.9599609375,
+          0.22132547199726105,
+          -33.16471481323242
+        ]
+      ]
+    },
+    {
+      "width_m": 0.16,
+      "area_m2": 2.8612203884797287,
+      "added_allowance_m2": 0.6710335517074131,
+      "hard_overlap_m2": 1.0882174456626047e-06,
+      "toe_overlap_m2": 0.6684255541549313,
+      "hard_clearance_m": 0.0,
+      "p71_d_clearance_m": 0.4995680019318515,
+      "original_cap_clearance_m": 1.7881077456283385,
+      "closest_literal_anchor": [
+        0.4683677839734697,
+        [
+          14.25,
+          3.0
+        ],
+        [
+          39.946075439453125,
+          0.22138796746730804,
+          -33.1901741027832
+        ]
+      ]
+    },
+    {
+      "width_m": 0.2,
+      "area_m2": 3.016103984052991,
+      "added_allowance_m2": 0.8259171472806872,
+      "hard_overlap_m2": 0.15469811539793832,
+      "toe_overlap_m2": 0.6686121225477439,
+      "hard_clearance_m": 0.0,
+      "p71_d_clearance_m": 0.45956800194300246,
+      "original_cap_clearance_m": 1.7745871030071483,
+      "closest_literal_anchor": [
+        0.4556256233937541,
+        [
+          14.25,
+          3.0
+        ],
+        [
+          39.946075439453125,
+          0.22138796746730804,
+          -33.1901741027832
+        ]
+      ]
+    },
+    {
+      "width_m": 0.25,
+      "area_m2": 3.2028333982184853,
+      "added_allowance_m2": 1.0126465614461968,
+      "hard_overlap_m2": 0.34142752956343303,
+      "toe_overlap_m2": 0.6686121225477448,
+      "hard_clearance_m": 0.0,
+      "p71_d_clearance_m": 0.4095680019569405,
+      "original_cap_clearance_m": 1.7576862997306606,
+      "closest_literal_anchor": [
+        0.4442718876285363,
+        [
+          14.25,
+          3.0
+        ],
+        [
+          39.946075439453125,
+          0.22138796746730804,
+          -33.1901741027832
+        ]
+      ]
+    }
+  ]
+}
