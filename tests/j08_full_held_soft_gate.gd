@@ -82,6 +82,13 @@ func fail(reason:String)->void:
 	push_error(reason)
 	quit(2)
 
+# Test-only extension points; no production scene dependency.
+func baseline_stock(_terrain:Node3D, _holds:Node)->void:
+	pass
+
+func combined_stock(_terrain:Node3D, _holds:Node, _paving:StaticBody3D)->void:
+	pass
+
 func run()->void:
 	var input:=OS.get_environment("J08_FULL_SOFT_CANDIDATE")
 	var all:Variant=JSON.parse_string(FileAccess.get_file_as_string(input))
@@ -150,6 +157,7 @@ func run()->void:
 	for p:Dictionary in holds.installed.values():
 		if p.has("footprint") and not Geometry2D.intersect_polygons(outside.footprint,p.footprint).is_empty():
 			fail("New terminal cap intersects an existing cap");return
+	await baseline_stock(t,holds)
 	holds.route="N03"
 	holds._network_panel(outside)
 	var replacement:=PackedVector3Array()
@@ -233,6 +241,7 @@ func run()->void:
 				soft_hits[k]+=1
 				soft_height_mm[k]=maxf(soft_height_mm[k],1000.*absf(h.position.y-p.y))
 			else:errors.append("Downstream soft support "+str([k,w,str(h.get("collider"))]))
+	if errors.is_empty():await combined_stock(t,holds,keep.Carriageway)
 	if not caps_ok:errors.append("Existing cap dictionary or original panel ray changed")
 	print("J08_FULL_SOFT_RESULT ",JSON.stringify({"original_faces":original.size()/3,
 		"unchanged_literal_faces":preserved,"candidate_faces":replacement.size()/3,

@@ -20,7 +20,9 @@ interval does not prove that no surface exists or a separate piece will fit.
   separately preserved 42 original terrain contacts and hit all 48 new
   shoulder probes. The [assembled closed test](J08_COMBINED_HELD_SOFT.md)
   now passes all 720 road and pavement rays plus the old and new test
-  panels. Stock-rider and route approval remain separate.
+  panels. The [full stock test](J08_FULL_HELD_STOCK.md) stopped at the
+  right barrier in all 12 trials, but only the six higher-chainage
+  trials cleared the strict seam margin. The route remains closed.
 - **J19:** [North and south footways](J19_NORTH_SOUTH_WALK_FULL.md) cleared
   3,425 whole-map checks with the three caps unchanged. The [south crown
   flip](J19_SOUTH_CROWN_FLIP_REJECTED.md) was rejected after adding a
