@@ -1,0 +1,139 @@
+{
+  "removed_m2": 0.7034705745754763,
+  "added_m2": 0.6571907342877239,
+  "parts": {
+    "Carriageway": {
+      "triangles": 132,
+      "removed_by_new_cut_m2": 0.0,
+      "overlap_added_wedge_m2": 0.0,
+      "original_locked_part": true
+    },
+    "LeftFeather": {
+      "triangles": 22,
+      "removed_by_new_cut_m2": 0.03151688154321164,
+      "overlap_added_wedge_m2": 0.0,
+      "original_locked_part": false
+    },
+    "LeftFootway": {
+      "triangles": 22,
+      "removed_by_new_cut_m2": 0.0,
+      "overlap_added_wedge_m2": 0.0,
+      "original_locked_part": true
+    },
+    "LeftKerb": {
+      "triangles": 44,
+      "removed_by_new_cut_m2": 0.0,
+      "overlap_added_wedge_m2": 0.0,
+      "original_locked_part": true
+    },
+    "RightFeather": {
+      "triangles": 22,
+      "removed_by_new_cut_m2": 0.0,
+      "overlap_added_wedge_m2": 0.0,
+      "original_locked_part": false
+    },
+    "RightFootway": {
+      "triangles": 22,
+      "removed_by_new_cut_m2": 0.0,
+      "overlap_added_wedge_m2": 0.0,
+      "original_locked_part": true
+    },
+    "RightKerb": {
+      "triangles": 44,
+      "removed_by_new_cut_m2": 0.0,
+      "overlap_added_wedge_m2": 0.0,
+      "original_locked_part": true
+    },
+    "TieInCaps": {
+      "triangles": 84,
+      "removed_by_new_cut_m2": 0.6719449735123391,
+      "overlap_added_wedge_m2": 0.0,
+      "original_locked_part": false
+    }
+  },
+  "added_wedge_candidate_triangles": 2,
+  "added_wedge_candidate_f32_gap_m2": 0.0,
+  "added_wedge_candidate_f32_excess_m2": 0.0,
+  "packed_road_and_macro_endpoint_heights": [
+    [
+      {
+        "xz": [
+          -85.0,
+          334.09869384765625
+        ],
+        "original_road_y": [],
+        "macro_y": [
+          0.20065659284591675,
+          0.20065660774707794
+        ],
+        "exact_common_y": []
+      },
+      {
+        "xz": [
+          -85.37861633300781,
+          331.49176025390625
+        ],
+        "original_road_y": [
+          0.19493871927261353
+        ],
+        "macro_y": [
+          0.19493870437145233
+        ],
+        "exact_common_y": []
+      },
+      {
+        "xz": [
+          -85.87236785888672,
+          331.5635986328125
+        ],
+        "original_road_y": [
+          0.19650804996490479
+        ],
+        "macro_y": [
+          0.19650799036026
+        ],
+        "exact_common_y": []
+      }
+    ],
+    [
+      {
+        "xz": [
+          -85.0,
+          331.4367980957031
+        ],
+        "original_road_y": [],
+        "macro_y": [
+          0.19373567402362823
+        ],
+        "exact_common_y": []
+      },
+      {
+        "xz": [
+          -84.9998779296875,
+          331.436767578125
+        ],
+        "original_road_y": [
+          0.1937353014945984
+        ],
+        "macro_y": [
+          0.193735271692276
+        ],
+        "exact_common_y": []
+      },
+      {
+        "xz": [
+          -85.37861633300781,
+          331.49176025390625
+        ],
+        "original_road_y": [
+          0.19493871927261353
+        ],
+        "macro_y": [
+          0.19493870437145233
+        ],
+        "exact_common_y": []
+      }
+    ]
+  ],
+  "scope": "offline road counterpart screen; not an installed or watertight road mesh"
+}

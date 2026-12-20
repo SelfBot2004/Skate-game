@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/road_batch_followup/BreakwaterRoadReserveCompanionQA.tscn" id="1"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/west_walk/w402_wide_closed_overlay.gd" id="2"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/west_walk/west_walk_holds.gd" id="3"]
+
+[node name="W402WideClosedQA" instance=ExtResource("1")]
+metadata/status = "EXPERIMENTAL_W402_WIDE_TERRAIN_REPLACEMENT_ALL_HOLDS_CLOSED"
+
+[node name="R74Terrain" parent="." index="4"]
+script = ExtResource("2")
+
+[node name="WestFootwayHolds" type="Node3D" parent="."]
+script = ExtResource("3")

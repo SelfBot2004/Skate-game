@@ -1,0 +1,17 @@
+{
+    "before_after_exact": 0,
+    "before_after_total": 36,
+    "collar_duplicate_hits": 0,
+    "exterior_missing": 0,
+    "max_collar_height_mm": 0.000178813934326172,
+    "max_exterior_height_mm": 0.000178813934326172,
+    "max_exterior_normal_delta": 5.96050995227415e-08,
+    "max_toe_seam_height_mm": 0.000238418579101562,
+    "parent_rebase_exact": 36,
+    "parent_rebase_max_normal_delta": 0.0,
+    "parent_rebase_max_y_mm": 0.0,
+    "parent_rebase_missing": 0,
+    "pass": false,
+    "supported_collar_faces": 72,
+    "supported_toe_seam_points": 30
+}
