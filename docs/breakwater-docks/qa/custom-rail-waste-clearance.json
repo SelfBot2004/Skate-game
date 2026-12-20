@@ -1,0 +1,55 @@
+{
+  "scope": "held_wst17_visual_only",
+  "count": 6,
+  "minimum_pair_gap_m": 0.2,
+  "placements": {
+    "PackagingCart": {
+      "nearest_protected": "W404",
+      "protected_gap_m": 4.545,
+      "clear_strip_gap_m": 0.595,
+      "held_y42_gap_m": 5.095,
+      "protected_w404_gap_m": 4.545,
+      "rl02_gap_m": 49.2653
+    },
+    "FilmCart": {
+      "nearest_protected": "L4-11",
+      "protected_gap_m": 4.0618,
+      "clear_strip_gap_m": 0.595,
+      "held_y42_gap_m": 5.095,
+      "protected_w404_gap_m": 4.545,
+      "rl02_gap_m": 51.7112
+    },
+    "ScrapCart": {
+      "nearest_protected": "L4-11",
+      "protected_gap_m": 2.0927,
+      "clear_strip_gap_m": 0.595,
+      "held_y42_gap_m": 5.095,
+      "protected_w404_gap_m": 4.545,
+      "rl02_gap_m": 54.1574
+    },
+    "WeatherScreenWest": {
+      "nearest_protected": "W404",
+      "protected_gap_m": 3.44,
+      "clear_strip_gap_m": 2.59,
+      "held_y42_gap_m": 7.09,
+      "protected_w404_gap_m": 3.44,
+      "rl02_gap_m": 48.9813
+    },
+    "WeatherScreenCentre": {
+      "nearest_protected": "W404",
+      "protected_gap_m": 3.44,
+      "clear_strip_gap_m": 2.59,
+      "held_y42_gap_m": 7.09,
+      "protected_w404_gap_m": 3.44,
+      "rl02_gap_m": 51.4194
+    },
+    "WeatherScreenEast": {
+      "nearest_protected": "W404",
+      "protected_gap_m": 3.44,
+      "clear_strip_gap_m": 1.125,
+      "held_y42_gap_m": 7.09,
+      "protected_w404_gap_m": 3.44,
+      "rl02_gap_m": 53.8587
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/w6_b14_pavement/W6B14PavementQA.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/w6_b14_frontage/B14Frontage.tscn" id="2"]
+
+[node name="B14FrontageQA" instance=ExtResource("1")]
+metadata/status = "QA_ONLY_B14_EAST_VERGE_WITH_PC49_HELD"
+
+[node name="B14Frontage" parent="." instance=ExtResource("2")]

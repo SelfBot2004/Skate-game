@@ -1,0 +1,185 @@
+[gd_scene load_steps=17 format=3]
+
+[sub_resource type="StandardMaterial3D" id="Tray"]
+albedo_color = Color(0.29, 0.34, 0.36, 1)
+roughness = 0.72
+metallic = 0.45
+
+[sub_resource type="StandardMaterial3D" id="Tin"]
+albedo_color = Color(0.63, 0.35, 0.12, 1)
+roughness = 0.57
+metallic = 0.24
+
+[sub_resource type="StandardMaterial3D" id="Rotor"]
+albedo_color = Color(0.3, 0.26, 0.16, 1)
+roughness = 0.59
+metallic = 0.46
+
+[sub_resource type="StandardMaterial3D" id="Seal"]
+albedo_color = Color(0.095, 0.105, 0.103, 1)
+roughness = 0.89
+metallic = 0.02
+
+[sub_resource type="BoxMesh" id="TrayBase"]
+material = SubResource("Tray")
+size = Vector3(0.46, 0.019, 0.31)
+
+[sub_resource type="BoxMesh" id="SideLip"]
+material = SubResource("Tray")
+size = Vector3(0.015, 0.03, 0.31)
+
+[sub_resource type="BoxMesh" id="EndLip"]
+material = SubResource("Tray")
+size = Vector3(0.43, 0.03, 0.015)
+
+[sub_resource type="BoxMesh" id="Vane"]
+material = SubResource("Rotor")
+size = Vector3(0.07, 0.018, 0.019)
+
+[sub_resource type="CylinderMesh" id="RotorPlate"]
+material = SubResource("Rotor")
+top_radius = 0.056
+bottom_radius = 0.056
+height = 0.019
+radial_segments = 12
+rings = 0
+
+[sub_resource type="CylinderMesh" id="RotorBoss"]
+material = SubResource("Rotor")
+top_radius = 0.02
+bottom_radius = 0.02
+height = 0.026
+radial_segments = 12
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Washer"]
+material = SubResource("Rotor")
+top_radius = 0.029
+bottom_radius = 0.029
+height = 0.009
+radial_segments = 12
+rings = 0
+
+[sub_resource type="CylinderMesh" id="TinBody"]
+material = SubResource("Tin")
+top_radius = 0.089
+bottom_radius = 0.089
+height = 0.082
+radial_segments = 12
+rings = 0
+
+[sub_resource type="CylinderMesh" id="TinBase"]
+material = SubResource("Tray")
+top_radius = 0.092
+bottom_radius = 0.092
+height = 0.011
+radial_segments = 12
+rings = 0
+
+[sub_resource type="CylinderMesh" id="TinLid"]
+material = SubResource("Tray")
+top_radius = 0.094
+bottom_radius = 0.094
+height = 0.012
+radial_segments = 12
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Gasket"]
+material = SubResource("Seal")
+top_radius = 0.036
+bottom_radius = 0.036
+height = 0.012
+radial_segments = 12
+rings = 0
+
+[sub_resource type="CylinderMesh" id="GreaseGrip"]
+material = SubResource("Tin")
+top_radius = 0.058
+bottom_radius = 0.058
+height = 0.008
+radial_segments = 12
+rings = 0
+
+[node name="QuayBenchServiceKits" type="Node3D"]
+metadata/host_id = "Y44"
+metadata/access_status = "VISUAL_ONLY_SEATED_ON_EXISTING_WORKBENCH"
+
+[node name="PumpServiceTray" type="Node3D" parent="."]
+position = Vector3(-459.98, 2.101, 255.76)
+metadata/support = "WorkbenchTop"
+
+[node name="TrayBase" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(0, 0.0095, 0)
+mesh = SubResource("TrayBase")
+
+[node name="LeftEdge" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(-0.2225, 0.034, 0)
+mesh = SubResource("SideLip")
+
+[node name="RightEdge" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(0.2225, 0.034, 0)
+mesh = SubResource("SideLip")
+
+[node name="FrontEdge" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(0, 0.034, -0.1475)
+mesh = SubResource("EndLip")
+
+[node name="BackEdge" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(0, 0.034, 0.1475)
+mesh = SubResource("EndLip")
+
+[node name="ImpellerHub" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(-0.08, 0.0285, -0.011)
+mesh = SubResource("RotorPlate")
+
+[node name="CentreBushing" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(-0.08, 0.052, -0.011)
+mesh = SubResource("RotorBoss")
+
+[node name="Vane01" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(-0.027, 0.047, -0.025)
+rotation_degrees = Vector3(0, 20, 0)
+mesh = SubResource("Vane")
+
+[node name="Vane02" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(-0.096, 0.047, -0.064)
+rotation_degrees = Vector3(0, 110, 0)
+mesh = SubResource("Vane")
+
+[node name="Vane03" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(-0.133, 0.047, 0.003)
+rotation_degrees = Vector3(0, 200, 0)
+mesh = SubResource("Vane")
+
+[node name="Vane04" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(-0.064, 0.047, 0.042)
+rotation_degrees = Vector3(0, 290, 0)
+mesh = SubResource("Vane")
+
+[node name="SeatWasher" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(0.105, 0.036, -0.052)
+mesh = SubResource("Washer")
+
+[node name="SpareSeal" type="MeshInstance3D" parent="PumpServiceTray"]
+position = Vector3(0.105, 0.025, -0.052)
+mesh = SubResource("Gasket")
+
+[node name="GreaseTin" type="Node3D" parent="."]
+position = Vector3(-461.17, 2.101, 255.76)
+metadata/support = "WorkbenchTop"
+
+[node name="RolledBottom" type="MeshInstance3D" parent="GreaseTin"]
+position = Vector3(0, 0.0055, 0)
+mesh = SubResource("TinBase")
+
+[node name="PaintedBody" type="MeshInstance3D" parent="GreaseTin"]
+position = Vector3(0, 0.052, 0)
+mesh = SubResource("TinBody")
+
+[node name="ScrewTop" type="MeshInstance3D" parent="GreaseTin"]
+position = Vector3(0, 0.099, 0)
+mesh = SubResource("TinLid")
+
+[node name="InsetGrip" type="MeshInstance3D" parent="GreaseTin"]
+position = Vector3(0, 0.109, 0)
+mesh = SubResource("GreaseGrip")

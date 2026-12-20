@@ -1,0 +1,108 @@
+{
+  "native": {
+    "caps": 80,
+    "checks": 2493,
+    "deck_kerb_rays": 1056,
+    "exact_kerb_side_hits": 16,
+    "failures": [],
+    "kerb_each_m": 0.16,
+    "max_floor_delta_mm": 0.021572723388652,
+    "maximum_grade_percent": 0.383792578718749,
+    "measured_worst_crossfall_percent": 1.2004506456983,
+    "models": [
+      {
+        "bounds": [
+          -142.205200195312,
+          239.208908081055,
+          -141.394805908203,
+          241.791091918945
+        ],
+        "centre_xz": [
+          -141.800003051758,
+          240.5
+        ],
+        "id": "B14ApproachSeat",
+        "mount_grade_mm": 7.8892707824707,
+        "type": "seat"
+      },
+      {
+        "bounds": [
+          -142.148162841797,
+          242.59114074707,
+          -141.451858520508,
+          243.392120361328
+        ],
+        "centre_xz": [
+          -141.800003051758,
+          243.0
+        ],
+        "id": "B14ApproachBin",
+        "mount_grade_mm": 4.2271614074707,
+        "type": "bin"
+      },
+      {
+        "bounds": [
+          -141.875,
+          245.0,
+          -141.725006103516,
+          246.0
+        ],
+        "centre_xz": [
+          -141.800003051758,
+          245.5
+        ],
+        "id": "B14InformationBoard",
+        "mount_grade_mm": 2.39992141723633,
+        "type": "notice"
+      }
+    ],
+    "preserved_exterior_macro_rays": 264,
+    "walk_m": 17.0225573182106,
+    "walk_width_m": 2.0
+  },
+  "screened_features": 829,
+  "model_to_model_clearance_m": 0.800049,
+  "layout": [
+    {
+      "id": "B14ApproachSeat",
+      "nearest_m": {
+        "W6B14NativePavement": 1.6348,
+        "W6-B14": 1.7948,
+        "T28-access": 3.418908,
+        "ENV-T28": 3.618908,
+        "T28-actual": 3.708908,
+        "PC49:1": 4.622587,
+        "N08NativeContinuousFormation": 4.4648,
+        "ACC-B14": 15.8692
+      },
+      "passes": true
+    },
+    {
+      "id": "B14ApproachBin",
+      "nearest_m": {
+        "W6B14NativePavement": 1.691837,
+        "W6-B14": 1.851837,
+        "N08NativeContinuousFormation": 4.521837,
+        "T28-access": 6.801141,
+        "ENV-T28": 7.001141,
+        "PC49:1": 7.681791,
+        "ACC-B14": 18.059575
+      },
+      "passes": true
+    },
+    {
+      "id": "B14InformationBoard",
+      "nearest_m": {
+        "W6B14NativePavement": 1.965,
+        "W6-B14": 2.125,
+        "N08NativeContinuousFormation": 4.795,
+        "Y04": 7.725006,
+        "L-N08-04": 7.929517,
+        "PC49:1": 10.023208,
+        "ACC-B14": 19.971719
+      },
+      "passes": true
+    }
+  ],
+  "passes": true
+}

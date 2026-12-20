@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/w6_b14_frontage/w6_b14_frontage.gd" id="1"]
+
+[node name="B14Frontage" type="Node3D"]
+script = ExtResource("1")

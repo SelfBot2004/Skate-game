@@ -1,0 +1,17 @@
+{
+  "host": "WST17",
+  "required_bounds": [-428, 80, -415, 86],
+  "kept_unoccupied": [[-428, 80, -415, 82.5], [-419.3, 82.5, -415, 86]],
+  "types": {
+    "sorting_cart": {"size_xyz": [1.46, 1.46, 1.11]},
+    "screen": {"size_xyz": [2.25, 1.81, 0.22]}
+  },
+  "placements": [
+    {"id": "PackagingCart", "type": "sorting_cart", "xz": [-426.4, 83.65], "trim": "a68645", "purpose": "Cardboard and packing"},
+    {"id": "FilmCart", "type": "sorting_cart", "xz": [-423.95, 83.65], "trim": "477f98", "purpose": "Wrap and strapping"},
+    {"id": "ScrapCart", "type": "sorting_cart", "xz": [-421.5, 83.65], "trim": "698061", "purpose": "Small metal offcuts"},
+    {"id": "WeatherScreenWest", "type": "screen", "xz": [-426.45, 85.2], "purpose": "Short south-side service screen"},
+    {"id": "WeatherScreenCentre", "type": "screen", "xz": [-424.0, 85.2], "purpose": "Short south-side service screen"},
+    {"id": "WeatherScreenEast", "type": "screen", "xz": [-421.55, 85.2], "purpose": "Short south-side service screen"}
+  ]
+}

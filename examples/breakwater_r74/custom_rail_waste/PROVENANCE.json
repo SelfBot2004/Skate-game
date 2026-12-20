@@ -1,0 +1,30 @@
+{
+  "title": "Breakwater rail service original waste props",
+  "author": "SkateLab project, original authored geometry",
+  "source_type": "first_party_repository_source",
+  "source_url": "https://github.com/SelfBot2004/Skate-game",
+  "source_path": "examples/breakwater_r74/custom_rail_waste/rail_waste_meshes.gd",
+  "source_sha256": "072dcd09939e287c1991280ac3ade8c3e8f7cddf9c5672c54f7b0d2c32b5259b",
+  "licence_status": "Project-authored original; no third-party inputs or separate licence claim.",
+  "assets": {
+    "sorting_cart": {
+      "dimensions_max_m": [
+        1.46,
+        1.46,
+        1.11
+      ],
+      "material_surfaces": 4
+    },
+    "screen": {
+      "dimensions_max_m": [
+        2.25,
+        1.81,
+        0.22
+      ],
+      "material_surfaces": 3
+    }
+  },
+  "lod": "Single batched game proxy; screen mesh shared between modules.",
+  "collision": "None: visual-only held staging.",
+  "provenance_note": "No external imagery, meshes, fonts, trademarks, dependencies, or resources."
+}

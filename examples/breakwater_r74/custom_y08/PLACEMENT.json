@@ -1,0 +1,190 @@
+{
+  "status": "QA_ONLY_CLOSED_Y08_SERVICE_STOCK_NO_TRAFFIC_APPROVAL",
+  "required_yards": {
+    "Y08": [
+      -181,
+      153,
+      -158,
+      164
+    ]
+  },
+  "kept_unoccupied": {
+    "Y08": [
+      [
+        -181,
+        153,
+        -158,
+        161.52
+      ],
+      [
+        -161.35,
+        161.12,
+        -159.05,
+        163.32
+      ],
+      [
+        -181,
+        163.76,
+        -158,
+        164
+      ],
+      [
+        -181,
+        153,
+        -180.74,
+        164
+      ],
+      [
+        -158.27,
+        153,
+        -158,
+        164
+      ]
+    ]
+  },
+  "types": {
+    "cart": {
+      "asset": "res://art/bd04/premade_shared/industrial-storage-cart-lod.glb",
+      "register": "Y08 calibration equipment transfer cart",
+      "size_xyz": [
+        1.59,
+        1.385,
+        1.09
+      ],
+      "origin_correction": [
+        0,
+        0,
+        0
+      ],
+      "stack_pitch": 0
+    },
+    "crate": {
+      "asset": "res://art/bd04/premade_shared/plastic-crate-01-lod.glb",
+      "register": "Y08 capped calibration equipment toted reserve",
+      "size_xyz": [
+        0.304,
+        0.267,
+        0.418
+      ],
+      "origin_correction": [
+        0,
+        0,
+        0
+      ],
+      "stack_pitch": 0.26417
+    },
+    "pallet": {
+      "asset": "res://art/bd04/freight/despatch/wooden-pallet.glb",
+      "register": "A150",
+      "size_xyz": [
+        1.21,
+        0.152,
+        0.81
+      ],
+      "origin_correction": [
+        0,
+        -0.0025,
+        0
+      ],
+      "stack_pitch": 0.15147
+    }
+  },
+  "placements": [
+    {
+      "id": "ParkedCalibrationCart",
+      "host": "Y08",
+      "type": "cart",
+      "xz": [
+        -177.6,
+        162.5
+      ],
+      "yaw_deg": 5,
+      "count": 1,
+      "purpose": "Parked cart for moving test weights for the isolated deck"
+    },
+    {
+      "id": "SealedReturnCrate",
+      "host": "Y08",
+      "type": "crate",
+      "xz": [
+        -175.9,
+        162.48
+      ],
+      "yaw_deg": -7,
+      "count": 2,
+      "purpose": "Nested sealed empty totes for weight certificates and supplies"
+    },
+    {
+      "id": "ServicePalletReserve",
+      "host": "Y08",
+      "type": "pallet",
+      "xz": [
+        -173.7,
+        162.46
+      ],
+      "yaw_deg": 4,
+      "count": 2,
+      "purpose": "Pallet pair reserved for future isolated equipment maintenance"
+    },
+    {
+      "id": "SpareInspectionTote",
+      "host": "Y08",
+      "type": "crate",
+      "xz": [
+        -172.15,
+        162.55
+      ],
+      "yaw_deg": 6,
+      "count": 1,
+      "purpose": "Spare sealed container for maintenance consumables"
+    },
+    {
+      "id": "EastTestPalletReserve",
+      "host": "Y08",
+      "type": "pallet",
+      "xz": [
+        -168.9,
+        162.52
+      ],
+      "yaw_deg": -7,
+      "count": 3,
+      "purpose": "Short spare pallet stock behind the south boundary"
+    },
+    {
+      "id": "EastReturnTotes",
+      "host": "Y08",
+      "type": "crate",
+      "xz": [
+        -167.15,
+        162.48
+      ],
+      "yaw_deg": 3,
+      "count": 2,
+      "purpose": "Raised and segregated inactive return crate stock"
+    },
+    {
+      "id": "LeadAndPlugTote",
+      "host": "Y08",
+      "type": "crate",
+      "xz": [
+        -165.45,
+        162.49
+      ],
+      "yaw_deg": -2,
+      "count": 1,
+      "purpose": "Capped cable and plug spares stored clear of the lighting enclosure"
+    },
+    {
+      "id": "CleanEquipmentTote",
+      "host": "Y08",
+      "type": "crate",
+      "xz": [
+        -163.25,
+        162.53
+      ],
+      "yaw_deg": 8,
+      "count": 1,
+      "purpose": "Empty cleaned equipment return tote at end of service strip"
+    }
+  ]
+}

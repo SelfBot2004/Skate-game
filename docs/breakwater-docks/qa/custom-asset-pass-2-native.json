@@ -1,0 +1,38 @@
+{
+  "fixed_fps": 60,
+  "godot": "4.8.stable.official.6b1d9928d",
+  "method": "Same fresh-mount gate, with a readiness pause after freezing baseline samples while the candidate scene was assembled.",
+  "result": {
+    "assertions": 13200,
+    "failure_count": 0,
+    "failures": [],
+    "lanes": {
+      "MoreFreight": {
+        "active_collision_shapes": 0,
+        "visible_mesh_instances": 13
+      },
+      "MoreQuay": {
+        "active_collision_shapes": 0,
+        "visible_mesh_instances": 17
+      },
+      "MoreRail": {
+        "active_collision_shapes": 0,
+        "visible_mesh_instances": 6
+      },
+      "MoreUtilities": {
+        "active_collision_shapes": 0,
+        "visible_mesh_instances": 22
+      },
+      "MoreWorkshop": {
+        "active_collision_shapes": 0,
+        "visible_mesh_instances": 11
+      }
+    },
+    "max_floor_drift_mm": 0.0,
+    "new_collision_shapes": 0,
+    "reserved_access_probe_columns": 747,
+    "retained_collision_shapes": 916,
+    "road_probe_columns": 11525
+  },
+  "source_baseline": "f4fe4d33fa9d61bee97b0897c84e471de8ac3003"
+}

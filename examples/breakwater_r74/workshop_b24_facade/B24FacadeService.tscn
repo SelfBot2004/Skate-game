@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/workshop_b24_facade/b24_facade_service.gd" id="1"]
+
+[node name="B24FacadeService" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "CLOSED_QA_VISUAL_SERVICE_EQUIPMENT_ONLY"

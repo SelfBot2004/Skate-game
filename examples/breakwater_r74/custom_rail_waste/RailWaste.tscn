@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/breakwater_r74/custom_rail_waste/rail_waste.gd" id="1"]
+
+[node name="CustomRailWaste" type="Node3D"]
+script = ExtResource("1")
+metadata/status = "HELD_WST17_VISUAL_ONLY_NO_COLLECTION_ACCESS_OR_HGV_APPROVAL"

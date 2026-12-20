@@ -175,6 +175,11 @@ adds freight and rail stock, quay utility details, B27 plant stock, and
 separate locked workshop and campus previews. It changes neither the road
 and barrier geometry nor the game's default scene.
 
+The [second custom pass](docs/breakwater-docks/qa/CUSTOM_ASSET_PASS_2.md)
+extends the preview with five more district dressing mounts and a separately
+held B14 welfare frontage. Existing roads, barriers and the default game
+scene stay unchanged.
+
 ## Heavy surveyed road batch
 
 The [heavy road preview](docs/breakwater-docks/qa/HEAVY_ROAD_BATCH.md)
