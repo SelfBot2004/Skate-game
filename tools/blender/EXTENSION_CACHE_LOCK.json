@@ -508,5 +508,189 @@
       "status": "cached_source_not_installed",
       "note": "Godot 4 runtime transform gizmo candidate; upstream labels asset preview unstable. Test GDScript variant in isolation before integration."
     }
+  ],
+  "export_uv_qa_batch": [
+    {
+      "tool": "uvo_overlays",
+      "version": "1.3.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:13410a055bd21eadefa88037242018553798810393a37ced3176819e29aa6c3e/add-on-uvo-overlays-v1.3.0.zip",
+      "sha256": "13410a055bd21eadefa88037242018553798810393a37ced3176819e29aa6c3e",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 83472,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "propgon_uv_trim",
+      "version": "2.1.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:3b413ab655498a4615f2dc8c9651f2514d67bbe072f7d4c8ae24f32bdc7ec3f1/add-on-propgon-uv-trim-v2.1.3.zip",
+      "sha256": "3b413ab655498a4615f2dc8c9651f2514d67bbe072f7d4c8ae24f32bdc7ec3f1",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 43502,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "batch_texture_converter",
+      "version": "1.0.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:cd9141d280c2ef2c36016aa029264c1d7bad97589dd6bd2e2f1b097bce1c3fae/add-on-batch-texture-converter-v1.0.3.zip",
+      "sha256": "cd9141d280c2ef2c36016aa029264c1d7bad97589dd6bd2e2f1b097bce1c3fae",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 3599,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "ns_toolkit_mesh_cleanup_pro",
+      "version": "1.0.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:0d7fa13aae7b308929ffd16d4bfc84a9a8dce03fecfd7df152f4ee434646792e/add-on-ns-toolkit-mesh-cleanup-pro-v1.0.1.zip",
+      "sha256": "0d7fa13aae7b308929ffd16d4bfc84a9a8dce03fecfd7df152f4ee434646792e",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 9410,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "uv_maps_plus",
+      "version": "2026.1.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:a85d5e6b619544489c39c0b6208a5012907877f0a8c71931d5f9bae813e0e318/add-on-uv-maps-plus-v2026.1.2.zip",
+      "sha256": "a85d5e6b619544489c39c0b6208a5012907877f0a8c71931d5f9bae813e0e318",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 18036,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "format_rename",
+      "version": "0.0.6",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:389000c6503f93d27a2506860690573d1155ada0571d834420da1b1bd11ba5ee/add-on-format-rename-v0.0.6.zip",
+      "sha256": "389000c6503f93d27a2506860690573d1155ada0571d834420da1b1bd11ba5ee",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 19668,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "easymesh_batch_exporter",
+      "version": "1.6.2",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:874bb4a47f6664fd1a77a3ea9fc887d3907d7a662cc85342a299e0fbad4cf9b2/add-on-easymesh-batch-exporter-v1.6.2.zip",
+      "sha256": "874bb4a47f6664fd1a77a3ea9fc887d3907d7a662cc85342a299e0fbad4cf9b2",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 80528,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "UV_Snapper",
+      "version": "1.1.1",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:e8b8a90172e88ed991b7c3dfae419b660a9209caf9a1de97ab68b2ecd4d744eb/add-on-uv-snapper-v1.1.1.zip",
+      "sha256": "e8b8a90172e88ed991b7c3dfae419b660a9209caf9a1de97ab68b2ecd4d744eb",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 236058,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "sourceenginecollisiontools",
+      "version": "3.3.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:7e4718cc4c7a8fee0d2359cc3bac9b3e5fa270bb6e1c89906a30bc35a7283888/add-on-sourceenginecollisiontools-v3.3.0.zip",
+      "sha256": "7e4718cc4c7a8fee0d2359cc3bac9b3e5fa270bb6e1c89906a30bc35a7283888",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 93350,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "universal_multi_importer",
+      "version": "2.4.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:1807a892f29acd9eb79ccce07841e42536dbe6fc9bd5b81c277b0093e3b34560/add-on-universal-multi-importer-v2.4.3.zip",
+      "sha256": "1807a892f29acd9eb79ccce07841e42536dbe6fc9bd5b81c277b0093e3b34560",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 89253,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "uv_islands_edge",
+      "version": "1.4.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:ebe0902afc8efe03abf77aa387718ebe2e6b2e0ff7393dba8c460d8a38522062/add-on-uv-islands-edge-v1.4.0.zip",
+      "sha256": "ebe0902afc8efe03abf77aa387718ebe2e6b2e0ff7393dba8c460d8a38522062",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 97419,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "uv_stuff",
+      "version": "1.0.3",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:997d91ac6840ba8d87f2779eafe47b7b072446e7e2b7bae8d38101547c6cd979/add-on-uv-stuff-v1.0.3.zip",
+      "sha256": "997d91ac6840ba8d87f2779eafe47b7b072446e7e2b7bae8d38101547c6cd979",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 2210,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "batch_exporter",
+      "version": "1.0.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:5260d4eb47b59d16ce96e69865e79c701a64226fff8b27d699876a2083a47823/add-on-batch-exporter-v1.0.0.zip",
+      "sha256": "5260d4eb47b59d16ce96e69865e79c701a64226fff8b27d699876a2083a47823",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 20852,
+      "status": "cached_package_not_installed"
+    },
+    {
+      "tool": "nla_batch_editor",
+      "version": "1.1.0",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "min_blender": "4.2.0",
+      "source": "https://extensions.blender.org/download/sha256:ab1e67b8b7f624dde678548ea94bf0378a597deccecd8745a14e130cd79770cd/add-on-nla-batch-editor-v1.1.0.zip",
+      "sha256": "ab1e67b8b7f624dde678548ea94bf0378a597deccecd8745a14e130cd79770cd",
+      "checksum_basis": "official_blender_registry",
+      "size_bytes": 20602,
+      "status": "cached_package_not_installed"
+    }
   ]
 }
