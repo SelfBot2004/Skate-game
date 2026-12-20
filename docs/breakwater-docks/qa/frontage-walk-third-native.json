@@ -1,0 +1,78 @@
+{
+    "checks": 1932,
+    "clear_width_m": 2.0,
+    "errors": [],
+    "failure_count": 0,
+    "retained_approach_and_side_rays": 612,
+    "retained_native_roadway_rays": 120,
+    "retained_road_caps": 80,
+    "spans": [
+        {
+            "deck_kerb_rays": 256,
+            "end_points_xz": [
+                [
+                    -282.762573242188,
+                    2.76256322860718
+                ],
+                [
+                    -279.934143066406,
+                    -0.0658638477325439
+                ]
+            ],
+            "id": "ACC-B13",
+            "max_longitudinal_grade_percent": 0.0142105180961768,
+            "max_profile_error_mm": 0.000414657592928691,
+            "physical_cap_hits": 56,
+            "plan_chainage_m": [
+                1.75,
+                5.75
+            ],
+            "walk_m": 4.00000212341547
+        },
+        {
+            "deck_kerb_rays": 256,
+            "end_points_xz": [
+                [
+                    -174.5,
+                    18.75
+                ],
+                [
+                    -174.5,
+                    22.75
+                ]
+            ],
+            "id": "ACC-B15",
+            "max_longitudinal_grade_percent": 0.0600337982177734,
+            "max_profile_error_mm": 0.00014190673836012,
+            "physical_cap_hits": 56,
+            "plan_chainage_m": [
+                11.75,
+                15.75
+            ],
+            "walk_m": 4.0
+        },
+        {
+            "deck_kerb_rays": 304,
+            "end_points_xz": [
+                [
+                    -212.25,
+                    -40.0
+                ],
+                [
+                    -217.0,
+                    -40.0
+                ]
+            ],
+            "id": "W6-P04",
+            "max_longitudinal_grade_percent": 0.0800132751464844,
+            "max_profile_error_mm": 0.000161743163973327,
+            "physical_cap_hits": 56,
+            "plan_chainage_m": [
+                2.25,
+                7.0
+            ],
+            "walk_m": 4.75
+        }
+    ],
+    "walk_m": 12.7500021234155
+}

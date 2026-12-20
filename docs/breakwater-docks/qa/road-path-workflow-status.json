@@ -516,7 +516,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 932.272557,
+    "verified_new_standalone_m": 945.022557,
     "station_scope": "Only exact same-alignment plan chainage is complemented. Gaps are unverified stations, not certified unbuilt; null means no safe station inference. Fixture lengths are retained as published, including world-axis evidence.",
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
@@ -1078,16 +1078,40 @@
         "label": "Retired transit annex entrance corridor",
         "aligned_m": 7.425,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "buildings",
           "paths"
         ],
-        "verified_closed_preview_m": 0.0,
-        "station_basis": "no_native_evidence",
-        "verified_station_intervals_m": null,
-        "unverified_station_intervals_m": null,
-        "native_fixture_evidence": [],
+        "verified_closed_preview_m": 4.0,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            1.75,
+            5.75
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            1.75
+          ],
+          [
+            5.75,
+            7.424621
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "frontage-walk-third-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              1.75,
+              5.75
+            ],
+            "credited_m": 4.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1137,17 +1161,41 @@
         "label": "Staff training annex entrance corridor",
         "aligned_m": 18.0,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "buildings",
           "paths",
           "skate_routes"
         ],
-        "verified_closed_preview_m": 0.0,
-        "station_basis": "no_native_evidence",
-        "verified_station_intervals_m": null,
-        "unverified_station_intervals_m": null,
-        "native_fixture_evidence": [],
+        "verified_closed_preview_m": 4.0,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            11.75,
+            15.75
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            11.75
+          ],
+          [
+            15.75,
+            18.0
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "frontage-walk-third-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              11.75,
+              15.75
+            ],
+            "credited_m": 4.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -2720,9 +2768,13 @@
           "paths",
           "roads"
         ],
-        "verified_closed_preview_m": 8.5,
+        "verified_closed_preview_m": 13.25,
         "station_basis": "plan_chainage",
         "verified_station_intervals_m": [
+          [
+            2.25,
+            7.0
+          ],
           [
             25.0,
             33.5
@@ -2731,6 +2783,10 @@
         "unverified_station_intervals_m": [
           [
             0.0,
+            2.25
+          ],
+          [
+            7.0,
             25.0
           ],
           [
@@ -2747,6 +2803,15 @@
               33.5
             ],
             "credited_m": 8.5
+          },
+          {
+            "native_report": "frontage-walk-third-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              2.25,
+              7.0
+            ],
+            "credited_m": 4.75
           }
         ],
         "note": "Partial evidence only; do not extrapolate to full route."

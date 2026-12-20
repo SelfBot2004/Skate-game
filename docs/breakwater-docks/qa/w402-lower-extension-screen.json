@@ -1,0 +1,57 @@
+{
+  "scope": "PLAN_ONLY_NO_ROUTE_OR_METRES",
+  "minimum_clearance_m": 0.4,
+  "guards": 1129,
+  "requested": {
+    "hard_m": [
+      1.75,
+      9.5
+    ],
+    "formation_m": [
+      0.75,
+      10.5
+    ],
+    "footprint_m2": 29.25,
+    "overlap_prior_lower_m2": 4.49999011,
+    "overlap_j23_hold_m2": 0.15007989,
+    "exact_j23_formation_m": 2.46227745,
+    "nearest_j23_panel_reserve_m": 2.62227745,
+    "closest_m": {
+      "J23": 0.0,
+      "W402LowerFootway": 0.0,
+      "exact_prior_road_cuts": 0.21372083,
+      "BatchFormation:R401J23North": 0.2137258,
+      "exact_prior_road_caps": 0.31379752,
+      "R401": 0.45633351,
+      "BatchFormation:R403IndustryMiddle": 1.58966921,
+      "R403": 2.41405001
+    },
+    "passed": false
+  },
+  "best_alternative": {
+    "hard_m": [
+      2.75,
+      4.5
+    ],
+    "formation_m": [
+      1.75,
+      5.5
+    ],
+    "footprint_m2": 11.25,
+    "overlap_prior_lower_m2": 0.0,
+    "overlap_j23_hold_m2": 0.0,
+    "exact_j23_formation_m": 3.46196509,
+    "nearest_j23_panel_reserve_m": 3.62196509,
+    "closest_m": {
+      "BatchFormation:R401J23North": 0.46844541,
+      "exact_prior_road_cuts": 0.46854741,
+      "J23": 0.55984504,
+      "R401": 0.56973968,
+      "BatchFormation:R403IndustryMiddle": 1.7030876,
+      "exact_prior_road_caps": 1.7618173,
+      "R403": 3.40686505,
+      "J23ExactFormation": 3.46196509
+    },
+    "passed": true
+  }
+}

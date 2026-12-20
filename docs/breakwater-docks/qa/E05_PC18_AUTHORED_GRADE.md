@@ -1,5 +1,9 @@
 # E05 PC18 authored grade constraint
 
+**Update:** The old kerb scan clipped both openings. Use the
+[corrected native grade kernel](E05_PC18_GRADE_KERNEL.md) for the
+full kerb aperture and its shorter recovery; the wider trial was rejected.
+
 This is a grade screen for a future single-owner crossing, not a new path or
 native collision proof. Match the existing E05 generator at s31: crown
 0.5488 m, asphalt edges 0.4812 m and full kerb 0.6012 m. Keep the current

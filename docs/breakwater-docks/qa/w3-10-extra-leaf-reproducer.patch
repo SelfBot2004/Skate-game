@@ -1,0 +1,33 @@
+diff --git a/examples/breakwater_r74/w3_10_quay_next/W310QuayNextQA.tscn b/examples/breakwater_r74/w3_10_quay_next/W310QuayNextQA.tscn
+new file mode 100644
+index 0000000..d36deec
+--- /dev/null
++++ b/examples/breakwater_r74/w3_10_quay_next/W310QuayNextQA.tscn
+@@ -0,0 +1,14 @@
++[gd_scene load_steps=4 format=3]
++
++[ext_resource type="PackedScene" path="res://examples/breakwater_r74/east_grade_trial/ClosedE01FlushTrialQA.tscn" id="1"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/w3_10_quay_next/w3_10_next_terrain.gd" id="2"]
++[ext_resource type="Script" path="res://examples/breakwater_r74/east_walk/east_walk_holds.gd" id="3"]
++
++[node name="W310QuayNextQA" instance=ExtResource("1")]
++metadata/status = "CAPPED_W3_10_QUAY_APPROACH_NO_CROSSINGS_OPEN"
++
++[node name="R74Terrain" parent="." index="4"]
++script = ExtResource("2")
++
++[node name="EastFootwayHolds" type="Node3D" parent="."]
++script = ExtResource("3")
+diff --git a/examples/breakwater_r74/w3_10_quay_next/w3_10_next_terrain.gd b/examples/breakwater_r74/w3_10_quay_next/w3_10_next_terrain.gd
+new file mode 100644
+index 0000000..25830ac
+--- /dev/null
++++ b/examples/breakwater_r74/w3_10_quay_next/w3_10_next_terrain.gd
+@@ -0,0 +1,7 @@
++extends "res://examples/breakwater_r74/w3_10_quay/w3_10_terrain.gd"
++
++func _walk_specs() -> Dictionary:
++	var specs := super._walk_specs()
++	specs["W310WestApproach"] = ["W3-10",49.10660171779821,60.60660171779821,2.5]
++	specs["W310EasternApproach"] = ["W3-10",139.45700534026733,146.45700534026733,2.5]
++	return specs

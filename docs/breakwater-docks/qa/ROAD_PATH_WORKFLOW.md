@@ -13,6 +13,36 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Tool-assisted construction on the remaining gaps
 
+The [next frontage footway batch](FRONTAGE_WALK_THIRD_NATIVE.md) adds
+**12.75 m of closed footway**: ACC-B13 (4 m), ACC-B15 (4 m) and a
+separate W6-P04 west leaf (4.75 m). All three retain 2 m clear width and
+physical stops at both ends. All 1,932 mounted checks passed,
+and GDAL screened 2,320 protected features per leaf. No route opened.
+
+The [W3-10 follow-up](W3_10_EXTRA_LEAF_REJECTION.md) did not install
+either proposed leaf after the Godot terrain constructor rejected both.
+The previous W3-10 hard sectors remain credited unchanged.
+
+[E05 / PC18 complete kerb grade](E05_PC18_GRADE_KERNEL.md): the wider
+crossing openings and shorter recovery fit the screened road footprint.
+All 34,283 isolated checks passed with one owner. A full dockyard
+test still needs the actual s31 cap, terminal fade and both path joins.
+
+[J08 separate shape kernel](J08_SPLIT_BVH_KERNEL.md): the old captured
+triangles retain all three native ray results after a disjoint shape is
+added under the same body. Full-host support and the macro cut remain
+unverified; no new asphalt credit.
+
+[N04 nonuniform rim](N04_VA_Y04_S81_HARD_RIM.md): the revised outlines
+preserve the existing hard footway, but all three still fail the 5.3%
+limit on adjacent feather. The report marks the northern face to regrade
+and where the southern native source export must extend.
+
+[W402 first-leg screen](W402_LOWER_EXTENSION_SCREEN.md): the proposed
+7.75 m leaf overlaps 4.50 m² of existing footway formation and the J23
+hold. The 1.75 m alternative is too short to stage. A useful connection
+requires a single shared approach that preserves the old hard path.
+
 The [frontage footway follow-up](FRONTAGE_WALK_NEXT_NATIVE.md)
 adds **14.75 m of closed footway**: ACC-B25 (7.5 m)
 and ACC-B07 (7.25 m). Each has 2 m clear width and two physical end stops.

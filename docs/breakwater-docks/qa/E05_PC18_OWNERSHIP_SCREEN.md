@@ -1,5 +1,9 @@
 # E05/PC18 outer feather and crossing owner screen
 
+**Update:** The old kerb scan clipped both openings. Use the
+[corrected native grade kernel](E05_PC18_GRADE_KERNEL.md) for the
+full kerb aperture and its shorter recovery; the wider trial was rejected.
+
 The prior full-width proposal reached the K3-07 hold. A smooth, one-sided
 cubic taper on the negative authored offset from s44.233 to s48.505,
 with 0.39 m maximum reduction, gives 0.100570 m plan clearance and zero

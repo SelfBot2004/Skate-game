@@ -1,0 +1,83 @@
+--- a/examples/breakwater_r74/j08_one_owner/mounted.gd
++++ b/examples/breakwater_r74/j08_one_owner/mounted.gd
+@@ -16,6 +16,7 @@
+ 	return out
+ 
+ var splice_parts:Dictionary={}
++var original_collision_parts:Dictionary={}
+ var j08_cuts: Array[Dictionary] = []
+ func _batch_sources()->PackedStringArray:
+ 	var out:=super._batch_sources()
+@@ -38,6 +39,10 @@
+ 		for name:String in live.parts:
+ 			var before:Dictionary=live.parts[name]
+ 			var after:Dictionary=out.parts[name]
++			for i in range(0,after.coords.size(),3):
++				var low:=minf(after.coords[i].x,minf(after.coords[i+1].x,after.coords[i+2].x))
++				var high:=maxf(after.coords[i].x,maxf(after.coords[i+1].x,after.coords[i+2].x))
++				if low<SPLICE and high>SPLICE: return {}
+ 			var old_faces:=PackedVector3Array()
+ 			var old_coords:=PackedVector2Array()
+ 			var new_faces:=PackedVector3Array()
+@@ -51,6 +56,10 @@
+ 						else:
+ 							new_faces.append(part.faces[i+j]); new_coords.append(part.coords[i+j])
+ 			if old_faces!=new_faces or old_coords!=new_coords:return {}
++			# The original BVH must see the entire prior array, in original order.
++			if old_faces != before.faces or old_coords != before.coords:
++				return {}
++			original_collision_parts[LIVE_ID+name]=old_faces
+ 			n+=old_faces.size()/3
+ 		var old_breaks:=super._batch_stations(row,Vector2(span.x,SPLICE))
+ 		var cut_n:=old_breaks.find(SPLICE)
+@@ -60,3 +69,29 @@
+ 		splice_parts={"retained_triangles":n,"retained_cut_quads":cut_n}
+ 		j08_cuts.assign(out.cuts)
+ 	return out
++
++func _emit_n02_part(name:String,part:Dictionary)->void:
++	super._emit_n02_part(name,part)
++	if not original_collision_parts.has(name):
++		return
++	var body := get_node(name+"/Collision") as StaticBody3D
++	var original := body.get_child(0) as CollisionShape3D
++	var old := ConcavePolygonShape3D.new()
++	old.set_faces(original_collision_parts[name])
++	original.shape=old
++	var tail:=PackedVector3Array()
++	for i in range(0,part.coords.size(),3):
++		if minf(part.coords[i].x,minf(part.coords[i+1].x,part.coords[i+2].x))<SPLICE:
++			continue
++		if maxf(part.coords[i].x,maxf(part.coords[i+1].x,part.coords[i+2].x))<=SPLICE:
++			continue
++		for j in 3:
++			tail.append(part.faces[i+j])
++	if tail.is_empty():
++		return
++	var added:=CollisionShape3D.new()
++	added.name="J08DownstreamOnly"
++	var shape:=ConcavePolygonShape3D.new()
++	shape.set_faces(tail)
++	added.shape=shape
++	body.add_child(added)
+--- a/tests/j08_one_owner_mounted.gd
++++ b/tests/j08_one_owner_mounted.gd
+@@ -101,6 +101,9 @@
+ 	var omit:=omit_caps(holds)
+ 	var side_after:=exterior(t,omit)
+ 	proof["candidate_witness"]=witness(t,omit)
++	for entry:Variant in proof["candidate_witness"]:
++		if entry is Dictionary and entry.station==393.:
++			check(entry.shape==0,"exact old s393 ray uses original shape slot")
+ 	var max_error:=0.
+ 	for j in range(16):
+ 		var s:=394.25+.125+j*.25
+@@ -109,7 +112,7 @@
+ 			var p:=point(t,s,u)
+ 			var hit:=ray(p+Vector3.UP,p-Vector3.UP,omit)
+ 			var e:=INF if hit.is_empty() else absf(hit.position.y-p.y)
+-			check(not hit.is_empty() and str(hit.collider.get_path()).contains("/"+ROAD+"Carriageway/") and e<.006,"native floor "+str([s,u,hit.get("collider"),e]))
++			check(not hit.is_empty() and str(hit.collider.get_path()).contains("/"+ROAD+"Carriageway/") and hit.shape==1 and e<.006,"native floor "+str([s,u,hit.get("collider"),e]))
+ 			if is_finite(e): max_error=maxf(max_error,e)
+ 	proof["max_error_mm"]=max_error*1000.
+ 	proof["station_travel_m"]=[394.25,398.25]
