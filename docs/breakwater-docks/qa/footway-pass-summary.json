@@ -972,9 +972,33 @@
           "credited_m": 4.75
         }
       ]
+    },
+    {
+      "path_ids": [
+        "W6-GATE"
+      ],
+      "native_report": "frontage-gate-walk-native.json",
+      "added_footway_m": 5.5,
+      "clear_width_m": [
+        2.0
+      ],
+      "metres_field": "walk_m",
+      "check_field": "checks",
+      "error_field": "errors",
+      "coverage_intervals": [
+        {
+          "path": "W6-GATE",
+          "axis": "plan_chainage",
+          "limits_m": [
+            3.25,
+            8.75
+          ],
+          "credited_m": 5.5
+        }
+      ]
     }
   ],
-  "total_new_footway_m": 945.022557,
+  "total_new_footway_m": 950.522557,
   "added_road_centreline_m": 0,
   "new_crossing_releases": 0
 }

@@ -1,0 +1,40 @@
+{
+  "scope": "PLAN_SCREEN_ONLY_NO_ROUTE_OPENING",
+  "cap_size_m": [
+    0.12,
+    1.14,
+    2.32
+  ],
+  "spans": [
+    {
+      "id": "W6-GATE",
+      "plan_chainage_m": [
+        3.25,
+        8.75
+      ],
+      "length_m": 5.5,
+      "clear_width_m": 2.0,
+      "end_points_xz": [
+        [
+          -327.0,
+          -96.75
+        ],
+        [
+          -327.0,
+          -91.25
+        ]
+      ],
+      "footprint_m2": 12.76,
+      "guard_count": 2320,
+      "nearest_keepouts_m": {
+        "R74-link:FT01": 0.414,
+        "ACC-B01": 2.673583,
+        "B01": 2.84,
+        "W6-B01": 3.5854028,
+        "N01": 3.63123115,
+        "J01": 7.41661353,
+        "ENV-FT01": 8.91436901
+      }
+    }
+  ]
+}

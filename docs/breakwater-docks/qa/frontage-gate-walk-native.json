@@ -1,0 +1,35 @@
+{
+    "checks": 1814,
+    "clear_width_m": 2.0,
+    "errors": [],
+    "failure_count": 0,
+    "retained_approach_and_side_rays": 982,
+    "retained_gatehouse_contact_rays": 41,
+    "retained_native_roadway_rays": 120,
+    "retained_road_caps": 80,
+    "spans": [
+        {
+            "deck_kerb_rays": 352,
+            "end_points_xz": [
+                [
+                    -327.0,
+                    -96.75
+                ],
+                [
+                    -327.0,
+                    -91.25
+                ]
+            ],
+            "id": "W6-GATE",
+            "max_longitudinal_grade_percent": 0.100040435791016,
+            "max_profile_error_mm": 0.000235891342237338,
+            "physical_cap_hits": 56,
+            "plan_chainage_m": [
+                3.25,
+                8.75
+            ],
+            "walk_m": 5.5
+        }
+    ],
+    "walk_m": 5.5
+}

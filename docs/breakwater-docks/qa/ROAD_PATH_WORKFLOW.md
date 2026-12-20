@@ -13,6 +13,36 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Tool-assisted construction on the remaining gaps
 
+[J08 two-host checkpoint](J08_TWO_HOST_CHECKPOINT.md): the candidate
+mounted and completed its probe phase, but the original baseline timed
+out before exact comparison. The next replay saves each host separately.
+No result on the centre ray and no road credit.
+
+[W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
+2 m clear capped pavement. All 1,814 Godot checks passed,
+including 41 exact gatehouse or inherited end-panel contacts and
+unchanged original road support. No gate or route opened.
+
+[E05 mounted s31 trial](E05_PC18_MOUNTED_TERMINAL.md): the original
+2,128 upstream floor probes and all 20 cap rays stayed exact. The
+candidate remains rejected: one original capsule sweep changed, and
+the forward edge still has a 97.22 mm step into the old formation.
+
+[B03 compact native source seam](N05_B03_NATIVE_EDGE_KERNEL.md):
+12 actual source faces reproduce all 22 full-host ray signatures. Three
+simple face-order alternatives failed; this small kernel can now test
+other cuts before spending time on a full mount.
+
+[N04 north-pocket screen](N04_VA_Y04_S81_NORTH_POCKET.md): all eight
+outlines keep the original hard footway but push excessive grade onto
+adjacent feather. The wider read-only source exporter is ready; the
+expanded native capture has not yet run.
+
+[W402 coordinated extension](W402_COORDINATED_JOIN_SCREEN.md): a 2.25 m
+shared-owner proposal fits with one asymmetric side tie and preserves
+the previous hard path in plan. The old blend and stop cannot be
+replaced until native seam and closure tests pass; no metre credit.
+
 [E05 s31 terminal source](E05_PC18_TERMINAL_SOURCE.md): the old 1.25 m
 fade overlaps the new hard ribbon by 13.62 m². It has 308 separable
 triangles and 15 original seam pins. The next mounted trial must replace

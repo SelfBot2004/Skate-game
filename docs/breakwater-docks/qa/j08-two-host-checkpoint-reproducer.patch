@@ -1,0 +1,45 @@
+--- a/tests/j08_one_owner_mounted.gd
++++ b/tests/j08_one_owner_mounted.gd
+@@ -84,9 +84,12 @@
+ 	quit(int(not errors.is_empty()))
+ 
+ func run()->void:
++	print("J08_PHASE candidate_load ",Time.get_ticks_msec())
+ 	var candidate:Node3D=load(TRIAL).instantiate()
++	print("J08_PHASE candidate_mount ",Time.get_ticks_msec())
+ 	root.add_child(candidate)
+ 	for i in 12: await physics_frame
++	print("J08_PHASE candidate_ready ",Time.get_ticks_msec())
+ 	var t:=candidate.get_node("R74Terrain")
+ 	var holds:=candidate.get_node("RoadBatchHolds")
+ 	proof["splice"]=t.splice_parts
+@@ -133,11 +136,20 @@
+ 				var ok:bool=not hit.is_empty() and hit.collider==guard.body
+ 				check(ok,"physical barrier "+name)
+ 				proof.cap_hits+=int(ok)
++	print("J08_PHASE candidate_complete ",Time.get_ticks_msec())
++	print("J08_CANDIDATE ",JSON.stringify({"checks":checks,"errors":errors,
++		"cap_hits":proof["cap_hits"],"witness":proof["candidate_witness"],
++		"new_max_error_mm":proof["max_error_mm"],"cap_state":same_caps,
++		"floor_state":side_after,"splice":proof["splice"],
++		"native_cut_vertices_xz":proof["native_cut_vertices_xz"]}))
+ 	candidate.free()
+ 	for i in 4: await physics_frame
++	print("J08_PHASE baseline_load ",Time.get_ticks_msec())
+ 	var old:Node3D=load(BASE).instantiate()
++	print("J08_PHASE baseline_mount ",Time.get_ticks_msec())
+ 	root.add_child(old)
+ 	for i in 12: await physics_frame
++	print("J08_PHASE baseline_ready ",Time.get_ticks_msec())
+ 	var original_holds:=old.get_node("RoadBatchHolds")
+ 	var old_caps := cap_state(original_holds)
+ 	proof["retained_cap_count"]=old_caps.size()
+@@ -147,6 +159,8 @@
+ 	var before:=exterior(old.get_node("R74Terrain"),omit_caps(original_holds))
+ 	proof["protected_floor_samples"]=before.size()
+ 	proof["original_witness"]=witness(old.get_node("R74Terrain"),omit_caps(original_holds))
++	print("J08_BASELINE ",JSON.stringify({"cap_state":old_caps,"floor_state":before,
++		"witness":proof["original_witness"]}))
+ 	for i in before.size():
+ 		check(before[i]==side_after[i],"retained outside or upstream floor "+str([before[i],side_after[i]]))
+ 	finish()

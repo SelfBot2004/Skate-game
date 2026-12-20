@@ -516,7 +516,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 945.022557,
+    "verified_new_standalone_m": 950.522557,
     "station_scope": "Only exact same-alignment plan chainage is complemented. Gaps are unverified stations, not certified unbuilt; null means no safe station inference. Fixture lengths are retained as published, including world-axis evidence.",
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
@@ -2712,16 +2712,40 @@
         "label": "Public gate footway",
         "aligned_m": 16.28,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths"
         ],
-        "verified_closed_preview_m": 0.0,
-        "station_basis": "no_native_evidence",
-        "verified_station_intervals_m": null,
-        "unverified_station_intervals_m": null,
-        "native_fixture_evidence": [],
+        "verified_closed_preview_m": 5.5,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            3.25,
+            8.75
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            3.25
+          ],
+          [
+            8.75,
+            16.28011
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "frontage-gate-walk-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              3.25,
+              8.75
+            ],
+            "credited_m": 5.5
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {

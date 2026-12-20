@@ -8,7 +8,7 @@ from next_road_spans import CLEAR, footprint_checks, get, polygon, rect
 from west_footway_footprints import reserves
 from e03_west_footprint import union
 
-def screen():
+def context():
     plan = get("Breakwater_Docks_Masterplan_R7_1.json")
     road = next(x for x in plan["items"] if x["id"] == "W402")
     a, b = road["points"][:2]
@@ -37,6 +37,10 @@ def screen():
         # Conservative 180 mm either side, includes actual 180 mm panel.
         bounds = (lo,c-.18,hi,c+.18) if row["axis"] == "x" else (c-.18,lo,c+.18,hi)
         held["J23ExactTerminal:"+row["id"]] = rect(bounds)
+    return a, v, length, held, land
+
+def screen():
+    a, v, length, held, land = context()
     indexed = [(k,g,g.GetEnvelope()) for k,g in held.items() if g.IsValid() and not g.IsEmpty()]
     assert len(indexed) == len(held)
     def probe(lo, hi):

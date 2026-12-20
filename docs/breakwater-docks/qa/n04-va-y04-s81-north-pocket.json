@@ -1,0 +1,674 @@
+{
+  "scope": "OFFLINE_NORTH_POCKET_SCREEN_NOT_NATIVE_OR_ROUTE_APPROVAL",
+  "grade_limit_percent": 5.3,
+  "holds": [
+    10,
+    12
+  ],
+  "credit_m": 0,
+  "trials": [
+    {
+      "target_faces": [
+        8,
+        11
+      ],
+      "margin_m": 0.0,
+      "added_area_m2": 0.11036309608458694,
+      "hard_overlap_m2": 0.0,
+      "missing_area_m2": 3.101815188671919e-06,
+      "north_overgrade_m": 0.5674933294538939,
+      "north_overgrade_faces": [
+        11
+      ],
+      "north_worst_grade_percent": 11.64328415103303,
+      "target_faces_overgrade_m": 0.5674933294538939,
+      "south_overgrade_m": 0.5880581617681008,
+      "all_bad_north_segments": [
+        {
+          "start": [
+            -79.86459766991375,
+            222.65
+          ],
+          "end": [
+            -79.85534315026098,
+            222.65
+          ],
+          "length_m": 0.00925451965277091,
+          "owner": "N04Arm3RightFeather",
+          "face": 11,
+          "height_m": [
+            0.20786641522336716,
+            0.20894394524335247
+          ],
+          "slope_percent": 11.64328415103303
+        },
+        {
+          "start": [
+            -79.85534315026098,
+            222.65
+          ],
+          "end": [
+            -79.6128692626953,
+            222.147171020508
+          ],
+          "length_m": 0.558238809801123,
+          "owner": "N04Arm3RightFeather",
+          "face": 11,
+          "height_m": [
+            0.20894394524335247,
+            0.250999987125397
+          ],
+          "slope_percent": 7.533700836211539
+        }
+      ],
+      "touches_export_boundary": true
+    },
+    {
+      "target_faces": [
+        8,
+        11
+      ],
+      "margin_m": 0.002,
+      "added_area_m2": 0.11244894443190176,
+      "hard_overlap_m2": 0.0,
+      "missing_area_m2": 3.101815188671919e-06,
+      "north_overgrade_m": 0.5651714746730976,
+      "north_overgrade_faces": [
+        10,
+        11
+      ],
+      "north_worst_grade_percent": 15.07951735774204,
+      "target_faces_overgrade_m": 0.00925451965277091,
+      "south_overgrade_m": 0.5880581617681008,
+      "all_bad_north_segments": [
+        {
+          "start": [
+            -79.86459766991375,
+            222.65
+          ],
+          "end": [
+            -79.85534315026098,
+            222.65
+          ],
+          "length_m": 0.00925451965277091,
+          "owner": "N04Arm3RightFeather",
+          "face": 11,
+          "height_m": [
+            0.20786641522336716,
+            0.20894394524335247
+          ],
+          "slope_percent": 11.64328415103303
+        },
+        {
+          "start": [
+            -79.85534315026098,
+            222.65
+          ],
+          "end": [
+            -79.85312275791061,
+            222.65
+          ],
+          "length_m": 0.002220392350366751,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.20894394524335236,
+            0.2092787696932359
+          ],
+          "slope_percent": 15.07951735774204
+        },
+        {
+          "start": [
+            -79.85312275791061,
+            222.65
+          ],
+          "end": [
+            -79.61262181866175,
+            222.151262411951
+          ],
+          "length_m": 0.5536965626699599,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.2092787696932359,
+            0.2509926122651765
+          ],
+          "slope_percent": 7.53370083621141
+        }
+      ],
+      "touches_export_boundary": true
+    },
+    {
+      "target_faces": [
+        8,
+        11
+      ],
+      "margin_m": 0.005,
+      "added_area_m2": 0.11556378935422984,
+      "hard_overlap_m2": 0.0,
+      "missing_area_m2": 3.101815188671919e-06,
+      "north_overgrade_m": 0.5616886925019007,
+      "north_overgrade_faces": [
+        10,
+        11
+      ],
+      "north_worst_grade_percent": 15.079517357742445,
+      "target_faces_overgrade_m": 0.00925451965277091,
+      "south_overgrade_m": 0.5880581617681008,
+      "all_bad_north_segments": [
+        {
+          "start": [
+            -79.86459766991375,
+            222.65
+          ],
+          "end": [
+            -79.85534315026098,
+            222.65
+          ],
+          "length_m": 0.00925451965277091,
+          "owner": "N04Arm3RightFeather",
+          "face": 11,
+          "height_m": [
+            0.20786641522336716,
+            0.20894394524335247
+          ],
+          "slope_percent": 11.64328415103303
+        },
+        {
+          "start": [
+            -79.85534315026098,
+            222.65
+          ],
+          "end": [
+            -79.84979216938508,
+            222.65
+          ],
+          "length_m": 0.0055509808758955614,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.20894394524335236,
+            0.209781006368058
+          ],
+          "slope_percent": 15.079517357742445
+        },
+        {
+          "start": [
+            -79.84979216938508,
+            222.65
+          ],
+          "end": [
+            -79.61225065261144,
+            222.15739949911546
+          ],
+          "length_m": 0.5468831919732342,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.209781006368058,
+            0.2509815499748449
+          ],
+          "slope_percent": 7.533700836211356
+        }
+      ],
+      "touches_export_boundary": true
+    },
+    {
+      "target_faces": [
+        8,
+        11
+      ],
+      "margin_m": 0.015,
+      "added_area_m2": 0.12591795037721099,
+      "hard_overlap_m2": 0.0,
+      "missing_area_m2": 3.101815188671919e-06,
+      "north_overgrade_m": 0.5500794185978807,
+      "north_overgrade_faces": [
+        10,
+        11
+      ],
+      "north_worst_grade_percent": 15.079517357742645,
+      "target_faces_overgrade_m": 0.00925451965277091,
+      "south_overgrade_m": 0.5880581617681008,
+      "all_bad_north_segments": [
+        {
+          "start": [
+            -79.86459766991375,
+            222.65
+          ],
+          "end": [
+            -79.85534315026098,
+            222.65
+          ],
+          "length_m": 0.00925451965277091,
+          "owner": "N04Arm3RightFeather",
+          "face": 11,
+          "height_m": [
+            0.20786641522336716,
+            0.20894394524335247
+          ],
+          "slope_percent": 11.64328415103303
+        },
+        {
+          "start": [
+            -79.85534315026098,
+            222.65
+          ],
+          "end": [
+            -79.8386902076333,
+            222.65
+          ],
+          "length_m": 0.016652942627672473,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.20894394524335236,
+            0.21145512861746715
+          ],
+          "slope_percent": 15.079517357742645
+        },
+        {
+          "start": [
+            -79.8386902076333,
+            222.65
+          ],
+          "end": [
+            -79.61101343244371,
+            222.17785645633037
+          ],
+          "length_m": 0.5241719563174373,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.21145512861746715,
+            0.2509446756737403
+          ],
+          "slope_percent": 7.533700836211536
+        }
+      ],
+      "touches_export_boundary": true
+    },
+    {
+      "target_faces": [
+        8,
+        10,
+        11
+      ],
+      "margin_m": 0.0,
+      "added_area_m2": 0.17886685241404976,
+      "hard_overlap_m2": 0.0,
+      "missing_area_m2": 3.101815188671919e-06,
+      "north_overgrade_m": 0.28203229459667456,
+      "north_overgrade_faces": [
+        10,
+        11
+      ],
+      "north_worst_grade_percent": 15.117959274796405,
+      "target_faces_overgrade_m": 0.28203229459667456,
+      "south_overgrade_m": 0.5880581617681008,
+      "all_bad_north_segments": [
+        {
+          "start": [
+            -79.86459766991375,
+            222.65
+          ],
+          "end": [
+            -79.85534315026098,
+            222.65
+          ],
+          "length_m": 0.00925451965277091,
+          "owner": "N04Arm3RightFeather",
+          "face": 11,
+          "height_m": [
+            0.20786641522336716,
+            0.20894394524335247
+          ],
+          "slope_percent": 11.64328415103303
+        },
+        {
+          "start": [
+            -79.85534315026098,
+            222.65
+          ],
+          "end": [
+            -79.64101622597823,
+            222.65
+          ],
+          "length_m": 0.21432692428274436,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.20894394524335236,
+            0.24126341099288487
+          ],
+          "slope_percent": 15.07951735774271
+        },
+        {
+          "start": [
+            -79.64101622597823,
+            222.65
+          ],
+          "end": [
+            -79.5826721191406,
+            222.646469116211
+          ],
+          "length_m": 0.058450850661159286,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.24126341099288487,
+            0.250099986791611
+          ],
+          "slope_percent": 15.117959274796405
+        }
+      ],
+      "touches_export_boundary": true
+    },
+    {
+      "target_faces": [
+        8,
+        10,
+        11
+      ],
+      "margin_m": 0.002,
+      "added_area_m2": 0.17992461914626434,
+      "hard_overlap_m2": 0.0,
+      "missing_area_m2": 3.101815188671919e-06,
+      "north_overgrade_m": 0.28209269073896515,
+      "north_overgrade_faces": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "north_worst_grade_percent": 17.025663452858907,
+      "target_faces_overgrade_m": 0.22358144393551527,
+      "south_overgrade_m": 0.5880581617681008,
+      "all_bad_north_segments": [
+        {
+          "start": [
+            -79.86459766991375,
+            222.65
+          ],
+          "end": [
+            -79.85534315026098,
+            222.65
+          ],
+          "length_m": 0.00925451965277091,
+          "owner": "N04Arm3RightFeather",
+          "face": 11,
+          "height_m": [
+            0.20786641522336716,
+            0.20894394524335247
+          ],
+          "slope_percent": 11.64328415103303
+        },
+        {
+          "start": [
+            -79.85534315026098,
+            222.65
+          ],
+          "end": [
+            -79.64101622597823,
+            222.65
+          ],
+          "length_m": 0.21432692428274436,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.20894394524335236,
+            0.24126341099288487
+          ],
+          "slope_percent": 15.07951735774271
+        },
+        {
+          "start": [
+            -79.64101622597823,
+            222.65
+          ],
+          "end": [
+            -79.60790788588304,
+            222.65
+          ],
+          "length_m": 0.03310834009519681,
+          "owner": "N04Arm3RightFeather",
+          "face": 13,
+          "height_m": [
+            0.24126341099288487,
+            0.24623691642313633
+          ],
+          "slope_percent": 15.021911143690932
+        },
+        {
+          "start": [
+            -79.60790788588304,
+            222.65
+          ],
+          "end": [
+            -79.58354920296983,
+            222.6485258549101
+          ],
+          "length_m": 0.024403248493019017,
+          "owner": "N04Arm3RightFeather",
+          "face": 13,
+          "height_m": [
+            0.24623691642313633,
+            0.24992618959203822
+          ],
+          "slope_percent": 15.117959274796007
+        },
+        {
+          "start": [
+            -79.58354920296983,
+            222.6485258549101
+          ],
+          "end": [
+            -79.58255137034548,
+            222.64846546781655
+          ],
+          "length_m": 0.0009996582152340255,
+          "owner": "N04Arm3RightFeather",
+          "face": 12,
+          "height_m": [
+            0.24992618959203816,
+            0.25009638803544276
+          ],
+          "slope_percent": 17.025663452858907
+        }
+      ],
+      "touches_export_boundary": true
+    },
+    {
+      "target_faces": [
+        8,
+        10,
+        11
+      ],
+      "margin_m": 0.005,
+      "added_area_m2": 0.18140812084560665,
+      "hard_overlap_m2": 0.0,
+      "missing_area_m2": 3.101815188671919e-06,
+      "north_overgrade_m": 0.28213911533865144,
+      "north_overgrade_faces": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "north_worst_grade_percent": 16.983735648401687,
+      "target_faces_overgrade_m": 0.22358144393551527,
+      "south_overgrade_m": 0.5880581617681008,
+      "all_bad_north_segments": [
+        {
+          "start": [
+            -79.86459766991375,
+            222.65
+          ],
+          "end": [
+            -79.85534315026098,
+            222.65
+          ],
+          "length_m": 0.00925451965277091,
+          "owner": "N04Arm3RightFeather",
+          "face": 11,
+          "height_m": [
+            0.20786641522336716,
+            0.20894394524335247
+          ],
+          "slope_percent": 11.64328415103303
+        },
+        {
+          "start": [
+            -79.85534315026098,
+            222.65
+          ],
+          "end": [
+            -79.64101622597823,
+            222.65
+          ],
+          "length_m": 0.21432692428274436,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.20894394524335236,
+            0.24126341099288487
+          ],
+          "slope_percent": 15.07951735774271
+        },
+        {
+          "start": [
+            -79.64101622597823,
+            222.65
+          ],
+          "end": [
+            -79.58417784326375,
+            222.65
+          ],
+          "length_m": 0.05683838271448849,
+          "owner": "N04Arm3RightFeather",
+          "face": 13,
+          "height_m": [
+            0.24126341099288487,
+            0.24980162233976633
+          ],
+          "slope_percent": 15.021911143690952
+        },
+        {
+          "start": [
+            -79.58417784326375,
+            222.65
+          ],
+          "end": [
+            -79.5824585545751,
+            222.65
+          ],
+          "length_m": 0.00171928868864768,
+          "owner": "N04Arm3RightFeather",
+          "face": 12,
+          "height_m": [
+            0.24980162233976622,
+            0.250093621785679
+          ],
+          "slope_percent": 16.983735648401687
+        }
+      ],
+      "touches_export_boundary": true
+    },
+    {
+      "target_faces": [
+        8,
+        10,
+        11
+      ],
+      "margin_m": 0.015,
+      "added_area_m2": 0.18640700612712813,
+      "hard_overlap_m2": 0.0,
+      "missing_area_m2": 3.101815188671919e-06,
+      "north_overgrade_m": 0.28213911533865144,
+      "north_overgrade_faces": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "north_worst_grade_percent": 16.983735648401687,
+      "target_faces_overgrade_m": 0.22358144393551527,
+      "south_overgrade_m": 0.5880581617681008,
+      "all_bad_north_segments": [
+        {
+          "start": [
+            -79.86459766991375,
+            222.65
+          ],
+          "end": [
+            -79.85534315026098,
+            222.65
+          ],
+          "length_m": 0.00925451965277091,
+          "owner": "N04Arm3RightFeather",
+          "face": 11,
+          "height_m": [
+            0.20786641522336716,
+            0.20894394524335247
+          ],
+          "slope_percent": 11.64328415103303
+        },
+        {
+          "start": [
+            -79.85534315026098,
+            222.65
+          ],
+          "end": [
+            -79.64101622597823,
+            222.65
+          ],
+          "length_m": 0.21432692428274436,
+          "owner": "N04Arm3RightFeather",
+          "face": 10,
+          "height_m": [
+            0.20894394524335236,
+            0.24126341099288487
+          ],
+          "slope_percent": 15.07951735774271
+        },
+        {
+          "start": [
+            -79.64101622597823,
+            222.65
+          ],
+          "end": [
+            -79.58417784326375,
+            222.65
+          ],
+          "length_m": 0.05683838271448849,
+          "owner": "N04Arm3RightFeather",
+          "face": 13,
+          "height_m": [
+            0.24126341099288487,
+            0.24980162233976633
+          ],
+          "slope_percent": 15.021911143690952
+        },
+        {
+          "start": [
+            -79.58417784326375,
+            222.65
+          ],
+          "end": [
+            -79.5824585545751,
+            222.65
+          ],
+          "length_m": 0.00171928868864768,
+          "owner": "N04Arm3RightFeather",
+          "face": 12,
+          "height_m": [
+            0.24980162233976622,
+            0.250093621785679
+          ],
+          "slope_percent": 16.983735648401687
+        }
+      ],
+      "touches_export_boundary": true
+    }
+  ]
+}
