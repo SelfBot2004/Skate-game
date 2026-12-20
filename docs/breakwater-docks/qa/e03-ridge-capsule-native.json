@@ -1,0 +1,277 @@
+{
+  "capsule_observations": {
+    "graded_grid": {
+      "floor_loss": {
+        "example": {
+          "after_normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "down_from_output": {
+            "hit": true,
+            "normal": [
+              -0.011999131180346,
+              0.999928057193756,
+              -2.42778605752392e-05
+            ],
+            "owner": true,
+            "travel_m": 0.000937500037252903
+          },
+          "floor": false,
+          "forward_from_input": {
+            "hit": false
+          },
+          "prior_normal": [
+            -0.0119991302490234,
+            0.999927997589111,
+            0.0
+          ],
+          "prior_velocity": [
+            2.16984391212463,
+            0.026025528088212,
+            -0.000572561635635793
+          ],
+          "slide_contacts": 0,
+          "tick": 0
+        },
+        "forward_hits": 0,
+        "max_down_travel_m": 0.00128906255122274,
+        "min_down_travel_m": 0.000867187511175871,
+        "same_owner_down_sweep": 32,
+        "samples": 32
+      },
+      "healthy": {
+        "example": {
+          "after_normal": [
+            -0.0119991302490234,
+            0.999927937984467,
+            -0.000282707042060792
+          ],
+          "down_from_output": {
+            "hit": true,
+            "normal": [
+              -0.0119991293177009,
+              0.999927878379822,
+              -0.00027711660368368
+            ],
+            "owner": true,
+            "travel_m": 0.00089900876628235
+          },
+          "floor": true,
+          "forward_from_input": {
+            "hit": false
+          },
+          "prior_normal": [
+            -0.0119991302490234,
+            0.999927937984467,
+            -0.000259349966654554
+          ],
+          "prior_velocity": [
+            2.00166702270508,
+            0.0240198634564877,
+            -0.00050940306391567
+          ],
+          "slide_contacts": 1,
+          "tick": 48
+        },
+        "forward_hits": 0,
+        "max_down_travel_m": 0.000902343774214387,
+        "min_down_travel_m": 0.000863615015987307,
+        "same_owner_down_sweep": 5,
+        "samples": 5
+      },
+      "witness_line_sha256": "70f791d4b10424bc74ad0d78587682dce9f45172f1a7a1ffe061272a58acbd39"
+    },
+    "ridge_alt_diagonal": {
+      "floor_loss": {
+        "example": {
+          "after_normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "down_from_output": {
+            "hit": true,
+            "normal": [
+              -0.0119991302490234,
+              0.999927997589111,
+              -2.42755777435377e-05
+            ],
+            "owner": true,
+            "travel_m": 0.000902343774214387
+          },
+          "floor": false,
+          "forward_from_input": {
+            "hit": false
+          },
+          "prior_normal": [
+            -0.0119991302490234,
+            0.999927997589111,
+            0.0
+          ],
+          "prior_velocity": [
+            2.16984391212463,
+            0.0260255672037601,
+            -0.000572562508750707
+          ],
+          "slide_contacts": 0,
+          "tick": 0
+        },
+        "forward_hits": 0,
+        "max_down_travel_m": 0.00100781256332994,
+        "min_down_travel_m": 0.000867187511175871,
+        "same_owner_down_sweep": 30,
+        "samples": 30
+      },
+      "healthy": {
+        "example": {
+          "after_normal": [
+            -0.0119991302490234,
+            0.999927937984467,
+            -0.000288281589746475
+          ],
+          "down_from_output": {
+            "hit": true,
+            "normal": [
+              -0.011999131180346,
+              0.999927997589111,
+              -0.000289032235741615
+            ],
+            "owner": true,
+            "travel_m": 0.000902343774214387
+          },
+          "floor": true,
+          "forward_from_input": {
+            "hit": false
+          },
+          "prior_normal": [
+            -0.0119991302490234,
+            0.999927937984467,
+            -0.000277012906735763
+          ],
+          "prior_velocity": [
+            2.11010837554932,
+            0.0253211874514818,
+            -0.000378273864043877
+          ],
+          "slide_contacts": 1,
+          "tick": 16
+        },
+        "forward_hits": 0,
+        "max_down_travel_m": 0.000902343774214387,
+        "min_down_travel_m": 0.000864182657096535,
+        "same_owner_down_sweep": 10,
+        "samples": 10
+      },
+      "witness_line_sha256": "fe008f7ca8b9f1f12fd55bb49572f884664675df5aae8ab362e0388e6ac8b930"
+    },
+    "ridge_reverse_order": {
+      "floor_loss": {
+        "example": {
+          "after_normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "down_from_output": {
+            "hit": true,
+            "normal": [
+              -0.011999131180346,
+              0.999928057193756,
+              -2.42778605752392e-05
+            ],
+            "owner": true,
+            "travel_m": 0.000937500037252903
+          },
+          "floor": false,
+          "forward_from_input": {
+            "hit": false
+          },
+          "prior_normal": [
+            -0.0119991302490234,
+            0.999927997589111,
+            0.0
+          ],
+          "prior_velocity": [
+            2.16984391212463,
+            0.026025528088212,
+            -0.000572561635635793
+          ],
+          "slide_contacts": 0,
+          "tick": 0
+        },
+        "forward_hits": 0,
+        "max_down_travel_m": 0.00128906255122274,
+        "min_down_travel_m": 0.000867187511175871,
+        "same_owner_down_sweep": 32,
+        "samples": 32
+      },
+      "healthy": {
+        "example": {
+          "after_normal": [
+            -0.0119991302490234,
+            0.999927937984467,
+            -0.000282707042060792
+          ],
+          "down_from_output": {
+            "hit": true,
+            "normal": [
+              -0.0119991293177009,
+              0.999927878379822,
+              -0.00027711660368368
+            ],
+            "owner": true,
+            "travel_m": 0.00089900876628235
+          },
+          "floor": true,
+          "forward_from_input": {
+            "hit": false
+          },
+          "prior_normal": [
+            -0.0119991302490234,
+            0.999927937984467,
+            -0.000259349966654554
+          ],
+          "prior_velocity": [
+            2.00166702270508,
+            0.0240198634564877,
+            -0.00050940306391567
+          ],
+          "slide_contacts": 1,
+          "tick": 48
+        },
+        "forward_hits": 0,
+        "max_down_travel_m": 0.000902343774214387,
+        "min_down_travel_m": 0.000863615015987307,
+        "same_owner_down_sweep": 5,
+        "samples": 5
+      },
+      "witness_line_sha256": "8450e311a6d43fdf50e3c919c76b3802cffbb537865daf94c7a609c9281fa5a9"
+    }
+  },
+  "engine_build": "4.8.stable.official.6b1d9928d",
+  "identical_test_only_observer_ab_sha256": "c477292952e0c7169f6148dadb64586575ce0c7871ef789746673ae746a1df43",
+  "physics_hz": 60,
+  "trial_summary": {
+    "graded_grid": {
+      "drops": 48,
+      "owner_rays": 45,
+      "sample_ticks": 1575,
+      "triangles": 576
+    },
+    "ridge_alt_diagonal": {
+      "drops": 45,
+      "owner_rays": 45,
+      "sample_ticks": 1575,
+      "triangles": 576
+    },
+    "ridge_reverse_order": {
+      "drops": 48,
+      "owner_rays": 45,
+      "sample_ticks": 1575,
+      "triangles": 576
+    }
+  },
+  "unchanged_6_real_release_sha256": "51318d6eb204f673947718f03836ea1fe122056a56d5024f3a4d81e806cfc548"
+}

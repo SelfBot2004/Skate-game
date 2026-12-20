@@ -21,7 +21,7 @@ func support(at: Vector3, excluded: Array[RID] = []) -> Dictionary:
 	return root3.get_world_3d().direct_space_state.intersect_ray(q)
 
 func height(x: float,z: float) -> float:
-	if mode == "graded_grid":
+	if mode in ["graded_grid", "ridge_alt_diagonal", "ridge_reverse_order"]:
 		return x*.012-absf(z)*.022
 	if mode == "grade_only_grid":
 		return x*.012
@@ -51,13 +51,33 @@ func make_support() -> int:
 			var b := Vector3(x1,height(x1,z0),z0)
 			var c := Vector3(x0,height(x0,z1),z1)
 			var d := Vector3(x1,height(x1,z1),z1)
-			faces.append_array(PackedVector3Array([a,b,c,b,d,c]))
+			if mode == "ridge_alt_diagonal":
+				faces.append_array(PackedVector3Array([a,b,d,a,d,c]))
+			else:
+				faces.append_array(PackedVector3Array([a,b,c,b,d,c]))
+	if mode == "ridge_reverse_order":
+		var reversed := PackedVector3Array()
+		for i in range(faces.size() - 3, -1, -3):
+			reversed.append_array(PackedVector3Array([faces[i],faces[i+1],faces[i+2]]))
+		faces = reversed
 	var sh := ConcavePolygonShape3D.new()
 	sh.set_faces(faces)
 	var n := CollisionShape3D.new()
 	n.shape = sh
 	body.add_child(n)
 	return faces.size()/3
+
+func observed_sweep(r: Rider, at: Transform3D, delta: Vector3) -> Dictionary:
+	var q := PhysicsTestMotionParameters3D.new()
+	q.from = at
+	q.motion = delta
+	q.margin = r.safe_margin
+	var result := PhysicsTestMotionResult3D.new()
+	if not PhysicsServer3D.body_test_motion(r.get_rid(), q, result):
+		return {"hit":false}
+	var n := result.get_collision_normal()
+	return {"hit":true,"owner":result.get_collider()==body,
+		"normal":[n.x,n.y,n.z],"travel_m":result.get_travel().length()}
 
 func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 	var p := Vector3(7. if dir>0 else 29.,0.,lateral)
@@ -79,8 +99,13 @@ func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 	var side := 0
 	var drops: Array = []
 	var samples := 0
+	var witnesses: Array = []
+	var observe := OS.get_environment("E03_RIDGE_WITNESS") == "1" and dir > 0. and lateral == 0. and speed < 3.
 	for i in MAX_SAMPLES:
 		var before := r.is_on_floor()
+		var prior := r.get_floor_normal() if before else Vector3.ZERO
+		var pose_before := r.global_transform
+		var prior_velocity := r.velocity
 		await step()
 		var at := r.global_position
 		var floor_h := support(at,[r.get_rid()])
@@ -91,6 +116,15 @@ func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 			side += 1
 		if not r.is_on_floor():
 			drops.append({"tick":i,"from_floor":before,"exact_owner":exact_owner,"pose":[at.x,at.y,at.z]})
+		if observe and before and (not r.is_on_floor() or i % 16 == 0):
+			var after := r.get_floor_normal() if r.is_on_floor() else Vector3.ZERO
+			var tangent := prior_velocity.slide(prior) / float(Engine.physics_ticks_per_second)
+			witnesses.append({"tick":i,"floor":r.is_on_floor(),
+				"prior_normal":[prior.x,prior.y,prior.z],"after_normal":[after.x,after.y,after.z],
+				"prior_velocity":[prior_velocity.x,prior_velocity.y,prior_velocity.z],
+				"slide_contacts":r.get_slide_collision_count(),
+				"down_from_output":observed_sweep(r, r.global_transform, -Vector3.UP*.006),
+				"forward_from_input":observed_sweep(r, pose_before, tangent)})
 		samples += 1
 		if absf(at.x - p.x) >= 6.:
 			break
@@ -98,6 +132,8 @@ func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 	await step()
 	if owner_fail != 0 or side != 0:
 		issues.append("support ownership or side collision invalid")
+	if observe:
+		print("E03_RIDGE_WITNESSES ", JSON.stringify({"profile":mode, "witnesses":witnesses}))
 	return {"dir":dir,"initial_speed_m_s":speed,"offset":lateral,"ticks":samples,"owner_failures":owner_fail,"side_ticks":side,"drops":drops}
 
 func run() -> void:
@@ -109,6 +145,8 @@ func run() -> void:
 		profiles = ["flat_grid","grade_only_grid","crown_only_grid","graded_grid"]
 	if OS.get_environment("E03_SPLIT_GRADE_CROWN") == "ridge":
 		profiles = ["crossfall_left_grid","crossfall_right_grid","graded_grid"]
+	if OS.get_environment("E03_SPLIT_GRADE_CROWN") == "ridge_order":
+		profiles = ["graded_grid", "ridge_alt_diagonal", "ridge_reverse_order"]
 	for m in profiles:
 		mode=m
 		var triangles := make_support()

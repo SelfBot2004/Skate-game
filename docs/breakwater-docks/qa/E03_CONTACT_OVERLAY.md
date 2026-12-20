@@ -87,3 +87,21 @@ E03_CONTACT_QA=0 E03_TRACE_ORDER=0 E03_SPLIT_GRADE_CROWN=ridge godot --headless 
 ```
 
 [Native trial report](e03-centre-ridge-native.json). Test-only: no production controller, roads, closures, ledgers or Android build changed.
+
+## Same-surface triangulation and capsule witnesses
+
+All three arms kept the sharp crown, the same vertex positions and plane heights, 576 triangles, and fixed-step stock behaviour. Changing the order of complete faces while preserving winding reproduced the exact original trial report. Replacing every quad diagonal without changing either plane reduced floor-loss ticks from 48 to 45. That changes which events appear, but does not remove the problem; triangle order and diagonal replacement are not fixes.
+
+| Crown triangulation | Floor-loss ticks | Sampled ticks |
+| --- | ---: | ---: |
+| Original | 48 | 1,575 |
+| Alternate quad diagonals | 45 | 1,575 |
+| Reversed face submission order | 48 | 1,575 |
+
+On the uphill 2.17 m/s centreline run, the real downward capsule sweep found the same pavement in all 94 sampled loss ticks (combined across the three arms), at 0.867–1.289 mm of travel below the output pose. None of those ticks had a slide contact. The downward sweeps also hit on all 20 sampled healthy ticks (0.864–0.902 mm), so distance alone cannot classify contact. The forward probes used previous velocity projected onto the previous floor plane, **not** the rider's actual post-force input; none hit in either class. No alternate support owners, wall contacts, or failures among the 135 geometry rays. The six real-release controls remained identical.
+
+```sh
+E03_CONTACT_QA=0 E03_TRACE_ORDER=0 E03_SPLIT_GRADE_CROWN=ridge_order E03_RIDGE_WITNESS=1 godot --headless --disable-render-loop --fixed-fps 60 --path . --script res://tests/diagnostics/e03_synthetic_support_ab.gd
+```
+
+The [native summary](e03-ridge-capsule-native.json) includes reproducibility hashes, sample sweeps and counts. Observer-on and observer-off produced the same trial report. No production change. A matched sharp-versus-rounded shoulder-width section is a useful next diagnostic before any candidate fix; it must preserve the original surveyed road profile outside the centre strip and prove the sharp control still reproduces the issue on the matched denser grid.
