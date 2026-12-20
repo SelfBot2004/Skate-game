@@ -1,0 +1,77 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://examples/breakwater_r74/survey_capped_walk/K702SurveyClosedQA.tscn" id="base"]
+[ext_resource type="Script" path="res://examples/breakwater_r74/survey_capped_walk/survey_capped_walk.gd" id="walk"]
+
+[node name="K702FollowupClosedQA" instance=ExtResource("base")]
+metadata/status = "OPT_IN_SURVEY_INTERIORS_CAPPED"
+
+[node name="K702FollowupClosedQALeaf1" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-02"
+clear_width_m = 3.5
+start_m = 28.17605098286451
+end_m = 36.42605098286451
+origin = Vector2(-390.9414506867883, 280.9121760301825)
+heading = Vector2(-0.5547001962252291, 0.8320502943378437)
+
+[node name="K702FollowupClosedQALeaf2" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-02"
+clear_width_m = 3.5
+start_m = 40.34825608472047
+end_m = 45.09825608472047
+origin = Vector2(-397.1550434182365, 291.2403473458921)
+heading = Vector2(-0.12403473458920847, 0.9922778767136677)
+
+[node name="K702FollowupClosedQALeaf3" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-02"
+clear_width_m = 3.5
+start_m = 48.41051383301902
+end_m = 59.91051383301902
+origin = Vector2(-398, 299.25)
+heading = Vector2(0, 1)
+
+[node name="K702FollowupClosedQALeaf4" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-02"
+clear_width_m = 3.5
+start_m = 63.91051383301902
+end_m = 71.66051383301902
+origin = Vector2(-398, 314.75)
+heading = Vector2(0, 1)
+
+[node name="K702FollowupClosedQALeaf5" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-02"
+clear_width_m = 3.5
+start_m = 76.41051383301902
+end_m = 91.66051383301902
+origin = Vector2(-396.9599371320777, 326.6933752452815)
+heading = Vector2(0.8320502943378437, 0.5547001962252291)
+
+[node name="K702FollowupClosedQALeaf6" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-02"
+clear_width_m = 3.5
+start_m = 127.49882071997206
+end_m = 143.49882071997206
+origin = Vector2(-348.75203583197003, 338.07131223817316)
+heading = Vector2(0.9983713344239766, 0.057049790538512946)
+
+[node name="K702FollowupClosedQALeaf7" type="Node3D" parent="."]
+script = ExtResource("walk")
+metadata/new_closed_survey_leaf = true
+survey_id = "K7-02"
+clear_width_m = 3.5
+start_m = 147.74882071997206
+end_m = 159.99882071997206
+origin = Vector2(-328.5350163098845, 339.226570496578)
+heading = Vector2(0.9983713344239766, 0.057049790538512946)

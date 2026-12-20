@@ -1,0 +1,107 @@
+{
+  "checks": 8451,
+  "clear_width_m": 3.5,
+  "errors": [],
+  "failure_count": 0,
+  "retained_approach_and_side_rays": 2114,
+  "retained_gatehouse_contact_rays": 161,
+  "retained_native_roadway_rays": 120,
+  "retained_p75_barrier_rays": 30,
+  "retained_p75_court_rays": 12,
+  "retained_road_caps": 80,
+  "spans": [
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 1120,
+      "end_points_xz": [
+        [
+          -168.75,
+          342.0
+        ],
+        [
+          -151.25,
+          342.0
+        ]
+      ],
+      "id": "K7-03",
+      "max_longitudinal_grade_percent": 0.340032577514648,
+      "max_profile_error_mm": 0.0003013229369353,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        10.75,
+        28.25
+      ],
+      "walk_m": 17.5
+    },
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 960,
+      "end_points_xz": [
+        [
+          -148.0,
+          342.0
+        ],
+        [
+          -133.0,
+          342.0
+        ]
+      ],
+      "id": "K7-03",
+      "max_longitudinal_grade_percent": 0.340032577514648,
+      "max_profile_error_mm": 0.000302276611297003,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        31.5,
+        46.5
+      ],
+      "walk_m": 15.0
+    },
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 1584,
+      "end_points_xz": [
+        [
+          -88.7527694702148,
+          341.916839599609
+        ],
+        [
+          -64.0575866699219,
+          340.2705078125
+        ]
+      ],
+      "id": "K7-03",
+      "max_longitudinal_grade_percent": 0.256869604939602,
+      "max_profile_error_mm": 0.0037638664245887,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        90.75,
+        115.5
+      ],
+      "walk_m": 24.7499986514449
+    },
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 1664,
+      "end_points_xz": [
+        [
+          1.24454057216644,
+          339.883331298828
+        ],
+        [
+          27.131031036377,
+          337.456481933594
+        ]
+      ],
+      "id": "K7-03",
+      "max_longitudinal_grade_percent": 0.0549319483997315,
+      "max_profile_error_mm": 0.00576190948486932,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        180.849914550781,
+        206.849914550781
+      ],
+      "walk_m": 25.9999999254942
+    }
+  ],
+  "walk_m": 83.2499985769391
+}

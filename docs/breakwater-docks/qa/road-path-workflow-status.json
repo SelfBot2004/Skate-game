@@ -516,7 +516,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 1185.772557,
+    "verified_new_standalone_m": 1344.772557,
     "station_scope": "Only exact same-alignment plan chainage is complemented. Gaps are unverified stations, not certified unbuilt; null means no safe station inference. Fixture lengths are retained as published, including world-axis evidence.",
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
@@ -809,12 +809,40 @@
         "id": "K7-02",
         "layer": "skate_routes",
         "aligned_m": 290.863,
-        "verified_closed_preview_m": 140.5,
+        "verified_closed_preview_m": 216.25,
         "station_basis": "plan_chainage",
         "verified_station_intervals_m": [
           [
+            28.176051,
+            36.426051
+          ],
+          [
+            40.348256,
+            45.098256
+          ],
+          [
+            48.410514,
+            59.910514
+          ],
+          [
+            63.910514,
+            71.660514
+          ],
+          [
+            76.410514,
+            91.660514
+          ],
+          [
             94.43827,
             124.93827
+          ],
+          [
+            127.498821,
+            143.498821
+          ],
+          [
+            147.748821,
+            159.998821
           ],
           [
             164.0,
@@ -832,10 +860,38 @@
         "unverified_station_intervals_m": [
           [
             0.0,
+            28.176051
+          ],
+          [
+            36.426051,
+            40.348256
+          ],
+          [
+            45.098256,
+            48.410514
+          ],
+          [
+            59.910514,
+            63.910514
+          ],
+          [
+            71.660514,
+            76.410514
+          ],
+          [
+            91.660514,
             94.43827
           ],
           [
             124.93827,
+            127.498821
+          ],
+          [
+            143.498821,
+            147.748821
+          ],
+          [
+            159.998821,
             164.0
           ],
           [
@@ -887,6 +943,69 @@
               280.11301329180446
             ],
             "credited_m": 22.5
+          },
+          {
+            "native_report": "k702-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              28.17605098286451,
+              36.42605098286451
+            ],
+            "credited_m": 8.25
+          },
+          {
+            "native_report": "k702-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              40.34825608472047,
+              45.09825608472047
+            ],
+            "credited_m": 4.75
+          },
+          {
+            "native_report": "k702-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              48.41051383301902,
+              59.91051383301902
+            ],
+            "credited_m": 11.5
+          },
+          {
+            "native_report": "k702-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              63.91051383301902,
+              71.66051383301902
+            ],
+            "credited_m": 7.75
+          },
+          {
+            "native_report": "k702-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              76.41051383301902,
+              91.66051383301902
+            ],
+            "credited_m": 15.25
+          },
+          {
+            "native_report": "k702-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              127.49882071997206,
+              143.49882071997206
+            ],
+            "credited_m": 16.0
+          },
+          {
+            "native_report": "k702-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              147.74882071997206,
+              159.99882071997206
+            ],
+            "credited_m": 12.25
           }
         ]
       },
@@ -894,12 +1013,24 @@
         "id": "K7-03",
         "layer": "skate_routes",
         "aligned_m": 232.403,
-        "verified_closed_preview_m": 82.5,
+        "verified_closed_preview_m": 165.75,
         "station_basis": "plan_chainage",
         "verified_station_intervals_m": [
           [
+            10.75,
+            28.25
+          ],
+          [
+            31.5,
+            46.5
+          ],
+          [
             60.75,
             88.25
+          ],
+          [
+            90.75,
+            115.5
           ],
           [
             120.816593,
@@ -908,15 +1039,31 @@
           [
             150.833255,
             178.333255
+          ],
+          [
+            180.849917,
+            206.849917
           ]
         ],
         "unverified_station_intervals_m": [
           [
             0.0,
+            10.75
+          ],
+          [
+            28.25,
+            31.5
+          ],
+          [
+            46.5,
             60.75
           ],
           [
             88.25,
+            90.75
+          ],
+          [
+            115.5,
             120.816593
           ],
           [
@@ -925,6 +1072,10 @@
           ],
           [
             178.333255,
+            180.849917
+          ],
+          [
+            206.849917,
             232.403287
           ]
         ],
@@ -955,6 +1106,42 @@
               178.3332547963531
             ],
             "credited_m": 27.5
+          },
+          {
+            "native_report": "k703-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              10.75,
+              28.25
+            ],
+            "credited_m": 17.5
+          },
+          {
+            "native_report": "k703-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              31.5,
+              46.5
+            ],
+            "credited_m": 15.0
+          },
+          {
+            "native_report": "k703-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              90.75,
+              115.5
+            ],
+            "credited_m": 24.75
+          },
+          {
+            "native_report": "k703-followup-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              180.84991683596036,
+              206.84991683596036
+            ],
+            "credited_m": 26.0
           }
         ]
       },

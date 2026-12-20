@@ -1,0 +1,363 @@
+{
+  "scope": "pre-credit selected held geometry only",
+  "source_commit": "34d244df66016b1eddd021d6e19d81b55e671b8e",
+  "guard_count": 2591,
+  "added_end_margin_m": 1.25,
+  "extra_half_width_m": 0.25,
+  "min_guard_clearance_m": 0.4,
+  "selected": {
+    "K7-02": [
+      {
+        "limits_m": [
+          28.17605098286451,
+          36.42605098286451
+        ],
+        "origin_xz": [
+          -390.9414506867883,
+          280.9121760301825
+        ],
+        "heading": [
+          -0.5547001962252291,
+          0.8320502943378437
+        ],
+        "width_m": 3.5,
+        "length_m": 8.25,
+        "nominal_area_m2": 31.5150000000001,
+        "guarded_area_m2": 43.00000000000023,
+        "nearest_keepouts": [
+          [
+            0.4593781380086505,
+            "PC52"
+          ],
+          [
+            3.1004126357217054,
+            "R404"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 46.088212912250725,
+        "clearance_to_prior_padded_new_polygons_m": null
+      },
+      {
+        "limits_m": [
+          40.34825608472047,
+          45.09825608472047
+        ],
+        "origin_xz": [
+          -397.1550434182365,
+          291.2403473458921
+        ],
+        "heading": [
+          -0.12403473458920847,
+          0.9922778767136677
+        ],
+        "width_m": 3.5,
+        "length_m": 4.75,
+        "nominal_area_m2": 18.144999999999982,
+        "guarded_area_m2": 29.000000000000227,
+        "nearest_keepouts": [],
+        "clearance_to_existing_nominal_m": 39.40475691993507,
+        "clearance_to_prior_padded_new_polygons_m": 0.5277779108559912
+      },
+      {
+        "limits_m": [
+          48.41051383301902,
+          59.91051383301902
+        ],
+        "origin_xz": [
+          -398,
+          299.25
+        ],
+        "heading": [
+          0,
+          1
+        ],
+        "width_m": 3.5,
+        "length_m": 11.5,
+        "nominal_area_m2": 43.93000000000029,
+        "guarded_area_m2": 56.0,
+        "nearest_keepouts": [
+          [
+            0.4379999999999882,
+            "R74-link:T7-03"
+          ],
+          [
+            0.4379999999999882,
+            "T7-03-access"
+          ],
+          [
+            2.135991370901759,
+            "ENV-T7-03"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 26.415390905550456,
+        "clearance_to_prior_padded_new_polygons_m": 0.5641882791201269
+      },
+      {
+        "limits_m": [
+          63.91051383301902,
+          71.66051383301902
+        ],
+        "origin_xz": [
+          -398,
+          314.75
+        ],
+        "heading": [
+          0,
+          1
+        ],
+        "width_m": 3.5,
+        "length_m": 7.750000000000007,
+        "nominal_area_m2": 29.605000000000473,
+        "guarded_area_m2": 41.0,
+        "nearest_keepouts": [
+          [
+            0.4619999999999891,
+            "R74-link:T7-03"
+          ],
+          [
+            0.4619999999999891,
+            "T7-03-access"
+          ],
+          [
+            2.0100000000000477,
+            "ENV-T7-03"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 17.744326621909977,
+        "clearance_to_prior_padded_new_polygons_m": 1.5
+      },
+      {
+        "limits_m": [
+          76.41051383301902,
+          91.66051383301902
+        ],
+        "origin_xz": [
+          -396.9599371320777,
+          326.6933752452815
+        ],
+        "heading": [
+          0.8320502943378437,
+          0.5547001962252291
+        ],
+        "width_m": 3.5,
+        "length_m": 15.25,
+        "nominal_area_m2": 58.25500000000011,
+        "guarded_area_m2": 71.00000000000045,
+        "nearest_keepouts": [
+          [
+            0.48330591120934546,
+            "native:K702SurveyClosedQA:94.43827021033897"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 0.483305911209322,
+        "clearance_to_prior_padded_new_polygons_m": 0.5858994113243057
+      },
+      {
+        "limits_m": [
+          127.49882071997206,
+          143.49882071997206
+        ],
+        "origin_xz": [
+          -348.75203583197003,
+          338.07131223817316
+        ],
+        "heading": [
+          0.9983713344239766,
+          0.057049790538512946
+        ],
+        "width_m": 3.5,
+        "length_m": 16.0,
+        "nominal_area_m2": 61.11999999999989,
+        "guarded_area_m2": 74.00000000000048,
+        "nearest_keepouts": [
+          [
+            0.5653557987241696,
+            "R74-link:T7-04"
+          ],
+          [
+            0.5653557987241696,
+            "T7-04-access"
+          ],
+          [
+            1.3039163420242545,
+            "native:K702SurveyClosedQA:94.43827021033897"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 1.3039508543295808,
+        "clearance_to_prior_padded_new_polygons_m": 32.28721728367819
+      },
+      {
+        "limits_m": [
+          147.74882071997206,
+          159.99882071997206
+        ],
+        "origin_xz": [
+          -328.5350163098845,
+          339.226570496578
+        ],
+        "heading": [
+          0.9983713344239766,
+          0.057049790538512946
+        ],
+        "width_m": 3.5,
+        "length_m": 12.25,
+        "nominal_area_m2": 46.79499999999996,
+        "guarded_area_m2": 59.00000000000014,
+        "nearest_keepouts": [
+          [
+            0.5846197525083948,
+            "R74-link:T7-04"
+          ],
+          [
+            0.5846197525083948,
+            "T7-04-access"
+          ],
+          [
+            1.6515238899135423,
+            "ENV-T7-04"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 2.751179280027939,
+        "clearance_to_prior_padded_new_polygons_m": 1.7499999999999831
+      }
+    ],
+    "K7-03": [
+      {
+        "limits_m": [
+          10.75,
+          28.25
+        ],
+        "origin_xz": [
+          -168.75,
+          342
+        ],
+        "heading": [
+          1,
+          0
+        ],
+        "width_m": 3.5,
+        "length_m": 17.5,
+        "nominal_area_m2": 66.85000000000082,
+        "guarded_area_m2": 80.0,
+        "nearest_keepouts": [
+          [
+            1.0920000000000414,
+            "ENV-CV20"
+          ],
+          [
+            1.1820000000000164,
+            "R74:CV20"
+          ],
+          [
+            1.1820000000000164,
+            "native-plan-CV20"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 31.25,
+        "clearance_to_prior_padded_new_polygons_m": null
+      },
+      {
+        "limits_m": [
+          31.5,
+          46.5
+        ],
+        "origin_xz": [
+          -148,
+          342
+        ],
+        "heading": [
+          1,
+          0
+        ],
+        "width_m": 3.5,
+        "length_m": 15.0,
+        "nominal_area_m2": 57.30000000000075,
+        "guarded_area_m2": 70.0,
+        "nearest_keepouts": [
+          [
+            0.4029999999999916,
+            "R74-link:T7-05"
+          ],
+          [
+            0.4029999999999916,
+            "T7-05-access"
+          ],
+          [
+            2.1245830014460347,
+            "ENV-T7-05"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 13.0,
+        "clearance_to_prior_padded_new_polygons_m": 0.75
+      },
+      {
+        "limits_m": [
+          90.75,
+          115.5
+        ],
+        "origin_xz": [
+          -88.75276855267924,
+          341.9168512368453
+        ],
+        "heading": [
+          0.9977851578566089,
+          -0.06651901052377393
+        ],
+        "width_m": 3.5,
+        "length_m": 24.75,
+        "nominal_area_m2": 94.54500000000124,
+        "guarded_area_m2": 109.00000000000028,
+        "nearest_keepouts": [
+          [
+            0.5036704521038418,
+            "R74-link:T7-06"
+          ],
+          [
+            0.5036704521038418,
+            "T7-06-access"
+          ],
+          [
+            1.1195149471151087,
+            "native:K703SurveyClosedQA:60.75"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 1.120180137220346,
+        "clearance_to_prior_padded_new_polygons_m": 41.616961978952446
+      },
+      {
+        "limits_m": [
+          180.84991683596036,
+          206.84991683596036
+        ],
+        "origin_xz": [
+          1.2445427825741102,
+          339.8833241141337
+        ],
+        "heading": [
+          0.9956342260592882,
+          -0.09334070869305827
+        ],
+        "width_m": 3.5,
+        "length_m": 26.0,
+        "nominal_area_m2": 99.31999999999945,
+        "guarded_area_m2": 113.99999999999915,
+        "nearest_keepouts": [
+          [
+            0.5100304617466078,
+            "K3-25"
+          ],
+          [
+            1.0747866092577858,
+            "PC27"
+          ],
+          [
+            1.1489414234251165,
+            "native:K703SurveyClosedQA:150.8332547963531"
+          ]
+        ],
+        "clearance_to_existing_nominal_m": 1.1495426185321367,
+        "clearance_to_prior_padded_new_polygons_m": 62.629891487748985
+      }
+    ]
+  }
+}

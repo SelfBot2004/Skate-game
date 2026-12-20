@@ -1,0 +1,176 @@
+{
+  "checks": 8100,
+  "clear_width_m": 3.5,
+  "errors": [],
+  "failure_count": 0,
+  "retained_approach_and_side_rays": 2060,
+  "retained_gatehouse_contact_rays": 161,
+  "retained_native_roadway_rays": 120,
+  "retained_p75_barrier_rays": 30,
+  "retained_p75_court_rays": 12,
+  "retained_road_caps": 80,
+  "spans": [
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 528,
+      "end_points_xz": [
+        [
+          -390.941436767578,
+          280.912170410156
+        ],
+        [
+          -395.517700195312,
+          287.776580810547
+        ]
+      ],
+      "id": "K7-02",
+      "max_longitudinal_grade_percent": 0.0999166755921207,
+      "max_profile_error_mm": 0.00139312744140696,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        28.1760501861572,
+        36.4260520935059
+      ],
+      "walk_m": 8.24998884648085
+    },
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 304,
+      "end_points_xz": [
+        [
+          -397.155029296875,
+          291.240356445312
+        ],
+        [
+          -397.744201660156,
+          295.953674316406
+        ]
+      ],
+      "id": "K7-02",
+      "max_longitudinal_grade_percent": 0.0521707366040665,
+      "max_profile_error_mm": 0.00477184295655242,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        40.3482551574707,
+        45.0982551574707
+      ],
+      "walk_m": 4.74999886751175
+    },
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 736,
+      "end_points_xz": [
+        [
+          -398.0,
+          299.25
+        ],
+        [
+          -398.0,
+          310.75
+        ]
+      ],
+      "id": "K7-02",
+      "max_longitudinal_grade_percent": 0.0600814819335938,
+      "max_profile_error_mm": 0.000224075317412087,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        48.410514831543,
+        59.910514831543
+      ],
+      "walk_m": 11.5
+    },
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 496,
+      "end_points_xz": [
+        [
+          -398.0,
+          314.75
+        ],
+        [
+          -398.0,
+          322.5
+        ]
+      ],
+      "id": "K7-02",
+      "max_longitudinal_grade_percent": 0.0600814819335938,
+      "max_profile_error_mm": 0.000214538574239143,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        63.910514831543,
+        71.660514831543
+      ],
+      "walk_m": 7.75
+    },
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 976,
+      "end_points_xz": [
+        [
+          -396.959930419922,
+          326.693389892578
+        ],
+        [
+          -384.271148681641,
+          335.152557373047
+        ]
+      ],
+      "id": "K7-02",
+      "max_longitudinal_grade_percent": 0.0943205487186139,
+      "max_profile_error_mm": 0.00559406280520314,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        76.410514831543,
+        91.660514831543
+      ],
+      "walk_m": 15.2500064373016
+    },
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 1024,
+      "end_points_xz": [
+        [
+          -348.752044677734,
+          338.071319580078
+        ],
+        [
+          -332.778106689453,
+          338.984130859375
+        ]
+      ],
+      "id": "K7-02",
+      "max_longitudinal_grade_percent": 0.217386211904706,
+      "max_profile_error_mm": 0.00313533782958508,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        127.498817443848,
+        143.498825073242
+      ],
+      "walk_m": 15.999997779727
+    },
+    {
+      "capsule_cap_sweeps": 4,
+      "deck_kerb_rays": 784,
+      "end_points_xz": [
+        [
+          -328.535003662109,
+          339.2265625
+        ],
+        [
+          -316.304962158203,
+          339.925415039062
+        ]
+      ],
+      "id": "K7-02",
+      "max_longitudinal_grade_percent": 0.237390804194135,
+      "max_profile_error_mm": 0.00559009552003609,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        147.748825073242,
+        159.998825073242
+      ],
+      "walk_m": 12.249992236495
+    }
+  ],
+  "walk_m": 75.7499841675162
+}

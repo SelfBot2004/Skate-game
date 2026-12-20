@@ -13,6 +13,9 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Latest held integration checks
 
+- **K7 follow-up:** [159.00 m of further held footway](K7_FOLLOWUP_NATIVE.md)
+  in 11 separate previews; 16,551 full native checks with original barriers retained.
+
 - **K7-02 and K7-03:** [163.00 m of held footway](K7_HELD_INTERIORS_NATIVE.md)
   across six separate survey interiors. Both full native hosts cleared
   a combined 15,846 checks, with all original guards intact.
@@ -32,7 +35,9 @@ interval does not prove that no surface exists or a separate piece will fit.
   The default scene is unchanged, and no road or crossing opened.
 - **J16:** [Actual native footway and verge capture](J16_P71D_NATIVE_SOURCE_CAPTURE.md)
   preserves the original fade and barrier signatures. No candidate
-  was installed; exact prefix macro ownership is next.
+  was installed. The [exact half-face ownership proof](J16_P71D_LITERAL_HALF_FACE.md)
+  clears the original cap and P71-D with a partial collar, but the remaining
+  required western strip cannot use the same protected native plane.
 
 - **J08:** [Full-host terrain splice](J08_FULL_HELD_MACRO_SPLICE.md) preserves 98
   exact original floor signatures, 90 cap records and 42 cap rays. The
@@ -55,7 +60,9 @@ interval does not prove that no surface exists or a separate piece will fit.
   passed 983 floor, barrier and capsule checks. Both old stops stay
   active. The [stock-rider replay](W402_WIDE_HELD_STOCK.md) completed
   all six crossings, but the three uphill cases dropped strict floor
-  contact while still ray-supported. No route approval.
+  contact while still ray-supported. The [compact coordinate-factor test](W402_COORDINATE_FRAME_FACTORIAL.md)
+  shows some sensitivity to coordinate rebasing, but persistent uphill flags
+  in all four combinations. No route approval.
 - **J16:** A [7 m positive footway draft](j16-p71d-positive-footway-emit.json)
   stays under 4.11% in the packed offline screen. The old fade still
   needs a coordinated native ownership change; no mounted mileage.
@@ -68,6 +75,14 @@ interval does not prove that no surface exists or a separate piece will fit.
   rebased control was exact; no new terrain was installed.
 
 ## Tool-assisted construction on the remaining gaps
+
+[N02 inboard-kerb trial](N02_INBOARD_KERB_PRIORITY.md): a possible 4 m
+full-width asphalt strip if native work confirms a retaining kerb with
+no outward footing. The wider N02 link remains constrained by K3-20 and a lamp.
+
+[W404 held miter priority](W404_HELD_MITER_PRIORITY.md): the 8.25 m
+non-skate footway gap could join two tested arms into a 74 m closed corridor.
+The road and footway geometry is unchanged pending literal native capture.
 
 [E03 stock contact translation](E03_WORLD_TRANSLATION_AB.md): identical local
 grade-and-crown geometry reproduced 48, 39 and 32 one-tick floor flags at

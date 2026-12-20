@@ -1,5 +1,7 @@
 extends SceneTree
 const ALLOWED:Dictionary={
+	"K702FollowupClosedQA":[8.25, 4.75, 11.5, 7.75, 15.25, 16.0, 12.25],
+	"K703FollowupClosedQA":[17.5, 15.0, 24.75, 26.0],
 	"W310SurveyClosedQA":[8.75,10.5],
 	"K318SurveyClosedQA":[8.5,15.0],
 	"K702SurveyClosedQA":[30.5,27.5,22.5],

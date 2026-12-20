@@ -1,0 +1,130 @@
+{
+  "scope": "offline: no native mount or metre credit",
+  "nominal_m2": 14.085417000707821,
+  "minimum_p71d_clearance_m": 0.4,
+  "face_id": 5633,
+  "exact_packed_xyz": [
+    [
+      35.0,
+      0.25099998712539673,
+      -30.0
+    ],
+    [
+      39.326377868652344,
+      0.22417645156383514,
+      -34.326377868652344
+    ],
+    [
+      39.66318893432617,
+      0.223588228225708,
+      -32.16318893432617
+    ],
+    [
+      40.0,
+      0.22300000488758087,
+      -30.0
+    ]
+  ],
+  "variants": {
+    "blocked_AHC": {
+      "area_m2": 5.40797233581543,
+      "nominal_overlap_m2": 2.1901868367723125,
+      "outside_nominal_m2": 3.217785499043157,
+      "nominal_missing_m2": 11.8952301639355,
+      "guards": {
+        "P71-D": {
+          "clearance_m": 0.053114421946641406,
+          "overlap_m2": 0.0
+        },
+        "J16": {
+          "clearance_m": 1.058962980568409,
+          "overlap_m2": 0.0
+        },
+        "old_cap": {
+          "clearance_m": 1.3198862697165097,
+          "overlap_m2": 0.0
+        }
+      }
+    },
+    "safe_BHC": {
+      "area_m2": 5.40797233581543,
+      "nominal_overlap_m2": 5.353106121634872,
+      "outside_nominal_m2": 0.05486621418055471,
+      "nominal_missing_m2": 8.732310879072944,
+      "guards": {
+        "P71-D": {
+          "clearance_m": 1.0961000007426203,
+          "overlap_m2": 0.0
+        },
+        "J16": {
+          "clearance_m": 1.058962980568409,
+          "overlap_m2": 0.0
+        },
+        "old_cap": {
+          "clearance_m": 2.0598977936801397,
+          "overlap_m2": 0.0
+        }
+      }
+    },
+    "safe_west": {
+      "area_m2": 6.44915927760303,
+      "nominal_overlap_m2": 6.01072924641204,
+      "outside_nominal_m2": 0.43843003119098833,
+      "nominal_missing_m2": 8.07468775429579,
+      "guards": {
+        "P71-D": {
+          "clearance_m": 1.0961000007426203,
+          "overlap_m2": 0.0
+        },
+        "J16": {
+          "clearance_m": 1.058962980568409,
+          "overlap_m2": 0.0
+        },
+        "old_cap": {
+          "clearance_m": 1.319828721834074,
+          "overlap_m2": 0.0
+        }
+      }
+    },
+    "safe_east": {
+      "area_m2": 2.6060293479822576,
+      "nominal_overlap_m2": 1.7002370616776037,
+      "outside_nominal_m2": 0.9057922863046599,
+      "nominal_missing_m2": 12.385179939030209,
+      "guards": {
+        "P71-D": {
+          "clearance_m": 2.0008759370446647,
+          "overlap_m2": 0.0
+        },
+        "J16": {
+          "clearance_m": 6.035987999231816,
+          "overlap_m2": 0.0
+        },
+        "old_cap": {
+          "clearance_m": 1.3197255739379024,
+          "overlap_m2": 0.0
+        }
+      }
+    },
+    "safe_combined": {
+      "area_m2": 9.055188625585288,
+      "nominal_overlap_m2": 7.710966308089637,
+      "outside_nominal_m2": 1.3442223174956296,
+      "nominal_missing_m2": 6.374450692618186,
+      "guards": {
+        "P71-D": {
+          "clearance_m": 1.0961000007426203,
+          "overlap_m2": 0.0
+        },
+        "J16": {
+          "clearance_m": 1.058962980568409,
+          "overlap_m2": 0.0
+        },
+        "old_cap": {
+          "clearance_m": 1.3197255739379024,
+          "overlap_m2": 0.0
+        }
+      }
+    }
+  }
+}
