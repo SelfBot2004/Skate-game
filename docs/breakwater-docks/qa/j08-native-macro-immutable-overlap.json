@@ -1,0 +1,44 @@
+{
+  "overlap_m2_by_source_and_part": {
+    "31767": {
+      "Carriageway": 1.1871367167792215,
+      "LeftFeather": 0.23299940053747292,
+      "LeftFootway": 0.21466676716209143,
+      "LeftKerb": 0.19476536062445682,
+      "RightFeather": 0.0,
+      "RightFootway": 0.0,
+      "RightKerb": 0.0,
+      "TieInCaps": 0.5839309267600683
+    },
+    "31768": {
+      "Carriageway": 0.9274322423133938,
+      "LeftFeather": 0.0,
+      "LeftFootway": 0.0,
+      "LeftKerb": 0.0,
+      "RightFeather": 0.0,
+      "RightFootway": 0.0,
+      "RightKerb": 0.0,
+      "TieInCaps": 2.304029422487865
+    },
+    "33082": {
+      "Carriageway": 1.6227749045507487,
+      "LeftFeather": 0.0,
+      "LeftFootway": 0.0,
+      "LeftKerb": 0.0,
+      "RightFeather": 0.4705547624837223,
+      "RightFootway": 0.41852673905451354,
+      "RightKerb": 0.36807112566862266,
+      "TieInCaps": 1.2714270433661934
+    }
+  },
+  "native_triangles_by_part": {
+    "Carriageway": 132,
+    "LeftFeather": 22,
+    "LeftFootway": 22,
+    "LeftKerb": 44,
+    "RightFeather": 22,
+    "RightFootway": 22,
+    "RightKerb": 44,
+    "TieInCaps": 84
+  }
+}

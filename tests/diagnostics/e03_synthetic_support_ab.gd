@@ -7,6 +7,7 @@ const MAX_SAMPLES := 180
 var root3: Node3D
 var body: StaticBody3D
 var mode: String
+var origin_offset := Vector3.ZERO
 var issues: Array = []
 
 func _initialize() -> void:
@@ -42,6 +43,7 @@ func height(x: float,z: float) -> float:
 func make_support() -> int:
 	body = StaticBody3D.new()
 	body.name = "ABOnlyPavement"
+	body.position = origin_offset
 	body.collision_mask = 0
 	root3.add_child(body)
 	var faces := PackedVector3Array()
@@ -93,7 +95,7 @@ func observed_sweep(r: Rider, at: Transform3D, delta: Vector3) -> Dictionary:
 		"normal":[n.x,n.y,n.z],"travel_m":result.get_travel().length()}
 
 func ride(dir: float, speed: float, lateral: float) -> Dictionary:
-	var p := Vector3(7. if dir>0 else 29.,0.,lateral)
+	var p := Vector3(7. if dir>0 else 29.,0.,lateral)+origin_offset
 	var h := support(p)
 	if h.is_empty() or h.collider != body:
 		issues.append("wrong spawn owner")
@@ -150,6 +152,17 @@ func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 	return {"dir":dir,"initial_speed_m_s":speed,"offset":lateral,"ticks":samples,"owner_failures":owner_fail,"side_ticks":side,"drops":drops}
 
 func run() -> void:
+	match OS.get_environment("E03_AB_TRANSLATION"):
+		"", "unchanged":
+			pass
+		"negative_x":
+			origin_offset=Vector3(-110.,0.,90.)
+		"positive_x":
+			origin_offset=Vector3(110.,0.,-90.)
+		_:
+			push_error("Invalid E03_AB_TRANSLATION")
+			quit(2)
+			return
 	root3=Node3D.new()
 	root.add_child(root3)
 	var results: Dictionary = {}
@@ -163,6 +176,8 @@ func run() -> void:
 	if OS.get_environment("E03_SPLIT_GRADE_CROWN") == "crown_blend":
 		profiles = ["graded_grid","dense_crown_sharp","dense_crown_round_50mm","dense_crown_round_150mm"]
 	for m in profiles:
+		if not OS.get_environment("E03_AB_TRANSLATION").is_empty():
+			print("E03_TRANSLATION_PHASE ",m," ",Time.get_ticks_msec())
 		mode=m
 		var triangles := make_support()
 		for i in 3:
@@ -170,7 +185,7 @@ func run() -> void:
 		var rays := 0
 		for x in [1.,6.,7.,12.,18.,24.,29.,31.,35.]:
 			for z in [-2.,-1.505,0.,1.505,2.]:
-				var hit := support(Vector3(x,height(x,z),z))
+				var hit := support(Vector3(x,height(x,z),z)+origin_offset)
 				if hit.is_empty() or hit.collider != body or absf(hit.position.y-height(x,z))>.0001:
 					issues.append("incorrect calibration ray")
 				rays += 1
@@ -183,5 +198,8 @@ func run() -> void:
 		body.queue_free()
 		for i in 3:
 			await step()
-	print("E03_SYNTHETIC_SUPPORT_AB ",JSON.stringify({"engine":Engine.get_version_info().string,"fixed_hz":Engine.physics_ticks_per_second,"results":results,"issues":issues}))
+	var report := {"engine":Engine.get_version_info().string,"fixed_hz":Engine.physics_ticks_per_second,"results":results,"issues":issues}
+	if not OS.get_environment("E03_AB_TRANSLATION").is_empty():
+		report["translation_xz"]=[origin_offset.x,origin_offset.z]
+	print("E03_SYNTHETIC_SUPPORT_AB ",JSON.stringify(report))
 	quit(0 if issues.is_empty() else 1)

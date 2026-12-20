@@ -1,0 +1,90 @@
+{
+  "PC18_minimum_ogr_clearance_m": 0.005711371142521673,
+  "PC18_unoffset_chord_intrusion_m2": 0.00044921222337812594,
+  "PC18_untouched_offset_m": 0.01,
+  "graded_band_areas_m2": {
+    "K3_07": 0.503128826051805,
+    "road": 0.15242730990724862
+  },
+  "intersection_area_m2": {
+    "K3-07": 0.5031288260518103
+  },
+  "macro_pinned_path_exit_xyz_m": [
+    [
+      -57.38591868842447,
+      0.514479350459443,
+      84.64556614735018
+    ],
+    [
+      -56.935906585827865,
+      0.5124992972080179,
+      84.87057219864849
+    ]
+  ],
+  "macro_pinned_road_entry_xyz_m": [
+    [
+      -58.322231084028424,
+      0.5136938065228698,
+      85.53999841544561
+    ],
+    [
+      -58.2489037453508,
+      0.512693151935178,
+      85.7649993896484
+    ]
+  ],
+  "macro_source_face_ids": [
+    [
+      89,
+      37,
+      true
+    ],
+    [
+      89,
+      37,
+      true
+    ],
+    [
+      89,
+      36,
+      false
+    ],
+    [
+      89,
+      36,
+      false
+    ]
+  ],
+  "path_normal_run_m": 1.0,
+  "pc18_existing_macro_gap_from_unmounted_road_hard_end_m": [
+    0.25576803097399403,
+    0.329095369639397
+  ],
+  "protected_checks": 774,
+  "scope": "0.225m lateral edge trial; no complete footway, side transitions, connection across PC18 or collision ownership established",
+  "shared_boundary_length_m": 0.5031288260518095,
+  "shared_boundary_xyz_m": [
+    [
+      -57.833132283924435,
+      0.535,
+      85.53999333835009
+    ],
+    [
+      -57.38312018132783,
+      0.5504083746413376,
+      85.7649993896484
+    ]
+  ],
+  "source": "exact previously captured E05 edge XY, OGR hold exit, and authored macro triangle-plane source",
+  "status": "PLAN_ONLY_LOCAL_OFF_HOLD_COUPON_NO_MOUNT_OR_CREDIT",
+  "triangle_grade_pct": {
+    "path": [
+      2.089461790907809,
+      4.873392445245252
+    ],
+    "road": [
+      4.7384021853646745,
+      4.738402185364675
+    ]
+  }
+}

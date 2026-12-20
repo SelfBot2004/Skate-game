@@ -13,6 +13,12 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Tool-assisted construction on the remaining gaps
 
+[E03 stock contact translation](E03_WORLD_TRANSLATION_AB.md): identical local
+grade-and-crown geometry reproduced 48, 39 and 32 one-tick floor flags at
+three positions. All separate flat, grade and crown controls had none,
+and every flagged rider still had the correct floor beneath it. This
+narrows the investigation without changing the controller.
+
 [J08 independent native replay](J08_INDEPENDENT_HOST_REPLAY.md):
 all 11 protected samples at s393 and all 90 original cap states now
 match exactly. All seven GIS gates passed. The join remains held:
@@ -20,7 +26,12 @@ match exactly. All seven GIS gates passed. The join remains held:
 terrain owner. The [native source cut screen](J08_NATIVE_MACRO_SOURCE.md)
 pins all 13 to three partially clipped original faces, but float32
 rounding still leaves one collapsed triangle and overlap. No missing
-floor, opened route or road credit.
+floor, opened route or road credit. A [compact replay](j08-native-macro-compact.json)
+reproduced all 13 exact old signatures; once-per-face clipping still changed
+all 13 even without a hole. The [immutable-face and dyadic trials](J08_MACRO_IMMUTABLE_LIMIT.md)
+found 3.737 m² asphalt overlap for preserving the three originals whole;
+smaller coupons restore five exact signatures but do not form a finished
+surface.
 
 [W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
 2 m clear capped pavement. All 1,814 Godot checks passed,
@@ -45,6 +56,9 @@ ownership; the [shared-edge witness](E05_PC18_K307_SHARED_EDGE_WITNESS.md)
 sets a measured height target for a coordinated tie.
 A [local graded coupon](e05-pc18-k307-grade-coupon.json) peaks at 4.272%
 but takes 0.064 m² inside PC18, so it cannot install independently.
+A [separate off-hold seam design](e05-pc18-k307-off-hold.json) uses exact
+macro edge pins and stays 5.71 mm outside PC18. It fits locally below
+5.3% on both sides, but does not continue through PC18.
 
 [B03 compact native source seam](N05_B03_NATIVE_EDGE_KERNEL.md):
 12 actual source faces reproduce all 22 full-host ray signatures. Three
@@ -53,13 +67,19 @@ other cuts before spending time on a full mount. Neither rearranging the
 [same-body collision shapes](N05_B03_IMMUTABLE_EDGE_KERNEL.md) nor
 keeping [larger source-plane wedges](N05_B03_PROTECTED_WEDGE.md)
 recovered any of the 11 exact protected centre signatures.
+[42 more precision and order variants](N05_B03_SOURCE_PLANE_PRECISION.md)
+restored at most one signature and changed nearby ones, so the exterior
+gate still rejects the cut.
 
 [N04 wider native source](N04_VA_Y04_S81_WIDER_CAPTURE.md):
 the read-only Godot capture passed all 247 checks, including the existing
 gate and barriers. The wider 2.8 m draft return peaks at 4.336% without any
 hard-footway overlap. [Both direct end ties](N04_VA_Y04_S81_END_WITNESS.md)
 still exceed 5.3%. The tiny source void now has an exact probe for the
-next candidate’s support test; no new geometry was mounted.
+next candidate’s support test. The [diagonal-lock screen](N04_VA_Y04_S81_DIAGONAL_LOCKS.md)
+found a 5.196% lower tie and confirmed the draft gap coverage in a compact
+Godot fixture. All 121 supported upper diagonals still exceed 5.3%.
+No part was applied to the map.
 
 [W402 coordinated extension](W402_COORDINATED_JOIN_NATIVE_REPRODUCER.md):
 the held 2.25 m candidate passed 11,691 mounted checks. All 1,120 original
