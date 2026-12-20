@@ -1,0 +1,167 @@
+{
+  "scope": "BOUNDED_UPPER_ROUTED_GRADE_SCREEN_NOT_WELD",
+  "limit_percent": 5.3,
+  "credit_m": 0,
+  "window_z": [
+    222.65,
+    223.15
+  ],
+  "routes": {
+    "projected_pairs": 4851,
+    "grade_edges": 4851,
+    "protected_interference": 0,
+    "missing_source": 0,
+    "within_grade": 3581
+  },
+  "layers": [
+    {
+      "x": -79.62,
+      "reachable": 21,
+      "min_peak_percent": 1.0870612691305295
+    },
+    {
+      "x": -79.67,
+      "reachable": 21,
+      "min_peak_percent": 2.49600237446778
+    },
+    {
+      "x": -79.72,
+      "reachable": 21,
+      "min_peak_percent": 2.49600237446778
+    },
+    {
+      "x": -79.77,
+      "reachable": 21,
+      "min_peak_percent": 3.3047718763181124
+    },
+    {
+      "x": -79.82,
+      "reachable": 21,
+      "min_peak_percent": 3.528723009170075
+    },
+    {
+      "x": -79.87,
+      "reachable": 21,
+      "min_peak_percent": 3.528723009170075
+    },
+    {
+      "x": -79.92,
+      "reachable": 21,
+      "min_peak_percent": 3.528723009170075
+    },
+    {
+      "x": -80.0,
+      "reachable": 21,
+      "min_peak_percent": 3.528723009170075
+    },
+    {
+      "x": -80.15,
+      "reachable": 21,
+      "min_peak_percent": 3.528723009170075
+    },
+    {
+      "x": -80.35,
+      "reachable": 21,
+      "min_peak_percent": 3.528723009170075
+    },
+    {
+      "x": -80.65,
+      "reachable": 21,
+      "min_peak_percent": 3.528723009170075
+    }
+  ],
+  "best_peak_percent": 3.528723009170075,
+  "best_waypoints": [
+    [
+      -79.5824585545751,
+      222.65
+    ],
+    [
+      -79.62,
+      223.15
+    ],
+    [
+      -79.67,
+      222.65
+    ],
+    [
+      -79.72,
+      223.15
+    ],
+    [
+      -79.77,
+      222.95
+    ],
+    [
+      -79.82,
+      222.8
+    ],
+    [
+      -79.87,
+      222.65
+    ],
+    [
+      -79.92,
+      222.65
+    ],
+    [
+      -80.0,
+      222.65
+    ],
+    [
+      -80.15,
+      222.65
+    ],
+    [
+      -80.35,
+      222.65
+    ],
+    [
+      -80.65,
+      222.65
+    ]
+  ],
+  "best_steep_segments": [],
+  "minimum_monotone_peaks_percent": [
+    8.675399226700732,
+    8.416161315364691
+  ],
+  "best_route_2d_chord_witness": {
+    "a": [
+      -79.71407250270677,
+      223.09072502706772
+    ],
+    "b": [
+      -79.73430270542697,
+      223.09278917829212
+    ],
+    "ay": 0.22241879902744605,
+    "by": 0.2189580297677357,
+    "grade_percent": 17.0185842104321,
+    "length_m": 0.020335235980375777
+  },
+  "footprint_hard_overlap_m2": 2.4129209958206905e-09,
+  "footprint_cap_overlap_m2": 0.0,
+  "window_edge_source_hazards": [
+    {
+      "face": 18,
+      "grade": 17.02660827297374,
+      "last_z": 223.160827636719
+    },
+    {
+      "face": 19,
+      "grade": 15.160352518618158,
+      "last_z": 223.160827636719
+    },
+    {
+      "face": 20,
+      "grade": 17.065805282563247,
+      "last_z": 223.659942626953
+    },
+    {
+      "face": 21,
+      "grade": 17.026835593761472,
+      "last_z": 223.659942626953
+    }
+  ]
+}

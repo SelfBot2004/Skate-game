@@ -1,0 +1,38 @@
+{
+  "emitted_usable_station_width_m": [
+    11.0,
+    13.5
+  ],
+  "grade_limit_pct": 5.3,
+  "longitudinal_returns": {
+    "10.75": {
+      "candidate_lip_y_m": 1.0788261338408764,
+      "first_exact_original_panel_surface_m": 0.4400010386254515,
+      "minimum_grade_before_panel_pct": 23.194457078557928,
+      "minimum_run_at_grade_limit_m": 1.9255821141356497,
+      "old_shoulder_xyz": [
+        -374.356750488281,
+        0.976770281791687,
+        140.712280273438
+      ],
+      "runs_fit_between_lip_and_panel": false,
+      "vertical_gap_m": 0.10205585204918943
+    },
+    "13.75": {
+      "candidate_lip_y_m": 1.0799645350975564,
+      "first_exact_original_panel_surface_m": 6.690003086202936,
+      "minimum_grade_before_panel_pct": 1.5254784127617311,
+      "minimum_run_at_grade_limit_m": 1.9255576017569693,
+      "old_shoulder_xyz": [
+        -374.281799316406,
+        0.977909982204437,
+        143.711349487305
+      ],
+      "runs_fit_between_lip_and_panel": true,
+      "vertical_gap_m": 0.10205455289311938
+    }
+  },
+  "offset_m": -1.375,
+  "scope": "No floor or cap changed. Necessary chord conditions only at outer kerb toe; north not a grade or ownership certification.",
+  "south_requirement": "Exact retained cap prohibits a longitudinal grade return. Use physically tested side-lip exclusion, not an exposed step."
+}

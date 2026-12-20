@@ -18,7 +18,10 @@ grade-and-crown geometry reproduced 48, 39 and 32 one-tick floor flags at
 three positions. All separate flat, grade and crown controls had none,
 and every flagged rider still had the correct floor beneath it. This
 narrows the investigation without changing the controller. Re-encoding
-the same world triangles also changed the exact flagged ticks.
+the same world triangles also changed the exact flagged ticks. The
+[same-pose capsule replay](E03_MATCHED_QUERY.md) still found support in both
+representations on all 39 flagged ticks; reported downward travel can differ
+without a missing floor.
 
 [J08 independent native replay](J08_INDEPENDENT_HOST_REPLAY.md):
 all 11 protected samples at s393 and all 90 original cap states now
@@ -31,8 +34,9 @@ floor, opened route or road credit. A [compact replay](j08-native-macro-compact.
 reproduced all 13 exact old signatures; once-per-face clipping still changed
 all 13 even without a hole. The [immutable-face and dyadic trials](J08_MACRO_IMMUTABLE_LIMIT.md)
 found 3.737 m² asphalt overlap for preserving the three originals whole;
-smaller coupons restore [six exact signatures](J08_DYADIC_ROTATION_SEARCH.md) but do not form a finished
-surface.
+smaller [non-isotropic coupons](J08_DYADIC_BISECTION_SEARCH.md) now restore
+11 of 13 exact native signatures; all have support, but they still do not
+form a complete surface.
 
 [W6-GATE footway](FRONTAGE_GATE_WALK_NATIVE.md) adds **5.50 m** of
 2 m clear capped pavement. All 1,814 Godot checks passed,
@@ -70,7 +74,9 @@ keeping [larger source-plane wedges](N05_B03_PROTECTED_WEDGE.md)
 recovered any of the 11 exact protected centre signatures.
 [42 more precision and order variants](N05_B03_SOURCE_PLANE_PRECISION.md)
 restored at most one signature and changed nearby ones, so the exterior
-gate still rejects the cut.
+gate still rejects the cut. A [common-edge notch](N05_B03_COMMON_NOTCH_DUAL.md)
+adds no new projected gap or overlap, but restores none of the 11 exact
+native signatures. No apron installed.
 
 [N04 wider native source](N04_VA_Y04_S81_WIDER_CAPTURE.md):
 the read-only Godot capture passed all 247 checks, including the existing
@@ -82,7 +88,9 @@ found a 5.196% lower tie and confirmed the draft gap coverage in a compact
 Godot fixture. A [source-pinned lower corner draft](N04_VA_Y04_S81_LOWER_CORNER.md)
 peaks at 5.017% in float32; a tiny macro support gap and the upper tie
 remain unresolved. All 121 supported upper diagonals still exceed 5.3%.
-No part was applied to the map.
+No part was applied to the map. The [routed upper screen](N04_VA_Y04_S81_UPPER_ROUTED.md)
+found an interior 17.019% chord on a deceptively shallow boundary. New
+read-only source capture preserves the same gate and stops.
 
 [W402 coordinated extension](W402_COORDINATED_JOIN_NATIVE_REPRODUCER.md):
 the held 2.25 m candidate passed 11,691 mounted checks. All 1,120 original
@@ -101,8 +109,11 @@ tested geometry is not an accepted continuous path. The [side-entry screen and n
 finds room for a possible s12.25 approach without that ramp. A native
 dropped-kerb weld and separate protected entry are still required.
 The [source-pinned mouth](W402_EAST_MOUTH_GRADE_SCREEN.md) fits at
-5.099% in the plan without entering protected pavement. No opening or
-metre credit.
+5.099% in the plan without entering protected pavement. The [shifted
+macro arm](w402-east-macro-arm.json) and [isolated six-panel guard](W402_EAST_GUARD_COMPACT.md)
+cleared their footprint guards; all 232 isolated capsule checks passed.
+The [south lip](w402-east-mouth-returns.json) needs at least 23.19% to tie
+before the old cap, so it must stay fenced off. No opening or credit.
 
 [E05 s31 terminal source](E05_PC18_TERMINAL_SOURCE.md): the old 1.25 m
 fade overlaps the new hard ribbon by 13.62 m². It has 308 separable

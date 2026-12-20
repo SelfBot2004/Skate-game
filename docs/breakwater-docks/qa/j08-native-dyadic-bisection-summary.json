@@ -1,0 +1,35 @@
+{
+  "individual_native_candidates": 5240,
+  "option_hit_count_by_witness": {
+    "76": 139,
+    "77": 400,
+    "80": 319,
+    "81": 409,
+    "82": 499,
+    "83": 436,
+    "84": 331,
+    "86": 622,
+    "87": 433,
+    "90": 595,
+    "91": 430,
+    "94": 511,
+    "95": 505
+  },
+  "option_exact_count_by_witness": {
+    "80": 2,
+    "81": 2,
+    "82": 18,
+    "83": 12,
+    "84": 1,
+    "86": 23,
+    "87": 9,
+    "90": 22,
+    "91": 11,
+    "94": 36,
+    "95": 41
+  },
+  "exact_option_count": 158,
+  "source_sha": "bef2b0ec312d53293e2f4cfb8ed91f316fd3342e",
+  "options_sha256": "a670c3d683402c6067fdf54a81800ed338032e085ad4b1066319672537719ebf",
+  "native_single_results_sha256": "94123dc43d591ac0e94bb3941e9273968297e3623c5a35ef3c0e16e3db7f246d"
+}

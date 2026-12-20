@@ -1,0 +1,128 @@
+{
+  "panels": [
+    {
+      "id": "StemStop",
+      "minimum_registered_clearance_m": null,
+      "nearest": [],
+      "old_footway_clearance_m": 3.143832860272421,
+      "old_footway_overlap_m2": 0.0,
+      "on_land": true
+    },
+    {
+      "id": "OuterFence",
+      "minimum_registered_clearance_m": null,
+      "nearest": [],
+      "old_footway_clearance_m": 5.809980233791424,
+      "old_footway_overlap_m2": 0.0,
+      "on_land": true
+    },
+    {
+      "id": "InnerFence",
+      "minimum_registered_clearance_m": null,
+      "nearest": [],
+      "old_footway_clearance_m": 2.9899843336622065,
+      "old_footway_overlap_m2": 0.0,
+      "on_land": true
+    },
+    {
+      "id": "NearReturn",
+      "minimum_registered_clearance_m": 3.74172562502823,
+      "nearest": [
+        [
+          "BatchFormation:R401J23North",
+          3.74172562502823
+        ],
+        [
+          "exact_prior_road_cuts",
+          3.7417287222670605
+        ],
+        [
+          "R401",
+          4.571305781604635
+        ],
+        [
+          "exact_prior_road_caps",
+          4.717810323488524
+        ]
+      ],
+      "old_footway_clearance_m": 0.00024406491455485066,
+      "old_footway_overlap_m2": 0.0,
+      "on_land": true
+    },
+    {
+      "id": "FarReturn",
+      "minimum_registered_clearance_m": 4.061293208188083,
+      "nearest": [
+        [
+          "BatchFormation:R401J23North",
+          4.061293208188083
+        ],
+        [
+          "exact_prior_road_cuts",
+          4.061338709065094
+        ],
+        [
+          "R401",
+          4.891097275272553
+        ]
+      ],
+      "old_footway_clearance_m": 0.0002408295162522113,
+      "old_footway_overlap_m2": 0.0,
+      "on_land": true
+    },
+    {
+      "id": "MouthStop",
+      "minimum_registered_clearance_m": 3.7416938758282585,
+      "nearest": [
+        [
+          "BatchFormation:R401J23North",
+          3.7416938758282585
+        ],
+        [
+          "exact_prior_road_cuts",
+          3.7416969730918637
+        ],
+        [
+          "R401",
+          4.571274032870021
+        ],
+        [
+          "exact_prior_road_caps",
+          4.7177776997422285
+        ]
+      ],
+      "old_footway_clearance_m": 0.0002138105630414408,
+      "old_footway_overlap_m2": 0.0,
+      "on_land": true
+    }
+  ],
+  "passed": true,
+  "registered_guards": 1128,
+  "scope": "emitted isolated physical fence footprint, not linked or opened",
+  "welds": [
+    {
+      "overlap_m2": 0.03240257274618419,
+      "turn": "StemOuter"
+    },
+    {
+      "overlap_m2": 0.032394009816210434,
+      "turn": "StemInner"
+    },
+    {
+      "overlap_m2": 0.03240109331584051,
+      "turn": "OuterFar"
+    },
+    {
+      "overlap_m2": 0.03239558873866599,
+      "turn": "InnerNear"
+    },
+    {
+      "overlap_m2": 0.032396782362076104,
+      "turn": "NearMouth"
+    },
+    {
+      "overlap_m2": 0.03239971881972359,
+      "turn": "FarMouth"
+    }
+  ]
+}

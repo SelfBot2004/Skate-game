@@ -9,6 +9,10 @@ var body: StaticBody3D
 var mode: String
 var origin_offset := Vector3.ZERO
 var bake_offset := false
+var matched_query := false
+var query_baked: StaticBody3D
+var query_rid: RID
+var query_actor: RID
 var issues: Array = []
 
 func _initialize() -> void:
@@ -86,6 +90,19 @@ func make_support() -> int:
 	var n := CollisionShape3D.new()
 	n.shape = sh
 	body.add_child(n)
+	if matched_query:
+		query_baked = StaticBody3D.new()
+		query_baked.name = "ABEncodingOnlyPavement"
+		query_baked.collision_layer = 2
+		query_baked.collision_mask = 0
+		root3.add_child(query_baked)
+		var placed := faces.duplicate()
+		for k in placed.size(): placed[k] += origin_offset
+		var alt_shape := ConcavePolygonShape3D.new()
+		alt_shape.set_faces(placed)
+		var alt_col := CollisionShape3D.new()
+		alt_col.shape = alt_shape
+		query_baked.add_child(alt_col)
 	return faces.size()/3
 
 func observed_sweep(r: Rider, at: Transform3D, delta: Vector3) -> Dictionary:
@@ -100,6 +117,33 @@ func observed_sweep(r: Rider, at: Transform3D, delta: Vector3) -> Dictionary:
 	return {"hit":true,"owner":result.get_collider()==body,
 		"normal":[n.x,n.y,n.z],"travel_m":result.get_travel().length()}
 
+# Independent kinematic query RID uses the stock capsule resource, but
+# has no collision layer and never runs a movement solver.
+func pair_sample(at:Transform3D,delta:Vector3,margin:float,recovery:bool,layer:int) -> Array:
+	PhysicsServer3D.body_set_collision_mask(query_rid,layer)
+	var q:=PhysicsTestMotionParameters3D.new()
+	q.from=at
+	q.motion=delta
+	q.margin=margin
+	q.recovery_as_collision=recovery
+	q.exclude_bodies=[query_actor]
+	var r:=PhysicsTestMotionResult3D.new()
+	if not PhysicsServer3D.body_test_motion(query_rid,q,r):return []
+	var normal:=r.get_collision_normal()
+	var travel:=r.get_travel()
+	return [r.get_collider()==(body if layer==1 else query_baked),
+		[normal.x,normal.y,normal.z],[travel.x,travel.y,travel.z],r.get_collision_depth()]
+
+func probe_pair(at:Transform3D,velocity:Vector3,margin:float) -> Dictionary:
+	var shift:=velocity/float(Engine.physics_ticks_per_second)
+	var goal:=at
+	goal.origin+=shift
+	return {
+		"forward":[pair_sample(at,shift,margin,false,1),pair_sample(at,shift,margin,false,2)],
+		"before_down":[pair_sample(at,-Vector3.UP*.006,margin,false,1),pair_sample(at,-Vector3.UP*.006,margin,false,2)],
+		"goal_recover":[pair_sample(goal,Vector3.ZERO,margin,true,1),pair_sample(goal,Vector3.ZERO,margin,true,2)],
+	}
+
 func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 	var p := Vector3(7. if dir>0 else 29.,0.,lateral)+origin_offset
 	var h := support(p)
@@ -110,6 +154,8 @@ func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 	root.add_child(r)
 	r.reset_at(h.position+Vector3.UP*.302)
 	r.velocity=Vector3.ZERO
+	if matched_query:
+		check_query_actor(r)
 	for i in 24:
 		await step()
 	if not r.is_on_floor():
@@ -121,13 +167,19 @@ func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 	var drops: Array = []
 	var samples := 0
 	var witnesses: Array = []
+	var matches: Array = []
 	var observe := OS.get_environment("E03_RIDGE_WITNESS") == "1" and dir > 0. and lateral == 0. and speed < 3.
 	for i in MAX_SAMPLES:
 		var before := r.is_on_floor()
 		var prior := r.get_floor_normal() if before else Vector3.ZERO
 		var pose_before := r.global_transform
 		var prior_velocity := r.velocity
+		var paired: Dictionary={}
+		if matched_query and before:
+			paired=probe_pair(pose_before,prior_velocity,r.safe_margin)
 		await step()
+		if matched_query and before:
+			matches.append({"tick":i,"fell":not r.is_on_floor(),"pairs":paired})
 		var at := r.global_position
 		var floor_h := support(at,[r.get_rid()])
 		var exact_owner: bool = not floor_h.is_empty() and floor_h.collider == body
@@ -149,15 +201,32 @@ func ride(dir: float, speed: float, lateral: float) -> Dictionary:
 		samples += 1
 		if absf(at.x - p.x) >= 6.:
 			break
+	if matched_query:
+		PhysicsServer3D.free_rid(query_rid)
 	r.queue_free()
 	await step()
 	if owner_fail != 0 or side != 0:
 		issues.append("support ownership or side collision invalid")
+	if matched_query:
+		print("E03_MATCHED_QUERY ",JSON.stringify({"profile":mode,"speed":speed,"rows":matches},"",true,true))
 	if observe:
 		print("E03_RIDGE_WITNESSES ", JSON.stringify({"profile":mode, "witnesses":witnesses}))
 	return {"dir":dir,"initial_speed_m_s":speed,"offset":lateral,"ticks":samples,"owner_failures":owner_fail,"side_ticks":side,"drops":drops}
 
+func check_query_actor(r:Rider) -> void:
+	if r.collision_mask!=1:
+		issues.append("stock actor would see alternate layer")
+	var hits:=r.find_children("*","CollisionShape3D",true,false)
+	assert(hits.size()>=1 and hits[0].shape is CapsuleShape3D)
+	query_actor=r.get_rid()
+	query_rid=PhysicsServer3D.body_create()
+	PhysicsServer3D.body_set_mode(query_rid,PhysicsServer3D.BODY_MODE_KINEMATIC)
+	PhysicsServer3D.body_set_collision_layer(query_rid,0)
+	PhysicsServer3D.body_add_shape(query_rid,hits[0].shape.get_rid(),hits[0].transform)
+	PhysicsServer3D.body_set_space(query_rid,r.get_world_3d().space)
+
 func run() -> void:
+	matched_query=OS.get_environment("E03_MATCHED_QUERY")=="1"
 	bake_offset = OS.get_environment("E03_AB_BAKE_TRANSLATION") == "1"
 	match OS.get_environment("E03_AB_TRANSLATION"):
 		"", "unchanged":
@@ -182,6 +251,12 @@ func run() -> void:
 		profiles = ["graded_grid", "ridge_alt_diagonal", "ridge_reverse_order"]
 	if OS.get_environment("E03_SPLIT_GRADE_CROWN") == "crown_blend":
 		profiles = ["graded_grid","dense_crown_sharp","dense_crown_round_50mm","dense_crown_round_150mm"]
+	if matched_query:
+		if origin_offset!=Vector3(-110.,0.,90.) or bake_offset:
+			push_error("matched query requires transformed negative-translation arm")
+			quit(2)
+			return
+		profiles=["grade_only_grid","graded_grid"]
 	for m in profiles:
 		if not OS.get_environment("E03_AB_TRANSLATION").is_empty():
 			print("E03_TRANSLATION_PHASE ",m," ",Time.get_ticks_msec())
@@ -197,12 +272,17 @@ func run() -> void:
 					issues.append("incorrect calibration ray")
 				rays += 1
 		var trials: Array = []
-		for dir: float in [-1.,1.]:
-			for speed: float in [2.17,4.15]:
-				for lateral: float in [-1.505,0.,1.505]:
-					trials.append(await ride(dir,speed,lateral))
+		if matched_query:
+			for speed:float in [2.17,4.15]:
+				trials.append(await ride(1.,speed,0.))
+		else:
+			for dir: float in [-1.,1.]:
+				for speed: float in [2.17,4.15]:
+					for lateral: float in [-1.505,0.,1.505]:
+						trials.append(await ride(dir,speed,lateral))
 		results[m]={"triangles":triangles,"preflight_rays":rays,"trials":trials}
 		body.queue_free()
+		if matched_query: query_baked.queue_free()
 		for i in 3:
 			await step()
 	var report := {"engine":Engine.get_version_info().string,"fixed_hz":Engine.physics_ticks_per_second,"results":results,"issues":issues}
