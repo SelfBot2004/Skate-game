@@ -13,6 +13,30 @@ interval does not prove that no surface exists or a separate piece will fit.
 
 ## Tool-assisted construction on the remaining gaps
 
+The [frontage footway batch](FRONTAGE_WALK_BATCH_NATIVE.md)
+adds **27.75 m of closed footway**: ACC-B24 (10.25 m), ACC-B19 (9 m)
+and W6-P04 (8.5 m). Each has 2 m clear width and two physical end stops.
+All 2,580 native checks passed, including 168 two-way cap hits and 120
+unchanged carriageway probes. GDAL screened 2,320 guarded footprints
+per span. No road length was added and no route was opened.
+
+[Ship Out temporary guard pilot](SHIPOUT_CONTINUOUS_CLOSED.md):
+453 native kernel tests passed with four stock-rider traversals.
+The negative control proved that disabled alternative guards block
+entry into the stock test; the full dockyard mount is still required.
+
+[Actual B03 apron projection](N05_B03_TRUE_SUPPORT.md): the offline
+cut now uses the positive-area float32 mesh footprint instead of plan
+slabs. All 9,172 surviving faces have strictly interior probes and the
+2,075 exterior positions stay outside the cut. The rebuilt tile must
+still pass the full native retention gate.
+
+[E05 / PC18 shoulder and owner screen](E05_PC18_OWNERSHIP_SCREEN.md):
+GDAL found a shoulder-only taper with 100.57 mm clearance from K3-07,
+without reducing asphalt, kerbs or footways. The proposed single surface
+owns the 49.95 m² shared crossing area. The exact height weld and old
+cap still need native checks; no new road length or release.
+
 [Road Generator fit](ROAD_GENERATOR_E06_FIT.md): the pinned add-on was
 measured on the actual E06 survey as an offline guide. It matched the
 centreline within 0.54 mm but not the native crown or footway, so no

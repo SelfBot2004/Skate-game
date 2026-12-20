@@ -17,30 +17,51 @@ def poly(points):
 
 
 def cdt(geometry):
-    """Use GEOS constrained triangulation, including holes, via its WKT API."""
+    """Historical WKT mode preserved for rerunning the original evidence."""
+    return _cdt(geometry, wkb_mode=False)
+
+
+def cdt_wkb(geometry):
+    """Use lossless WKB for exact projected apron and original-face boundaries."""
+    return _cdt(geometry, wkb_mode=True)
+
+
+def _cdt(geometry, *, wkb_mode):
     geos = c.CDLL(ctypes.util.find_library("geos_c"))
     ptr = c.c_void_p
     for name, args, result in (
         ("GEOS_init_r", [], ptr), ("GEOS_finish_r", [ptr], None),
         ("GEOSGeomFromWKT_r", [ptr, c.c_char_p], ptr),
-        ("GEOSConstrainedDelaunayTriangulation_r", [ptr, ptr], ptr),
         ("GEOSGeomToWKT_r", [ptr, ptr], ptr),
+        ("GEOSGeomFromWKB_buf_r", [ptr, c.c_char_p, c.c_size_t], ptr),
+        ("GEOSGeomToWKB_buf_r", [ptr, ptr, c.POINTER(c.c_size_t)], ptr),
+        ("GEOSConstrainedDelaunayTriangulation_r", [ptr, ptr], ptr),
         ("GEOSGeom_destroy_r", [ptr, ptr], None), ("GEOSFree_r", [ptr, ptr], None),
     ):
         f = getattr(geos, name)
         f.argtypes, f.restype = args, result
     ctx = geos.GEOS_init_r()
-    src = out = wkt = None
+    src = out = emitted = None
     try:
-        src = geos.GEOSGeomFromWKT_r(ctx, geometry.ExportToWkt().encode())
+        if wkb_mode:
+            data = bytes(geometry.ExportToWkb())
+            src = geos.GEOSGeomFromWKB_buf_r(ctx, data, len(data))
+        else:
+            src = geos.GEOSGeomFromWKT_r(ctx, geometry.ExportToWkt().encode())
         out = geos.GEOSConstrainedDelaunayTriangulation_r(ctx, src) if src else None
-        wkt = geos.GEOSGeomToWKT_r(ctx, out) if out else None
-        if not wkt:
+        if wkb_mode:
+            size = c.c_size_t()
+            emitted = geos.GEOSGeomToWKB_buf_r(ctx, out, c.byref(size)) if out else None
+        else:
+            emitted = geos.GEOSGeomToWKT_r(ctx, out) if out else None
+        if not emitted:
             raise ValueError("constrained triangulation failed")
-        return ogr.CreateGeometryFromWkt(c.string_at(wkt).decode())
+        if wkb_mode:
+            return ogr.CreateGeometryFromWkb(c.string_at(emitted, size.value))
+        return ogr.CreateGeometryFromWkt(c.string_at(emitted).decode())
     finally:
-        if wkt:
-            geos.GEOSFree_r(ctx, wkt)
+        if emitted:
+            geos.GEOSFree_r(ctx, emitted)
         for item in (src, out):
             if item:
                 geos.GEOSGeom_destroy_r(ctx, item)
@@ -55,11 +76,12 @@ def lift(vertices, x, z):
     return [x, y0+u*(y1-y0)+v*(y2-y0), z]
 
 
-def run(plan, source):
-    cells = ogr.Geometry(ogr.wkbMultiPolygon)
-    for slab in plan["slabs"]:
-        cells.AddGeometry(poly([(x, z) for x, _, z in slab]))
-    cutter = cells.UnionCascaded()
+def run(plan, source, *, cutter=None, triangulate=cdt):
+    if cutter is None:
+        cells = ogr.Geometry(ogr.wkbMultiPolygon)
+        for slab in plan["slabs"]:
+            cells.AddGeometry(poly([(x, z) for x, _, z in slab]))
+        cutter = cells.UnionCascaded()
     if not cutter or not cutter.IsValid():
         raise ValueError("invalid cutter union")
     witnesses = [(-195.991169912303,-37.3719237212998), (-195.027603149414,-36.3965911865234)]
@@ -93,7 +115,7 @@ def run(plan, source):
         if not keep.IsEmpty() and keep.GetArea()>0:
             for hit,p,a in zip(hits,witnesses,audit):
                 a["retained_faces"] += int(hit and keep.Intersects(point(*p)))
-            mesh = cdt(keep)
+            mesh = triangulate(keep)
             for i in range(mesh.GetGeometryCount()):
                 tri = mesh.GetGeometryRef(i).GetGeometryRef(0)
                 coords = [tri.GetPoint(j)[:2] for j in range(tri.GetPointCount()-1)]

@@ -1,0 +1,7 @@
+# N05/B03 float32 support reference (offline only)
+
+Run `/usr/bin/python3 docs/breakwater-docks/qa/n05_b03_true_support.py` from the repo root; `--mesh` emits per-source-face triangles and `--probes` emits strict interior points. No scene or closure changed.
+
+The 9,172 positive-area emitted faces all have a representable strictly interior probe (minimum edge clearance 0.0611 mm); faces [61,0,1] and [62,0,0] have zero projected area and don't own an interior. The 2,075 exterior inputs lie outside the actual union. In the reduced native source tile, the cutter replaces 9 original faces with 371 plane-lifted triangles, and preserves all 579 applicable exterior controls at the actual float32 ray coordinates. Both named old-floor witnesses survive even after float32 conversion; their clearances from the cutter are 7.000 mm and 1.268 µm.
+
+Use a lossless WKB bridge for constrained triangulation: WKT round-tripping created a false 1.4e-13 m gap at one exact protected edge. This is not a tolerance change. The final float32 coordinates still contribute 1.311e-6 m² overlap and 3.424e-6 m² symmetric difference; the report does not claim those are harmless. Next: use the exact local source tile in the native no-apron mount, preserve the original full exterior ray gate without removing samples, then test the positive-area interior probes and actual footprint. Do not show the apron or claim mileage based on this offline reference.

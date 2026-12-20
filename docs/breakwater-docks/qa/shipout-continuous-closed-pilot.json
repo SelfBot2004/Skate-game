@@ -1,0 +1,58 @@
+{
+  "alternate_removed": true,
+  "alternate_swept_stops": 20,
+  "checks": 453,
+  "errors": [],
+  "full_host": false,
+  "inside_panels_disabled": true,
+  "outer_swept_stops": 12,
+  "restored_inner_panels": true,
+  "retained_road_caps": 0,
+  "scope": "stock SkateRider steered by input only; temporary alternate outside holds; original outside holds always retained",
+  "traverses": [
+    {
+      "finish_distance_m": 0.192544862627983,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "peak_speed_mps": 0.827702522277832,
+      "reverse": false,
+      "target_speed_mps": 0.85,
+      "ticks": 463,
+      "waypoint": 36,
+      "waypoint_count": 37
+    },
+    {
+      "finish_distance_m": 0.186741352081299,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "peak_speed_mps": 0.835834443569183,
+      "reverse": true,
+      "target_speed_mps": 0.85,
+      "ticks": 459,
+      "waypoint": 36,
+      "waypoint_count": 37
+    },
+    {
+      "finish_distance_m": 0.17699071764946,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "peak_speed_mps": 1.67732620239258,
+      "reverse": false,
+      "target_speed_mps": 1.7,
+      "ticks": 243,
+      "waypoint": 36,
+      "waypoint_count": 37
+    },
+    {
+      "finish_distance_m": 0.197631642222404,
+      "floor_loss_ticks": 0,
+      "off_deck_ticks": 0,
+      "peak_speed_mps": 1.68548834323883,
+      "reverse": true,
+      "target_speed_mps": 1.7,
+      "ticks": 241,
+      "waypoint": 36,
+      "waypoint_count": 37
+    }
+  ]
+}

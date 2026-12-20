@@ -1,0 +1,70 @@
+{
+  "scope": "offline_true_float32_support_no_native_mount",
+  "positive_faces": 9172,
+  "source_protected_controls": 2075,
+  "degenerate_faces": [
+    [
+      61,
+      0,
+      1
+    ],
+    [
+      62,
+      0,
+      0
+    ]
+  ],
+  "no_local_representable_probe": [],
+  "strict_witness_count": 9172,
+  "min_strict_edge_clearance_m": 6.11296279157459e-05,
+  "residual_positive_sibling": [
+    62,
+    0,
+    1,
+    [
+      -195.03770446777344,
+      -36.396793365478516
+    ],
+    0.000544857504150139
+  ],
+  "cut": {
+    "scope": "offline_single_original_tile_no_native_mount",
+    "shape": "R74Terrain/MacroFormationCollision/@CollisionShape3D@15",
+    "selected_faces": 12,
+    "tile_faces": 28,
+    "unchanged_selected_faces": 3,
+    "area_error_m2": 4.973799150320701e-14,
+    "witnesses": [
+      {
+        "xz": [
+          -195.991169912303,
+          -37.3719237212998
+        ],
+        "in_cutter": false,
+        "distance_to_cutter_m": 0.0069995924574667075,
+        "old_faces": 1,
+        "retained_faces": 1
+      },
+      {
+        "xz": [
+          -195.027603149414,
+          -36.3965911865234
+        ],
+        "in_cutter": false,
+        "distance_to_cutter_m": 1.268077040742335e-06,
+        "old_faces": 1,
+        "retained_faces": 1
+      }
+    ],
+    "max_symmetric_difference_m2": 0.0,
+    "max_cut_leak_m2": 1.3199562198410407e-16,
+    "exterior_protected_controls_on_changed_faces": 579,
+    "replacement_faces": 371,
+    "rounded_cutter_overlap_m2": 1.3105508262086733e-06,
+    "rounded_delta_m2": 3.4239898858735995e-06,
+    "rounded_original_exterior_witnesses_retained": [
+      true,
+      true
+    ]
+  }
+}

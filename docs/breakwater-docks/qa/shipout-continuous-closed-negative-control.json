@@ -1,0 +1,74 @@
+{
+  "alternate_removed": true,
+  "alternate_swept_stops": 0,
+  "checks": 433,
+  "errors": [
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      0,
+      -1.18
+    ],
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      0,
+      -0.6
+    ],
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      0,
+      0.0
+    ],
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      0,
+      0.6
+    ],
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      0,
+      1.18
+    ],
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      1,
+      -1.18
+    ],
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      1,
+      -0.6
+    ],
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      1,
+      0.0
+    ],
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      1,
+      0.6
+    ],
+    [
+      "alternate swept capsule reaches new outside panel",
+      0,
+      1,
+      1.18
+    ]
+  ],
+  "full_host": false,
+  "inside_panels_disabled": false,
+  "outer_swept_stops": 6,
+  "restored_inner_panels": true,
+  "retained_road_caps": 0,
+  "scope": "stock SkateRider steered by input only; temporary alternate outside holds; original outside holds always retained",
+  "traverses": []
+}

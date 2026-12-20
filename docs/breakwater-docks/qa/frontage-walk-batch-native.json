@@ -1,0 +1,79 @@
+{
+  "checks": 2580,
+  "clear_width_m": 2.0,
+  "errors": [],
+  "failure_count": 0,
+  "retained_approach_and_side_rays": 306,
+  "retained_native_roadway_rays": 120,
+  "retained_road_caps": 80,
+  "spans": [
+    {
+      "deck_kerb_rays": 656,
+      "end_points_xz": [
+        [
+          13.6104698181152,
+          68.921012878418
+        ],
+        [
+          9.6177806854248,
+          78.3614044189453
+        ]
+      ],
+      "id": "ACC-B24",
+      "max_longitudinal_grade_percent": 0.329491923215984,
+      "max_profile_error_mm": 0.0963125801086706,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        1.0,
+        11.25
+      ],
+      "walk_m": 10.2500027790666
+    },
+    {
+      "deck_kerb_rays": 576,
+      "end_points_xz": [
+        [
+          -99.881965637207,
+          6.94098281860352
+        ],
+        [
+          -91.8321228027344,
+          2.91606044769287
+        ]
+      ],
+      "id": "ACC-B19",
+      "max_longitudinal_grade_percent": 0.080582434578924,
+      "max_profile_error_mm": 0.000199928283706186,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        1.25,
+        10.25
+      ],
+      "walk_m": 8.99999806284904
+    },
+    {
+      "deck_kerb_rays": 544,
+      "end_points_xz": [
+        [
+          -235.0,
+          -40.0
+        ],
+        [
+          -243.5,
+          -40.0
+        ]
+      ],
+      "id": "W6-P04",
+      "max_longitudinal_grade_percent": 0.0600814819335938,
+      "max_profile_error_mm": 0.000161743164195371,
+      "physical_cap_hits": 56,
+      "plan_chainage_m": [
+        25.0,
+        33.5
+      ],
+      "walk_m": 8.5
+    }
+  ],
+  "walk_m": 27.7500008419156,
+  "scope": "OPT_IN_CLOSED_PREVIEW_NO_ROUTE_OPENING"
+}

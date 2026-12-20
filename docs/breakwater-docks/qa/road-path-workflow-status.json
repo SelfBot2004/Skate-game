@@ -516,7 +516,7 @@
   "paths": {
     "count": 62,
     "survey_alignment_m_not_deduplicated": 2379.689,
-    "verified_new_standalone_m": 889.772557,
+    "verified_new_standalone_m": 917.522557,
     "station_scope": "Only exact same-alignment plan chainage is complemented. Gaps are unverified stations, not certified unbuilt; null means no safe station inference. Fixture lengths are retained as published, including world-axis evidence.",
     "shared_corridor_evidence_outside_path_register": {
       "K3-04": "skate_routes",
@@ -1185,17 +1185,41 @@
         "label": "West distribution shed entrance corridor",
         "aligned_m": 12.075,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "buildings",
           "paths",
           "skate_routes"
         ],
-        "verified_closed_preview_m": 0.0,
-        "station_basis": "no_native_evidence",
-        "verified_station_intervals_m": null,
-        "unverified_station_intervals_m": null,
-        "native_fixture_evidence": [],
+        "verified_closed_preview_m": 9.0,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            1.25,
+            10.25
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            1.25
+          ],
+          [
+            10.25,
+            12.074767
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "frontage-walk-batch-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              1.25,
+              10.25
+            ],
+            "credited_m": 9.0
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -1297,17 +1321,41 @@
         "label": "Port operations workshop entrance corridor",
         "aligned_m": 16.393,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "buildings",
           "hold",
           "paths"
         ],
-        "verified_closed_preview_m": 0.0,
-        "station_basis": "no_native_evidence",
-        "verified_station_intervals_m": null,
-        "unverified_station_intervals_m": null,
-        "native_fixture_evidence": [],
+        "verified_closed_preview_m": 10.25,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            1.0,
+            11.25
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            11.25,
+            16.393331
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "frontage-walk-batch-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              1.0,
+              11.25
+            ],
+            "credited_m": 10.25
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {
@@ -2618,17 +2666,41 @@
         "label": "Accessible parking arrival",
         "aligned_m": 35.0,
         "plan_width_m": 2,
-        "has_native_segment_evidence": false,
+        "has_native_segment_evidence": true,
         "dependency_types": [
           "hold",
           "paths",
           "roads"
         ],
-        "verified_closed_preview_m": 0.0,
-        "station_basis": "no_native_evidence",
-        "verified_station_intervals_m": null,
-        "unverified_station_intervals_m": null,
-        "native_fixture_evidence": [],
+        "verified_closed_preview_m": 8.5,
+        "station_basis": "plan_chainage",
+        "verified_station_intervals_m": [
+          [
+            25.0,
+            33.5
+          ]
+        ],
+        "unverified_station_intervals_m": [
+          [
+            0.0,
+            25.0
+          ],
+          [
+            33.5,
+            35.0
+          ]
+        ],
+        "native_fixture_evidence": [
+          {
+            "native_report": "frontage-walk-batch-native.json",
+            "axis": "plan_chainage",
+            "limits_m": [
+              25.0,
+              33.5
+            ],
+            "credited_m": 8.5
+          }
+        ],
         "note": "Partial evidence only; do not extrapolate to full route."
       },
       {

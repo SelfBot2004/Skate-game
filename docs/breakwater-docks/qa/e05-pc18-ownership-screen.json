@@ -1,0 +1,40 @@
+{
+  "enforced_no_additional_guard_overlap": true,
+  "feather_min_width_m": 0.26,
+  "guard_count": 774,
+  "guards": {
+    "K3-07": {
+      "after_m2": 0.0,
+      "before_m2": 0.077039,
+      "clearance_m": 0.10057
+    },
+    "K3-18": {
+      "after_m2": 49.951738,
+      "before_m2": 50.266469,
+      "clearance_m": 0.0
+    },
+    "PC18:1": {
+      "after_m2": 155.746893,
+      "before_m2": 156.5795,
+      "clearance_m": 0.0
+    },
+    "X71-018": {
+      "after_m2": 2.266156,
+      "before_m2": 2.266156,
+      "clearance_m": 0.0
+    }
+  },
+  "hard_footprint_lost_m2": 0.0,
+  "outer_taper_max_reduction_m": 0.39,
+  "outer_taper_side_sign": -1,
+  "path_approach_outside_road_master_m2": 266.856243,
+  "removed_formation_m2": 0.83304,
+  "road_outside_shared_m2": 163.370706,
+  "shared_crossing_road_master_m2": 49.951738,
+  "start_hard_cap_s_m": 31.0,
+  "status": "PLAN_ONLY_NO_NATIVE_GRADE_OR_CREDIT",
+  "taper_limits_s_m": [
+    44.233,
+    48.505
+  ]
+}
