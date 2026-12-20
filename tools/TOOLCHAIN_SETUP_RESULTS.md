@@ -7,3 +7,10 @@ Verified against `6cdb3af598ec461c0600d48ab7b1e5fee80c98a2` on Debian 13 x86-64,
 - **QA:** ran production discovery with both Python interpreters; system Python already exposes GDAL bindings, NumPy and SciPy. The Python suite passed 51 tests. The native N04 standalone asphalt/closure fixture passed 11,203 checks. Full combined CP22 gate timed out after 75 seconds without a result; no blanket native pass claimed. ADB and Android SDK command-line tools were not found on PATH. No physical A15 evidence.
 
 Package evidence: [toolchain setup lock](toolchain-setup-lock.json). Reuse the official archive checksums with [the setup quickstart](SETUP_QUICKSTART.md). Next: resolve official registry downloads, apply Debug Draw 3D in an opt-in stock-rider contact fixture, and test asset visual parity before selecting any optimisation for production. No cost incurred.
+
+## Second setup pass
+- The exact Godot 4.8.stable export-template archive is cached in the cloud. Its full 1,351,038,273 bytes and publisher SHA-256 matched; the embedded version is 4.8.stable and both Android template entries are present. The archive was not extracted or activated globally. No SDK/NDK was found in the checked locations; no Android export or device test.
+- The official Khronos Validator npm package was staged and checked against its registry integrity digest. Both input and optimised crate GLBs reported zero errors and warnings. This does not establish visual parity.
+- Phantom Camera 0.12.1.1 reached the exact target position in an isolated desktop Compatibility test after its initial tween. The package was pinned to the upstream commit and kept out of the game. No collision, render or Android claim.
+- The Blender registry tests still returned 403 for F2, LoopTools and Bool Tool. No fallback package was installed. Bundled Node Wrangler remains available.
+- The new asset intake CLI passed three tests and is the approval step for new staged assets only. Existing game assets and exporters were not modified.

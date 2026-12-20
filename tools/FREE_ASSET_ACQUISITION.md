@@ -21,3 +21,12 @@ P3: additional district-specific assets and effects after visual audit. Author p
 
 ## Automation contract
 Inventory existing project first. Download to staging outside runtime; store source URL, resolved download URL, author, license URL/text, SHA256, asset ID, category, dimensions, texture size and import status in manifest. Deduplicate by hash and visual review. Use official APIs where permitted, cache requests, honor rate limits. Never blindly download all catalog assets. Validate archives against path traversal, reject executable payloads, inspect glTF dependencies and texture color space. Normalize scale, pivots, normals, UVs, texel density; generate LODs and appropriate collision; preserve source files separately. Use shared materials and spatial instancing. Import pilot district and benchmark Android before bulk integration. Do not commit huge source archives blindly. Report downloaded, verified, rejected, imported and tested separately. See ASSET_LIBRARY_MASTER.md and WORLD_LOD_STREAMING_SPEC.md.
+
+## New-asset intake gate
+Run this against a reviewed manifest and isolated staging directory **before** copying any new assets into the repository:
+
+```sh
+python3 tools/asset_intake.py /path/to/reviewed-manifest.json --root /path/to/staging
+```
+
+Use Python 3.11+. The manifest is a nonempty JSON array. Each entry specifies `file`, `source` (HTTPS), `author`, `license` (SPDX), `sha256`, `dimensions_m` ([x, y, z]), `lods`, `collision`, and `notes` (collision treatment and attribution). LOD entries contain `level`, `file`, `sha256`; levels begin at 1, with the main file serving as LOD0. Collision entries contain `kind` (`collision` or `grind`), `file`, `sha256`; use `_Col` or `_Grind` filename stems. Empty lists are acceptable when no separate LOD or collision is needed; state why in notes. Invalid records or changed payloads fail closed. This verifies staged declarations and bytes; still check upstream rights, attribution, actual geometry, correct material and collision import. Legacy assets are not reclassified by this tool.

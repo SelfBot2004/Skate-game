@@ -1,6 +1,7 @@
 # Coda start here
 Active production world: Breakwater Docks R7.4. Start on breakwater-road-handoff, preserve existing construction. Read BREAKWATER_HANDOFF.md and applicable AGENTS.md instructions. Inspect current HEAD and local work before editing. Development contains additional hero prototypes; reconcile selectively, never overwrite the recovered road baseline. Private APK v0.4.1 is older.
 ## Task routing
+- Current verified state and execution gates: [project status](STATUS.md)
 - Plugin priorities: [Breakwater override](tools/BREAKWATER_TOOLCHAIN_OVERRIDE.md)
 - Plugin installation: [master list](tools/CODEX_TOOLCHAIN_MASTER.md), [downloads](tools/PLUGIN_DOWNLOADS.md), [review](tools/PRODUCTION_PLUGIN_REVIEW.md)
 - Assets: [acquisition](tools/FREE_ASSET_ACQUISITION.md), [inventory](tools/ASSET_LIBRARY_MASTER.md)
