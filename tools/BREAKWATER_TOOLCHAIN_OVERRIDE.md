@@ -1,3 +1,5 @@
+> **Mandatory active plugin use (user direction, 2026-12-20):** Follow [plugin execution policy](PLUGIN_EXECUTION_POLICY.md) at P0 and during every applicable construction package. Reuse pinned caches, enable and smoke-test a useful subset, then apply it to real project tasks in the same session. Do not merely research or download tools. Record actual-use evidence and measured benefit; fall back to native automation if blocked. All R7.4 holds and QA gates remain binding.
+
 > R8 execution: [current authority](../docs/breakwater-docks/R8/IMPLEMENTATION_PLAN.md). At the planning baseline a01dcdbd21611848efaf65afa91d10b2962d7b04, road handoff had 198 unique commits vs 19 development-only and 2,199.921 m closed road preview. Recheck actual HEAD and live ledger. Earlier figures below are historical. Follow TOOLCHAIN_SETUP_RESULTS.md and locks before new downloads; cache availability is host-specific.
 
 # Breakwater R7.4 toolchain priority override
